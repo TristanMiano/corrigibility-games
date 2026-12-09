@@ -826,17 +826,41 @@
       "work": "Checked the observable delegation theorem and primary accounts of contract damages, exclusivity with renegotiation, and endogenous entry under price matching for the alternative-partner comparison.",
       "artifact": "research/LITERATURE.md",
       "excluded_seconds": 15
+    },
+    {
+      "id": "C07",
+      "track": 3,
+      "category": "computation",
+      "start_utc": "2026-12-09T07:14:08Z",
+      "end_utc": "2026-12-09T07:16:37Z",
+      "wall_seconds": 149,
+      "active_seconds_estimate": 127,
+      "work": "Computed actual mixed best-response vertices for 768 two-application games and public polygon optima at 3,640 parameter triples. Checked the asymmetric contest tie and full-set price inversion over different later rankings.",
+      "artifact": "experiments/r0009_ratification.py",
+      "excluded_seconds": 22
+    },
+    {
+      "id": "C08",
+      "track": 3,
+      "category": "computation",
+      "start_utc": "2026-12-09T07:16:41Z",
+      "end_utc": "2026-12-09T07:18:57Z",
+      "wall_seconds": 136,
+      "active_seconds_estimate": 114,
+      "work": "Checked the outcome-by-outcome incumbent goals on 5,808 lottery comparisons and the preemption game across 1,521 price schedules. Verified the three original accounts and both strict competitive equilibria.",
+      "artifact": "experiments/r0009_exit.py",
+      "excluded_seconds": 22
     }
   ],
   "category_seconds_estimate": {
     "theory": 10585,
     "literature": 405,
-    "computation": 474
+    "computation": 715
   },
   "track_seconds_estimate": {
     "1": 5393,
     "2": 3449,
-    "3": 2622
+    "3": 2863
   },
-  "active_seconds_estimate": 11464
+  "active_seconds_estimate": 11705
 }

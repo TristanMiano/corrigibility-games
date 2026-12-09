@@ -81,3 +81,11 @@ No one here must ban private information or punish a request to leave. The found
 ## Related questions
 
 [Sources L141–L144](../LITERATURE.md) cover the private and joint value of advance information, mechanism design with hidden acquisition and precontractual investigation. The argument above uses the opt-out and application deviations in this particular two-sided ratification process.
+
+## Finite equilibrium check
+
+The [ratification calculation](../../experiments/r0009_ratification.py) gives each administration two application labels. A deterministic rule chooses any of the four subsets to commission at each of the four pairs of labels. Each voter can decline, choose either label blind, or inspect and apply that label only as a recipient. The last two plans include the price of inspection even when no installation takes place. Declining in both roles after paying for information is weakly dominated by declining immediately and has the same consequences at a zero price. Randomizing privately over the five plans covers the relevant applications under the informed-donor convention.
+
+For a fixed pair of supports, each player's mix must make the other's supported plans best replies. These two polytopes of mixes are independent. On each, the other side's payoff is linear, so the largest sum can be attained at a pair of vertices. With $k$ positive probabilities a vertex uses normalization and $k-1$ independent equal-payoff constraints, possibly involving further plans tied for best. Enumerating these indifferences, retaining all best replies and matching the two support requirements thus also checks mixed equilibria. The program computes these replies from the two weather realizations. It uses (1) only to compare the final maximum.
+
+The 256 rules at each of three price pairs (equal, unequal and one free reading) stayed below or at (1), and the proposed lottery attained it at each pair. Separate checks of (1) in 337 compare 3,640 public-forecast, credit and cost combinations to the actual polygon corners. These are finite self-checks of the stated instances.
