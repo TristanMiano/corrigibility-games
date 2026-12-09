@@ -5,15 +5,15 @@
   "floor_seconds": 14400,
   "theory_share_min": 0.75,
   "accounting": "Observed nonoverlapping UTC bounds. Active estimates deduct latency, file management, context recovery and uncertainty. Gaps and preparation, reporting and publication receive no credit.",
-  "active_seconds_estimate": 8724,
+  "active_seconds_estimate": 9129,
   "category_seconds_estimate": {
-    "theory": 8067,
-    "computation": 478,
+    "theory": 8426,
+    "computation": 524,
     "literature": 179
   },
-  "elapsed_seconds": 10806,
-  "gap_seconds": 1085,
-  "within_segment_exclusions": 997,
+  "elapsed_seconds": 11343,
+  "gap_seconds": 1165,
+  "within_segment_exclusions": 1049,
   "segments": [
     {
       "id": "L01",
@@ -950,6 +950,78 @@
       "exclusion": "Progress, clock, file and command overhead.",
       "artifact": "tests/test_r0010_power.py",
       "work": "Enumerate signal, quote, audit, veto and rebate branches under four exact mixtures. Check reporting choices, loss accounting and the prices paid at the sale of priority."
+    },
+    {
+      "id": "T70",
+      "category": "theory",
+      "start_utc": "2026-12-09T19:16:10Z",
+      "end_utc": "2026-12-09T19:17:31Z",
+      "wall_seconds": 81,
+      "excluded_seconds": 10,
+      "active_seconds_estimate": 71,
+      "exclusion": "File retrieval, program, clock and edit overhead.",
+      "artifact": "research/notes/366-the-common-site-and-the-three-founders.md through 373",
+      "work": "Check the recovery optimum, reservation on inaction, aggregate and individual advances, coalition refilings, every queue price and attaining job. Recalculate the pilot bounds including the marginal and costless deviations. Specify the strict-default and inventory qualifications."
+    },
+    {
+      "id": "T71",
+      "category": "theory",
+      "start_utc": "2026-12-09T19:17:37Z",
+      "end_utc": "2026-12-09T19:18:36Z",
+      "wall_seconds": 59,
+      "excluded_seconds": 9,
+      "active_seconds_estimate": 50,
+      "exclusion": "Source reads, clock and review navigation.",
+      "artifact": "research/notes/379-when-a-rival-can-interrupt-an-unobserved-purchase.md",
+      "work": "Verify the adjusted monetary claims, conditional bid ceilings, reporting inequalities and option prices in 374–379. Reopen the unprotected response algebra for a private schedule and identify a candidate switch in who benefits from restraint."
+    },
+    {
+      "id": "T72",
+      "category": "theory",
+      "start_utc": "2026-12-09T19:18:36Z",
+      "end_utc": "2026-12-09T19:20:20Z",
+      "wall_seconds": 104,
+      "excluded_seconds": 10,
+      "active_seconds_estimate": 94,
+      "exclusion": "Clock, progress and file work.",
+      "artifact": "research/notes/427-when-caring-more-makes-an-offer-disappear.md",
+      "work": "Solve the earlier joint purchase of changes and vetoes after an endogenous information purchase. Derive the continuous-bid threshold, cheaper dispatch response and an alternative purchase of a binding offer from the authorized peer."
+    },
+    {
+      "id": "T73",
+      "category": "theory",
+      "start_utc": "2026-12-09T19:20:20Z",
+      "end_utc": "2026-12-09T19:21:46Z",
+      "wall_seconds": 86,
+      "excluded_seconds": 7,
+      "active_seconds_estimate": 79,
+      "exclusion": "File, timing and formatting overhead.",
+      "artifact": "research/notes/427-when-caring-more-makes-an-offer-disappear.md",
+      "work": "Prove the retirement boundary for every earlier appointment pair, occupation of the physical address, original vote with and without automatic dispatch and the continuous price version."
+    },
+    {
+      "id": "T74",
+      "category": "theory",
+      "start_utc": "2026-12-09T19:21:46Z",
+      "end_utc": "2026-12-09T19:23:00Z",
+      "wall_seconds": 74,
+      "excluded_seconds": 9,
+      "active_seconds_estimate": 65,
+      "exclusion": "Clock, tool and progress overhead.",
+      "artifact": "research/notes/428-the-human-office-can-buy-the-offer-it-wants.md",
+      "work": "Bound returns over all commissioned, declined, blind and informed orders, prove the two retirement prices and optimize all initial controls. Price creation of the right by H after strategic responses."
+    },
+    {
+      "id": "C09",
+      "category": "computation",
+      "start_utc": "2026-12-09T19:23:00Z",
+      "end_utc": "2026-12-09T19:23:53Z",
+      "wall_seconds": 53,
+      "excluded_seconds": 7,
+      "active_seconds_estimate": 46,
+      "exclusion": "Timing, file operations, test latency and progress.",
+      "artifact": "tests/test_r0010_formation.py",
+      "work": "Check 40 pairs of operative objectives and countersignatures. Recompute the paid purchase and private posting decisions from 101 underlying prices across three interruption procedures and both later proposals."
     }
   ]
 }
