@@ -5,15 +5,15 @@
   "floor_seconds": 14400,
   "theory_share_min": 0.75,
   "accounting": "Observed nonoverlapping UTC bounds. Active estimates deduct latency, file management, context recovery and uncertainty. Gaps and preparation, reporting and publication receive no credit.",
-  "active_seconds_estimate": 5656,
+  "active_seconds_estimate": 6168,
   "category_seconds_estimate": {
-    "theory": 5272,
+    "theory": 5784,
     "computation": 205,
     "literature": 179
   },
-  "elapsed_seconds": 6919,
-  "gap_seconds": 688,
-  "within_segment_exclusions": 575,
+  "elapsed_seconds": 7657,
+  "gap_seconds": 712,
+  "within_segment_exclusions": 777,
   "segments": [
     {
       "id": "L01",
@@ -638,6 +638,66 @@
       "exclusion": "Numerical check, recording and tool overhead",
       "artifact": "research/notes/410-can-the-outsider-buy-one-peer-out-of-the-exchange.md",
       "work": "Re-solve sender and receiver investments with just one sharing authorization, derive three transfer protocols and the human bonus threshold for deliberately purchasing one restriction."
+    },
+    {
+      "id": "T48",
+      "category": "theory",
+      "start_utc": "2026-12-09T18:10:28Z",
+      "end_utc": "2026-12-09T18:13:52Z",
+      "wall_seconds": 204,
+      "excluded_seconds": 164,
+      "active_seconds_estimate": 40,
+      "exclusion": "Conservative reconstruction of the initial derivation. Exclude all subsequent context recovery and handling.",
+      "artifact": "research/notes/411-taking-less-interest-in-finding-a-missed-review.md",
+      "work": "Derive symmetric and single-peer intervention thresholds against a new round of collaboration, and isolate the role of an information supplier."
+    },
+    {
+      "id": "T49",
+      "category": "theory",
+      "start_utc": "2026-12-09T18:13:57Z",
+      "end_utc": "2026-12-09T18:15:19Z",
+      "wall_seconds": 82,
+      "excluded_seconds": 8,
+      "active_seconds_estimate": 74,
+      "exclusion": "Tool calls, cross-reference retrieval and editing.",
+      "artifact": "research/notes/411-taking-less-interest-in-finding-a-missed-review.md",
+      "work": "Solve for the least symmetric and one-sided genuine concern eliminating a market for correlated evidence. Verify the interior supplier response and whether hidden work pays."
+    },
+    {
+      "id": "T50",
+      "category": "theory",
+      "start_utc": "2026-12-09T18:15:19Z",
+      "end_utc": "2026-12-09T18:17:10Z",
+      "wall_seconds": 111,
+      "excluded_seconds": 9,
+      "active_seconds_estimate": 102,
+      "exclusion": "Retrieval, arithmetic software and interaction overhead.",
+      "artifact": "research/notes/412-buying-protection-for-zero-one-or-two-deliveries.md",
+      "work": "Bound the remaining owner's service and total investigative effort across all one-owner purchases and derive adoption prices, compensation, matched authority and robustness."
+    },
+    {
+      "id": "T51",
+      "category": "theory",
+      "start_utc": "2026-12-09T18:17:10Z",
+      "end_utc": "2026-12-09T18:19:35Z",
+      "wall_seconds": 145,
+      "excluded_seconds": 10,
+      "active_seconds_estimate": 135,
+      "exclusion": "Calls, progress update and file preparation.",
+      "artifact": "research/notes/413-a-human-buyer-can-separate-the-peers.md",
+      "work": "Recompute unilateral and pair budgets under local amendment rights. Prove the interval of instability, exact human floor and last-offer purchases under the standing review."
+    },
+    {
+      "id": "T52",
+      "category": "theory",
+      "start_utc": "2026-12-09T18:19:35Z",
+      "end_utc": "2026-12-09T18:22:27Z",
+      "wall_seconds": 172,
+      "excluded_seconds": 11,
+      "active_seconds_estimate": 161,
+      "exclusion": "Computer algebra used to check candidate signs, file and interaction overhead.",
+      "artifact": "research/notes/414-would-a-peer-buy-concern-even-without-a-human-payment.md",
+      "work": "Optimize strategic private self-appointment over all weights and renewed peer negotiation modes, prove the unique switch and bound the gross refusal gain and human allocation."
     }
   ]
 }
