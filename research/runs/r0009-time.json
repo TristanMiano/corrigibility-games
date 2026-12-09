@@ -754,17 +754,29 @@
       "work": "Compared the role-forecast mechanism with primary accounts of hidden information acquisition, precontractual investigation and stochastic contracts, marking one abstract-only comparison.",
       "artifact": "research/LITERATURE.md",
       "excluded_seconds": 15
+    },
+    {
+      "id": "T50",
+      "track": 3,
+      "category": "theory",
+      "start_utc": "2026-12-09T06:49:28Z",
+      "end_utc": "2026-12-09T06:50:21Z",
+      "wall_seconds": 53,
+      "active_seconds_estimate": 44,
+      "work": "Rechecked the effective-veto mechanism through private ratification, recomputed fixed points, and tested a missed action. Costless silence restores the quarter-weight bound and prices the independent decision record.",
+      "artifact": "research/notes/332-what-counts-as-an-affordable-refusal.md",
+      "excluded_seconds": 9
     }
   ],
   "category_seconds_estimate": {
-    "theory": 9438,
+    "theory": 9482,
     "literature": 351,
     "computation": 474
   },
   "track_seconds_estimate": {
     "1": 5393,
     "2": 3449,
-    "3": 1421
+    "3": 1465
   },
-  "active_seconds_estimate": 10263
+  "active_seconds_estimate": 10307
 }

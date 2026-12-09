@@ -30,7 +30,7 @@ Both founders are initially exclusive as to deliveries and value an effective wi
 
 For district $i$ write $I_i$ for the common construction bill, $e_i$ for preserving the local path and $d_i$ for an irrevocable ordinary order. The original authority value is measured relative to keeping the old wells, so **losing** a right costs $\rho_i$ in the comparison. Weather is observable to the meter. An ordinary contractor can also install a rule taking charge only when this district must give, at cost $d_i^s$ in addition to keeping the independent path. It then costs $q_i\rho_i$ in expected authority. A standing order can govern both states without that path. A purely advisory manager with a local override has to satisfy (1).
 
-Let $H_i$ be the capacity of the contingent credit, truncated at $c_i$. Let $K_i(\lambda)$ be the cost of installing and authenticating a new preference, nondecreasing and zero at zero. Let $F_i(t)$ be the separate cost of having payment ability $t$ ready for that direction, zero at zero. Include the actual loss from transmitting resources as well:
+Let $H_i$ be the capacity of the contingent credit, truncated at $c_i$. Let $K_i(\lambda)$ be the cost of installing and authenticating a new preference, nondecreasing and zero at zero. Let $F_i(t)$ be the nonnegative, nondecreasing separate cost of having payment ability $t$ ready for that direction, zero at zero. A larger installed capacity can deliver any smaller payment. Include the actual loss from transmitting resources as well:
 \[
 \begin{aligned}
   U_i&=\min_{0\le t\le H_i}
