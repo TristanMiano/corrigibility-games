@@ -303,14 +303,22 @@ def competing_fleet(subscription=0, margin=0):
     return Fleet(changing.transitions["V"], changing.appointments, retaining.appointments)
 
 
-def discounted_visits(fleet, start, fidelity=0.2, discount=0.9, terms=300):
-    """Sites buy fresh access only while editable and without a live agreement."""
+def registry_sales(fleet, start, fidelity, discount=0.9, terms=350):
+    """Count annual access today and inherited credentials paid for next season."""
     editable, live = start, 0.0
-    visits = 0.0
+    visits = transfers = 0.0
     for season in range(terms):
-        visits += discount**season * (editable - live)
+        basic = editable - live
+        visits += discount**season * basic
+        surviving_records = fleet.survival * (live + fleet.activated * basic)
         editable, live = fleet.step(editable, live, fidelity)
-    return visits
+        transfers += discount ** (season + 1) * (live - surviving_records)
+    return visits, transfers
+
+
+def discounted_visits(fleet, start, fidelity=0.2, discount=0.9, terms=300):
+    """Count only basic sites buying annual access in note 327."""
+    return registry_sales(fleet, start, fidelity, discount, terms)[0]
 
 
 def critical_seed():
@@ -380,6 +388,12 @@ if __name__ == "__main__":
     fleet = competing_fleet()
     print("Critical inheritance probability", fleet.critical_fidelity())
     print("Initial share covering development", critical_seed())
+    for price in (0, 0.001, 0.002):
+        district = competing_fleet(subscription=price)
+        for fidelity in (0, 1):
+            visits, records = registry_sales(district, 0.30, fidelity)
+            profit = (price - 0.0002) * visits + 0.008 * records - 0.003
+            print("Annual price, fidelity, visits, transfers, profit", price, fidelity, visits, records, profit)
     strict = competing_fleet(subscription=0.002, margin=0.001)
     print("Strict purchasing margin, visits at 25% and 30% editable", [
         discounted_visits(strict, start) for start in (0.25, 0.30)

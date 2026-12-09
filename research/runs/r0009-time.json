@@ -898,17 +898,89 @@
       "work": "Derived joint and pair amendment tests at the current goals. A unilateral, publicly verified threshold appointment breaks the first amendment via a credible fallback. Proved a bound across arbitrary new preferences and funded a strict repair while keeping revision available.",
       "artifact": "research/notes/354-when-an-office-buys-a-tougher-bargaining-goal.md",
       "excluded_seconds": 10
+    },
+    {
+      "id": "T58",
+      "track": 3,
+      "category": "theory",
+      "start_utc": "2026-12-09T07:34:08Z",
+      "end_utc": "2026-12-09T07:36:05Z",
+      "wall_seconds": 117,
+      "active_seconds_estimate": 109,
+      "work": "Endogenized retention prices in the menu identification argument. Derived three corrections with observable offers, two reservation values or just response counts, and compared the unilateral and joint signature thresholds.",
+      "artifact": "research/notes/355-what-to-measure-when-an-unused-option-makes-the-incumbent-pay.md",
+      "excluded_seconds": 8
+    },
+    {
+      "id": "T59",
+      "track": 1,
+      "category": "theory",
+      "start_utc": "2026-12-09T07:36:16Z",
+      "end_utc": "2026-12-09T07:38:02Z",
+      "wall_seconds": 106,
+      "active_seconds_estimate": 15,
+      "work": "Rechecked salvage and ties of the production guarantee at the first liquidity boundary. Only pre-interruption proof reading counted.",
+      "artifact": "research/notes/290-what-would-red-still-choose-after-the-last-lesson.md",
+      "excluded_seconds": 91
+    },
+    {
+      "id": "T60",
+      "track": 1,
+      "category": "theory",
+      "start_utc": "2026-12-09T07:38:06Z",
+      "end_utc": "2026-12-09T07:42:18Z",
+      "wall_seconds": 252,
+      "active_seconds_estimate": 234,
+      "work": "Rechecked the paid recovery construction, repaired k greater than the high order, solved the full operating frontier and proved its deviations and reopening tests after work and after unexpected proposals in 308 and 356.",
+      "artifact": "research/notes/356-can-they-reopen-the-price-after-the-work-is-done.md",
+      "excluded_seconds": 18
+    },
+    {
+      "id": "T61",
+      "track": 2,
+      "category": "theory",
+      "start_utc": "2026-12-09T07:42:24Z",
+      "end_utc": "2026-12-09T07:46:01Z",
+      "wall_seconds": 217,
+      "active_seconds_estimate": 188,
+      "work": "Audited selection and annual pricing in 323 and 326–327. Derived global dynamic incentives for expiry, portable records, downstream prices and the rare-customer discount crossover. Excluded exploratory numeric evaluation.",
+      "artifact": "research/notes/357-who-wants-the-agreement-to-be-inherited.md",
+      "excluded_seconds": 29
+    },
+    {
+      "id": "C10",
+      "track": 2,
+      "category": "computation",
+      "start_utc": "2026-12-09T07:46:10Z",
+      "end_utc": "2026-12-09T07:46:57Z",
+      "wall_seconds": 47,
+      "active_seconds_estimate": 35,
+      "work": "Recomputed registry income and willingness to pay on three tariff menus and 51 portability levels, with an independent one-vacancy check on the discount date.",
+      "artifact": "experiments/r0009_providers.py",
+      "excluded_seconds": 12
+    },
+    {
+      "id": "L09",
+      "track": 2,
+      "category": "literature",
+      "start_utc": "2026-12-09T07:47:43Z",
+      "end_utc": "2026-12-09T07:48:17Z",
+      "wall_seconds": 34,
+      "active_seconds_estimate": 25,
+      "work": "Read Bulow’s two-date durability and future-output comparisons, checked what is internalized on rental and screened Hendel–Lizzeri on secondary markets against the priced-credential mechanism.",
+      "artifact": "research/LITERATURE.md",
+      "excluded_seconds": 9
     }
   ],
   "category_seconds_estimate": {
-    "theory": 11287,
-    "literature": 405,
-    "computation": 757
+    "theory": 11833,
+    "literature": 430,
+    "computation": 792
   },
   "track_seconds_estimate": {
-    "1": 5393,
-    "2": 3449,
-    "3": 3607
+    "1": 5642,
+    "2": 3697,
+    "3": 3716
   },
-  "active_seconds_estimate": 12449
+  "active_seconds_estimate": 13055
 }

@@ -16,6 +16,7 @@ from experiments.r0009_providers import (
     discounted_visits,
     face_margins,
     free_entry,
+    registry_sales,
     site_market,
     stationary_market,
 )
@@ -100,6 +101,39 @@ class ProviderTests(unittest.TestCase):
         self.assertTrue(access.subscribed)
         self.assertFalse(excluded.subscribed)
         self.assertGreater(access.value - excluded.value, 0.0015)
+
+    def test_earning_on_copies_changes_the_suppliers_best_format(self):
+        roles = (CHANGE, Installation("A", 0.25, 0.60))
+        for fee, last_tick in [(0, 843), (0.001, 846), (0.002, 848)]:
+            market = site_market(0.6, roles, subscription=fee)
+            willingness = market["V"].value - market[BASIC].value
+            self.assertEqual(int((willingness - 0.0002) * 1000), last_tick)
+            fleet = competing_fleet(subscription=fee)
+            previous_visits = float("inf")
+            previous_income = float("-inf")
+            for tick in range(51):
+                visits, copies = registry_sales(fleet, 0.30, tick / 50)
+                income = (fee - 0.0002) * visits + 0.008 * copies
+                self.assertLess(visits, previous_visits)
+                self.assertGreater(income, previous_income)
+                previous_visits, previous_income = visits, income
+            self.assertEqual(previous_income > 0.003, fee == 0.002)
+
+        fleet = competing_fleet(subscription=0.002)
+        visits, copies = registry_sales(fleet, 0.30, 1)
+        income = 0.0018 * visits + 0.008 * copies
+        self.assertAlmostEqual(fleet.critical_fidelity(), 0.020414318)
+        self.assertAlmostEqual(registry_sales(fleet, 0.30, 0)[0], 1.89578439)
+        self.assertAlmostEqual(copies, 0.186134164)
+        self.assertAlmostEqual(income - 0.003, 0.000881278)
+
+    def test_transfer_fees_start_at_the_first_vacancy(self):
+        fleet = competing_fleet(subscription=0.002)
+        visits, copies = registry_sales(fleet, 0.30, 1, discount=0.7, terms=1)
+        self.assertEqual(visits, 0.30)
+        basic_weight = 0.8 * (1 + fleet.activated + fleet.ordinary)
+        expected = 0.7 * 0.1 * 1.6 * fleet.activated * 0.30 / (1.4 * 0.70 + 0.30 * basic_weight)
+        self.assertAlmostEqual(copies, expected)
 
     def test_minimum_buyer_advantage_affects_both_producer_markets(self):
         strict = competing_fleet(subscription=0.002, margin=0.001)
