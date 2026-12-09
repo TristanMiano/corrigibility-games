@@ -5,15 +5,15 @@
   "floor_seconds": 14400,
   "theory_share_min": 0.75,
   "accounting": "Observed nonoverlapping UTC bounds. Active estimates deduct latency, file management, context recovery and uncertainty. Gaps and preparation, reporting and publication receive no credit.",
-  "active_seconds_estimate": 2271,
+  "active_seconds_estimate": 2970,
   "category_seconds_estimate": {
-    "theory": 2271,
+    "theory": 2970,
     "computation": 0,
     "literature": 0
   },
-  "elapsed_seconds": 2730,
-  "gap_seconds": 134,
-  "within_segment_exclusions": 325,
+  "elapsed_seconds": 3527,
+  "gap_seconds": 186,
+  "within_segment_exclusions": 371,
   "segments": [
     {
       "id": "T01",
@@ -230,6 +230,66 @@
       "exclusion": "Message, time and file checks and uncertainty.",
       "artifact": "research/notes/471-when-only-the-claimant-has-to-be-checked.md",
       "work": "Bound the private benefit of imitation under a targeted test, solve the optimal inspected menu and compare credible inspection expenses with all uncommitted report equilibria."
+    },
+    {
+      "id": "T19",
+      "category": "theory",
+      "start_utc": "2026-12-09T23:23:14Z",
+      "end_utc": "2026-12-09T23:26:10Z",
+      "wall_seconds": 176,
+      "excluded_seconds": 9,
+      "active_seconds_estimate": 167,
+      "exclusion": "Progress, tool and timestamp operations and uncertainty.",
+      "artifact": "research/notes/472-who-builds-the-credible-alternative.md",
+      "work": "Solve voluntary capacity investment under a fixed absolute concern, optimize human fallback production in both orders, and construct a reversal from higher initial competence."
+    },
+    {
+      "id": "T20",
+      "category": "theory",
+      "start_utc": "2026-12-09T23:26:10Z",
+      "end_utc": "2026-12-09T23:28:13Z",
+      "wall_seconds": 123,
+      "excluded_seconds": 9,
+      "active_seconds_estimate": 114,
+      "exclusion": "Communication, time and writing operations and uncertainty.",
+      "artifact": "research/notes/473-a-preemptive-offer-before-anyone-pays-for-the-reserve.md",
+      "work": "Derive preemptive prices with separate and negotiated joint investment, the two-owner working-capital frontier and the incumbent's willingness to acquire an earlier slot."
+    },
+    {
+      "id": "T21",
+      "category": "theory",
+      "start_utc": "2026-12-09T23:28:13Z",
+      "end_utc": "2026-12-09T23:30:40Z",
+      "wall_seconds": 147,
+      "excluded_seconds": 9,
+      "active_seconds_estimate": 138,
+      "exclusion": "Status message, file and clock handling and uncertainty.",
+      "artifact": "research/notes/474-what-paid-in-stages-can-do-without-an-enforcer.md",
+      "work": "Bound every finite sequence of irreversible contributions, attain the upper price with separate owners and a strong last mover, and derive sharp two-budget tests and an efficiency ratio."
+    },
+    {
+      "id": "T22",
+      "category": "theory",
+      "start_utc": "2026-12-09T23:30:40Z",
+      "end_utc": "2026-12-09T23:33:40Z",
+      "wall_seconds": 180,
+      "excluded_seconds": 10,
+      "active_seconds_estimate": 170,
+      "exclusion": "Progress, file operations, clock and uncertainty.",
+      "artifact": "research/notes/475-how-little-of-the-first-contribution-must-be-dedicated.md",
+      "work": "Derive the minimum dedicated work against a fully free choice over fallback effort, optimize project sizes and solve the price and timing of voluntary installation."
+    },
+    {
+      "id": "T23",
+      "category": "theory",
+      "start_utc": "2026-12-09T23:33:40Z",
+      "end_utc": "2026-12-09T23:35:39Z",
+      "wall_seconds": 119,
+      "excluded_seconds": 9,
+      "active_seconds_estimate": 110,
+      "exclusion": "Communications, clock and file operations and uncertainty.",
+      "artifact": "research/notes/476-what-the-supplier-can-save-by-reopening-between-contributions.md",
+      "work": "Prove a path price under full reopening, a sharp sum of within-interval maxima under partial response, and optimal scheduling and intervention values."
     }
   ]
 }
