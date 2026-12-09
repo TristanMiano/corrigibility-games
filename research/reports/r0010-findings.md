@@ -1,14 +1,14 @@
-# When would two powerful agents leave almost nothing for humans?
+# When would a coalition of superintelligences leave almost nothing for humans?
 
 *Round 10 · [Model and proof guide](../models/E11.md) · [Research map](../MAP.md) · [Run and open questions](../runs/r0010.md)*
 
-**The strongest case for all three predictions turns on what the two agents could keep by walking away together.** Suppose they can make a much cheaper agreement with one another on the same job. Bringing people into the operation costs more than their work adds. The pair can leave together before making any binding concessions. If people also have very little of their own and little influence over the remaining resources, the pair can capture nearly all the gains. One agent willingly changes what it values to serve the other. People can miss even a modest minimum almost every time.
+Would superintelligences coordinate better with one another than with humans, choose to govern alone, and leave people almost nothing? **The strongest case for all three predictions turns on what the two agents could keep by walking away together.** Suppose they can make a much cheaper agreement with one another on the same job. Bringing people into the operation costs more than their work adds. The pair can leave together before making any binding concessions. If people also have very little of their own and little influence over the remaining resources, the pair can capture nearly all the gains. One agent willingly changes what it values to serve the other. People can miss even a modest minimum almost every time.
 
 **Two different human capabilities break that chain at different points.** Being able to check *one* powerful supplier can make it profitable to give people a vote. Being able to take the same business to a *second* supplier can force a substantial payment, even if that supplier never gets the job. Conversely, an earlier right to refuse a project can buy a genuine concern for human welfare while the two peers retain every operating vote.
 
 **That makes the timing of a bargain as important as the eventual imbalance of power.** In one example, progressively better human review first buys a larger prepaid award, then a lasting interest in human receipts through delivery, then a decision to forgo the project that would have weakened human influence. The best deal for people in that sequence involves the least need to change what anyone values about them.
 
-Here is how far those conclusions reach. The numbers below describe choices within specified games. How frequently future systems face those games remains open.
+Of the three forecasts, the first has the clearest mechanism we can test on a common task. The second depends on how a deal can be challenged. The third additionally depends on what humans already control and what others value about them. The examples support a conditional case for all three together. Calling that outcome *the natural equilibrium* for future AI systems would require evidence about which capabilities and institutions will actually coexist.
 
 | Claim | Precise interpretation | Supporting conditions | Limiting or reversing conditions | Evidence status | Unresolved bridge |
 | --- | --- | --- | --- | --- | --- |
@@ -18,7 +18,7 @@ Here is how far those conclusions reach. The numbers below describe choices with
 
 ## A common starting point
 
-Imagine three owners commissioning a shared facility. A and B are powerful producers. Each initially values only its own output. H is an office authorized by the people who control an input, can withhold it and direct their own receipts. The office acts faithfully for a constituency with one agreed ranking. This is a demanding assumption about human coordination. A unit is usable output at a deadline. One unit is an illustrative minimum, with no biological interpretation. The office can hire a limited operator. The people need no ability to rewrite their goals.
+Imagine three owners commissioning a shared facility. A and B are powerful producers standing in for two independently motivated AI systems. Each initially values only its own output. Their abilities to test a promise, bind future conduct, produce goods and win a contest vary separately. H is an office authorized by the people who control an input, can withhold it and direct their own receipts. The office acts faithfully for a constituency with one agreed ranking. This is a demanding assumption about human coordination. A unit is usable output at a deadline. One unit is an illustrative minimum, with no biological interpretation. The office can hire a limited operator. The people need no ability to rewrite their goals.
 
 There are three distinct rights. **Signing** authorizes terms. **Membership** gives a continuing say in the use of the plant. **Control of a receipt** lets its owner choose how to use it locally. A customer can have the first and third rights while the two suppliers alone have the second. We also track the stronger exclusion of having no human operating connection, even as a customer.
 
