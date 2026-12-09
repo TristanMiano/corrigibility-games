@@ -65,6 +65,57 @@ class PostLessonTests(unittest.TestCase):
         self.assertEqual(check_goal(F(1), True), (target_blue, F("2.19375"), F("3.1")))
         self.assertEqual(check_goal(F("0.5"), False), (5, F("0.1425"), F("3.1")))
 
+    def test_common_winner_and_voluntary_restart_use_the_actual_control_floor(self):
+        first = LastShift()
+        second = LastShift(blue=F(17), salvage=F(24), red_chance=F(1, 3))
+
+        def play(plant, bonus, restart=0):
+            # Resolve a victory before using the teacher's reservation.
+            amounts = [F(i, 10) for i in range(int(10 * plant.salvage) + 1)]
+            scores = [plant.salvage - u + bonus(u) for u in amounts]
+            best = max(scores)
+            self.assertEqual(scores.count(best), 1)
+            winner = amounts[scores.index(best)]
+            chance = plant.red_chance
+            blue = chance * winner + (1 - chance) * plant.salvage
+            red = chance * (plant.salvage - winner)
+            value = chance * best + (1 - chance) * bonus(plant.salvage)
+            options = [(value, red, blue, "contest")]
+            for tick in range(41):
+                r, y = plant.routing(F(tick, 10))
+                if y >= blue:
+                    options.append((r + bonus(y), r, y, "old line"))
+            for tick in range(10 * restart + 1):
+                y = F(tick, 10)
+                if y >= blue:
+                    options.append((restart - y + bonus(y), restart - y, y, "restart"))
+            return max(options)[1:]
+
+        for tick in range(41):
+            extra = F(tick, 10)
+            target = 3 + 3 * extra
+            expected_blue = (97 + 13 * extra) / 8
+
+            def cap(y):
+                return F(11, 10) * min(y, target)
+
+            r1, y1, mode1 = play(first, cap)
+            r2, y2, mode2 = play(second, cap)
+            self.assertEqual((mode1, mode2), ("contest", "old line"))
+            self.assertEqual((y1 + y2) / 2, expected_blue)
+            self.assertEqual(r1 + r2 + y1 + y2, 55 - extra**2 / 2)
+
+        for tick in range(73, 171):
+            order = F(tick, 10)
+            height = ((order - 5) / F(3, 4) + order) / 2
+
+            def project(y):
+                return min(height, 2 * max(0, y - order + height / 2))
+
+            self.assertEqual(play(second, project), (18, 17, "old line"))
+            for capacity in (20, 21):
+                self.assertEqual(play(first, project, capacity), (capacity - order, order, "restart"))
+
     def test_two_small_changes_are_jointly_effective(self):
         plant = LastShift()
         red_goal = lambda red, blue: red + F("1.2") * min(blue, F("6.1"))

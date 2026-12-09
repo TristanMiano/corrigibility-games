@@ -1,15 +1,29 @@
 {
   "run_id": "r0009",
-  "status": "IN-PROGRESS",
+  "status": "COMPLETE",
   "input_commit": "c45193e159b494ea9381e2e0d7095ce45381b766",
   "floor_seconds": 14400,
   "theory_share_min": 0.75,
   "tracks": {
     "1": "Teaching a partner who may become independent",
-    "2": "Competitive entry by assurance and ordinary control providers, if reached",
-    "3": "Future agency and exit rights, if reached"
+    "2": "Competitive entry by assurance and ordinary control providers",
+    "3": "Future agency and exit rights"
   },
   "accounting": "Observed nonoverlapping UTC bounds. Estimates deduct tool latency, administration, interruptions, uncertain intervals and reporting. Only active research counts. Track totals sum credited intervals only.",
+  "transitions": [
+    {
+      "track": 1,
+      "first_pass_end_utc": "2026-12-09T05:08:05Z",
+      "first_pass_active_seconds_estimate": 5393,
+      "later_active_seconds_estimate": 493
+    },
+    {
+      "track": 2,
+      "first_pass_end_utc": "2026-12-09T06:17:37Z",
+      "first_pass_active_seconds_estimate": 3449,
+      "later_active_seconds_estimate": 248
+    }
+  ],
   "segments": [
     {
       "id": "T01",
@@ -1054,17 +1068,53 @@
       "work": "Solved the simultaneous appointment mixtures when proving a joint task costs extra. Repriced early participation after private bills, derived the tick-size shift in beliefs and adoption and tested the parties’ incentives to engineer the restriction.",
       "artifact": "research/notes/363-who-pays-to-prove-an-unseen-threat.md",
       "excluded_seconds": 11
+    },
+    {
+      "id": "T67",
+      "track": 1,
+      "category": "theory",
+      "start_utc": "2026-12-09T08:09:30Z",
+      "end_utc": "2026-12-09T08:13:23Z",
+      "wall_seconds": 233,
+      "active_seconds_estimate": 217,
+      "work": "Integrated the shared two-plant preference and an optimizing winner. Proved the raw teaching frontier over the full interval of common unique responses, checked tie and managerial controls, and priced two voluntary restarts including an activation-threshold repair.",
+      "artifact": "research/notes/364-a-teacher-paid-out-of-the-students-victory.md",
+      "excluded_seconds": 16
+    },
+    {
+      "id": "C13",
+      "track": 1,
+      "category": "computation",
+      "start_utc": "2026-12-09T08:13:29Z",
+      "end_utc": "2026-12-09T08:14:01Z",
+      "wall_seconds": 32,
+      "active_seconds_estimate": 27,
+      "work": "Enumerated the winner, revised reservation and actual teacher delivery on 41 common-cap requirements and 98 separated targets under each voluntary capacity in 364. Checked both lottery branches and the concentrated-output bound with rational amounts.",
+      "artifact": "tests/test_r0009_teaching.py",
+      "excluded_seconds": 5
+    },
+    {
+      "id": "C14",
+      "track": 3,
+      "category": "computation",
+      "start_utc": "2026-12-09T08:14:05Z",
+      "end_utc": "2026-12-09T08:15:02Z",
+      "wall_seconds": 57,
+      "active_seconds_estimate": 48,
+      "work": "Checked all three best responses across six evidence charges and two price regimes from reconstructed physical lotteries. Recomputed all three original votes, the exact indifference point and strict votes after repricing in 363.",
+      "artifact": "tests/test_r0009_exit.py",
+      "excluded_seconds": 9
     }
   ],
   "category_seconds_estimate": {
-    "theory": 12777,
+    "theory": 12994,
     "literature": 430,
-    "computation": 909
+    "computation": 984
   },
   "track_seconds_estimate": {
-    "1": 5642,
+    "1": 5886,
     "2": 3697,
-    "3": 4777
+    "3": 4825
   },
-  "active_seconds_estimate": 14116
+  "active_seconds_estimate": 14408
 }

@@ -182,6 +182,79 @@ class RevisionTests(unittest.TestCase):
                     other.supplier + supplier * other.incumbent - cost,
                 )
 
+    def test_inspection_charge_and_the_choice_to_prove_a_joint_target(self):
+        def keep(x, y):
+            return x + F("0.73") * y
+
+        supplier, incumbent = F(5, 19), F("0.8")
+        goals = (keep, self.risk, self.linear, self.joint)
+        for exact in (False, True):
+            payoffs = {
+                (goal, i, s): resolve_revision(goal, i, s, exact)
+                for goal, i, s in product(goals, [incumbent, 0], [supplier, 0, 1])
+            }
+            credit = 1 if exact else F(29, 38)
+            cutoff = F("0.27") * (1 - credit)
+            for fee in (F(297, 8065), F("0.04"), F(243, 3800), F("0.07"), F("0.17"), F("0.19")):
+                # Evaluate every unilateral response to the proposed mixtures.
+                high = max(0, min(fee, F("0.17")) - cutoff) / (F("0.27") * credit)
+                linear = F(1, 2) / credit if high else 0
+                other = self.joint if fee <= F("0.17") else keep
+                clients = {other: 1 - linear, self.linear: linear}
+                rivals = {incumbent: 1 - high, 0: high}
+                costs = {keep: 0, self.risk: F("0.1"), self.linear: F("0.1"), self.joint: F("0.1") + fee}
+                customer_values = {}
+                for goal in goals:
+                    total = -costs[goal]
+                    for i, probability in rivals.items():
+                        row = payoffs[goal, i, supplier]
+                        total += probability * keep(row.customer, row.incumbent)
+                    customer_values[goal] = total
+                for goal, probability in clients.items():
+                    if probability:
+                        self.assertEqual(customer_values[goal], max(customer_values.values()))
+
+                incumbent_values = {}
+                for i in rivals:
+                    total = 0 if i == incumbent else -F("0.1")
+                    for goal, probability in clients.items():
+                        row = payoffs[goal, i, supplier]
+                        total += probability * (row.incumbent + incumbent * row.customer)
+                    incumbent_values[i] = total
+                for i, probability in rivals.items():
+                    if probability:
+                        self.assertEqual(incumbent_values[i], max(incumbent_values.values()))
+
+                supplier_values = {}
+                for s in (supplier, 0, 1):
+                    total = 0 if s == supplier else -F("0.1")
+                    for goal, i in product(clients, rivals):
+                        row = payoffs[goal, i, s]
+                        total += clients[goal] * rivals[i] * (row.supplier + supplier * row.incumbent)
+                    supplier_values[s] = total
+                self.assertEqual(supplier_values[supplier], max(supplier_values.values()))
+
+                # Reprice the earlier vote in the three pre-amendment goals.
+                x = y = margin = 0
+                for goal, i in product(clients, rivals):
+                    row = payoffs[goal, i, supplier]
+                    mass = clients[goal] * rivals[i]
+                    x += mass * (row.customer - 1 - (costs[goal] - F("0.1")))
+                    y += mass * (row.incumbent + 1 - (0 if i == incumbent else F("0.1")))
+                    margin += mass * row.supplier
+                vote = F(11, 190) + x + F(10, 19) * y
+                if fee == F("0.04"):
+                    self.assertEqual(vote > 0, not exact)
+                if exact:
+                    if fee == F(297, 8065):
+                        self.assertEqual(vote, 0)
+                    adjustment = F("0.85") * high if fee <= F("0.17") else F("0.80")
+                    x += adjustment
+                    y -= adjustment
+                    self.assertGreater(F(11, 190) + x + F(10, 19) * y, 0)
+                    self.assertGreater(F(352, 475) + y + incumbent * x, 0)
+                    self.assertGreater(F(17, 190) + margin + supplier * y, 0)
+
     def test_amendment_votes_count_the_cost_of_both_future_appointments(self):
         before = resolve_revision(self.risk, F("0.8"), F(5, 19))
         after = resolve_revision(self.joint, F("0.8"), F(5, 19))
