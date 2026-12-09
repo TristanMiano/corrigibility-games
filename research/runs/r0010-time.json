@@ -5,15 +5,15 @@
   "floor_seconds": 14400,
   "theory_share_min": 0.75,
   "accounting": "Observed nonoverlapping UTC bounds. Active estimates deduct latency, file management, context recovery and uncertainty. Gaps and preparation, reporting and publication receive no credit.",
-  "active_seconds_estimate": 3146,
+  "active_seconds_estimate": 3327,
   "category_seconds_estimate": {
-    "theory": 2816,
-    "computation": 151,
+    "theory": 2943,
+    "computation": 205,
     "literature": 179
   },
-  "elapsed_seconds": 3782,
-  "gap_seconds": 231,
-  "within_segment_exclusions": 405,
+  "elapsed_seconds": 4098,
+  "gap_seconds": 348,
+  "within_segment_exclusions": 423,
   "segments": [
     {
       "id": "L01",
@@ -350,6 +350,42 @@
       "exclusion": "Communication, recording and tool overhead",
       "artifact": "research/notes/387-the-value-of-keeping-enough-to-live-on.md",
       "work": "Solve the threshold-premium human preference model. Prove the risk transition and selection bounds allowing unsafe terminal contests and differently priced mixed offers."
+    },
+    {
+      "id": "T25",
+      "category": "theory",
+      "start_utc": "2026-12-09T17:19:33Z",
+      "end_utc": "2026-12-09T17:20:21Z",
+      "wall_seconds": 48,
+      "excluded_seconds": 5,
+      "active_seconds_estimate": 43,
+      "exclusion": "Communication and command overhead",
+      "artifact": "research/notes/388-when-the-human-price-in-the-next-window-is-too-high.md",
+      "work": "Solve the funded appointment game, with competing mixed offers and an indivisible human minimum. Derive the cash boundary for a peer to recruit H."
+    },
+    {
+      "id": "T26",
+      "category": "theory",
+      "start_utc": "2026-12-09T17:20:21Z",
+      "end_utc": "2026-12-09T17:21:50Z",
+      "wall_seconds": 89,
+      "excluded_seconds": 5,
+      "active_seconds_estimate": 84,
+      "exclusion": "Recording and execution overhead",
+      "artifact": "research/notes/389-selling-part-of-a-later-bargaining-right.md",
+      "work": "Derive H's chosen standing offer and the resulting human risk and genuine change, including attempts by each pair to remove or replace its terms."
+    },
+    {
+      "id": "C04",
+      "category": "computation",
+      "start_utc": "2026-12-09T17:22:06Z",
+      "end_utc": "2026-12-09T17:23:08Z",
+      "wall_seconds": 62,
+      "excluded_seconds": 8,
+      "active_seconds_estimate": 54,
+      "exclusion": "Execution latency, file checks and communication",
+      "artifact": "tests/test_r0010_credit.py",
+      "work": "Independently optimize over funded lottery vertices for 60 stock-premium pairs around the risk crossover and enumerate the option choices and all earlier price checks."
     }
   ]
 }
