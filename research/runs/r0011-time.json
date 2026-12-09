@@ -5,15 +5,15 @@
   "floor_seconds": 14400,
   "theory_share_min": 0.75,
   "accounting": "Observed nonoverlapping UTC bounds. Active estimates deduct latency, file management, context recovery and uncertainty. Gaps and preparation, reporting and publication receive no credit.",
-  "active_seconds_estimate": 2970,
+  "active_seconds_estimate": 3689,
   "category_seconds_estimate": {
-    "theory": 2970,
+    "theory": 3689,
     "computation": 0,
     "literature": 0
   },
-  "elapsed_seconds": 3527,
-  "gap_seconds": 186,
-  "within_segment_exclusions": 371,
+  "elapsed_seconds": 4336,
+  "gap_seconds": 226,
+  "within_segment_exclusions": 421,
   "segments": [
     {
       "id": "T01",
@@ -290,6 +290,66 @@
       "exclusion": "Communications, clock and file operations and uncertainty.",
       "artifact": "research/notes/476-what-the-supplier-can-save-by-reopening-between-contributions.md",
       "work": "Prove a path price under full reopening, a sharp sum of within-interval maxima under partial response, and optimal scheduling and intervention values."
+    },
+    {
+      "id": "T24",
+      "category": "theory",
+      "start_utc": "2026-12-09T23:36:19Z",
+      "end_utc": "2026-12-09T23:39:04Z",
+      "wall_seconds": 165,
+      "excluded_seconds": 9,
+      "active_seconds_estimate": 156,
+      "exclusion": "Status communication, time checks and file handling uncertainty.",
+      "artifact": "research/notes/477-the-funding-frontier-when-the-supplier-can-always-reopen.md",
+      "work": "Derive a dual test for selected prices and solve it for minimum late funds, other owners' balances and active concern across all possible purchased continuations."
+    },
+    {
+      "id": "T25",
+      "category": "theory",
+      "start_utc": "2026-12-09T23:39:04Z",
+      "end_utc": "2026-12-09T23:42:48Z",
+      "wall_seconds": 224,
+      "excluded_seconds": 12,
+      "active_seconds_estimate": 212,
+      "exclusion": "Progress, time and artifact handling and uncertainty.",
+      "artifact": "research/notes/478-how-much-concern-is-worth-installing-when-the-supplier-can-charge-for-it.md",
+      "work": "Test arbitrary outcome weights against a sale reproducing the best fallback. Derive a bound in initial units, attain it with a linear goal, and construct a protected threshold exception."
+    },
+    {
+      "id": "T26",
+      "category": "theory",
+      "start_utc": "2026-12-09T23:42:48Z",
+      "end_utc": "2026-12-09T23:46:01Z",
+      "wall_seconds": 193,
+      "excluded_seconds": 12,
+      "active_seconds_estimate": 181,
+      "exclusion": "Messages, clock and artifact handling and uncertainty.",
+      "artifact": "research/notes/479-the-same-human-target-with-and-without-an-early-agreement.md",
+      "work": "Build a matched two-date market with a funding deadline, competing improvements and enrollment, and show the installed adequacy criterion survives private sales and voluntary revision under deterministic control."
+    },
+    {
+      "id": "T27",
+      "category": "theory",
+      "start_utc": "2026-12-09T23:46:01Z",
+      "end_utc": "2026-12-09T23:47:47Z",
+      "wall_seconds": 106,
+      "excluded_seconds": 9,
+      "active_seconds_estimate": 97,
+      "exclusion": "Time, editing, file operations and uncertainty.",
+      "artifact": "research/notes/479-the-same-human-target-with-and-without-an-early-agreement.md",
+      "work": "Solve the late-only upper bound including all fractional assignments and new controls, the first-stage consent and competing terms, calibration incentives in each history and matched least balances."
+    },
+    {
+      "id": "T28",
+      "category": "theory",
+      "start_utc": "2026-12-09T23:47:47Z",
+      "end_utc": "2026-12-09T23:49:08Z",
+      "wall_seconds": 81,
+      "excluded_seconds": 8,
+      "active_seconds_estimate": 73,
+      "exclusion": "Progress, clock and file operations and uncertainty.",
+      "artifact": "research/notes/479-the-same-human-target-with-and-without-an-early-agreement.md",
+      "work": "Compute peak and realized inputs, net price and share denominators in both histories, isolate the causal changes and construct shifted-cost, saved-work and enabling variants."
     }
   ]
 }
