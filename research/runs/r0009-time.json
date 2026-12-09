@@ -202,15 +202,123 @@
       "work": "Construct a sequential three-founder adoption game with rival teachers, solve all later control and bidding incentives, test unilateral return, joint deposits and their bypass via renewed offers or an outside teacher.",
       "artifact": "research/notes/303-why-two-competing-teachers-might-adopt-each-others-goals.md",
       "excluded_seconds": 9
+    },
+    {
+      "id": "T15",
+      "track": 1,
+      "category": "theory",
+      "start_utc": "2026-12-09T04:46:21Z",
+      "end_utc": "2026-12-09T04:49:50Z",
+      "wall_seconds": 209,
+      "active_seconds_estimate": 200,
+      "work": "Derived and checked the achievable original-preference frontier over all public continuation histories with a stochastic end to improvements. Used a supremum of continuation effort to justify smoothing, solved the teacher's maximum rent and the student's optimal delayed purchase.",
+      "artifact": "research/notes/304-what-can-future-business-pay-for.md",
+      "excluded_seconds": 9
+    },
+    {
+      "id": "T16",
+      "track": 1,
+      "category": "theory",
+      "start_utc": "2026-12-09T04:49:55Z",
+      "end_utc": "2026-12-09T04:52:46Z",
+      "wall_seconds": 171,
+      "active_seconds_estimate": 165,
+      "work": "Solved the voluntary post-upgrade order and lifetime price of continued technical help for the full constant-linear menu. Constructed a service-history utility attaining the physical optimum, solved reopening incentives under the current utility and compared actual adoption against a matched ordinary operator.",
+      "artifact": "research/notes/305-will-red-keep-paying-after-the-upgrades-end.md",
+      "excluded_seconds": 6
+    },
+    {
+      "id": "T17",
+      "track": 1,
+      "category": "theory",
+      "start_utc": "2026-12-09T04:52:52Z",
+      "end_utc": "2026-12-09T04:55:25Z",
+      "wall_seconds": 153,
+      "active_seconds_estimate": 147,
+      "work": "Derived a sharp present-collateral bound at maturity and optimized the two order levels, first service and subsequent service over public schedules. Solved the outside provider's coverage and price including partial-help rivals and the customer's actual choice against both successor goals.",
+      "artifact": "research/notes/306-how-much-security-will-they-really-buy.md",
+      "excluded_seconds": 6
+    },
+    {
+      "id": "T18",
+      "track": 1,
+      "category": "theory",
+      "start_utc": "2026-12-09T04:55:31Z",
+      "end_utc": "2026-12-09T04:58:38Z",
+      "wall_seconds": 187,
+      "active_seconds_estimate": 181,
+      "work": "Solved the mixed contest and settlement optimum for repeat teaching with profitable independent contest. Proved the exact implementability test over public calendars, constructed a history-dependent schedule improving on independent draws, and recomputed the shorter-horizon retuning threshold after a cheaper linear goal survived the challenge.",
+      "artifact": "research/notes/307-a-calendar-of-contests-and-orders.md",
+      "excluded_seconds": 6
+    },
+    {
+      "id": "L02",
+      "track": 1,
+      "category": "literature",
+      "start_utc": "2026-12-09T04:58:47Z",
+      "end_utc": "2026-12-09T04:59:40Z",
+      "wall_seconds": 53,
+      "active_seconds_estimate": 45,
+      "work": "Compared the monetary stationarity proof with convex conversion and inspected the recursive continuation and renegotiation definitions needed to challenge the calendar's severance fallback.",
+      "artifact": "research/LITERATURE.md",
+      "excluded_seconds": 8
+    },
+    {
+      "id": "T19",
+      "track": 1,
+      "category": "theory",
+      "start_utc": "2026-12-09T04:59:51Z",
+      "end_utc": "2026-12-09T05:02:21Z",
+      "wall_seconds": 150,
+      "active_seconds_estimate": 144,
+      "work": "Replaced permanent severance with a binding opportunity to renegotiate between every two batches. Derived the least linear concern for the seller on both calendars, the maximum equilibrium seller payoff including capacity saturation, and sequential punishments that survive weak Pareto improvement at every start.",
+      "artifact": "research/notes/308-how-much-must-red-come-to-value-blue.md",
+      "excluded_seconds": 6
+    },
+    {
+      "id": "C02",
+      "track": 1,
+      "category": "computation",
+      "start_utc": "2026-12-09T05:03:13Z",
+      "end_utc": "2026-12-09T05:04:02Z",
+      "wall_seconds": 49,
+      "active_seconds_estimate": 45,
+      "work": "Implemented a separate exact interval-deletion algorithm for full-help mixed calendars. Compared 18,240 parameter and promise combinations against the minimum-weight formula, including the binding-history equality and an epsilon below it. Nine targeted tests passed.",
+      "artifact": "experiments/r0009_teaching.py",
+      "excluded_seconds": 4
+    },
+    {
+      "id": "T20",
+      "track": 1,
+      "category": "theory",
+      "start_utc": "2026-12-09T05:04:07Z",
+      "end_utc": "2026-12-09T05:07:39Z",
+      "wall_seconds": 212,
+      "active_seconds_estimate": 197,
+      "work": "Rechecked founder selection, competitive offers, two-firm commitment, staged liquidity, common bonuses, effort and dispute terms. Found a missing best reply when a winner can produce both goods. Reproved the separable test, derived the least two-point or three-point extension including all winning responses, and solved a sharp joint-output margin with a strict single-mark witness.",
+      "artifact": "research/notes/290-what-would-red-still-choose-after-the-last-lesson.md",
+      "excluded_seconds": 15
+    },
+    {
+      "id": "C03",
+      "track": 1,
+      "category": "computation",
+      "start_utc": "2026-12-09T05:07:42Z",
+      "end_utc": "2026-12-09T05:08:05Z",
+      "wall_seconds": 23,
+      "active_seconds_estimate": 20,
+      "work": "Checked victory choices directly over 601 exact one-for-one allocations per preference and reoptimized the peaceful offer against the resulting teacher floor for three bonus rules. The original steep rule failed as predicted and the two repaired rules passed. Ten teaching regressions passed.",
+      "artifact": "tests/test_r0009_teaching.py",
+      "excluded_seconds": 3
     }
   ],
   "category_seconds_estimate": {
-    "theory": 3978,
-    "literature": 90,
-    "computation": 181
+    "theory": 5012,
+    "literature": 135,
+    "computation": 246
   },
   "track_seconds_estimate": {
-    "1": 4249
+    "1": 5393
   },
-  "active_seconds_estimate": 4249
+  "active_seconds_estimate": 5393
 }

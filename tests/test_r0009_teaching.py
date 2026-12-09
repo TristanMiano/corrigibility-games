@@ -9,6 +9,7 @@ from experiments.r0009_teaching import (
     funded_menu,
     last_decision,
     seller_offers,
+    sustainable_calendars,
 )
 
 
@@ -26,6 +27,43 @@ class PostLessonTests(unittest.TestCase):
         self.assertEqual(plant.contest_value(linear), 35)
         self.assertEqual(last_decision(plant, capped).delivery, 3)
         self.assertIsNone(last_decision(plant, linear).delivery)
+
+    def test_winners_delivery_also_changes_the_teachers_reservation(self):
+        plant = LastShift()
+        target_red, target_blue = plant.routing(F("3.1"))
+        win_blue = F(22, 15)
+        win_red = plant.salvage - win_blue
+        values = [F(i, 30) for i in range(601)]
+
+        def check_goal(red_slope, mark_win):
+            cap = red_slope * target_red
+            marks = [(target_red, target_blue, cap)]
+            if mark_win:
+                marks.append((win_red, win_blue, win_blue + cap - target_blue))
+
+            def score(red, blue):
+                bonus = max(
+                    height - red_slope * max(r - red, 0) - F("4.1") * max(b - blue, 0)
+                    for r, b, height in marks
+                )
+                return red + max(bonus, 0)
+
+            winner = {u: score(plant.salvage - u, u) for u in values}
+            best = max(winner.values())
+            replies = [u for u in values if winner[u] == best]
+            teacher_floor = F(5) + plant.red_chance * min(replies)
+            margin = score(target_red, target_blue) - plant.red_chance * best
+            offers = [
+                (score(*plant.routing(t)), t)
+                for t in values
+                if t <= plant.capacity and plant.blue + t >= teacher_floor
+            ]
+            return teacher_floor, margin, max(offers)[1] if offers else None
+
+        # The one-point steep goal fails despite a large positive Red margin.
+        self.assertEqual(check_goal(F(1), False), (F("9.575"), F("2.19375"), None))
+        self.assertEqual(check_goal(F(1), True), (target_blue, F("2.19375"), F("3.1")))
+        self.assertEqual(check_goal(F("0.5"), False), (5, F("0.1425"), F("3.1")))
 
     def test_two_small_changes_are_jointly_effective(self):
         plant = LastShift()
@@ -76,6 +114,23 @@ class PostLessonTests(unittest.TestCase):
         for index in range(41):
             if index != 10:
                 self.assertLess(stable(*plant.routing(F(index, 10))), stable(*target))
+
+
+class RenewalTests(unittest.TestCase):
+    def test_calendar_requires_the_actual_post_effort_incentive(self):
+        interval = sustainable_calendars(F(1, 2), F(26, 5), F(1, 4), 4, 1)
+        self.assertEqual(interval, (F(1, 4), F(13, 20)))
+        self.assertIsNone(sustainable_calendars(F(3, 20), F(26, 5), F(1, 4), 4, 1))
+
+    def test_weight_at_the_sharp_short_horizon_boundary(self):
+        def allowed(weight):
+            return sustainable_calendars(
+                F(3, 20), F(26, 5) - weight / 4, F(1, 4), 4 - weight, 1
+            )
+
+        threshold = F(277, 85)
+        self.assertIsNone(allowed(threshold - F(1, 100000)))
+        self.assertEqual(allowed(threshold), (F(1, 4), F(71, 80)))
 
 
 class InstallmentTests(unittest.TestCase):

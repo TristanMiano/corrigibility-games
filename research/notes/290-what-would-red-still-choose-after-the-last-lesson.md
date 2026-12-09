@@ -108,22 +108,30 @@ These examples locate a specific obstacle to agreement and two repairs. If Blue'
 
 ## Repair test 1. What if the winner can finish both colors?
 
-Let victorious Red choose $(Z-\widehat C(u),u)$ for $0\le u\le P$, with continuous nonnegative $\widehat C$, $\widehat C(0)=0$, $\widehat C(P)\le Z$ and $\widehat C$ increasing. Blue still finishes all $Z$ of its own color when it wins. Put $r=a-C(t)$ and $y=b+t$. Replace the second line of (3) by
+Let victorious Red choose $(Z-\widehat C(u),u)$ for $0\le u\le P$, with continuous increasing $\widehat C$, $\widehat C(0)=0$, $\widehat C(P)\le Z$. Blue still finishes all $Z$ of its own color when it wins. Put $r=a-C(t)$ and $y=b+t$. If Red makes $u$ blue clips after winning, Blue can now expect $V+su$ by contesting. A proposed settlement must pass **both** founders' continuation choices. In particular $h$ alone can understate the new minimum order. When the winning Red mixes, substitute the conditional mean for $u$ in Blue's comparison.
+
+First bound Red's own margin. Among weakly increasing bonuses of slope at most $M$ the largest possible margin of a given target over an optimally used control lottery is
 \[
  r-U+(1-s)M(y-Z)_+
- +s\min_{0\le u\le P}\{\widehat C(u)+M(y-u)_+\}\ge0.             \tag{6}
+ +s\min_{0\le u\le P}\{\widehat C(u)+M(y-u)_+\}.                 \tag{6}
 \]
-This is again necessary and sufficient with the first line of (3). For every alternative blue output $v$, the largest possible gap $F(y)-F(v)$ is $M(y-v)_+$, attained **simultaneously** for every $v$ by the same cap. Apply this to the two branches and optimize over the winner's allocation. This also covers any compact set of conversion possibilities with the minimum taken over feasible pairs.
+For every alternative blue output $v$, the largest possible gap $F(y)-F(v)$ is $M(y-v)_+$, attained simultaneously for every $v$ by the same cap. Apply this to the two branches and optimize over the winner's allocation. The maximizing cap may also make the teacher want to contest.
 
-If the winner can direct the whole salvageable stock one for one, $P=Z$ and $\widehat C(u)=u$. For $y\le Z$ and $M\ge1$ the minimum is $y$. The target is supportable precisely when its local marginal incentive is adequate and
+**One-for-one salvage.** For $P=Z$, $\widehat C(u)=u$, $V\le y\le Z$ and $M\ge1$, the minimum in (6) is $y$. The exact test for a target $t\in[h,T]$, allowing selection among equally good allocations by a winner, is
 \[
         r\ge s(Z-y)
  \quad\Longleftrightarrow\quad
         C(t)-t\le(1-s)(a-t)+sD.                                  \tag{7}
 \]
-In fact the controller can always reproduce $y$ after a Red win, and Blue's own victory gives at least $y$. Even an unbounded increasing bonus for blue deliveries cannot improve on that comparison in this separable family. If the teacher keeps influence through an indispensable finishing skill or proprietary equipment then $P$ may be small. The teacher who also transfers that capability changes the comparison.
+Necessity follows even without a slope limit. Red can reproduce $y$ after a win and Blue's own victory gives at least $y$. For sufficiency choose $F(v)=\min\{v,y\}$. Any $u\in[0,y]$ maximizes Red's win value. Choose
+\[
+                         u_0=(y-V)/s\in[0,y].
+\]
+Then Blue's minimum acceptable output is exactly $y$. Red prefers the smallest accepted order because $C'\ge1$ and (7) makes it at least as good as contest. The teacher's increased outside value is itself part of what enforces the promised payment. There is no need to outbid the marginal cost of conversion on orders the teacher would reject.
 
-In the numerical plant above (7) binds at $t=3$. For any larger $t$ through $4$ the conversion loss strictly exceeds the right side. Ability to use both destinations after taking control closes off even a small further concession that Blue might require. Recovery of the missing technology by Red can thus undo a deal between the original parties. The next test changes the preference language at the same physical site.
+When (7) is strict and $M>1$, take slope $1+\epsilon$ to $u_0$, then $1-\epsilon$ to $y$, then zero. This makes $u_0$ uniquely optimal and reduces Red's peace margin by just $s\epsilon(y-u_0)$. Choose small positive $\epsilon\le M-1$ below one. For $M<1$ the unique winning choice is zero, so the only possible settlement is $h$ and the cap realizes (6) there. These claims use the increasing slope-bounded class, with concave witnesses.
+
+In the numerical plant above (7) binds at $t=3$. For any larger $t$ through $4$ the conversion loss strictly exceeds the right side. Giving Red access to both destinations after a win closes off even a small further concession the teacher might need. The next test changes what the bonus rewards.
 
 ## Repair test 2. Value joint completion
 
@@ -131,40 +139,50 @@ Suppose the bonus is for delivering **both** projects. Allow
 \[
  u(r,y)=r+G(r,y),\qquad G(0,y)=G(r,0)=0
 \]
-with $G$ weakly increasing in both arguments and separately Lipschitz with constants $L$ for red and $M$ for blue. These constraints bound the bonus that can be generated by a small surviving project of either color. This is a different class, since a positive separable blue reward survives even at zero red. A bonus for jointly seeing two operations through can be negotiated by exclusively self-interested founders. The resulting successor's ordering expresses actual complementarity.
+with $G$ weakly increasing in both arguments and separately Lipschitz with constants $L$ for red and $M$ for blue. These constraints bound the bonus that can be generated by a small surviving project of either color. This class expresses actual complementarity even though the original founders were exclusively self-interested.
 
-**One-target test.** For a proposed $(r,y)$ put
+For a proposed $(r,y)$ write $H_*=\min\{Lr,My\}$, and for any points $A,B$ write
 \[
- H_*=\min\{Lr,My\},\qquad
- d(v,w)=L(r-v)_+ + M(y-w)_+ .
+         d(A,B)=L(A_R-B_R)_++M(A_B-B_B)_+ .
 \]
-At any deterministic alternative $(v,w)$, the greatest possible utility advantage of the target is
+The greatest possible advantage of $A=(r,y)$ over a deterministic alternative $(v,w)$ is
 \[
-                   r-v+\min\{H_*,d(v,w)\}.                     \tag{8}
+                   r-v+\min\{H_*,d(A,(v,w))\}.                 \tag{8}
 \]
-The same rule averaged over realizations holds against **every** lottery on nonnegative pairs. A single admissible bonus attaining all these bounds is
-\[
-          G_*(v,w)=[H_*-L(r-v)_+-M(y-w)_+]_+ .
-\]
-Indeed monotonicity and the two slope bounds give $G(r,y)-G(v,w)\le d(v,w)$ by increasing each deficient coordinate to the target and leaving any excess in place. Nonnegativity and the axes give the other bound $H_*$. The displayed function has the required slopes, is zero on the axes and gives exactly the stated differences. This simultaneous attainment allows an adversarial best alternative, including an optimizing winner, to be evaluated against the single specified target. The positive part can make the bonus nonconcave.
+Indeed monotonicity and the slope bounds give the second cap, nonnegativity and the axes the first. The function $[H_*-d(A,(v,w))]_+$ reaches all the bounds together. As with (6) this maximizes Red's margin, leaving the teacher's response to check.
 
-In particular the test for the variable-destination plant is
+**An exact test with an optimizing winner.** The following also works for general salvage costs. Mark the agreed point $A$ and one or two possible winning allocations $P_i=(Z-\widehat C(u_i),u_i)$. Specify desired bonus values $H_j$ at all marked points $A_j$. Require
 \[
-\begin{split}
- & t=h\ \text{or}\ \big(M\ge C'(t)\ \text{and}\ H_*\ge C(t)-C(h)\big),\\
- & r-U+(1-s)H_*+
- s\min_u\{\widehat C(u)+\min[H_*,d(Z-\widehat C(u),u)]\}\ge0 .  \tag{9}
-\end{split}
+ \begin{gathered}
+ 0\le H_j\le\min\{L A_{jR},M A_{jB}\},\qquad
+ H_j-H_i\le d(A_j,A_i),\\
+              G_0(B)=\max\big\{0,\max_j[H_j-d(A_j,B)]\big\}.     \tag{9}
+ \end{gathered}
 \]
-Every smaller acceptable $z$ requires the bonus difference $\min\{H_*,M(t-z)\}$ to cover $C(t)-C(z)$. Taking the endpoints of these tests yields the first line by convexity. All larger transfers are worse under $G_*$, and (8) gives the second line. Strictness against $h$ can require strict slack in the bound on $H_*$. If Blue could decline a delivered gift at no cost to itself while destroying Red's payoff, that would require a new tie rule. Here declining a positive useful delivery loses Blue that many clips.
+Check these inequalities and choices.
 
-For one-for-one salvage, $M\ge1$, $y\le Z$ and $r+y\le Z$, the minimum in (9) is $\min\{H_*,y\}$. For $u\le y$, $u+\min\{H_*,M(y-u)\}\ge\min\{H_*,y\}$, while $u>y$ already costs more than $y$. The endpoints $0,y$ realize the two bounds, since $Z-y\ge r$. With $H_*\ge y$ the joint goal adds exactly $(1-s)H_*$ to the best peace margin in (7). The possibility of losing **all** red output matters to this successor.
+1. Each marked winning allocation must maximize $Z-\widehat C(u)+G_0(Z-\widehat C(u),u)$ over all $u$. Call the maximum $W$.
+2. Require $y\ge V+s\min_i u_i$, and $r+H_A\ge sW$. Blue's win gives Red zero in this joint-project class.
+3. Require $r+H_A$ at least the value under $G_0$ of every feasible routing $z$ with $b+z\ge V+s\max_i u_i$.
 
-Take $t=3.1$, hence $r=10.095$, $y=6.1$ and $C(t)-C(2)=3.905$. At $M=4.1$, $L=1$ we have $H_*=10.095$ and
+These tests for some marks are necessary and sufficient when the winner can select among optimal actions after each history. For a common deterministic winning response use a single $P_i$. For an independent lottery over winning responses use two points and the **same** selected mean in tests 2 and 3. The extension in (9) is admissible, agrees at the marks and is pointwise least among bonuses agreeing there. For necessity start with a successful preference and mark the two extreme optimal blue quantities after a win. Replacing it by the extension preserves the marked values and lowers any alternative, so both winning choices stay optimal. Blue could never demand less from contest than the first floor, nor could it be induced to reject any order meeting the second. For sufficiency use the smaller winning quantity following a dispute over the target and the larger following a dispute over any other proposal. These are genuine optimal replies. With a common response use that response throughout. This proves the test. For a separable bonus without a concavity restriction the same method uses $d(A,B)=M(A_B-B_B)_+$, upper limits $M A_{jB}$ and contest term $sW+(1-s)F_0(Z)$.
+
+**A sharp two-color repair.** Return to one-for-one salvage, $M\ge1$, $y\le Z$, $r+y\le Z$ and $H_*\ge u_0$. The largest possible Red margin compatible with Blue accepting and all other routing incentives is
+\[
+          r-U+H-s(H-y)_+,\qquad
+          H=\min\{H_*,\,y+(M-1)u_0\}.                           \tag{10}
+\]
+A nonnegative margin implements the target. To see the upper bound write $h_A$ for the actual target bonus. By producing zero or $y$ on a win, Red gets at least $Z+(h_A-y)_+$, using $Z-y\ge r$. Acceptance requires some maximizing $u\le u_0$. Such a winner gets at most $Z+(M-1)u_0$. Hence $h_A\le H$ and the margin is at most (10), increasing with the target bonus.
+
+Mark the target with $H$ and the win $P=(Z-u_0,u_0)$ with $J=u_0+(H-y)_+$. Then $J\le H\le Lr$, $J\le M u_0$ and $H-J\le M(y-u_0)$, so (9) is feasible. Along the salvage line its two terms are bounded by $u+(H-y)_+$ because $M\ge1$. Thus $P$ attains the win maximum. Blue requires $y$ under this single reply, and every more expensive offer has bonus at most $H$. This proves attainment. The availability of several equally good winning choices matters for exact equality in some cases.
+
+Take $t=3.1$, $r=10.095$, $y=6.1$, $u_0=22/15$. At $M=4.1$, $L=1$ we have $H=10.095$, so the two-point rule yields
 \[
            10.095-15+0.75(6.1)+0.25(10.095)=2.19375>0 .
 \]
-A separable goal falls short by $0.33$. Even the half-slope $L=1/2$ gives $H_*=5.0475<y$ and a positive margin $0.1425$. A red founder with only a small tolerance for valuing joint completion can have a strict reason to buy that more expressive goal if otherwise it loses the lesson. Large $L$ is costly to specify only if the installation technology makes it so. These are attainable preferences, with adoption still subject to expense, authenticity and durability.
+The one-point rule at this slope would induce a winner to make $6.1$ blue clips. Blue would expect $9.575$ from contest and reject the bargain. A separable bonus falls short on Red's own comparison by $0.33$.
+
+Even the half-slope $L=1/2$ gives $H=5.0475$ and margin $0.1425$. In this case **one** marked target suffices with a unique winning choice of zero. Indeed $H<y$ and $M>1$, so the one-point bonus on salvage is strictly below $u$ for every $u>0$. Blue then strictly accepts the planned delivery. Cheaper routings from $h=2$ to $t$ save at most $C(t)-C(2)=3.905<H$ and strictly less than $M$ per unit withdrawn. The one-point bonus falls by the smaller of $H$ and $M$ times the quantity withdrawn, so Red strictly prefers the target. This version survives removing every tie in the actual contest and production decisions. The original advantage of valuing joint completion depends on both owners' responses after control changes hands.
 
 ## Limits of the comparison
 

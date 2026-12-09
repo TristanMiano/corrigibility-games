@@ -221,7 +221,63 @@ def check_seller_grid(max_quantity):
     return checked
 
 
+def sustainable_calendars(discount, help_value, effort_cost, red_cost, blue_order):
+    """Eliminate unsupported fractions of high orders, starting with [0, 1].
+
+    Use only the two actions that attain the physical mixed bound in note 307.
+    The outside values are zero and the next public draw follows effort. This
+    checks the attainable set with independent play after a lapse. It does not
+    impose the proposed transition rule or solve the reopening problem.
+    """
+    if not 0 < discount < 1 or min(help_value, effort_cost, red_cost, blue_order) <= 0:
+        raise ValueError("Use a positive discount below one and positive stage quantities.")
+    lower, upper = F(0), F(1)
+    while lower <= upper:
+        allowed = []
+        for settle in (0, 1):
+            # The current transfer must be covered by Red's net continuation.
+            immediate = (1 - discount) * settle * red_cost
+            max_next = (help_value - immediate / discount) / red_cost
+            if max_next < lower:
+                continue
+            branches = (lower, min(upper, max_next))
+            for continuation in branches:
+                allowed.append((1 - discount) * settle + discount * continuation)
+        if not allowed:
+            return None
+        # At the time Blue does the work it can condition only on the average.
+        new_lower = max(min(allowed), F(effort_cost) / blue_order)
+        new_upper = max(allowed)
+        if (new_lower, new_upper) == (lower, upper):
+            return lower, upper
+        # Once no settlement branch is possible, the upper endpoint shrinks
+        # geometrically until it falls below the positive participation floor.
+        lower, upper = new_lower, new_upper
+    return None
+
+
+def check_calendar_grid():
+    """Compare recursive deletion to the weight boundary for the old line."""
+    checked = 0
+    for discount, weight, cost in product(
+        (F(i, 20) for i in range(1, 20)),
+        (F(i, 20) for i in range(80)),
+        (F(1, 10), F(1, 4), F(2, 5)),
+    ):
+        gain = F(26, 5)
+        interval = sustainable_calendars(discount, gain - weight * cost, cost, 4 - weight, 1)
+        for initial in (F(1, 2), F(3, 5), F(4, 5), F(19, 20)):
+            supported = interval is not None and interval[0] <= initial <= interval[1]
+            required = max(initial, 1 - discount + discount * cost)
+            minimum_weight = (required * 4 - discount * gain) / (required - discount * cost)
+            if supported != (weight >= minimum_weight):
+                raise AssertionError((discount, weight, cost, initial, interval, minimum_weight))
+            checked += 1
+    return checked
+
+
 if __name__ == "__main__":
-    print("Seller states with matching analytical value:", check_seller_grid(16))
+    print("Calendar comparisons with recursive elimination:", check_calendar_grid())
+    print("Seller states with matching analytical value:", check_seller_grid(25))
     for reject_ties in (False, True):
         print("Strict buyer acceptance", reject_ties, seller_offers(10, 2, 1, F(1, 5), reject_ties))
