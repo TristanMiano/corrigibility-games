@@ -7,8 +7,10 @@ import unittest
 from experiments.r0009_ratification import (
     application_payoffs,
     best_equilibrium,
+    check_metered_rows,
     check_public_forecasts,
     indifference_mix,
+    one_reader_replies,
     optimal_duties,
     public_solution,
 )
@@ -84,6 +86,29 @@ class PrivateForecastTests(unittest.TestCase):
         duties = optimal_duties(prices)
         self.assertEqual(duties, (F(1, 5), F(1, 2)))
         self.assertEqual(best_equilibrium((duties,) * 4, prices), F("1.68"))
+
+    def test_priced_receipts_include_overpayment_and_unused_qualification(self):
+        self.assertEqual(check_metered_rows(), 2400)
+
+    def test_reading_and_false_report_at_the_one_reader_boundary(self):
+        for price in [F(0), F("0.13"), F("0.20"), F(559, 2710), F("0.21")]:
+            reserve = 2 * price / F("4.3")
+            north, south = one_reader_replies(price, reserve)
+            self.assertEqual(north[0], north[1])
+            self.assertGreater(south[0], south[1])
+            actual = north[1] + south[0]
+            blind = F("4.3") + price / F("2.6")
+            self.assertEqual(actual >= blind, price <= F(559, 2710))
+            self.assertEqual(actual == blind, price == F(559, 2710))
+
+        price = F("0.13")
+        reserve = 2 * price / F("4.3")
+        north, _ = one_reader_replies(price, reserve / 2)
+        self.assertGreater(north[0], north[1])
+        north, south = one_reader_replies(price, reserve + F("0.001"), F("2.001"))
+        self.assertGreater(north[1], north[0])
+        self.assertGreater(south[0], south[1])
+        self.assertGreater(north[1] + south[0], F("4.35"))
 
     def test_informed_applications_can_select_stochastic_assignments(self):
         prices = F(3, 4), F(1)

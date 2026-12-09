@@ -187,6 +187,60 @@ def check_private_rules():
     return count
 
 
+def check_metered_rows():
+    """Check the supporting lines of 358 at affine transfer endpoints."""
+    count = 0
+    for tick in range(100, 400):
+        loss = F(tick, 100)
+        baseline = 8 - 2 * loss
+        donor_slope = max(F(1), 2 * loss / F("2.6"))
+        blind_slope = max(F(1), (2 * loss - F("0.6")) / F("2.6"))
+        both_slope = donor_slope**2 / blind_slope
+        assert blind_slope <= donor_slope <= both_slope <= loss
+        assert (donor_slope - blind_slope) * (1 + 1 / donor_slope) < blind_slope
+        # Sacrifice including the actual assignment, unused cost, minimum payment.
+        for cost, idle, lower in [
+            (F("2.6"), F("0.6"), 0),
+            (F(2), F(0), 2),
+            (F("4.3"), F("0.3"), 0),
+            (F("4.2"), F("2.2"), 0),
+        ]:
+            for payment in (lower, 8 / loss):
+                exposure = cost - payment
+                gain = 8 - loss * payment - baseline
+                assert gain - idle <= blind_slope * exposure
+                assert gain <= min(donor_slope * exposure, both_slope * exposure, loss * exposure)
+                count += 1
+    return count
+
+
+def one_reader_replies(price, reserve, payment=F(2)):
+    """Best blind and informed payoffs at the report rule of 359.
+
+    Rows are actual roles of North. North can decline or send either report,
+    even in the wrong role. South faces a truthful North and may decline.
+    """
+    north = [
+        (F(0), payment - 2, -reserve * (2 + 2 + F("0.3"))),
+        (F(0), F(0), 8 - F("0.3") * reserve),
+    ]
+    south = [
+        (F(0), 8 - F("2.1") * payment),
+        (F(0), -2 - F("0.6")),
+    ]
+
+    def replies(rows, reading_cost):
+        blind = max(sum(column) / 2 for column in zip(*rows))
+        informed = max(
+            (first + second) / 2 - reading_cost
+            for first, second in product(*rows)
+        )
+        return blind, informed
+
+    return replies(north, price), replies(south, F(2))
+
+
 if __name__ == "__main__":
     print("Public forecast and credit comparisons:", check_public_forecasts())
     print("Private two-application equilibrium comparisons:", check_private_rules())
+    print("Metered price and qualification endpoints:", check_metered_rows())

@@ -5,7 +5,7 @@ from itertools import product
 from math import comb
 import unittest
 
-from experiments.r0009_exit import Compact, booking, check_preferences
+from experiments.r0009_exit import Compact, Delivery, booking, check_preferences
 from test_r0002_contract_certificates import solve_square
 
 
@@ -79,6 +79,120 @@ class ExitTests(unittest.TestCase):
 
         strict = {(a, b) for a, b in product(prices, repeat=2) if best(a, b) and best(b, a)}
         self.assertEqual(strict, {(F(1, 2),) * 2, (F(3, 2),) * 2})
+
+
+def resolve_revision(customer, incumbent_weight, supplier_weight, allow_exact_price=True):
+    """Replay 362 on 38 retention intervals with optional exact counteroffers.
+
+    The customer ranks actual realizations. The other two evaluate mean
+    increments. Return material quantities before appointment charges.
+    """
+    pact = Compact()
+    gain = F(7, 2)
+
+    def incumbent(result):
+        return result.incumbent + incumbent_weight * result.customer
+
+    def supplier(result):
+        return result.supplier + supplier_weight * result.incumbent
+
+    def score(result):
+        if result.branch == "contest":
+            return pact.contest(
+                gain - result.supplier,
+                lambda x, y: customer(x - 12, y - 12),
+            )
+        return customer(result.customer, result.incumbent)
+
+    def purchase(markup):
+        peace = Delivery("switch", gain - markup, -4, markup)
+        fight = Delivery("contest", gain - markup - 4, -2, markup)
+        if incumbent(fight) > incumbent(peace) or score(fight) > score(peace):
+            return fight
+        return peace
+
+    emergency = Delivery("contest", gain - 4, -2, 0)
+    purchases = [purchase(F(tick, 19)) for tick in range(21)]
+    outcomes = []
+    for tick in range(39):
+        credit = F(tick, 38)
+        stay = Delivery("stay", credit, -credit, 0)
+        fallback = max(stay, emergency, purchases[-1], key=score)
+        quotes = purchases[:-1]
+        if allow_exact_price:
+            # Add the prices matching refusal in either disposition of the old stock.
+            for loss in (2, 4):
+                price = supplier(fallback) + loss * supplier_weight
+                if 0 <= price < F(20, 19):
+                    quotes.append(purchase(price))
+        available = [deal for deal in quotes if supplier(deal) >= supplier(fallback)]
+        outcomes.append(max([fallback, *available], key=score))
+    return max([*outcomes, emergency], key=incumbent)
+
+
+class RevisionTests(unittest.TestCase):
+    @staticmethod
+    def risk(x, y):
+        return x + 12 * (x >= F(7, 2) - F(10, 19))
+
+    @staticmethod
+    def joint(x, y):
+        return x + 12 * (x >= F(7, 2)) + 16 * (x >= 1 and y >= -1)
+
+    @staticmethod
+    def linear(x, y):
+        return x + F(65, 114) * y
+
+    def test_same_water_different_incumbent_objection(self):
+        for objective in [self.linear, self.joint]:
+            retained = resolve_revision(objective, F(4, 5), F(5, 19))
+            self.assertEqual(retained, Delivery("stay", 1, -1, 0))
+        threatened = resolve_revision(self.linear, 0, F(5, 19))
+        protected = resolve_revision(self.joint, 0, F(5, 19))
+        self.assertEqual(threatened, Delivery("stay", 0, 0, 0))
+        self.assertEqual(protected, Delivery("stay", 1, -1, 0))
+
+    def test_rounding_the_supplier_discount_can_change_the_incumbent_bid(self):
+        rounded = resolve_revision(self.linear, F(4, 5), F(5, 19), allow_exact_price=False)
+        self.assertEqual(rounded.customer, F(29, 38))
+        exact = resolve_revision(self.linear, F(4, 5), F(5, 19))
+        self.assertEqual(exact.customer, 1)
+
+    def test_unilateral_replies_in_both_public_appointment_games(self):
+        cost, supplier, incumbent = F("0.10"), F(5, 19), F(4, 5)
+        for weight, selected in [(F(10, 19), self.risk), (F("0.73"), self.joint)]:
+            def existing(x, y):
+                return x + weight * y
+
+            result = resolve_revision(selected, incumbent, supplier)
+            value = existing(result.customer, result.incumbent) - cost
+            for goal in (existing, self.linear, self.risk, self.joint):
+                alternative = resolve_revision(goal, incumbent, supplier)
+                price = 0 if goal == existing else cost
+                self.assertGreaterEqual(value, existing(alternative.customer, alternative.incumbent) - price)
+            tough = resolve_revision(selected, 0, supplier)
+            self.assertGreater(
+                result.incumbent + incumbent * result.customer,
+                tough.incumbent + incumbent * tough.customer - cost,
+            )
+            for new_weight in (0, 1):
+                other = resolve_revision(selected, incumbent, new_weight)
+                self.assertGreater(
+                    result.supplier + supplier * result.incumbent,
+                    other.supplier + supplier * other.incumbent - cost,
+                )
+
+    def test_amendment_votes_count_the_cost_of_both_future_appointments(self):
+        before = resolve_revision(self.risk, F("0.8"), F(5, 19))
+        after = resolve_revision(self.joint, F("0.8"), F(5, 19))
+        self.assertEqual(before.supplier, F(10, 19))
+        # Both histories pay the private charge. Only approval pays the first one.
+        x = after.customer - before.customer + F("1.5") - F("0.1")
+        y = after.incumbent - before.incumbent - F("1.8")
+        margin = after.supplier - before.supplier + F("0.3")
+        self.assertEqual(x + F(10, 19) * y, F(11, 190))
+        self.assertEqual(y + F(4, 5) * x, F(352, 475))
+        self.assertEqual(margin + F(5, 19) * y, F(17, 190))
 
 
 class RetentionTests(unittest.TestCase):

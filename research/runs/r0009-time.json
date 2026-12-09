@@ -970,17 +970,101 @@
       "work": "Read Bulow’s two-date durability and future-output comparisons, checked what is internalized on rental and screened Hendel–Lizzeri on secondary markets against the priced-credential mechanism.",
       "artifact": "research/LITERATURE.md",
       "excluded_seconds": 9
+    },
+    {
+      "id": "T62",
+      "track": 3,
+      "category": "theory",
+      "start_utc": "2026-12-09T07:48:45Z",
+      "end_utc": "2026-12-09T07:53:14Z",
+      "wall_seconds": 269,
+      "active_seconds_estimate": 251,
+      "work": "Rechecked the imitation inequalities in 338–339 and proved the exact common-price result down to free readings with and without credits. Derived a competing asymmetric information mechanism and checked its voting and fallback payoffs.",
+      "artifact": "research/notes/358-can-a-private-forecast-be-too-cheap-for-the-lottery.md",
+      "excluded_seconds": 18
+    },
+    {
+      "id": "T63",
+      "track": 3,
+      "category": "theory",
+      "start_utc": "2026-12-09T07:53:15Z",
+      "end_utc": "2026-12-09T07:55:14Z",
+      "wall_seconds": 119,
+      "active_seconds_estimate": 112,
+      "work": "Solved private sensing and actual qualification under asymmetric prices, bounded arbitrary informed menus by conditioning on both reading choices and a false report, then priced the chosen meter and forecast improvement.",
+      "artifact": "research/notes/359-when-they-want-one-side-to-read-before-signing.md",
+      "excluded_seconds": 7
+    },
+    {
+      "id": "C11",
+      "track": 3,
+      "category": "computation",
+      "start_utc": "2026-12-09T07:55:23Z",
+      "end_utc": "2026-12-09T07:56:15Z",
+      "wall_seconds": 52,
+      "active_seconds_estimate": 42,
+      "work": "Verified the metered supporting inequalities on 2,400 exact assignment endpoints, compared true, blind, false and withdrawal responses on both sides of the asymmetric reading threshold, and tested strict changes in the reservation and payment.",
+      "artifact": "experiments/r0009_ratification.py",
+      "excluded_seconds": 10
+    },
+    {
+      "id": "T64",
+      "track": 3,
+      "category": "theory",
+      "start_utc": "2026-12-09T07:56:33Z",
+      "end_utc": "2026-12-09T08:01:25Z",
+      "wall_seconds": 292,
+      "active_seconds_estimate": 279,
+      "work": "Checked the 353–354 dispute and sale calculations, combined the appointment window with a responding incumbent, derived sharp achievable bounds over monotone and concave rankings and solved the first-stage incentive to anticipate a further revision.",
+      "artifact": "research/notes/360-when-the-power-to-retain-a-customer-invites-a-new-goal.md",
+      "excluded_seconds": 13
+    },
+    {
+      "id": "T65",
+      "track": 3,
+      "category": "theory",
+      "start_utc": "2026-12-09T08:01:26Z",
+      "end_utc": "2026-12-09T08:04:31Z",
+      "wall_seconds": 185,
+      "active_seconds_estimate": 171,
+      "work": "Derived and solved the two-window bargaining amendment with endogenous threats on acceptance and refusal. Verified the richer one-change repair, simultaneous counter-appointment and a joint-output reply robust to that objection in 361–362.",
+      "artifact": "research/notes/362-the-same-stay-with-two-different-threats.md",
+      "excluded_seconds": 14
+    },
+    {
+      "id": "C12",
+      "track": 3,
+      "category": "computation",
+      "start_utc": "2026-12-09T08:04:38Z",
+      "end_utc": "2026-12-09T08:06:02Z",
+      "wall_seconds": 84,
+      "active_seconds_estimate": 75,
+      "work": "Recomputed replies to the last public appointments on actual physical draws and both earlier votes. Found the rounded-price exception to retention at one, added exact reservation prices and kept the different finite-grid result as a separate regression.",
+      "artifact": "tests/test_r0009_exit.py",
+      "excluded_seconds": 9
+    },
+    {
+      "id": "T66",
+      "track": 3,
+      "category": "theory",
+      "start_utc": "2026-12-09T08:06:07Z",
+      "end_utc": "2026-12-09T08:08:29Z",
+      "wall_seconds": 142,
+      "active_seconds_estimate": 131,
+      "work": "Solved the simultaneous appointment mixtures when proving a joint task costs extra. Repriced early participation after private bills, derived the tick-size shift in beliefs and adoption and tested the parties’ incentives to engineer the restriction.",
+      "artifact": "research/notes/363-who-pays-to-prove-an-unseen-threat.md",
+      "excluded_seconds": 11
     }
   ],
   "category_seconds_estimate": {
-    "theory": 11833,
+    "theory": 12777,
     "literature": 430,
-    "computation": 792
+    "computation": 909
   },
   "track_seconds_estimate": {
     "1": 5642,
     "2": 3697,
-    "3": 3716
+    "3": 4777
   },
-  "active_seconds_estimate": 13055
+  "active_seconds_estimate": 14116
 }
