@@ -1,0 +1,62 @@
+# What would a verifier or ordinary operator be selling?
+
+A productive method can circulate for a long time. Each new order can still require a different partner to bring an input to a site that neither party can safely control alone. The potential supplier of a goal check and the supplier of an ordinary operator want the same business. Before asking who will invest in serving that market, derive what a customer in each state will pay.
+
+## A recurring job with an actual choice at the end
+
+Red is a producer. On a particular season Blue can either keep $6.5$ units of its own output or use them to supply an indispensable input. Without a partner, Red can produce $6.375$ locally. Alternatively a local customer can buy a conventional job giving the same net return. Local contests are worse for both, for example because of recovery time before the input is in place. The local option is available in every season. Each business can also decline the order and take its own outside production.
+
+With Blue's input, use the one-destination plant of [note 290](290-what-would-red-still-choose-after-the-last-lesson.md):
+\[
+       (r,y)=(18-t-t^2/2,\ 3+t),\quad 0\le t\le4 .
+\]
+Either active controller can contest until delivery. The contest gives $(20,0)$ or $(0,20)$ with probabilities $3/4,1/4$ after losing one of the 21 units to disruption and recovery. Red proposes the final routing and Blue can veto. The input has been committed irrevocably at that point. There is no payment from the site before Blue supplies it. The producers have separate earlier budgets denominated in their own units for paying technicians and for operating their own equipment. Treat those budgets as usable for labor or foregone own production, with no way to turn them directly into the partner's input. A pledge that could transfer value to Blue is a consequential alternative.
+
+An original Red maximizes $r$. A changed Red maximizes $r+4.5y$. Both discount future periods, where $y$ measures the same class of blue projects including output saved by a partner who keeps its input. The weight can describe genuine concern for production of that color by **any** supplier. It continues to operate if a different supplier has the next order. It reverses, for example, the original preference for one more red clip over one more blue one. These are two accessible installed objectives in the benchmark. The teacher or customer in each new job maximizes its own output. Pick one eligible order per season.
+
+* A selfish Red would have to give at least $t=2$ to avoid Blue's veto. That leaves at most $14$ red clips, below the $15$ expected from contest. Blue would get $5$ in expectation and declines to bring the input.
+* An effective changed Red chooses $t=3.5$ and strictly prefers the routing, worth $8.375+4.5(6.5)=37.625$, to the lottery, worth $37.5$. Blue approves and Red gets $8.375$ in its own physical units.
+* A hired local operator with the authority and incentives to use the latter rule can choose from the same routings and the same contest. The owner's own final preference stays in place. When temporary delegation is possible, assign authority through the end of the batch. For instance Red may leave a local switchyard under a hired manager's control until production is irreversible. A principal able to overrule the manager on short notice has a weaker instrument. In any agreement making Blue whole with these deterministic routings, $3.5$ is the cheapest physical order. A lottery authority over the two destinations would be an additional technology.
+
+Thus both successful instruments deliver the same $G=2$ units of additional red product, before any special fee or maintenance work. All founders know the active opportunities. Accept at equality. This is the zero **net** Blue rent case. It can arise when a proposer knows the reservation order and can adjust the priority given to Blue up to the point needed. The late routing is strict, the customer's original participation is weak. We will allow a strict rent and alternative partners. Fixing this division is especially useful because there is a real change of preference at the last decision with identical incremental valuations of the *completed transaction* before it starts.
+
+## Why buy a fresh reading?
+
+Write $i=0$ for the original goal and $i=1$ for the genuine blue interest inherited from the last batch. A certificate issuer V can check an installation and its assignment to the current line. For an unchanged owner, effective installation also consumes $k>0$ of its own technical work. Operating the changed evaluator this season costs $m\ge0$, including carrying it into the next decision. A live incumbent can remove it before incurring that work. An ordinary control supplier D instead assigns an operator for this batch. Both services are available to either type, with the same asset, input, labor prices and capability to contest. Under D a changed producer can itself retain its preference or revert, because the local appointment ends with the batch.
+
+When a fresh line is incompatible with the old record, a missing connection between the goal and the local routing desk has strictly positive probability without checking. A reading authenticates the effective objective and identifies the correct mapping in time to commission the desk. A controller installed without that service might be real and still leave the exclusive local selector in charge. A technician can check this without being authorized to select the routing. Assume the uncertainty is unresolved by either founder before investment, the possible failure acts like the unmodified local selector, and the check and repair jointly eliminate this particular failure. Those are specific information and engineering premises. Even a small residual probability $p>0$ gives Blue only $6.5-1.5p$ in expectation. It refuses. A knowingly false declaration cannot give certainty either. If extra compensation, an authenticated command path from elsewhere, a teacher willing to tolerate a shortfall, or a test with intermediate coverage is available, recompute the demand for assurance.
+
+With probability $\tau$ a returning producer can instead reach a compatible partner accepting the already working goal and its record at no new fee. For example a previous line remains in the pool of orders. This is an actual option, and an ordinary operator or another partner can still outbid it. The opportunity is public before reservations. There is no free first certification. Active status and the opportunity to connect a new line are distinct. In all cases an externally verified installation requires mutual permission at the current order, and each local supplier can insist on its own production if unhappy. The original offer can be conditional on all the parties' approvals.
+
+## An intertemporal willingness to pay
+
+An individual survives with probability $s$ to the next opportunity and discounts by $\delta$, giving $\beta=s\delta<1$. It values its own operating career. The production of a distinct replacement after its career has no weight in this first comparison. The subsequent population process is specified separately. A continuing firm cares about future output even after it changes its goal. Original founders evaluate all later choices with their **current** preferences, predicting the successor's actual optimization. D and V here are potential one-season suppliers paid from the earlier budget. Their turnover need not match the producer's.
+
+Use a dated equipment cycle. After firms reserve and quote, Red can activate a new evaluator for $k+m$ in its installation window, maintain a live one for $m$, or revert to exclusive production at zero cost by using a basic controller. An unassisted installation can prepare a working archive for the following season even if it cannot yet verify today's new line. This gives early investment a chance to compete. The current goal is effective during production and remains the default at the next decision. Between these dates an order has to be completed before another machine image can take charge. Compare a buyer allowed to withdraw its old credential publicly **before** reservations separately. Continuing ability to maintain, cancel and change again is material to the comparison.
+
+Let $W_i$ be the expected discounted extra red output from a season starting in state $i$, including all future net costs. At a reached equipment choice, every accepted partnership and the independent fallback give the same $6.5$ blue output. At future choices the same statement applies state by state. Thus the original and changed objectives give the **same differences** between equilibrium continuation streams after accounting for the current delivery incentives. The common blue flow cancels even at a random stopping time independent of the actions. This observation justifies a single financial recursion in this special case. It would be an error to continue using it automatically if the partner gets different rents or if survival depends on the operating agreement.
+
+Assume batches and providers are independent conditional on the goal and surviving record. Customers do not condition a later purchase on a previous hidden routing. For example a new compatible customer can read an active credential with no access to prior shipments. Even the original partner may have a different purchaser at the next site. This restriction rules out history-contingent service incentives of the kind priced in [note 304](304-what-can-future-business-pay-for.md). Combat destroys the current batch's work but does not take down the producer's other sites, its memory or the next opportunity.
+
+Set
+\[
+    \Delta=W_1-W_0,\quad \theta=\beta\Delta-m,\quad
+    d_i=\theta-k(1-i),\quad b_i=[d_i]_+,\quad
+    e_i=[G+\min\{d_i,0\}]_+ .                                   \tag{1}
+\]
+Here $b_i$ is the optimally chosen extra continuation value even without a new verified order. Before the commissioning work, an active goal gives $d_i$ over choosing the basic machine and starting next period in state zero. The buyer can take the larger of $0,d_i$ on an ordinary or local job. V requires an active goal. Its gross incremental value over the best local choice is $G+d_i-b_i$ if positive. D allows the best subsequent equipment choice and is therefore worth $G$. The compatible returning order when available is worth $e_1$ without a new quote. If $G+d_i<0$, giving the buyer a zero ceiling represents declining that verified service.
+
+Let $R_i$ be the expected incremental buyer surplus **after prices** over the optimal equipment decision plus the local job, before the draw of compatible orders. The continuation equations are
+\[
+             W_i=\beta W_0+b_i+R_i,\qquad
+             \Delta=b_1-b_0+R_1-R_0.                              \tag{2}
+\]
+Quantities in (1) are reservation values, not prices. We will derive $R_i$ from the entrants' incentives. This distinction matters because a supplier can take nearly all the gain of a job unless it faces a usable alternative.
+
+The decisions also give an operational definition of what to count.
+
+* If $d_0<0$, a basic producer adopts only with a verified order. This is an agreed change. If $d_0>0$, even a local producer can prepare the goal for later seasons. Count that case as unilateral. At zero specify which ties activate it.
+* If $\theta>0$, the current changed Red keeps its goal even when another supplier takes operational control. If $\theta<0$ it would revert on an ordinary or local job. In a working direct order or a verified renewal it maintains its goal. These are current-agent comparisons with the cost of using a second system included.
+* A repeated check of an existing objective produces a verification sale and a continuing relationship. An independently copied objective in a new producer can give a positive stock without a new negotiated installation. A delegate can complete an order on behalf of a firm already holding the agreed preference. Counts of sales, control methods, changes and active preferences therefore require different rows.
+
+The next calculation solves for actual reservations, bids and buyer surplus [in a spot market](310-who-enters-when-both-can-do-the-job.md). The engineering problem here is a pairing between a specific operator and a production line. A certificate for a mere line of code without a demonstrated connection to that decision would have a different demand.
