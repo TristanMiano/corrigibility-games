@@ -5,15 +5,15 @@
   "floor_seconds": 14400,
   "theory_share_min": 0.75,
   "accounting": "Observed nonoverlapping UTC bounds. Active estimates deduct latency, file management, context recovery and uncertainty. Gaps and preparation, reporting and publication receive no credit.",
-  "active_seconds_estimate": 4998,
+  "active_seconds_estimate": 5656,
   "category_seconds_estimate": {
-    "theory": 4614,
+    "theory": 5272,
     "computation": 205,
     "literature": 179
   },
-  "elapsed_seconds": 6191,
-  "gap_seconds": 665,
-  "within_segment_exclusions": 528,
+  "elapsed_seconds": 6919,
+  "gap_seconds": 688,
+  "within_segment_exclusions": 575,
   "segments": [
     {
       "id": "L01",
@@ -566,6 +566,78 @@
       "exclusion": "Communication and recording overhead",
       "artifact": "research/notes/404-from-a-trace-of-review-to-an-operating-coalition.md",
       "work": "Integrate strategic detection of skipped reviews with voluntary choice of technology, operating governments, appointments, human award bounds and tail risk."
+    },
+    {
+      "id": "T42",
+      "category": "theory",
+      "start_utc": "2026-12-09T17:58:24Z",
+      "end_utc": "2026-12-09T18:00:21Z",
+      "wall_seconds": 117,
+      "excluded_seconds": 8,
+      "active_seconds_estimate": 109,
+      "exclusion": "Communication and recording overhead",
+      "artifact": "research/notes/405-how-much-evidence-defeats-a-small-request.md",
+      "work": "Analyze shrinking relative grants with power, logarithmic and saturating values and close alternatives. Prove the two evidence transitions and the conditional large-deviation boundary for mean awards and severe risk."
+    },
+    {
+      "id": "T43",
+      "category": "theory",
+      "start_utc": "2026-12-09T18:00:21Z",
+      "end_utc": "2026-12-09T18:01:47Z",
+      "wall_seconds": 86,
+      "excluded_seconds": 7,
+      "active_seconds_estimate": 79,
+      "exclusion": "Communication and execution overhead",
+      "artifact": "research/notes/406-would-the-recipient-pay-to-find-the-reviewers-error.md",
+      "work": "Prove sharp first-order thresholds for purchasing bounded trace evidence under fixed and metered billing. Derive the exact exceptions when observations can identify automatic release outright."
+    },
+    {
+      "id": "T44",
+      "category": "theory",
+      "start_utc": "2026-12-09T18:01:47Z",
+      "end_utc": "2026-12-09T18:03:58Z",
+      "wall_seconds": 131,
+      "excluded_seconds": 8,
+      "active_seconds_estimate": 123,
+      "exclusion": "Communication and execution overhead",
+      "artifact": "research/notes/407-two-peers-can-share-one-review.md",
+      "work": "Construct the costed common review. Prove the mixed impact on the receipt of both goods and each one, private purchase and free-riding responses. Develop the partial-correlation extension."
+    },
+    {
+      "id": "T45",
+      "category": "theory",
+      "start_utc": "2026-12-09T18:03:58Z",
+      "end_utc": "2026-12-09T18:06:04Z",
+      "wall_seconds": 126,
+      "excluded_seconds": 8,
+      "active_seconds_estimate": 118,
+      "exclusion": "Numerical spot check, recording and progress",
+      "artifact": "research/notes/408-when-one-reviewers-error-is-evidence-about-another.md",
+      "work": "Optimize review schedules at every positive correlation through a four-case decomposition. Prove the direction of joint and marginal service changes on an open region, and check private top-ups."
+    },
+    {
+      "id": "T46",
+      "category": "theory",
+      "start_utc": "2026-12-09T18:06:04Z",
+      "end_utc": "2026-12-09T18:08:20Z",
+      "wall_seconds": 136,
+      "excluded_seconds": 9,
+      "active_seconds_estimate": 127,
+      "exclusion": "Numerical cross-check and communication overhead",
+      "artifact": "research/notes/409-a-negotiated-preference-to-share-a-finding.md",
+      "work": "Price genuine reciprocal changes enabling costly disclosure, re-optimize the two evidence budgets and all purchased directions, audit secret extra effort, and compare the incentive of H to purchase a counterclaim."
+    },
+    {
+      "id": "T47",
+      "category": "theory",
+      "start_utc": "2026-12-09T18:08:20Z",
+      "end_utc": "2026-12-09T18:10:09Z",
+      "wall_seconds": 109,
+      "excluded_seconds": 7,
+      "active_seconds_estimate": 102,
+      "exclusion": "Numerical check, recording and tool overhead",
+      "artifact": "research/notes/410-can-the-outsider-buy-one-peer-out-of-the-exchange.md",
+      "work": "Re-solve sender and receiver investments with just one sharing authorization, derive three transfer protocols and the human bonus threshold for deliberately purchasing one restriction."
     }
   ]
 }
