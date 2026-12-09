@@ -610,16 +610,161 @@
       "work": "Independently tested the strict buyer margin in the general entry solver, including changed demand by the read-only comparison group and both launch sizes.",
       "artifact": "tests/test_r0009_providers.py",
       "excluded_seconds": 3
+    },
+    {
+      "id": "T41",
+      "track": 3,
+      "category": "theory",
+      "start_utc": "2026-12-09T06:19:11Z",
+      "end_utc": "2026-12-09T06:22:02Z",
+      "wall_seconds": 171,
+      "active_seconds_estimate": 165,
+      "work": "Defined effective successor refusal with a matched material law at a public water project. Derived pivotal preferences and signatures, separately checked partial-service lotteries, continuing agency, standing mandates and contest payoffs.",
+      "artifact": "research/notes/330-would-you-pay-for-a-veto-your-successor-never-uses.md",
+      "excluded_seconds": 6
+    },
+    {
+      "id": "T42",
+      "track": 3,
+      "category": "theory",
+      "start_utc": "2026-12-09T06:22:08Z",
+      "end_utc": "2026-12-09T06:24:31Z",
+      "wall_seconds": 143,
+      "active_seconds_estimate": 139,
+      "work": "Derived the partial-service and full-service frontier with annual rights, state-specific mandates, transferable early work, late metered transfers and an interval of negotiated preferences. Solved the payment-capacity choice and strict versions.",
+      "artifact": "research/notes/331-which-directions-of-service-can-they-agree-to-keep.md",
+      "excluded_seconds": 4
+    },
+    {
+      "id": "L05",
+      "track": 3,
+      "category": "literature",
+      "start_utc": "2026-12-09T06:24:39Z",
+      "end_utc": "2026-12-09T06:25:51Z",
+      "wall_seconds": 72,
+      "active_seconds_estimate": 59,
+      "work": "Compared the new authority and prior-owner payoff definitions to primary work on menu flexibility, matched delegation lotteries, dynastic preference choice and power in a game form. Checked the versions and stated scope.",
+      "artifact": "research/LITERATURE.md",
+      "excluded_seconds": 13
+    },
+    {
+      "id": "T43",
+      "track": 3,
+      "category": "theory",
+      "start_utc": "2026-12-09T06:27:10Z",
+      "end_utc": "2026-12-09T06:28:32Z",
+      "wall_seconds": 82,
+      "active_seconds_estimate": 78,
+      "work": "Proved the complementary incentive and viability tests for priced withdrawal bonds. Solved the joint optimum against both unilateral contest and a metered ordinary substitute, including asymmetric stakes and a stricter refusal floor.",
+      "artifact": "research/notes/332-what-counts-as-an-affordable-refusal.md",
+      "excluded_seconds": 4
+    },
+    {
+      "id": "T44",
+      "track": 3,
+      "category": "theory",
+      "start_utc": "2026-12-09T06:28:37Z",
+      "end_utc": "2026-12-09T06:31:21Z",
+      "wall_seconds": 164,
+      "active_seconds_estimate": 159,
+      "work": "Derived the residual-sacrifice test and a joint optimization over ordinary credits, pledges, variable settlement, power and evolving goals. Solved the asymmetric one-change choice and price to move to zero.",
+      "artifact": "research/notes/333-why-only-the-stronger-district-changes.md",
+      "excluded_seconds": 5
+    },
+    {
+      "id": "T45",
+      "track": 3,
+      "category": "theory",
+      "start_utc": "2026-12-09T06:31:38Z",
+      "end_utc": "2026-12-09T06:33:43Z",
+      "wall_seconds": 125,
+      "active_seconds_estimate": 121,
+      "work": "Separated informational option value, divergence of the later ranking and control rights. Derived a sharp joint bound from choices over partially ordered material lotteries, including uncertain observation and a paired lower-bound witness.",
+      "artifact": "research/notes/334-how-much-of-the-price-is-for-the-right-itself.md",
+      "excluded_seconds": 4
+    },
+    {
+      "id": "T46",
+      "track": 3,
+      "category": "theory",
+      "start_utc": "2026-12-09T06:33:47Z",
+      "end_utc": "2026-12-09T06:35:50Z",
+      "wall_seconds": 123,
+      "active_seconds_estimate": 119,
+      "work": "Derived the overlap and least-preferred-option test from prices and actual switching. Proved the joint consistency criterion with aligned rankings and constructed arbitrary signed menu prices using one changed priority.",
+      "artifact": "research/notes/335-which-partners-would-the-successor-actually-choose.md",
+      "excluded_seconds": 4
+    },
+    {
+      "id": "L06",
+      "track": 3,
+      "category": "literature",
+      "start_utc": "2026-12-09T06:35:57Z",
+      "end_utc": "2026-12-09T06:38:10Z",
+      "wall_seconds": 133,
+      "active_seconds_estimate": 30,
+      "work": "Checked the coverage transform and joint menu/choice precedent against primary statements, distinguishing exit-only observables and differing rankings.",
+      "artifact": "research/LITERATURE.md",
+      "excluded_seconds": 103
+    },
+    {
+      "id": "T47",
+      "track": 3,
+      "category": "theory",
+      "start_utc": "2026-12-09T06:38:17Z",
+      "end_utc": "2026-12-09T06:41:11Z",
+      "wall_seconds": 174,
+      "active_seconds_estimate": 159,
+      "work": "Separated authority over the future ranking from the service vote. Solved mutual ratification with a forecast, early liquidity and lotteries over asymmetric changes, including an unfavorable rare duty and a later veto over the draw.",
+      "artifact": "research/notes/337-when-a-rare-duty-is-worth-promising.md",
+      "excluded_seconds": 15
+    },
+    {
+      "id": "T48",
+      "track": 3,
+      "category": "theory",
+      "start_utc": "2026-12-09T06:41:16Z",
+      "end_utc": "2026-12-09T06:45:08Z",
+      "wall_seconds": 232,
+      "active_seconds_estimate": 222,
+      "work": "Proved an upper bound using the two feasible imitation deviations in hidden forecast acquisition. Constructed optimal fresh consent probabilities for unequal information prices across all finite simultaneous application rules.",
+      "artifact": "research/notes/338-why-they-leave-part-of-a-good-agreement-unsigned.md",
+      "excluded_seconds": 10
+    },
+    {
+      "id": "T49",
+      "track": 3,
+      "category": "theory",
+      "start_utc": "2026-12-09T06:45:48Z",
+      "end_utc": "2026-12-09T06:47:57Z",
+      "wall_seconds": 129,
+      "active_seconds_estimate": 122,
+      "work": "Derived a linear upper certificate covering report-dependent technologies, role-specific authority charges and overpayments. Solved the meter funding and mixed ordinary/change rule and checked strict participation approximants.",
+      "artifact": "research/notes/339-a-public-draw-between-payment-and-real-change.md",
+      "excluded_seconds": 7
+    },
+    {
+      "id": "L07",
+      "track": 3,
+      "category": "literature",
+      "start_utc": "2026-12-09T06:48:06Z",
+      "end_utc": "2026-12-09T06:49:09Z",
+      "wall_seconds": 63,
+      "active_seconds_estimate": 48,
+      "work": "Compared the role-forecast mechanism with primary accounts of hidden information acquisition, precontractual investigation and stochastic contracts, marking one abstract-only comparison.",
+      "artifact": "research/LITERATURE.md",
+      "excluded_seconds": 15
     }
   ],
   "category_seconds_estimate": {
-    "theory": 8154,
-    "literature": 214,
+    "theory": 9438,
+    "literature": 351,
     "computation": 474
   },
   "track_seconds_estimate": {
     "1": 5393,
-    "2": 3449
+    "2": 3449,
+    "3": 1421
   },
-  "active_seconds_estimate": 8842
+  "active_seconds_estimate": 10263
 }
