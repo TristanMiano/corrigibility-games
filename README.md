@@ -22,6 +22,8 @@ We distinguish terminal-goal preservation, utility-freezing preferences, policy 
 
 ## Start here
 
+- **[Tenth-round findings on powerful coalitions and human welfare](research/reports/r0010-findings.md)**. When does superior coordination lead two producers to govern alone? When will they pay to change what they value about the people left outside? The [model guide](research/models/E11.md) links each step to its proof.
+
 - **[Ninth-round findings on teaching a partner to do without you](research/reports/r0009-findings.md)**. Who changes when a lesson removes the teacher's leverage? Who will pay to keep an agreement alive, and which decisions will a founder leave to successors? The [research map](research/MAP.md) places these questions alongside earlier results.
 
 - **[Eighth-round findings on trust, goal change and uncertain bargains](research/reports/r0008-findings.md)**. When will both founders consent to an uncertain change, what would convince a partner that it happened, and when does a refusal lead to combat? The [research map](research/MAP.md) places the evidence and its limits alongside the earlier rounds.
@@ -56,6 +58,8 @@ Research is not an automatically scheduled service; each recurrence is explicitl
 
 The [run index](research/runs/README.md) links the latest handoff. The summaries below record what each round established and the questions open at the time.
 
+**[R0010 is complete](research/runs/r0010.md)** with 4h 00m 14s of estimated active research, including 3h 43m of theory (92.83%). The [findings](research/reports/r0010-findings.md) separate peer coordination, exclusive government and human deprivation. An earlier human right can buy a protected change in a peer's goals. Authority split among several human groups remains open.
+
 **[R0009 is complete](research/runs/r0009.md)** with 4h 00m 08s of estimated active research, including 3h 36m 34s of theory (90.19%). The [findings](research/reports/r0009-findings.md) and [proof guide](research/models/E10.md) trace a negotiated change through teaching, competing forms of control and a subsequent vote over whether to keep the goal. Competition over the evidence a later office can supply remains open.
 
 **[R0008 is complete](research/runs/r0008.md)** with 4h 00m 14s of estimated active research, including 3h 37m 26s of theory (90.51%). The [findings](research/reports/r0008-findings.md) and [proof guide](research/models/E9.md) cover verification, sincere failure, strategic claims and voluntary acceptance under uncertain outcomes. Repeated entry by equipment and verification providers was the next question.
@@ -80,6 +84,6 @@ Run the standard-library exact-arithmetic checks from the repository root:
 python -m unittest discover -s tests -v
 ```
 
-The checks cover seed calculations, E1.1's physical ledgers, E2's examples, E3's contract/risk/implementation inequalities, E4's finite assessments, E5's funded adoption and repair comparisons, E6's productive investment and coalition boundaries, E7's overlap, reciprocal adoption, asymmetric production, audits, timing and defensive redesign, and E8's coalition agreements, compensation and private information. They include exact LP/game calculations, finite-game responses and rational interval bounds; CES floating-point comparisons are numerical support. Tests do not replace proofs, calibrate physics, solve every model-family game or independently verify results.
+The checks cover seed calculations, E1.1's physical ledgers, E2's examples, E3's contract/risk/implementation inequalities, E4's finite assessments, E5's funded adoption and repair comparisons, E6's productive investment and coalition boundaries, E7's overlap, reciprocal adoption, asymmetric production, audits, timing and defensive redesign, E8's coalition agreements, compensation and private information, E9's evidence and trust, E10's teaching and provider entry, and E11's coalition formation, approval, power and human claims. They include exact LP/game calculations, finite-game responses and rational interval bounds; CES floating-point comparisons are numerical support. Tests do not replace proofs, calibrate physics, solve every model-family game or independently verify results.
 
 The existing [MIT license](LICENSE) is retained. References to third-party works do not relicense those works.
