@@ -5,15 +5,15 @@
   "floor_seconds": 14400,
   "theory_share_min": 0.75,
   "accounting": "Observed nonoverlapping UTC bounds. Active estimates deduct latency, file management, context recovery and uncertainty. Gaps and preparation, reporting and publication receive no credit.",
-  "active_seconds_estimate": 3689,
+  "active_seconds_estimate": 3892,
   "category_seconds_estimate": {
     "theory": 3689,
     "computation": 0,
-    "literature": 0
+    "literature": 203
   },
-  "elapsed_seconds": 4336,
-  "gap_seconds": 226,
-  "within_segment_exclusions": 421,
+  "elapsed_seconds": 4687,
+  "gap_seconds": 311,
+  "within_segment_exclusions": 484,
   "segments": [
     {
       "id": "T01",
@@ -350,6 +350,42 @@
       "exclusion": "Progress, clock and file operations and uncertainty.",
       "artifact": "research/notes/479-the-same-human-target-with-and-without-an-early-agreement.md",
       "work": "Compute peak and realized inputs, net price and share denominators in both histories, isolate the causal changes and construct shifted-cost, saved-work and enabling variants."
+    },
+    {
+      "id": "L01",
+      "category": "literature",
+      "start_utc": "2026-12-09T23:50:06Z",
+      "end_utc": "2026-12-09T23:51:30Z",
+      "wall_seconds": 84,
+      "excluded_seconds": 29,
+      "active_seconds_estimate": 55,
+      "exclusion": "Exclude initial web helper error, result formatting, retrieval times and uncertainty.",
+      "artifact": "research/notes/480-which-parts-of-the-investment-argument-are-familiar.md",
+      "work": "Check the quasilinear leader-follower comparison in Varian and the role of last contributions in Marx and Matthews against the timing and price claims."
+    },
+    {
+      "id": "L02",
+      "category": "literature",
+      "start_utc": "2026-12-09T23:51:47Z",
+      "end_utc": "2026-12-09T23:53:18Z",
+      "wall_seconds": 91,
+      "excluded_seconds": 17,
+      "active_seconds_estimate": 74,
+      "exclusion": "Search and retrieval latency, formatting, clock and uncertainty.",
+      "artifact": "research/notes/481-which-operating-rights-have-been-exercised.md",
+      "work": "Inspect facility accounts of actual simultaneous uses and compare triggered participation with monitoring and staff control, including timing limits and approval."
+    },
+    {
+      "id": "L03",
+      "category": "literature",
+      "start_utc": "2026-12-09T23:53:28Z",
+      "end_utc": "2026-12-09T23:54:59Z",
+      "wall_seconds": 91,
+      "excluded_seconds": 17,
+      "active_seconds_estimate": 74,
+      "exclusion": "Retrieval latency, selection and formatting of source excerpts, clock and uncertainty.",
+      "artifact": "research/notes/482-a-small-visible-controller-and-the-limits-of-the-evidence.md",
+      "work": "Check what the seL4 project established and assumed, and compare RFC 9334's appraisal and timing model with the conditions needed for a live authority."
     }
   ]
 }
