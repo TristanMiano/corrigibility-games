@@ -130,15 +130,87 @@
       "work": "Independently solve finite seller subgames on 3,750 parameter combinations, enumerate 282 credit and security cases, and check the goal and late-amendment examples by evaluating lottery realizations.",
       "artifact": "experiments/r0009_teaching.py",
       "excluded_seconds": 14
+    },
+    {
+      "id": "T09",
+      "track": 1,
+      "category": "theory",
+      "start_utc": "2026-12-09T04:14:53Z",
+      "end_utc": "2026-12-09T04:20:54Z",
+      "wall_seconds": 361,
+      "active_seconds_estimate": 349,
+      "work": "Prove when one goal works across several realized plants, including two different slope thresholds and cash and project-language repairs. Derive the stochastic supporting-weight construction and power/capability example continued in 298.",
+      "artifact": "research/notes/297-can-one-negotiated-goal-handle-every-plant.md",
+      "excluded_seconds": 12
+    },
+    {
+      "id": "T10",
+      "track": 1,
+      "category": "theory",
+      "start_utc": "2026-12-09T04:20:57Z",
+      "end_utc": "2026-12-09T04:26:04Z",
+      "wall_seconds": 307,
+      "active_seconds_estimate": 298,
+      "work": "Prove expected-compensation support and combat selection, a capability threshold and priced peaceful allocation repairs. Solve shortfall aversion, chosen inventory insurance and divergent-belief agreements, including a joint-output implementation in 299.",
+      "artifact": "research/notes/298-when-a-genuine-teaching-bargain-includes-combat.md",
+      "excluded_seconds": 9
+    },
+    {
+      "id": "T11",
+      "track": 1,
+      "category": "theory",
+      "start_utc": "2026-12-09T04:26:04Z",
+      "end_utc": "2026-12-09T04:30:40Z",
+      "wall_seconds": 276,
+      "active_seconds_estimate": 236,
+      "work": "Analyze non-atomic release, the outside-option premium from installing first, alternative net-payoff accounting, joint-output safeguards and the limits of behavioral verification. Derive the fallible receipt game continued in 301. The observed bounds include a brief status check at the beginning.",
+      "artifact": "research/notes/300-who-has-to-go-first.md",
+      "excluded_seconds": 40
+    },
+    {
+      "id": "T12",
+      "track": 1,
+      "category": "theory",
+      "start_utc": "2026-12-09T04:30:43Z",
+      "end_utc": "2026-12-09T04:33:25Z",
+      "wall_seconds": 162,
+      "active_seconds_estimate": 148,
+      "work": "Solve verifiable attempts before disclosure, optimal compensation and test choice, honest and strategic failures, and funded coverage that can reopen ordinary contested teaching. Recheck continued actions after coverage and compute the mixed assessment.",
+      "artifact": "research/notes/301-when-do-they-choose-a-fallible-certificate.md",
+      "excluded_seconds": 14
+    },
+    {
+      "id": "T13",
+      "track": 1,
+      "category": "theory",
+      "start_utc": "2026-12-09T04:33:25Z",
+      "end_utc": "2026-12-09T04:37:35Z",
+      "wall_seconds": 250,
+      "active_seconds_estimate": 233,
+      "work": "Derive credible independent discovery and endogenous readiness, joint pricing of advance stock and an unused substitute, the three investment regimes, and an earlier bargaining repair. Small time deduction for checking the clock and repository context.",
+      "artifact": "research/notes/302-would-red-build-an-alternative-it-never-uses.md",
+      "excluded_seconds": 17
+    },
+    {
+      "id": "T14",
+      "track": 1,
+      "category": "theory",
+      "start_utc": "2026-12-09T04:37:38Z",
+      "end_utc": "2026-12-09T04:43:13Z",
+      "wall_seconds": 335,
+      "active_seconds_estimate": 326,
+      "work": "Construct a sequential three-founder adoption game with rival teachers, solve all later control and bidding incentives, test unilateral return, joint deposits and their bypass via renewed offers or an outside teacher.",
+      "artifact": "research/notes/303-why-two-competing-teachers-might-adopt-each-others-goals.md",
+      "excluded_seconds": 9
     }
   ],
   "category_seconds_estimate": {
-    "theory": 2388,
+    "theory": 3978,
     "literature": 90,
     "computation": 181
   },
   "track_seconds_estimate": {
-    "1": 2659
+    "1": 4249
   },
-  "active_seconds_estimate": 2659
+  "active_seconds_estimate": 4249
 }
