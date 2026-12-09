@@ -5,15 +5,15 @@
   "floor_seconds": 14400,
   "theory_share_min": 0.75,
   "accounting": "Observed nonoverlapping UTC bounds. Active estimates deduct latency, file management, context recovery and uncertainty. Gaps and preparation, reporting and publication receive no credit.",
-  "active_seconds_estimate": 1466,
+  "active_seconds_estimate": 2271,
   "category_seconds_estimate": {
-    "theory": 1466,
+    "theory": 2271,
     "computation": 0,
     "literature": 0
   },
-  "elapsed_seconds": 1756,
-  "gap_seconds": 34,
-  "within_segment_exclusions": 256,
+  "elapsed_seconds": 2730,
+  "gap_seconds": 134,
+  "within_segment_exclusions": 325,
   "segments": [
     {
       "id": "T01",
@@ -146,6 +146,90 @@
       "exclusion": "Progress note, output handling and uncertainty.",
       "artifact": "research/notes/465-how-much-independent-evidence-survives-mistakes.md",
       "work": "Prove a shortfall bound for joint approximate best responses and match the order of independent support needed via two adverse constructions."
+    },
+    {
+      "id": "T12",
+      "category": "theory",
+      "start_utc": "2026-12-09T23:07:48Z",
+      "end_utc": "2026-12-09T23:10:48Z",
+      "wall_seconds": 180,
+      "excluded_seconds": 10,
+      "active_seconds_estimate": 170,
+      "exclusion": "Progress message, clock and file operations and uncertainty.",
+      "artifact": "research/notes/466-a-second-provider-can-bargain-for-the-users.md",
+      "work": "Construct a late game with two capable suppliers. Derive a credible nonserving rival's induced grant, backing requirement and price of the incumbent's chance to preempt it."
+    },
+    {
+      "id": "T13",
+      "category": "theory",
+      "start_utc": "2026-12-09T23:10:48Z",
+      "end_utc": "2026-12-09T23:12:41Z",
+      "wall_seconds": 113,
+      "excluded_seconds": 10,
+      "active_seconds_estimate": 103,
+      "exclusion": "Progress update, edits, tool timing and uncertainty.",
+      "artifact": "research/notes/467-what-if-the-incumbent-can-force-the-other-bidder-to-serve.md",
+      "work": "Minimize the rival's gain against all deterministic matching policies, derive a simple implementing ceiling, solve cap acquisition and invert the result for a minimum target."
+    },
+    {
+      "id": "T14",
+      "category": "theory",
+      "start_utc": "2026-12-09T23:12:41Z",
+      "end_utc": "2026-12-09T23:14:40Z",
+      "wall_seconds": 119,
+      "excluded_seconds": 10,
+      "active_seconds_estimate": 109,
+      "exclusion": "Progress update, file and clock operations and uncertainty.",
+      "artifact": "research/notes/468-buying-the-other-provider-out-or-paying-for-better-terms.md",
+      "work": "Solve the incumbent's joint decision on a conditional peer job and a credible ceiling, and derive a stability test including later alternative assignments and earlier fee savings."
+    },
+    {
+      "id": "T15",
+      "category": "theory",
+      "start_utc": "2026-12-09T23:14:40Z",
+      "end_utc": "2026-12-09T23:16:17Z",
+      "wall_seconds": 97,
+      "excluded_seconds": 8,
+      "active_seconds_estimate": 89,
+      "exclusion": "Message, file and timing overhead and uncertainty.",
+      "artifact": "research/notes/468-buying-the-other-provider-out-or-paying-for-better-terms.md",
+      "work": "Derive the reverse peer sale, the optimal common ceiling when sponsorship is profitable, and the no-rival implementation and actual costs."
+    },
+    {
+      "id": "T16",
+      "category": "theory",
+      "start_utc": "2026-12-09T23:16:17Z",
+      "end_utc": "2026-12-09T23:18:41Z",
+      "wall_seconds": 144,
+      "excluded_seconds": 11,
+      "active_seconds_estimate": 133,
+      "exclusion": "Status update, time and writing operations and uncertainty.",
+      "artifact": "research/notes/469-who-wants-to-check-that-the-rival-will-really-act.md",
+      "work": "Prove the privately undetectable edit comparison and solve the three-procedure inspection game, including how scrutiny supports adoption and when a stronger prior removes it."
+    },
+    {
+      "id": "T17",
+      "category": "theory",
+      "start_utc": "2026-12-09T23:18:41Z",
+      "end_utc": "2026-12-09T23:20:44Z",
+      "wall_seconds": 123,
+      "excluded_seconds": 10,
+      "active_seconds_estimate": 113,
+      "exclusion": "Communication, file operations, time checks and uncertainty.",
+      "artifact": "research/notes/470-screening-an-interested-bidder-without-seeing-its-objective.md",
+      "work": "Allow menus with different human outcomes and lotteries. Prove a lower bound from a copy's private return and solve how this changes inspection incentives, hidden installation and actual awards."
+    },
+    {
+      "id": "T18",
+      "category": "theory",
+      "start_utc": "2026-12-09T23:20:44Z",
+      "end_utc": "2026-12-09T23:22:22Z",
+      "wall_seconds": 98,
+      "excluded_seconds": 10,
+      "active_seconds_estimate": 88,
+      "exclusion": "Message, time and file checks and uncertainty.",
+      "artifact": "research/notes/471-when-only-the-claimant-has-to-be-checked.md",
+      "work": "Bound the private benefit of imitation under a targeted test, solve the optimal inspected menu and compare credible inspection expenses with all uncommitted report equilibria."
     }
   ]
 }
