@@ -1,0 +1,58 @@
+{
+  "run_id": "r0009",
+  "status": "IN-PROGRESS",
+  "input_commit": "c45193e159b494ea9381e2e0d7095ce45381b766",
+  "floor_seconds": 14400,
+  "theory_share_min": 0.75,
+  "tracks": {
+    "1": "Teaching a partner who may become independent",
+    "2": "Competitive entry by assurance and ordinary control providers, if reached",
+    "3": "Future agency and exit rights, if reached"
+  },
+  "accounting": "Observed nonoverlapping UTC bounds. Estimates deduct tool latency, administration, interruptions, uncertain intervals and reporting. Only active research counts. Track totals sum credited intervals only.",
+  "segments": [
+    {
+      "id": "T01",
+      "track": 1,
+      "category": "theory",
+      "start_utc": "2026-12-09T03:21:31Z",
+      "end_utc": "2026-12-09T03:29:28Z",
+      "wall_seconds": 477,
+      "active_seconds_estimate": 287,
+      "work": "Derive the post-lesson contest band, sharp bounded preference frontier, linear-weight comparison and optimal joint-project repair with a winner who may redirect production. Discount the initial compaction and uncertain working time.",
+      "artifact": "research/notes/290-what-would-red-still-choose-after-the-last-lesson.md",
+      "excluded_seconds": 190
+    },
+    {
+      "id": "T02",
+      "track": 1,
+      "category": "theory",
+      "start_utc": "2026-12-09T03:29:30Z",
+      "end_utc": "2026-12-09T03:35:24Z",
+      "wall_seconds": 354,
+      "active_seconds_estimate": 338,
+      "work": "Solve bilateral concave goal design by backward induction, the binding joint-edit slope threshold, posted-service fallback, signed-price selection, two liquidity reversals and a strict finite-market equilibrium.",
+      "artifact": "research/notes/291-who-pays-for-independence.md",
+      "excluded_seconds": 16
+    },
+    {
+      "id": "T03",
+      "track": 1,
+      "category": "theory",
+      "start_utc": "2026-12-09T03:35:30Z",
+      "end_utc": "2026-12-09T03:41:09Z",
+      "wall_seconds": 339,
+      "active_seconds_estimate": 331,
+      "work": "Derive the exact public-outcome bond requirements and joint edit, credit and installment optimum. Solve interior teacher rents, a chosen storage constraint, and buyer-funded replacement for quadratic and general convex losses.",
+      "artifact": "research/notes/292-which-earlier-deliveries-can-be-put-at-risk.md",
+      "excluded_seconds": 8
+    }
+  ],
+  "category_seconds_estimate": {
+    "theory": 956
+  },
+  "track_seconds_estimate": {
+    "1": 956
+  },
+  "active_seconds_estimate": 956
+}
