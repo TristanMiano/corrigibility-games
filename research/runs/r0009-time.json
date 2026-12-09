@@ -394,16 +394,172 @@
       "work": "Derived the population map with copies weighted jointly by service and the producer's actual goal, proved global log-odds contraction for interior turnover and the rare-lineage threshold at the boundary, and priced the opposed effects of cheaper assurance on signatures, living goals and old returns.",
       "artifact": "research/notes/314-more-signatures-and-fewer-living-commitments.md",
       "excluded_seconds": 5
+    },
+    {
+      "id": "T27",
+      "track": 2,
+      "category": "theory",
+      "start_utc": "2026-12-09T05:28:21Z",
+      "end_utc": "2026-12-09T05:32:12Z",
+      "wall_seconds": 231,
+      "active_seconds_estimate": 224,
+      "work": "Reintroduced strict customer gains, a credible contested fallback and distinct original versus installed lifetime values. Proved two equilibria at common parameters by rational rectangle signs and branch derivatives, and continued the earlier price comparisons to strict buyer and seller participation.",
+      "artifact": "research/notes/315-when-the-customer-gains-strictly.md",
+      "excluded_seconds": 7
+    },
+    {
+      "id": "T28",
+      "track": 2,
+      "category": "theory",
+      "start_utc": "2026-12-09T05:32:20Z",
+      "end_utc": "2026-12-09T05:35:47Z",
+      "wall_seconds": 207,
+      "active_seconds_estimate": 202,
+      "work": "Allowed fully optimized delegation including lotteries, reproved the two strict-equipment solutions by interval signs, then solved a continuum of effective and ineffective certified weights. A procurement support inequality gives a squared loss to a live holder from an alternative priority and the original's preference for the least qualifying one.",
+      "artifact": "research/notes/316-choosing-the-strength-of-the-installed-preference.md",
+      "excluded_seconds": 5
+    },
+    {
+      "id": "T29",
+      "track": 2,
+      "category": "theory",
+      "start_utc": "2026-12-09T05:36:03Z",
+      "end_utc": "2026-12-09T05:40:25Z",
+      "wall_seconds": 262,
+      "active_seconds_estimate": 147,
+      "work": "Derived acceptance and assurance prices for observable preferences with a noisy local assignment, including an all-state bound on procurement and a strict-grid repair.",
+      "artifact": "research/notes/317-when-a-larger-goal-can-replace-a-certificate.md",
+      "excluded_seconds": 115
+    },
+    {
+      "id": "T30",
+      "track": 2,
+      "category": "theory",
+      "start_utc": "2026-12-09T05:40:30Z",
+      "end_utc": "2026-12-09T05:43:19Z",
+      "wall_seconds": 169,
+      "active_seconds_estimate": 162,
+      "work": "Solved threshold demand with a continuum of installed weights, forward-looking support for supplier investment, voluntary willingness to prevent future purchases, and a strict-grid version.",
+      "artifact": "research/notes/318-selling-a-check-to-the-agent-who-will-exist-tomorrow.md",
+      "excluded_seconds": 7
+    },
+    {
+      "id": "T31",
+      "track": 2,
+      "category": "theory",
+      "start_utc": "2026-12-09T05:43:22Z",
+      "end_utc": "2026-12-09T05:45:14Z",
+      "wall_seconds": 112,
+      "active_seconds_estimate": 108,
+      "work": "Derived reversible independence and development cutoffs with strategic two-sided pricing and capital costs. Solved the change in market access when the order of investment reverses.",
+      "artifact": "research/notes/319-who-will-pay-to-limit-a-future-market.md",
+      "excluded_seconds": 4
+    },
+    {
+      "id": "T32",
+      "track": 2,
+      "category": "theory",
+      "start_utc": "2026-12-09T05:45:22Z",
+      "end_utc": "2026-12-09T05:47:34Z",
+      "wall_seconds": 132,
+      "active_seconds_estimate": 126,
+      "work": "Constructed the free-entry market over compact menus of technologies, proved the convex-boundary rule and net-surplus formula, and checked pairwise stability and the paid appointment repair.",
+      "artifact": "research/notes/320-entry-by-any-number-of-competing-partners.md",
+      "excluded_seconds": 6
+    },
+    {
+      "id": "L04",
+      "track": 2,
+      "category": "literature",
+      "start_utc": "2026-12-09T05:47:41Z",
+      "end_utc": "2026-12-09T05:48:43Z",
+      "wall_seconds": 62,
+      "active_seconds_estimate": 50,
+      "work": "Compared current-self welfare effects of innovation, marginal-contribution auction results and constrained efficiency with the Poisson entry proof. Checked primary manuscripts and versions.",
+      "artifact": "research/LITERATURE.md",
+      "excluded_seconds": 12
+    },
+    {
+      "id": "T33",
+      "track": 2,
+      "category": "theory",
+      "start_utc": "2026-12-09T05:48:47Z",
+      "end_utc": "2026-12-09T05:52:01Z",
+      "wall_seconds": 194,
+      "active_seconds_estimate": 187,
+      "work": "Solved the recurrent site value, negotiated-entry threshold and paid partner search. Proved the full ordinary-innovation comparison via the distribution of contacts, including nonsmooth menus and reassignment.",
+      "artifact": "research/notes/321-does-paying-to-find-a-compatible-partner-bring-in-verifiers.md and research/notes/322-ordinary-entry-when-verifiers-can-innovate-too.md",
+      "excluded_seconds": 7
+    },
+    {
+      "id": "T34",
+      "track": 2,
+      "category": "theory",
+      "start_utc": "2026-12-09T05:52:06Z",
+      "end_utc": "2026-12-09T05:54:42Z",
+      "wall_seconds": 156,
+      "active_seconds_estimate": 151,
+      "work": "Derived a complete nonmonotone combat curve as the cost of ordinary entry falls, including both industry transitions, paid search, stationary selection, welfare and a strict customer comparison.",
+      "artifact": "research/notes/323-cheaper-ordinary-entry-can-first-raise-then-lower-combat.md",
+      "excluded_seconds": 5
+    },
+    {
+      "id": "T35",
+      "track": 2,
+      "category": "theory",
+      "start_utc": "2026-12-09T05:54:48Z",
+      "end_utc": "2026-12-09T05:56:35Z",
+      "wall_seconds": 107,
+      "active_seconds_estimate": 95,
+      "work": "Generalized the menu proof to arbitrary common-reference delivery preferences and endogenous applicant measures. Checked engagement and switching at other images, and a continuum of approved goals in the combat curve.",
+      "artifact": "research/notes/324-when-an-open-menu-selects-the-least-costly-goal.md",
+      "excluded_seconds": 12
+    },
+    {
+      "id": "T36",
+      "track": 2,
+      "category": "theory",
+      "start_utc": "2026-12-09T05:56:45Z",
+      "end_utc": "2026-12-09T05:58:36Z",
+      "wall_seconds": 111,
+      "active_seconds_estimate": 107,
+      "work": "Solved joint pricing and continued operation with freely entered, durable ordinary control, a temporary manager and true preference change. Compared incumbent switches, exact matching, an upfront adoption-cost threshold and a retaining entrant.",
+      "artifact": "research/notes/325-a-reusable-ordinary-manager-competes-for-the-same-slot.md",
+      "excluded_seconds": 4
+    },
+    {
+      "id": "T37",
+      "track": 2,
+      "category": "theory",
+      "start_utc": "2026-12-09T05:58:41Z",
+      "end_utc": "2026-12-09T06:02:01Z",
+      "wall_seconds": 200,
+      "active_seconds_estimate": 194,
+      "work": "Derived and checked the two-dimensional invasion and global selection test for editable versus read-only firms, including neutral mixtures and the crossing in inherited working agreements.",
+      "artifact": "research/notes/326-when-a-willing-minority-can-spread.md",
+      "excluded_seconds": 6
+    },
+    {
+      "id": "C04",
+      "track": 2,
+      "category": "computation",
+      "start_utc": "2026-12-09T06:02:13Z",
+      "end_utc": "2026-12-09T06:04:42Z",
+      "wall_seconds": 149,
+      "active_seconds_estimate": 141,
+      "work": "Integrated the two award tails exactly, independently checked all sixteen outward inequalities, entry deviations for 126 menus and 1,000 costs by full operating iteration. Checked three-state delegation and population transitions from minority and majority starts.",
+      "artifact": "experiments/r0009_providers.py and tests/test_r0009_providers.py",
+      "excluded_seconds": 8
     }
   ],
   "category_seconds_estimate": {
-    "theory": 5970,
-    "literature": 164,
-    "computation": 246
+    "theory": 7673,
+    "literature": 214,
+    "computation": 387
   },
   "track_seconds_estimate": {
     "1": 5393,
-    "2": 987
+    "2": 2881
   },
-  "active_seconds_estimate": 6380
+  "active_seconds_estimate": 8274
 }
