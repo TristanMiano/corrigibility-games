@@ -1,0 +1,79 @@
+{
+  "run_id": "r0011",
+  "status": "PARTIAL",
+  "input_commit": "74e55e9f193989aa77fd8e57199e145ee62f2fef",
+  "floor_seconds": 14400,
+  "theory_share_min": 0.75,
+  "accounting": "Observed nonoverlapping UTC bounds. Active estimates deduct latency, file management, context recovery and uncertainty. Gaps and preparation, reporting and publication receive no credit.",
+  "active_seconds_estimate": 684,
+  "category_seconds_estimate": {
+    "theory": 684,
+    "computation": 0,
+    "literature": 0
+  },
+  "elapsed_seconds": 739,
+  "gap_seconds": 0,
+  "within_segment_exclusions": 55,
+  "segments": [
+    {
+      "id": "T01",
+      "category": "theory",
+      "start_utc": "2026-12-09T22:36:52Z",
+      "end_utc": "2026-12-09T22:39:02Z",
+      "wall_seconds": 130,
+      "excluded_seconds": 9,
+      "active_seconds_estimate": 121,
+      "exclusion": "Tool calls, recording and allowance for overhead within mathematical drafting.",
+      "artifact": "research/notes/456-what-has-to-be-easier-at-the-second-agreement.md and research/notes/457-how-far-a-small-last-service-can-carry-an-exchange.md",
+      "work": "Define the three targets and selected comparative frontiers, derive the peak financing identity and construct the backward conversion argument for alternating voluntary tasks with a small final appointment."
+    },
+    {
+      "id": "T02",
+      "category": "theory",
+      "start_utc": "2026-12-09T22:39:02Z",
+      "end_utc": "2026-12-09T22:40:54Z",
+      "wall_seconds": 112,
+      "excluded_seconds": 10,
+      "active_seconds_estimate": 102,
+      "exclusion": "User update, recording, manuscript handling and clock uncertainty.",
+      "artifact": "research/notes/457-how-far-a-small-last-service-can-carry-an-exchange.md",
+      "work": "Prove the expected and deterministic last-service bounds, invert for common net targets and construct weak and strict sequentially rational implementations. Compare the changed terminal ranking with a one-step ordinary mandate."
+    },
+    {
+      "id": "T03",
+      "category": "theory",
+      "start_utc": "2026-12-09T22:40:54Z",
+      "end_utc": "2026-12-09T22:43:10Z",
+      "wall_seconds": 136,
+      "excluded_seconds": 10,
+      "active_seconds_estimate": 126,
+      "exclusion": "Update, clock checks, file creation and uncertainty.",
+      "artifact": "research/notes/458-an-exchange-that-can-run-after-a-missed-step.md",
+      "work": "Replace total breakdown by partial rerouting on every step, derive the convex reachable balances and support recursion including the last device's negative cost, and prove the new common-work minima."
+    },
+    {
+      "id": "T04",
+      "category": "theory",
+      "start_utc": "2026-12-09T22:43:10Z",
+      "end_utc": "2026-12-09T22:46:30Z",
+      "wall_seconds": 200,
+      "excluded_seconds": 13,
+      "active_seconds_estimate": 187,
+      "exclusion": "User update, clock and tool use, small editorial adjustment and timing uncertainty.",
+      "artifact": "research/notes/459-when-the-party-that-skips-a-step-can-sell-the-restart.md",
+      "work": "Price a private shortcut allowing partial restoration and derive backward induction under cost sharing with a final unilateral substitute. Solve the common-output minimum for each price, including the nonmonotonic switch and strict boundary."
+    },
+    {
+      "id": "T05",
+      "category": "theory",
+      "start_utc": "2026-12-09T22:46:30Z",
+      "end_utc": "2026-12-09T22:49:11Z",
+      "wall_seconds": 161,
+      "excluded_seconds": 13,
+      "active_seconds_estimate": 148,
+      "exclusion": "User update, time, write and editing operations; allowance for uncertainty.",
+      "artifact": "research/notes/460-who-pays-to-disable-a-threat-to-abandon-the-restart.md",
+      "work": "Allow targeted public surrender after partial nonperformance and human emergency capital limits. Prove the hardest omitted fraction, the joint feasibility table, optimal protection against every mixture and a priced ordering reversal."
+    }
+  ]
+}
