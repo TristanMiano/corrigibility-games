@@ -1,4 +1,4 @@
-"""E11, notes 437–438. Direct replacement and unanimous revision checks.
+"""E11, notes 437–438 and 452–453. Direct replacement and unanimous revision checks.
 
 Run python -m unittest discover -s tests -p test_r0010_signatures.py.
 Uses exact fractions and the transfer polytope solver, including deviations
@@ -92,6 +92,53 @@ class ReciprocalSignatures(unittest.TestCase):
                 rules.extend([(tuple(int(j == i) for j in OWNERS), minima[i]),
                               (tuple(int(j != i) for j in OWNERS), outside[i])])
             self.assertEqual(bool(list(transfer_vertices(T, rules))), displaced)
+
+
+def best_draw(tickets, peer_budget):
+    """Enumerate lotteries with one binding constraint on combined receipts."""
+    offers = [h for h, b in tickets if b >= peer_budget]
+    for (left, b1), (right, b2) in combinations(tickets, 2):
+        if b1 != b2 and min(b1, b2) < peer_budget < max(b1, b2):
+            weight = (peer_budget - b2)/(b1 - b2)
+            offers.append(weight*left + (1-weight)*right)
+    return max(offers)
+
+
+class EarlyAssignment(unittest.TestCase):
+    def test_offer_and_protected_draw(self):
+        for total, mixed, threshold in [(F(9), F(4), F(5, 9)),
+                                        (F("13.2"), F("8.3"), F(151, 225))]:
+            # Include both ends of each audited program interval, at
+            # a range of response rates, and both unguarded end prices.
+            floor = F(0) if total == 9 else F("3.4")
+            tickets = [(floor, total-floor), (total-9, F(9))]
+            for rate in (".90", ".92", ".95", ".98", ".99", ".9976", ".9983"):
+                s = F(rate)
+                eligible = limits(s, total, mixed)
+                if eligible:
+                    for h in eligible:
+                        tickets.append((h, s*total-sum(CHARGES)-h))
+            for f in (F(0), threshold-F(".00001"), threshold, threshold+F(".00001"),
+                      F(".6"), F(".72"), F(".85"), F(1)):
+                direct = mixed-F("4.5")*f
+                basic = best_draw(tickets, 9*f)
+                self.assertEqual(basic > direct, f > threshold)
+                self.assertEqual(basic == direct, f == threshold)
+                for w in (F(0), F(1), F(57, 17), F(4)):
+                    locked = best_draw(tickets+[(mixed+w, -w)], 9*f)
+                    if total > 9 or w >= F(57, 17):
+                        predicted = total-9 + (mixed+w-(total-9))*9*(1-f)/(9+w)
+                    elif f <= F(".72"):
+                        predicted = 4+w-(F("2.5")+w)*(9*f+w)/(F("6.48")+w)
+                    else:
+                        predicted = 9*(1-f)/F("1.68")
+                    self.assertEqual(locked, predicted)
+                    if f == F(".6") and w == 0:
+                        expected = F(5, 12) if total == 9 else F(".24")
+                        self.assertEqual(locked-max(direct, basic), expected)
+                    if f == F(".6") and w == 4:
+                        expected = F("28.8")/13 if total == 9 else F("4.2")+F("29.16")/13
+                        self.assertEqual(locked, expected)
 
 
 if __name__ == "__main__":

@@ -5,15 +5,15 @@
   "floor_seconds": 14400,
   "theory_share_min": 0.75,
   "accounting": "Observed nonoverlapping UTC bounds. Active estimates deduct latency, file management, context recovery and uncertainty. Gaps and preparation, reporting and publication receive no credit.",
-  "active_seconds_estimate": 13684,
+  "active_seconds_estimate": 14414,
   "category_seconds_estimate": {
-    "theory": 12718,
-    "computation": 787,
+    "theory": 13380,
+    "computation": 855,
     "literature": 179
   },
-  "elapsed_seconds": 17193,
-  "gap_seconds": 1941,
-  "within_segment_exclusions": 1568,
+  "elapsed_seconds": 18052,
+  "gap_seconds": 1977,
+  "within_segment_exclusions": 1661,
   "segments": [
     {
       "id": "L01",
@@ -1814,6 +1814,150 @@
       "exclusion": "Command overhead and test harness handling.",
       "artifact": "tests/test_r0010_hearing.py",
       "work": "Independently reconstruct the cap, cutoff bands and price crossings for 448–451. Bound the six close partial roots with rational brackets, price early challenge at negative loss and solve the individual payment equations at each quoted threshold."
+    },
+    {
+      "id": "T135",
+      "category": "theory",
+      "start_utc": "2026-12-09T21:01:59Z",
+      "end_utc": "2026-12-09T21:03:10Z",
+      "wall_seconds": 71,
+      "excluded_seconds": 9,
+      "active_seconds_estimate": 62,
+      "exclusion": "Reading setup and clock handling.",
+      "artifact": "research/notes/438-a-right-to-compare-the-other-signatures.md",
+      "work": "Recheck stability and agenda prices at the three capability levels, then derive the efficient hull of reciprocal signatures under an earlier draw and the price of an independently controlled filing opportunity. Test how reachable awards and failure rates move together."
+    },
+    {
+      "id": "T136",
+      "category": "theory",
+      "start_utc": "2026-12-09T21:03:10Z",
+      "end_utc": "2026-12-09T21:04:06Z",
+      "wall_seconds": 56,
+      "excluded_seconds": 6,
+      "active_seconds_estimate": 50,
+      "exclusion": "Time handling and section navigation.",
+      "artifact": "research/notes/438-a-right-to-compare-the-other-signatures.md",
+      "work": "Compare peer-only, mixed and joint dockets under human initiative. Convexify eligible reference terms, then add binding bilateral allotments to the draw and re-solve the upper price via the total-versus-receipt hull. Derive membership and service transitions at unchanged intelligence."
+    },
+    {
+      "id": "T137",
+      "category": "theory",
+      "start_utc": "2026-12-09T21:04:06Z",
+      "end_utc": "2026-12-09T21:04:57Z",
+      "wall_seconds": 51,
+      "excluded_seconds": 6,
+      "active_seconds_estimate": 45,
+      "exclusion": "Brief message and recording.",
+      "artifact": "research/notes/452-what-an-earlier-draw-does-to-a-program-agreement.md",
+      "work": "Prove the exposed upper and lower prices after randomizing among eligible checked and unchecked opportunities, including asymmetric deviations, copying and renewed unanimous replacement. Compute conflict and actual service on each segment."
+    },
+    {
+      "id": "T138",
+      "category": "theory",
+      "start_utc": "2026-12-09T21:04:57Z",
+      "end_utc": "2026-12-09T21:07:18Z",
+      "wall_seconds": 141,
+      "excluded_seconds": 12,
+      "active_seconds_estimate": 129,
+      "exclusion": "File and update overhead.",
+      "artifact": "research/notes/453-a-human-first-offer-before-the-programs-are-filed.md",
+      "work": "Reopen the agenda choice under priced capability and a conditional bilateral commitment. Compute the exact switch thresholds, approval probabilities, membership and consent when a peer can pre-authorize a negative assignment. Price a competing whole lock."
+    },
+    {
+      "id": "C16",
+      "category": "computation",
+      "start_utc": "2026-12-09T21:07:18Z",
+      "end_utc": "2026-12-09T21:07:48Z",
+      "wall_seconds": 30,
+      "excluded_seconds": 5,
+      "active_seconds_estimate": 25,
+      "exclusion": "Processing overhead.",
+      "artifact": "tests/test_r0010_signatures.py",
+      "work": "Check both replacement polytopes and enumerate lottery vertices under four deficit limits, the two exact switching frequencies, the fee thresholds and neighboring schedules for 452–453."
+    },
+    {
+      "id": "T139",
+      "category": "theory",
+      "start_utc": "2026-12-09T21:07:48Z",
+      "end_utc": "2026-12-09T21:09:44Z",
+      "wall_seconds": 116,
+      "excluded_seconds": 12,
+      "active_seconds_estimate": 104,
+      "exclusion": "Excerpt loading, clock and note navigation.",
+      "artifact": "research/notes/443-a-competing-seller-can-make-a-peer-restriction-worth-buying.md",
+      "work": "Recheck the nonlinear routing demands, rare-event constant, waiver thresholds and fallback return certificate in 435–436 and 441–443. Derive a joint upper bound on human transfers, operation, failure and unchanged peer acts under a costly departure. Sharpen the operating bound using the weak office's inventory."
+    },
+    {
+      "id": "T140",
+      "category": "theory",
+      "start_utc": "2026-12-09T21:09:44Z",
+      "end_utc": "2026-12-09T21:11:26Z",
+      "wall_seconds": 102,
+      "excluded_seconds": 10,
+      "active_seconds_estimate": 92,
+      "exclusion": "Editing and time overhead.",
+      "artifact": "research/notes/454-when-the-three-predictions-travel-together.md",
+      "work": "Derive a protocol-independent sufficient bound conditional on one paired departure, including separate prices for human operation, low-stock receipts, actual peer goal installation, delivery, resource share and shortfall. Construct tight funding examples for access and survival."
+    },
+    {
+      "id": "T141",
+      "category": "theory",
+      "start_utc": "2026-12-09T21:11:26Z",
+      "end_utc": "2026-12-09T21:12:40Z",
+      "wall_seconds": 74,
+      "excluded_seconds": 8,
+      "active_seconds_estimate": 66,
+      "exclusion": "Reading and bookkeeping overhead.",
+      "artifact": "research/notes/454-when-the-three-predictions-travel-together.md",
+      "work": "Audit the probability bound including no project. Derive a joint switch for direct concern on an independently controllable minimum and compute the incentive to fund an effective dispatch right. Recheck each mixed departure and the terminal control decision."
+    },
+    {
+      "id": "T142",
+      "category": "theory",
+      "start_utc": "2026-12-09T21:12:40Z",
+      "end_utc": "2026-12-09T21:13:53Z",
+      "wall_seconds": 73,
+      "excluded_seconds": 7,
+      "active_seconds_estimate": 66,
+      "exclusion": "File and clock overhead.",
+      "artifact": "research/notes/455-how-much-the-peers-value-a-human-minimum.md",
+      "work": "Prove the price for intrinsic concern on controlled site goods, the tie and stability tests, and bounds on realized sufficiency under foregone peer earnings. Verify both the implementation and objection incentives when paid authority improves the default."
+    },
+    {
+      "id": "C17",
+      "category": "computation",
+      "start_utc": "2026-12-09T21:13:53Z",
+      "end_utc": "2026-12-09T21:14:32Z",
+      "wall_seconds": 39,
+      "excluded_seconds": 7,
+      "active_seconds_estimate": 32,
+      "exclusion": "File loading, tests and timing.",
+      "artifact": "tests/test_r0010_formation.py",
+      "work": "Check 454–455 by enumerating the role and governance configurations at the extreme service prices, comparing the two sharp lottery budgets and testing mixed-pair returns on both sides of the title boundary."
+    },
+    {
+      "id": "T143",
+      "category": "theory",
+      "start_utc": "2026-12-09T21:14:32Z",
+      "end_utc": "2026-12-09T21:15:26Z",
+      "wall_seconds": 54,
+      "excluded_seconds": 6,
+      "active_seconds_estimate": 48,
+      "exclusion": "File and time handling.",
+      "artifact": "research/notes/455-how-much-the-peers-value-a-human-minimum.md",
+      "work": "Prove the probability bounds are attained with an explicit lottery on either side of the valuation threshold. Derive the distinction between cheap paired refiling and unanimous replacement, including the strict fee required when both contribute positive value."
+    },
+    {
+      "id": "C18",
+      "category": "computation",
+      "start_utc": "2026-12-09T21:15:26Z",
+      "end_utc": "2026-12-09T21:15:42Z",
+      "wall_seconds": 16,
+      "excluded_seconds": 5,
+      "active_seconds_estimate": 11,
+      "exclusion": "Saving and executing tests, time handling.",
+      "artifact": "tests/test_r0010_formation.py",
+      "work": "Verify the two sharp title lotteries and the sign of unanimous replacement gains by matching human cash on a grid of alternative service rights."
     }
   ]
 }
