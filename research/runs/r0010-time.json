@@ -5,15 +5,15 @@
   "floor_seconds": 14400,
   "theory_share_min": 0.75,
   "accounting": "Observed nonoverlapping UTC bounds. Active estimates deduct latency, file management, context recovery and uncertainty. Gaps and preparation, reporting and publication receive no credit.",
-  "active_seconds_estimate": 12338,
+  "active_seconds_estimate": 12800,
   "category_seconds_estimate": {
-    "theory": 11429,
+    "theory": 11891,
     "computation": 730,
     "literature": 179
   },
-  "elapsed_seconds": 15307,
-  "gap_seconds": 1557,
-  "within_segment_exclusions": 1412,
+  "elapsed_seconds": 16167,
+  "gap_seconds": 1902,
+  "within_segment_exclusions": 1465,
   "segments": [
     {
       "id": "L01",
@@ -1598,6 +1598,90 @@
       "exclusion": "Test file handling, running the script and clock.",
       "artifact": "tests/test_r0010_awards.py",
       "work": "Compare the accurate-positive pure thresholds by rational bisection, certify the mixed case against every grade rule in thirteen finite comparisons, and recompute the sale, cap and waiver choices under the two values."
+    },
+    {
+      "id": "T118",
+      "category": "theory",
+      "start_utc": "2026-12-09T20:32:16Z",
+      "end_utc": "2026-12-09T20:33:48Z",
+      "wall_seconds": 92,
+      "excluded_seconds": 8,
+      "active_seconds_estimate": 84,
+      "exclusion": "Reference navigation and time handling.",
+      "artifact": "research/notes/440-how-much-review-buys-a-large-share.md",
+      "work": "Derive the variable-length award price using the stopped score at an interior optimum, accounting for either endpoint error regime. Introduce unreliable review, a binding outside return and two candidate global incentive constructions."
+    },
+    {
+      "id": "T119",
+      "category": "theory",
+      "start_utc": "2026-12-09T20:33:48Z",
+      "end_utc": "2026-12-09T20:35:00Z",
+      "wall_seconds": 72,
+      "excluded_seconds": 6,
+      "active_seconds_estimate": 66,
+      "exclusion": "Communication and timing.",
+      "artifact": "research/notes/441-a-growing-human-award-on-vanishingly-few-projects.md",
+      "work": "Develop two constructions against a positive unconditional approval rate. Use matched stopped-score mixtures when it vanishes and a small extra two-tailed sample with exact slope cancellation and strong curvature when the rate stays positive."
+    },
+    {
+      "id": "T120",
+      "category": "theory",
+      "start_utc": "2026-12-09T20:35:00Z",
+      "end_utc": "2026-12-09T20:36:17Z",
+      "wall_seconds": 77,
+      "excluded_seconds": 6,
+      "active_seconds_estimate": 71,
+      "exclusion": "File work and timing.",
+      "artifact": "research/notes/444-paying-only-for-evidence-used-to-price-a-human-award.md",
+      "work": "Prove the metered price and crossover for an occasionally ineffective early right. Calibrate a mixture of stopped scores to an exact interior choice and exclude all distant offers, including full bypass. Bound costs with fixed or growing credit."
+    },
+    {
+      "id": "T121",
+      "category": "theory",
+      "start_utc": "2026-12-09T20:36:17Z",
+      "end_utc": "2026-12-09T20:37:47Z",
+      "wall_seconds": 90,
+      "excluded_seconds": 7,
+      "active_seconds_estimate": 83,
+      "exclusion": "Navigation and time handling.",
+      "artifact": "research/notes/445-a-review-that-can-be-bypassed.md",
+      "work": "Prove the sharp price at a fixed unconditional opportunity using a supplemental test with a known derivative. Recheck all small and distant offers, then derive a stronger one-sided variant that can accept every increase in the grade count."
+    },
+    {
+      "id": "T122",
+      "category": "theory",
+      "start_utc": "2026-12-09T20:37:47Z",
+      "end_utc": "2026-12-09T20:38:37Z",
+      "wall_seconds": 50,
+      "excluded_seconds": 8,
+      "active_seconds_estimate": 42,
+      "exclusion": "File loading and editing overhead.",
+      "artifact": "research/notes/445-a-review-that-can-be-bypassed.md",
+      "work": "Strengthen attainment to a monotone test. Replace the high-side penalty by the physical bound on the share retained, recalibrate the derivative of the first test and bound the tangent error for all nearby offers."
+    },
+    {
+      "id": "T123",
+      "category": "theory",
+      "start_utc": "2026-12-09T20:42:03Z",
+      "end_utc": "2026-12-09T20:43:19Z",
+      "wall_seconds": 76,
+      "excluded_seconds": 12,
+      "active_seconds_estimate": 64,
+      "exclusion": "Navigation, command overhead and clock handling.",
+      "artifact": "research/notes/446-the-price-of-an-imitable-human-award.md",
+      "work": "Solve the joint genuine and simulated award constraints. Derive the sharp negative curvature bound, quantile-band attainment and all-amount incentive checks. Distinguish realized human rights, deprivation and fixed versus marginal costs."
+    },
+    {
+      "id": "T124",
+      "category": "theory",
+      "start_utc": "2026-12-09T20:43:19Z",
+      "end_utc": "2026-12-09T20:44:17Z",
+      "wall_seconds": 58,
+      "excluded_seconds": 6,
+      "active_seconds_estimate": 52,
+      "exclusion": "Brief user update and recording overhead.",
+      "artifact": "research/notes/447-when-better-grades-must-help.md",
+      "work": "Prove the sharp monotone price over randomized increasing tests. Locate the lowest consequential derivative terms, calibrate a scaled threshold and bound both directions of genuine and fake deviations, then optimize trial capacity."
     }
   ]
 }
