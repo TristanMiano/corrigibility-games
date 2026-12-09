@@ -5,15 +5,15 @@
   "floor_seconds": 14400,
   "theory_share_min": 0.75,
   "accounting": "Observed nonoverlapping UTC bounds. Active estimates deduct latency, file management, context recovery and uncertainty. Gaps and preparation, reporting and publication receive no credit.",
-  "active_seconds_estimate": 6168,
+  "active_seconds_estimate": 6310,
   "category_seconds_estimate": {
-    "theory": 5784,
+    "theory": 5926,
     "computation": 205,
     "literature": 179
   },
-  "elapsed_seconds": 7657,
-  "gap_seconds": 712,
-  "within_segment_exclusions": 777,
+  "elapsed_seconds": 7855,
+  "gap_seconds": 747,
+  "within_segment_exclusions": 798,
   "segments": [
     {
       "id": "L01",
@@ -698,6 +698,30 @@
       "exclusion": "Computer algebra used to check candidate signs, file and interaction overhead.",
       "artifact": "research/notes/414-would-a-peer-buy-concern-even-without-a-human-payment.md",
       "work": "Optimize strategic private self-appointment over all weights and renewed peer negotiation modes, prove the unique switch and bound the gross refusal gain and human allocation."
+    },
+    {
+      "id": "T53",
+      "category": "theory",
+      "start_utc": "2026-12-09T18:22:55Z",
+      "end_utc": "2026-12-09T18:24:06Z",
+      "wall_seconds": 71,
+      "excluded_seconds": 9,
+      "active_seconds_estimate": 62,
+      "exclusion": "Reading and editing overhead, clock and two search calls. A failed search receives no credit.",
+      "artifact": "research/notes/404-from-a-trace-of-review-to-an-operating-coalition.md",
+      "work": "Re-derive the response polygon and both review games, check the selected and refusing equilibria, scope the per-call fee and price a publicly authenticated standing alternative."
+    },
+    {
+      "id": "T54",
+      "category": "theory",
+      "start_utc": "2026-12-09T18:24:13Z",
+      "end_utc": "2026-12-09T18:25:45Z",
+      "wall_seconds": 92,
+      "excluded_seconds": 12,
+      "active_seconds_estimate": 80,
+      "exclusion": "Background lookup, clock, user update and file operation.",
+      "artifact": "research/notes/406-would-the-recipient-pay-to-find-the-reviewers-error.md",
+      "work": "Check the residual likelihood and tail calculations. Sharpen the break-even price under fixed and metered evidence by tilting the finite record law and retaining the stopped-information slack."
     }
   ]
 }
