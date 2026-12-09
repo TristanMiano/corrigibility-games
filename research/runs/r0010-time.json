@@ -5,15 +5,15 @@
   "floor_seconds": 14400,
   "theory_share_min": 0.75,
   "accounting": "Observed nonoverlapping UTC bounds. Active estimates deduct latency, file management, context recovery and uncertainty. Gaps and preparation, reporting and publication receive no credit.",
-  "active_seconds_estimate": 8158,
+  "active_seconds_estimate": 8724,
   "category_seconds_estimate": {
-    "theory": 7631,
-    "computation": 348,
+    "theory": 8067,
+    "computation": 478,
     "literature": 179
   },
-  "elapsed_seconds": 9987,
-  "gap_seconds": 883,
-  "within_segment_exclusions": 946,
+  "elapsed_seconds": 10806,
+  "gap_seconds": 1085,
+  "within_segment_exclusions": 997,
   "segments": [
     {
       "id": "L01",
@@ -878,6 +878,78 @@
       "exclusion": "Numerical check, progress, formatting and clock.",
       "artifact": "research/notes/424-what-if-h-can-check-the-odds-but-not-the-result.md",
       "work": "Bound hidden peer schemes by a priced human participation constraint for independent and agenda-contingent appointments. Construct attaining lotteries, assess unilateral substitution and verify a strict competing sale."
+    },
+    {
+      "id": "C07",
+      "category": "computation",
+      "start_utc": "2026-12-09T19:02:02Z",
+      "end_utc": "2026-12-09T19:03:32Z",
+      "wall_seconds": 90,
+      "excluded_seconds": 6,
+      "active_seconds_estimate": 84,
+      "exclusion": "File creation, running checks and clock.",
+      "artifact": "tests/test_r0010_power.py",
+      "work": "Verify the early contests, latent receipts and price thresholds. Solve the human proposal via transfer constraints before enumerating public reset deviations and checking the two concealment bounds."
+    },
+    {
+      "id": "T66",
+      "category": "theory",
+      "start_utc": "2026-12-09T19:03:38Z",
+      "end_utc": "2026-12-09T19:06:45Z",
+      "wall_seconds": 187,
+      "excluded_seconds": 9,
+      "active_seconds_estimate": 178,
+      "exclusion": "Timing, progress, reference and file overhead.",
+      "artifact": "research/notes/425-who-benefits-when-a-reversal-can-be-seen.md",
+      "work": "Analyze posterior bargaining at an imperfectly observed unilateral goal reversal. Derive the signaling equilibrium, tail outcomes and limits, and work out deviation and information constraints for a richer menu."
+    },
+    {
+      "id": "T67",
+      "category": "theory",
+      "start_utc": "2026-12-09T19:06:45Z",
+      "end_utc": "2026-12-09T19:07:42Z",
+      "wall_seconds": 57,
+      "excluded_seconds": 7,
+      "active_seconds_estimate": 50,
+      "exclusion": "Time, file operations and progression.",
+      "artifact": "research/notes/425-who-benefits-when-a-reversal-can-be-seen.md",
+      "work": "Derive the truth-telling bound, resistance to a bribe between the peers, sharp conflict interval over sealed settlements and the effect of changing the least available peaceful total."
+    },
+    {
+      "id": "T68",
+      "category": "theory",
+      "start_utc": "2026-12-09T19:10:13Z",
+      "end_utc": "2026-12-09T19:12:36Z",
+      "wall_seconds": 143,
+      "excluded_seconds": 14,
+      "active_seconds_estimate": 129,
+      "exclusion": "File, clock, progress and source retrieval overhead.",
+      "artifact": "research/notes/426-the-price-of-checking-which-goal-is-in-force.md",
+      "work": "Re-derive the information rent and transfer constraints under continued physical objection. Prove how an affordable audit changes the selected revisions, prices and risk, including multiplicity and the pre-expenditure veto."
+    },
+    {
+      "id": "T69",
+      "category": "theory",
+      "start_utc": "2026-12-09T19:12:36Z",
+      "end_utc": "2026-12-09T19:14:03Z",
+      "wall_seconds": 87,
+      "excluded_seconds": 8,
+      "active_seconds_estimate": 79,
+      "exclusion": "Tool calls, update and file handling.",
+      "artifact": "research/notes/426-the-price-of-checking-which-goal-is-in-force.md",
+      "work": "Price a binding settlement before the revision choice. Account for both the installed and the founders' payoffs, solve the priority purchase and derive a positive subscription price despite constant receipts per nomination."
+    },
+    {
+      "id": "C08",
+      "category": "computation",
+      "start_utc": "2026-12-09T19:14:03Z",
+      "end_utc": "2026-12-09T19:14:56Z",
+      "wall_seconds": 53,
+      "excluded_seconds": 7,
+      "active_seconds_estimate": 46,
+      "exclusion": "Progress, clock, file and command overhead.",
+      "artifact": "tests/test_r0010_power.py",
+      "work": "Enumerate signal, quote, audit, veto and rebate branches under four exact mixtures. Check reporting choices, loss accounting and the prices paid at the sale of priority."
     }
   ]
 }
