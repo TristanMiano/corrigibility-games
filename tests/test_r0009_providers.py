@@ -12,6 +12,8 @@ from experiments.r0009_providers import (
     Installation,
     Offer,
     competing_fleet,
+    critical_seed,
+    discounted_visits,
     face_margins,
     free_entry,
     site_market,
@@ -85,6 +87,40 @@ class ProviderTests(unittest.TestCase):
         matched = Installation("A", CHANGE.setup, CHANGE.upkeep)
         mixed, _ = stationary_market(site_market(0.6, (matched, CHANGE)))
         self.assertAlmostEqual(mixed["V"] + mixed["A"], 0.5584331)
+
+    def test_launch_funding_covers_the_small_district_only_with_access_rights(self):
+        self.assertAlmostEqual(critical_seed(), 0.276003097)
+        fleet = competing_fleet(subscription=0.002)
+        annual_margin = 0.0018 * discounted_visits(fleet, 0.25)
+        self.assertLess(annual_margin, 0.003)
+        self.assertGreater(annual_margin + 0.0015 * 0.25, 0.00305)
+        roles = (CHANGE, Installation("A", 0.25, 0.60))
+        access = site_market(0.6, roles, subscription=0.002)[BASIC]
+        excluded = site_market(0.6, roles, subscription=0.003)[BASIC]
+        self.assertTrue(access.subscribed)
+        self.assertFalse(excluded.subscribed)
+        self.assertGreater(access.value - excluded.value, 0.0015)
+
+    def test_minimum_buyer_advantage_affects_both_producer_markets(self):
+        strict = competing_fleet(subscription=0.002, margin=0.001)
+        self.assertAlmostEqual(strict.fixed_service, 1 - 0.48 / 0.799)
+        self.assertAlmostEqual(strict.activated, 0.121726633)
+        self.assertAlmostEqual(discounted_visits(strict, 0.25), 1.51390009)
+        self.assertAlmostEqual(discounted_visits(strict, 0.30), 1.82012121)
+
+    def test_booking_can_change_the_mechanism_without_changing_peace(self):
+        roles = (CHANGE, Installation("A", 0.25, 0.60))
+        high = site_market(0.8, roles, schedule=0.16)
+        medium = site_market(0.8, roles, schedule=0.10)
+        low = site_market(0.8, roles, schedule=0.05)
+        self.assertFalse(high[BASIC].scheduled)
+        self.assertEqual(medium[BASIC].transitions["V"], 1)
+        self.assertEqual(low[BASIC].appointments, 1)
+        self.assertEqual(low["V"].transitions["V"], 1)
+        self.assertEqual(medium[BASIC].combat, low[BASIC].combat)
+        best = site_market(0.5, roles, schedule=0.01)
+        self.assertEqual(best["V"].transitions[BASIC], 1)
+        self.assertAlmostEqual(best["V"].value, 1.3)
 
     def test_rare_architectures_in_both_directions_and_neutral_ray(self):
         fleet = competing_fleet()

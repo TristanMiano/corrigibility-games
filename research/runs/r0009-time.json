@@ -550,16 +550,76 @@
       "work": "Integrated the two award tails exactly, independently checked all sixteen outward inequalities, entry deviations for 126 menus and 1,000 costs by full operating iteration. Checked three-state delegation and population transitions from minority and majority starts.",
       "artifact": "experiments/r0009_providers.py and tests/test_r0009_providers.py",
       "excluded_seconds": 8
+    },
+    {
+      "id": "T38",
+      "track": 2,
+      "category": "theory",
+      "start_utc": "2026-12-09T06:06:51Z",
+      "end_utc": "2026-12-09T06:09:41Z",
+      "wall_seconds": 170,
+      "active_seconds_estimate": 165,
+      "work": "Derived subscription willingness, the platform's optimized price and the full lifetime revenue bound through endogenous entry, eligibility and selection. Constructed an individually rational founding-fee repair and checked later-only sales.",
+      "artifact": "research/notes/327-who-builds-a-market-for-a-small-minority.md",
+      "excluded_seconds": 5
+    },
+    {
+      "id": "T39",
+      "track": 2,
+      "category": "theory",
+      "start_utc": "2026-12-09T06:09:59Z",
+      "end_utc": "2026-12-09T06:12:54Z",
+      "wall_seconds": 175,
+      "active_seconds_estimate": 170,
+      "work": "Tested advance coordination as a paid repair to dispersed random entry. Solved the three-state appointment value and the supplier's choice to serve a permanent goal or repeated ordinary orders under uniform and role-based pricing.",
+      "artifact": "research/notes/328-when-a-certain-appointment-favors-changing-then-delegating.md",
+      "excluded_seconds": 5
+    },
+    {
+      "id": "C05",
+      "track": 2,
+      "category": "computation",
+      "start_utc": "2026-12-09T06:13:01Z",
+      "end_utc": "2026-12-09T06:14:15Z",
+      "wall_seconds": 74,
+      "active_seconds_estimate": 61,
+      "work": "Checked the break-even mass from simulated subscriptions and discounted application receipts, and verified the appointment identity against three-state operating choices for 1,581 pairs of costs.",
+      "artifact": "experiments/r0009_providers.py and tests/test_r0009_providers.py",
+      "excluded_seconds": 13
+    },
+    {
+      "id": "T40",
+      "track": 2,
+      "category": "theory",
+      "start_utc": "2026-12-09T06:14:27Z",
+      "end_utc": "2026-12-09T06:17:02Z",
+      "wall_seconds": 155,
+      "active_seconds_estimate": 146,
+      "work": "Audited current-goal and price-tie assumptions, then derived a strict-consent extension allowing private customer expense, optimal screening and a public purchasing margin. Repriced adoption, selection and both investment routes.",
+      "artifact": "research/notes/329-do-both-signers-strictly-want-the-working-order.md",
+      "excluded_seconds": 9
+    },
+    {
+      "id": "C06",
+      "track": 2,
+      "category": "computation",
+      "start_utc": "2026-12-09T06:17:08Z",
+      "end_utc": "2026-12-09T06:17:37Z",
+      "wall_seconds": 29,
+      "active_seconds_estimate": 26,
+      "work": "Independently tested the strict buyer margin in the general entry solver, including changed demand by the read-only comparison group and both launch sizes.",
+      "artifact": "tests/test_r0009_providers.py",
+      "excluded_seconds": 3
     }
   ],
   "category_seconds_estimate": {
-    "theory": 7673,
+    "theory": 8154,
     "literature": 214,
-    "computation": 387
+    "computation": 474
   },
   "track_seconds_estimate": {
     "1": 5393,
-    "2": 2881
+    "2": 3449
   },
-  "active_seconds_estimate": 8274
+  "active_seconds_estimate": 8842
 }

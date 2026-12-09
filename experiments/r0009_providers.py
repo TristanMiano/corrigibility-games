@@ -96,7 +96,7 @@ class Market:
     trips: dict[Offer, float]
 
 
-def free_entry(offers):
+def free_entry(offers, margin=0):
     """Construct the lower boundary by taking the least available slope.
 
     At a tie move to the farthest point. Equal designs use label order.
@@ -104,7 +104,7 @@ def free_entry(offers):
     """
     if any(offer.fee <= 0 for offer in offers):
         raise ValueError("All trip costs must be positive.")
-    start = Offer("outside", 0, 0)
+    start = Offer("outside", margin, 0)
     segments = []
     value = 0.0
     while True:
@@ -130,7 +130,7 @@ def free_entry(offers):
         trips[offer] = log(upper / lower)
         awards[offer.role] = awards.get(offer.role, 0) + upper - lower
         upper = lower
-    return Market(value, upper, awards, trips)
+    return Market(value + margin * (1 - upper), upper, awards, trips)
 
 
 @dataclass(frozen=True)
@@ -153,9 +153,13 @@ class Choice:
     combat: float
     appointments: float
     searched: bool
+    scheduled: bool
+    subscribed: bool
 
 
-def site_choice(state, values, installations, ordinary_fee, search_price=0.10):
+def site_choice(
+    state, values, installations, ordinary_fee, search_price, subscription, schedule, margin
+):
     """Evaluate both search decisions and every subsequent equipment choice."""
     continuations = {BASIC: 0.7 * values[BASIC]}
     for item in installations:
@@ -164,38 +168,70 @@ def site_choice(state, values, installations, ordinary_fee, search_price=0.10):
     default = max(continuations, key=continuations.get)
     fallback = continuations[default]
 
-    def route(search):
+    def route(search, subscribe):
         direct = search and continuations[state] + 1 > fallback
         base = continuations[state] + 1 if direct else fallback
         offers = [Offer("D", fallback + 0.8 - base, ordinary_fee)]
         for item in installations:
+            if item.role == "V" and not subscribe:
+                continue
             score = continuations[item.role] + item.advantage - base
             offers.append(Offer(item.role, score, item.access))
-        market = free_entry(offers)
+        market = free_entry(offers, margin)
         transitions = {name: market.awards.get(name, 0.0) for name in values}
         appointments = market.awards.get("D", 0.0)
         transitions[default] += appointments
         transitions[state if direct else default] += market.absent
         return Choice(
-            base + market.value - (search_price if search else 0),
+            base + market.value - int(search) * search_price - int(subscribe) * subscription,
             transitions,
             0.0 if direct else market.absent,
             appointments,
             search,
+            False,
+            subscribe,
         )
 
-    fresh = route(False)
-    if state == BASIC:
-        return fresh
-    return max(fresh, route(True), key=lambda choice: choice.value)
+    def appointment(role, advantage, visit_cost):
+        needs_registry = role == "V"
+        target = default if role == "D" else role
+        value = continuations[target] + advantage - visit_cost - schedule
+        if needs_registry:
+            value -= subscription
+        return Choice(
+            value,
+            {name: float(name == target) for name in values},
+            0.0,
+            float(role == "D"),
+            False,
+            True,
+            needs_registry,
+        )
+
+    alternatives = [route(False, False)]
+    if "V" in values:
+        alternatives.append(route(False, True))
+    if state != BASIC:
+        alternatives.append(route(True, False))
+        if "V" in values:
+            alternatives.append(route(True, True))
+    if schedule is not None:
+        alternatives.append(appointment("D", 0.8, ordinary_fee))
+        for item in installations:
+            alternatives.append(appointment(item.role, item.advantage, item.access))
+    return max(alternatives, key=lambda choice: choice.value)
 
 
-def site_market(ratio, installations=(CHANGE,), search_price=0.10):
+def site_market(
+    ratio, installations=(CHANGE,), search_price=0.10, subscription=0, schedule=None, margin=0
+):
     """Full discounted value iteration, without assuming which mode wins."""
     values = {BASIC: 0.0, **{item.role: 0.0 for item in installations}}
     for _ in range(300):
         choices = {
-            state: site_choice(state, values, installations, 0.8 * ratio, search_price)
+            state: site_choice(
+                state, values, installations, 0.8 * ratio, search_price, subscription, schedule, margin
+            )
             for state in values
         }
         error = max(abs(choice.value - values[state]) for state, choice in choices.items())
@@ -260,11 +296,34 @@ class Fleet:
         return (opening / closing - self.survival) * fixed / ((1 - self.survival) * active)
 
 
-def competing_fleet():
+def competing_fleet(subscription=0, margin=0):
     manager = Installation("A", 0.25, 0.60)
-    changing = site_market(0.6, (manager, CHANGE))[BASIC]
-    retaining = site_market(0.6, (manager,))[BASIC]
+    changing = site_market(0.6, (manager, CHANGE), subscription=subscription, margin=margin)[BASIC]
+    retaining = site_market(0.6, (manager,), margin=margin)[BASIC]
     return Fleet(changing.transitions["V"], changing.appointments, retaining.appointments)
+
+
+def discounted_visits(fleet, start, fidelity=0.2, discount=0.9, terms=300):
+    """Sites buy fresh access only while editable and without a live agreement."""
+    editable, live = start, 0.0
+    visits = 0.0
+    for season in range(terms):
+        visits += discount**season * (editable - live)
+        editable, live = fleet.step(editable, live, fidelity)
+    return visits
+
+
+def critical_seed():
+    """Solve the numerical break-even condition (3) of note 327."""
+    fleet = competing_fleet(subscription=0.002)
+    low, high = 0.0, 1.0
+    for _ in range(55):
+        initial = (low + high) / 2
+        if 0.0018 * discounted_visits(fleet, initial) > 0.003:
+            high = initial
+        else:
+            low = initial
+    return (low + high) / 2
 
 
 def check_price_curve():
@@ -292,6 +351,24 @@ def check_price_curve():
     return peak
 
 
+def check_appointment_grid():
+    """Compare the piecewise value formula to re-solving all three states."""
+    installations = (CHANGE, Installation("A", 0.25, 0.60))
+    tested = 0
+    for percent in range(50, 101):
+        ratio = percent / 100
+        random = site_market(ratio, installations)[BASIC].value
+        for tick in range(31):
+            appointment = tick / 100
+            best = max(random, 0.35 - appointment, (0.8 * (1 - ratio) - appointment) / 0.30)
+            actual = site_market(ratio, installations, schedule=appointment)
+            for role, target in ((BASIC, best), ("V", max(1.1, best)), ("A", max(1.0, best))):
+                if abs(actual[role].value - target) > 1e-10:
+                    raise AssertionError((percent, tick, role, actual[role], target))
+            tested += 1
+    return tested
+
+
 if __name__ == "__main__":
     for name, boxes in RECTANGLES.items():
         for rectangle in boxes:
@@ -302,6 +379,12 @@ if __name__ == "__main__":
     print("1,000 prices, largest sampled combat rate and cost ratio", check_price_curve())
     fleet = competing_fleet()
     print("Critical inheritance probability", fleet.critical_fidelity())
+    print("Initial share covering development", critical_seed())
+    strict = competing_fleet(subscription=0.002, margin=0.001)
+    print("Strict purchasing margin, visits at 25% and 30% editable", [
+        discounted_visits(strict, start) for start in (0.25, 0.30)
+    ])
+    print("Three-state appointment comparisons", check_appointment_grid())
     for probability in (0, 0.2, 0.5, 0.8, 1):
         population = (0.5, 0)
         for season in range(30000):
