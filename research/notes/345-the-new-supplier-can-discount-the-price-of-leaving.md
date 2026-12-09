@@ -1,0 +1,36 @@
+# The new supplier can discount the price of leaving
+
+Giving a successor a real choice of partner brings a third decision maker into the bargain. A supplier can sell useful access, collect an upfront fee and charge extra on **each switch**. An ordinary price can do some of the work of a new goal. But when switching would be privately advantageous to both the customer and the replacement supplier, both have a reason to reopen that price.
+
+Keep the example of [340](340-leaving-a-partner-and-fighting-over-what-remains.md) with no title reassignment, no retention credits and a new independent supplier P. Write $g$ for C's extra output **net of P's operating cost, before P's markup**. These are units of dated consumption. Charges can be settled from a separate account outside the six vital units. They are enforceable upon a booked switch, including through any later disruption. C's net gain from the new service is $g-m$ at markup $m$. P gets $m$ net of its cost. Each of the three initial parties values its own net output. Initial access and commissioning work can be allocated among them before weather, subject to actual earlier budgets.
+
+P can deliver an enforceable route by ceding the remote service entitlement before the season, with a connection cost $F$. The remote source cannot recover the old local stock before expiry. It can contest a residual payment, but doing so consumes work for a chance at a smaller net receipt and cannot undo an already delivered entitlement. The other parties cannot improve the service by contesting the source. This is the physical scope of the third party's involvement. The economically relevant opportunity to contest the old works remains available throughout to C and I. A supplier that could reclaim the very right it has sold, or join a dispute for the old stock, would require a different agreement.
+
+## A binding fee
+
+For a given settlement branch in 341 let the local changes on leaving be $(g-m-a,-L)$, and let $u$ be C's weight on I. Keep a linear I valuing C's net delivery. Settlement after a booked switch and contest after that booking bear the same markup, so I's comparison of them is unchanged. In this first institution the amount payable for any use of the new route in this season is fixed, including use after disruption. The charge follows the actual use, with no charge or service if C chooses to forgo it. Use $[g-m]_+$ for the new benefit after an early dispute when C can forgo the service. If weather is known, C voluntarily books the switch exactly above
+\[
+                       g=a+uL+m.                                \tag{1}
+\]
+We use staying at equality. The preemption checks of 340 apply to the same net delivery. The three **original** parties together earn
+\[
+       \mathbb E[(g-a-L){\bf1}_{g>a+uL+m}]
+                       -K_C(u)-K_I(\lambda_I)-F                  \tag{2}
+\]
+in addition to any value of authority. A markup $m=(1-u)L$ makes (1) select exactly the positive joint gains available in this branch. In particular if I agrees to release C peacefully without a severance charge, an ordinary C and a markup of $l$ can do this. The payment goes to P, so the two districts may need **P's** contribution in advance.
+
+For example let $g=3$ with probability $0.8$ and eight otherwise, $l=4,D=2,z=2$. An appointment giving I a linear weight $3/4$ on C costs $0.05$. Changing C costs $0.6$. A richer outcome-sensitive appointment at I as in 343 or 344 costs $0.15$. At $m=3.5$ with only I changed the supplier collects $0.7$ in expectation. C gets $0.9$ extra, I loses $0.8$ and pays $0.05$. There is $0.05$ between the districts before any earlier payment to P. The supplier incurs $0.5$ for the route. At a positive access payment of $0.02$ to P the three can gain $0.22,0.01,0.02$ respectively for P, C and I, by giving I $0.87$ in earlier work. Every one prefers the agreement to the old compact. The price of $3.5$ on a low date could be funded from earlier provision for the exercise charge even though C will prefer not to use it. At the exact continuous cutoff price of four, the districts' combined gain before a fixed fee is negative $0.05$. A rebate exceeding $0.05$ and below the supplier's gross margin of $0.30$ over construction would be needed to give all three a strict gain.
+
+At the displayed charges this schedule maximizes the three-party gain within the linear and quoted richer offerings. The statewise combined ceiling is $0.8$ before connection and appointments, and the least cost of any change is $0.05$. Without changing I the high switch is disputed and combined operating gain at most $0.4$. With that $0.05$ change a range of markups attains the ceiling. A supplier that can propose a package and demand the fixed payment subject to minimum promised gains for both districts can earn the residual surplus. If it can only post a fee, the districts must also prefer the indicated implementation after seeing it. At $m=3.5$ an unmodified I would contest at eight, yielding a loss to the districts on that date, while the indicated change yields their positive $0.05$. Neither a costlier change nor rejecting gives them as much before the fixed payment.
+
+## A private discount the two offices would actually want
+
+Suppose instead that P and C can revise the markup down when both consent. Replacement is coupled to the purchase, so the supplier knows an order will go ahead at the newly agreed amount. At a previously unused date they have a strict joint incentive to activate the route whenever
+\[
+                           g>a+uL .
+\]
+Indeed any $0<m'<g-a-uL$ that also lies below the old markup pays P something for a sale it would have missed and gives C a strict gain from leaving. I's linear comparison after booking is unaffected by this discount. Conversely no nonnegative price can secure strict mutual improvement through a new sale below that threshold. In the numerical low state a revised charge of two gives C one more, P two more and I four less. All three together lose one. An efficient, rigid price can therefore be unstable to a mutually advantageous **pair's** amendment of the contract.
+
+If the discount option is known from the beginning and an order can always be proposed on mutually acceptable terms, the joint gain from a fixed price as a deterrent disappears on these low dates. Any strict no-sale region must itself be acceptable to the pair, or another party must have a way to respond. With an original P, a linear I supporting peaceful release and gains arbitrarily close below $l$, a linear C needs $u=1$ for every inefficient exit to resist this amendment at $s=0$. On a separated list, $u$ need only reach the greatest low gain divided by $l$ for weak deterrence.
+
+A supplier can fund a billing procedure it cannot subsequently discount if the revenue it protects exceeds the setup bill. However, a computer recording the official tariff alone cannot prevent a private side transfer accomplishing the same discount. A price agreement requiring all three signatures for adjustments, an ordinary trustee controlling all relevant accounts, and a genuine change in the supplier's own interests are different repairs. The next calculation lets the replacement supplier itself choose a new goal. It also checks what a district can gain by disputing **before** paying the charge.

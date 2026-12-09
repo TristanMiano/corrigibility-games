@@ -766,17 +766,77 @@
       "work": "Rechecked the effective-veto mechanism through private ratification, recomputed fixed points, and tested a missed action. Costless silence restores the quarter-weight bound and prices the independent decision record.",
       "artifact": "research/notes/332-what-counts-as-an-affordable-refusal.md",
       "excluded_seconds": 9
+    },
+    {
+      "id": "T51",
+      "track": 3,
+      "category": "theory",
+      "start_utc": "2026-12-09T06:51:44Z",
+      "end_utc": "2026-12-09T06:56:01Z",
+      "wall_seconds": 257,
+      "active_seconds_estimate": 243,
+      "work": "Built a physical replacement branch with protected service and a contested residual asset. Derived the two edit cutoffs, strict voluntary combat and peace cases, then optimized vested title, reopened division and incumbent retention after weather.",
+      "artifact": "research/notes/341-what-can-the-old-partner-offer-to-keep-you.md",
+      "excluded_seconds": 14
+    },
+    {
+      "id": "T52",
+      "track": 3,
+      "category": "theory",
+      "start_utc": "2026-12-09T06:56:08Z",
+      "end_utc": "2026-12-09T07:01:41Z",
+      "wall_seconds": 333,
+      "active_seconds_estimate": 324,
+      "work": "Integrated the two kinds of duty over arbitrary supplier gains and retention prices. Repaired a costly release failure with a small premium on partner growth. Proved the separable concavity restriction and constructed a concave shared-need alternative under the same lotteries.",
+      "artifact": "research/notes/344-when-a-local-need-can-be-met-on-either-side.md",
+      "excluded_seconds": 9
+    },
+    {
+      "id": "T53",
+      "track": 3,
+      "category": "theory",
+      "start_utc": "2026-12-09T07:01:44Z",
+      "end_utc": "2026-12-09T07:06:34Z",
+      "wall_seconds": 290,
+      "active_seconds_estimate": 280,
+      "work": "Derived when supplier markups correct departures and when a private discount undoes them. Solved a three-signer optimum over actual changes and exercise prices with preemption and amendments, including a strict comparison to an unbundled right to leave.",
+      "artifact": "research/notes/346-why-a-replacement-supplier-might-value-the-incumbents-output.md",
+      "excluded_seconds": 10
+    },
+    {
+      "id": "T54",
+      "track": 3,
+      "category": "theory",
+      "start_utc": "2026-12-09T07:07:01Z",
+      "end_utc": "2026-12-09T07:11:26Z",
+      "wall_seconds": 265,
+      "active_seconds_estimate": 256,
+      "work": "Derived discount equilibria among several changed suppliers, the coordination threshold and a funded public order. Solved entry deterrence by an unchanged rival and the time-consistent matching investment with reoptimized goals.",
+      "artifact": "research/notes/348-when-a-supplier-that-never-enters-changes-the-bargain.md",
+      "excluded_seconds": 9
+    },
+    {
+      "id": "L08",
+      "track": 3,
+      "category": "literature",
+      "start_utc": "2026-12-09T07:11:36Z",
+      "end_utc": "2026-12-09T07:12:45Z",
+      "wall_seconds": 69,
+      "active_seconds_estimate": 54,
+      "work": "Checked the observable delegation theorem and primary accounts of contract damages, exclusivity with renegotiation, and endogenous entry under price matching for the alternative-partner comparison.",
+      "artifact": "research/LITERATURE.md",
+      "excluded_seconds": 15
     }
   ],
   "category_seconds_estimate": {
-    "theory": 9482,
-    "literature": 351,
+    "theory": 10585,
+    "literature": 405,
     "computation": 474
   },
   "track_seconds_estimate": {
     "1": 5393,
     "2": 3449,
-    "3": 1465
+    "3": 2622
   },
-  "active_seconds_estimate": 10307
+  "active_seconds_estimate": 11464
 }
