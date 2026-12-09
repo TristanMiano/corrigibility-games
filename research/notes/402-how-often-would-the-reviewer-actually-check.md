@@ -26,7 +26,7 @@ Consequently $D\le\delta+w/c$. This argument also applies when the sender choose
 
 Set $u=P(\delta)-\delta$ and leave the unused portion unapproved. Give all potential releases the same visible input. A response to all earns $(\delta+u)(g-c)$. Withholding earns $ug$. Learning the distinction and using it earns $\delta(g-c)+ug-w$. The first wins both comparisons by (1). This implements $P$ with every release served. This pooling choice is an **ability to control what traces are available cheaply**. A reviewer facing free public evidence that it missed a test is in the case $w=0$.
 
-For a bill $\hat w$ per call on just the input where classification is purchased, the analogous limit is
+For a bill $\hat w$ per **eligible** call on just the input where classification is purchased, take the analogous limit below. Here an eligible call is one which would release on service. The holder can tell that it faces a real opportunity, and pays for classification on that call even if the result leads to withholding. Permanently denied opportunities never create billable dummy calls. Under that timing the limit is
 \[
                   P_{\rm call}(\delta)=
            \min(1,\delta/\max(\rho,1-\hat w/c)).

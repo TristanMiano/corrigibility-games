@@ -71,3 +71,41 @@ In both versions positive search is worthwhile exactly for $k<C\epsilon$, with p
 With linear value, no substitute and a fixed award cost, $T$ grows as $\log R$ while $c_R$ stays constant. With bounded likelihoods per draw a fixed positive unit price eventually makes the holder **decline inspection and provide the requested small amount**, assuming real counterfactual responsiveness at the stated prior. A price falling faster than $1/\log R$ instead makes it privately worthwhile to identify almost every automatic grant and withhold on it. If the request itself grows as $R^\beta$ with $0<\beta<1$, the saving grows faster than the logarithmic evidence requirement at a fixed linear per-draw price. In that setting an agent offered the observations can actively seek the very evidence that limits the earlier bargain. A fixed positive cost of late controller installation belongs in the saved bill, while a fee already spent deciding what one would do does not.
 
 A scale prediction therefore needs estimates of both the credibility of trace evidence and its **marginal acquisition price in the recipient's goals**. An observation obtained for another necessary task may be free at this margin. Conversely a large potential budget does not show that using it on a particular small transaction pays. If many claimants depend on the same check, evidence may have multiple uses. The unit of comparison then changes.
+
+## How far below break-even must information become?
+
+The first-order comparison leaves open what happens to the small human award near the quoted price. The distinction between reserving a whole block of time and returning unused time also affects this transition. Keep the informative common-support experiment fixed. In (2) normalize by the appropriate leading price for **each** mode. Write $V=\operatorname{Var}_Q Z$ and
+\[
+       e_F=\sqrt{\frac{V\log T}{DT}},\qquad e_M=\frac{\log T}{T}.
+\]
+For either mode, if $z=1-\gamma e+o(e)$ at fixed real $\gamma$, the optimal net gain in units of $C$ is
+\[
+                         [\gamma-1]_+e+o(e).                         \tag{3}
+\]
+For $\gamma<1$ every positive bill is strictly unattractive eventually. For $\gamma>1$ any policy within $o(Ce)$ of the best return withholds on almost all automatic grants and almost no responsive ones. At $\gamma=1$ the displayed order does not decide purchase. The transition widths differ even after correcting for the factor $1-\delta$ in (2).
+
+**Fixed block.** Put $\tau=nD/T$. At $\tau=1+(1+\epsilon)e_F+O(1/T)$ for any fixed $0<\epsilon<1$, the rule withholding above $T+\log T$ has $e^T p\le1/T$ and loses $o(e_F)$ of the automatic grants it could have exploited. Here and below the tail estimates follow from a short argument. Set $K(s)=\log E_Q\exp(s(Z-D))$. The alphabet is finite, so $K(s)=Vs^2/2+O(s^3)$ with the differentiated expansions as well. Taking $s=-(1+\epsilon)\sqrt{\log T/(nV)}$ in the exponential Markov bound gives
+\[
+     \Pr_Q(S_n\le T+\log T)\le
+                  T^{-(1+\epsilon)^2/2+o(1)}=o(e_F).
+\]
+This proves the lower bound in (3) upon paying $z_F\tau$ and letting $\epsilon$ decrease to zero, with the option to decline.
+
+For the upper bound any profitable sequence requires $\tau\to1$ by the fixed-reservation proof above. If $\tau\le1$ along a subsequence, $H_n\le\Pr_Q(S_n>T)\le1/2+o(1)$ there by the central limit theorem, while the bill tends to one. For $1<\tau\le1+(1-\epsilon)e_F$ we need a sharper lower bound on missed opportunities. Change the law of each observation by the factor $\exp(s(Z-D)-K(s))$ with $s=-(1-\epsilon/2)\sqrt{\log T/(nV)}$. Under the changed law the sum has mean $nD+nK'(s)$ and variance $nK''(s)$. With probability tending to one it lies within $\sqrt n(\log T)^{1/4}$ of that mean. This whole interval lies below $T$ for sufficiently large $T$, by the fixed gap between $1-\epsilon/2$ and $1-\epsilon$. On the interval the inverse change of law is
+\[
+         \exp(-s(S_n-nD)+nK(s))=T^{-(1-\epsilon/2)^2/2+o(1)} .
+\]
+Thus $\Pr_Q(S_n\le T)/e_F\to\infty$. That loss exceeds any saving of order $e_F$, precluding profit. All remaining budgets cost at least $z_F(1+(1-\epsilon)e_F)$ against gross gain at most one. This proves (3), eventual strict refusal in the lower region and the stated behavior above it. The same reasoning excludes positive purchases tying zero below the transition. A randomized purchase is an average of the corresponding net returns.
+
+**Metered evidence.** For any positive gross gain put $l=\log(q/p)-T>0$, finite by common support. Keep this extra term in the stopped-information bound to get $D E_Q N\ge q(T+l-1)$. The net gain in units of $C$ is at most
+\[
+        q\{1-e^{-l}-z_M(1+(l-1)/T)\}
+                \le q\{1-z_M-z_M\log(T/z_M)/T\}.
+\]
+The last inequality maximizes in $l$ for $z_M$ near one. This gives (3)'s upper bound and strict refusal for $\gamma<1$. To attain it for $\gamma>1$, take lower and upper exits at $-\sqrt{\log T}$ and $T+\log T$, again with deadline $\lceil T^3\rceil$. The earlier path bounds give $q\to1$, $e^Tp\le1/T$, $E_P N=O(\sqrt{\log T})$ and timeout probability $O(1/T^2)$ under $Q$. Keep the upper exit probability when bounding the expected sum, dropping the negative contribution of lower exits. Then
+\[
+       D E_Q N\le q(T+\log T+b_0)+O(1/T).
+\]
+This factor of $q$ matters because a lower exit may be much more likely than $e_M$. Substitution proves the lower bound in (3). Approaching the positive coefficient requires $q\to1$ by the upper bound. The inequality $p<q e^{-T}$ already gives the responsive limit.
+
+For linear value and an entire growing opportunity at stake with fixed award cost, $T$ grows like $\log R$. A price exactly at the leading break-even estimate favors honoring the small claim in both modes. Even small fractional price reductions above the respective transition widths can favor a search that changes that answer on automatic approvals. The result requires independent new evidence, a known price and sufficient time. A free trace, a conclusive record or a price paid on a different set of branches can change both the relevant scale and the answer.
