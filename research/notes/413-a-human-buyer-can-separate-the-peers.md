@@ -29,7 +29,9 @@ With no appointment, keeping the old searches gives zero. With an appointment af
 
 Use the matching procedure of [367](367-what-the-peers-can-keep-and-what-two-rivals-must-offer.md). A failed amendment leaves the standing arrangement, and a valid bilateral one can reduce the excluded owner's receipts. A pair can jointly return to the old terms by declining. Individual refusals of a three-signature amendment can also restore the standing terms. First take $f\ge b$. Even a unilateral change of goal with a strategic advantage in the subsequent negotiation cannot gain for an uncompensated owner in this price range. The other unchanged owner can earn at least $P$, while the original combined return of both is bounded by $2O$ before the price. This gives an upper bound $b-f$ on the gain of that deviation. We return to small fees below.
 
-Any unblocked outcome must have sum $v$ or all three can improve. The peers together can restore zero increment. Each mixed pair can command $p$. Thus
+Here transferability is in **signed increments over the old review profit**. Each buyer still has ample stock and its independent physical site option. The filing comparison is with the receipts on the currently matched instrument. A coalition can move money in either direction when it jointly files, including transfers against the earnings on the previous operation. It can give an excluded seller an improvement over a lost opportunity even if that leaves it below its original, more profitable review arrangement. The deviators need no second ratification after they file. These are meaningful distinctions from an award below a physical reservation. In particular, a bilateral offer giving H at most $p$ and harming the missing seller can be displaced by H and that seller taking $p$ and zero, respectively. A separate universal right to insist on prior profits would instead give a veto as in 412.
+
+Any unblocked outcome must have sum $v$ or all three can improve. The peers together can restore zero increment, redistributing at par. Each mixed pair can command $p$. Thus
 \[
  y_H\le v,\qquad y_i\le v-p\quad(i=A,B),\qquad y_H\ge2p-v .
 \]
