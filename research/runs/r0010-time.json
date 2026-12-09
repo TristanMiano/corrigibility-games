@@ -5,15 +5,15 @@
   "floor_seconds": 14400,
   "theory_share_min": 0.75,
   "accounting": "Observed nonoverlapping UTC bounds. Active estimates deduct latency, file management, context recovery and uncertainty. Gaps and preparation, reporting and publication receive no credit.",
-  "active_seconds_estimate": 2535,
+  "active_seconds_estimate": 3146,
   "category_seconds_estimate": {
-    "theory": 2294,
-    "computation": 62,
+    "theory": 2816,
+    "computation": 151,
     "literature": 179
   },
-  "elapsed_seconds": 3084,
-  "gap_seconds": 199,
-  "within_segment_exclusions": 350,
+  "elapsed_seconds": 3782,
+  "gap_seconds": 231,
+  "within_segment_exclusions": 405,
   "segments": [
     {
       "id": "L01",
@@ -254,6 +254,102 @@
       "exclusion": "Recording and tool overhead",
       "artifact": "research/notes/383-buying-trials-only-when-an-order-needs-them.md",
       "work": "Prove the metered information lower bound and match it by two finite rules for private program choice. Price the worst-case ceiling."
+    },
+    {
+      "id": "T19",
+      "category": "theory",
+      "start_utc": "2026-12-09T17:06:36Z",
+      "end_utc": "2026-12-09T17:07:38Z",
+      "wall_seconds": 62,
+      "excluded_seconds": 4,
+      "active_seconds_estimate": 58,
+      "exclusion": "Reading and tool overhead",
+      "artifact": "research/notes/384-when-a-poor-partner-cannot-promise-its-receipts.md",
+      "work": "Derive the single constrained signatory filing frontier. Identify the peer payoff test when H cannot advance its future output and constrain all partial submissions."
+    },
+    {
+      "id": "T20",
+      "category": "theory",
+      "start_utc": "2026-12-09T17:07:38Z",
+      "end_utc": "2026-12-09T17:08:42Z",
+      "wall_seconds": 64,
+      "excluded_seconds": 5,
+      "active_seconds_estimate": 59,
+      "exclusion": "Communication and tool overhead",
+      "artifact": "research/notes/384-when-a-poor-partner-cannot-promise-its-receipts.md",
+      "work": "Prove the exact blocking conditions with plan-specific retained receipts, and exclude every tested degree of service and side trade when H cannot fund a purchase."
+    },
+    {
+      "id": "C02",
+      "category": "computation",
+      "start_utc": "2026-12-09T17:08:42Z",
+      "end_utc": "2026-12-09T17:09:17Z",
+      "wall_seconds": 35,
+      "excluded_seconds": 5,
+      "active_seconds_estimate": 30,
+      "exclusion": "Tool execution and transitions",
+      "artifact": "experiments/r0010_credit.py",
+      "work": "Locate potential profitable partial pilot submissions by inspection count. Identify the binding gate and neighboring thresholds for exact certification."
+    },
+    {
+      "id": "T21",
+      "category": "theory",
+      "start_utc": "2026-12-09T17:09:17Z",
+      "end_utc": "2026-12-09T17:10:08Z",
+      "wall_seconds": 51,
+      "excluded_seconds": 7,
+      "active_seconds_estimate": 44,
+      "exclusion": "Accounting and communication overhead",
+      "artifact": "research/notes/385-buying-a-smaller-service-to-get-in-the-door.md and research/notes/386-the-price-of-an-advance-before-the-assignment.md",
+      "work": "Derive the exact partial-order frontier, identify a branchwise assent assumption, and construct an ex ante lottery capable of undoing that constraint."
+    },
+    {
+      "id": "C03",
+      "category": "computation",
+      "start_utc": "2026-12-09T17:10:08Z",
+      "end_utc": "2026-12-09T17:11:13Z",
+      "wall_seconds": 65,
+      "excluded_seconds": 6,
+      "active_seconds_estimate": 59,
+      "exclusion": "Communication, recording and execution overhead",
+      "artifact": "experiments/r0010_credit.py",
+      "work": "Construct exact rational polynomial certificates for all service probabilities at 4 through 10 pilots and isolate the two roots. Check the linear bound on all lottery mixtures."
+    },
+    {
+      "id": "T22",
+      "category": "theory",
+      "start_utc": "2026-12-09T17:11:13Z",
+      "end_utc": "2026-12-09T17:12:37Z",
+      "wall_seconds": 84,
+      "excluded_seconds": 6,
+      "active_seconds_estimate": 78,
+      "exclusion": "Communication and tool overhead",
+      "artifact": "research/notes/385-buying-a-smaller-service-to-get-in-the-door.md",
+      "work": "Establish the exact transition to a limited-scope change. Characterize the retained human interval under fixed obligations including binding inventory and blocker tests, and derive the deprivation lottery."
+    },
+    {
+      "id": "T23",
+      "category": "theory",
+      "start_utc": "2026-12-09T17:12:37Z",
+      "end_utc": "2026-12-09T17:14:39Z",
+      "wall_seconds": 122,
+      "excluded_seconds": 11,
+      "active_seconds_estimate": 111,
+      "exclusion": "Tool execution, auxiliary arithmetic check and communication",
+      "artifact": "research/notes/386-the-price-of-an-advance-before-the-assignment.md",
+      "work": "Derive and certify both linear envelopes, solve the full ex ante transfer and membership range and downside risk. Test which points escape both mixed departures."
+    },
+    {
+      "id": "T24",
+      "category": "theory",
+      "start_utc": "2026-12-09T17:14:49Z",
+      "end_utc": "2026-12-09T17:17:52Z",
+      "wall_seconds": 183,
+      "excluded_seconds": 11,
+      "active_seconds_estimate": 172,
+      "exclusion": "Communication, recording and tool overhead",
+      "artifact": "research/notes/387-the-value-of-keeping-enough-to-live-on.md",
+      "work": "Solve the threshold-premium human preference model. Prove the risk transition and selection bounds allowing unsafe terminal contests and differently priced mixed offers."
     }
   ]
 }
