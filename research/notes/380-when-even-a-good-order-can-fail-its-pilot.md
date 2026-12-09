@@ -44,7 +44,7 @@ Even when (3) holds, the scarcer truthful releases may be too few to pay for ins
 
 ## Buying precisely a partial service
 
-A controller with a hard scope limit, or a buyer with diminishing value for the last services, may need the attainable frontier at $0<z<1$. A simple linear optimization suffices for a target, even with a continuum of deviations. Hold $p=p(z)$ fixed. Find $0\le f_s\le1$ satisfying
+A buyer with diminishing value for the last services may want the attainable frontier at $0<z<1$. Here the supplier can secretly choose both smaller and larger cutoffs, so the target is interior in its actual choice set. A binding physical limit on that choice would require only the corresponding one-sided derivative. A simple linear optimization suffices for a target, even with a continuum of deviations. Hold $p=p(z)$ fixed. Find $0\le f_s\le1$ satisfying
 \[
  \begin{split}
      \pi&=\sum_s f_s b_s(p)>0,\\
