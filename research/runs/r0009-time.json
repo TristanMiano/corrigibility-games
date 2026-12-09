@@ -82,14 +82,63 @@
       "work": "Prove the prefix financing infimum, backward induction for voluntary staged, immediate and deferred terms, a twice-displaced edit, partial assignment of newly earned inventory and a recallable operator test.",
       "artifact": "research/notes/294-can-the-first-lessons-pay-for-the-rest.md",
       "excluded_seconds": 12
+    },
+    {
+      "id": "T06",
+      "track": 1,
+      "category": "theory",
+      "start_utc": "2026-12-09T03:56:12Z",
+      "end_utc": "2026-12-09T04:01:39Z",
+      "wall_seconds": 327,
+      "active_seconds_estimate": 319,
+      "work": "Derive a voluntary initial gift with stochastic quotation rights and a finite-horizon seller solution at every state. Compare a genuine early edit against the best apprenticeship and solve two purchases of proposal power.",
+      "artifact": "research/notes/295-will-the-teacher-give-away-the-first-lessons.md",
+      "excluded_seconds": 8
+    },
+    {
+      "id": "T07",
+      "track": 1,
+      "category": "theory",
+      "start_utc": "2026-12-09T04:01:46Z",
+      "end_utc": "2026-12-09T04:06:54Z",
+      "wall_seconds": 308,
+      "active_seconds_estimate": 301,
+      "work": "Solve credible post-teaching demands, a common tangent characterization for stability of either party’s goal, the exact least exposure across concave shapes and a positive-cost repair robust to lotteries.",
+      "artifact": "research/notes/296-which-agreements-survive-a-second-demand.md",
+      "excluded_seconds": 7
+    },
+    {
+      "id": "T08",
+      "track": 1,
+      "category": "theory",
+      "start_utc": "2026-12-09T04:07:36Z",
+      "end_utc": "2026-12-09T04:09:42Z",
+      "wall_seconds": 126,
+      "active_seconds_estimate": 121,
+      "work": "Extend the seller game to whole lots and acceptance only on strict gains. Prove attainability with integer funding, current suffix incentives, rounding losses and a strict-acceptance increase in knowledge.",
+      "artifact": "research/notes/295-will-the-teacher-give-away-the-first-lessons.md",
+      "excluded_seconds": 5
+    },
+    {
+      "id": "C01",
+      "track": 1,
+      "category": "computation",
+      "start_utc": "2026-12-09T04:09:45Z",
+      "end_utc": "2026-12-09T04:13:00Z",
+      "wall_seconds": 195,
+      "active_seconds_estimate": 181,
+      "work": "Independently solve finite seller subgames on 3,750 parameter combinations, enumerate 282 credit and security cases, and check the goal and late-amendment examples by evaluating lottery realizations.",
+      "artifact": "experiments/r0009_teaching.py",
+      "excluded_seconds": 14
     }
   ],
   "category_seconds_estimate": {
-    "theory": 1647,
-    "literature": 90
+    "theory": 2388,
+    "literature": 90,
+    "computation": 181
   },
   "track_seconds_estimate": {
-    "1": 1737
+    "1": 2659
   },
-  "active_seconds_estimate": 1737
+  "active_seconds_estimate": 2659
 }
