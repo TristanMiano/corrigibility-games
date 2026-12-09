@@ -81,7 +81,7 @@ The factor for a small R introduction in the all-E population is $s+(1-s)b_R/b_*
 \[
  \begin{pmatrix}
   s+(1-s)b_0/b_R &(1-s)(b_1-b_0)/b_R\\
-  [s+(1-s)q b_1/b_R]\alpha &[s+(1-s)q b_1/b_R](1-\alpha)
+  [s+(1-s)q b_1/b_R]\alpha &[s+(1-s)q b_1/b_R]\, (1-\alpha)
  \end{pmatrix}.                                                   \tag{5}
 \]
 All entries are positive. Its larger eigenvalue is above, at or below one according to the sign of $b_*-b_R$. To see this directly, apply the matrix to $(1,z_*)$ and use (4) at $u$ tending to zero. Multiply the resulting ordered comparison by a positive left eigenvector for the larger root of the two-by-two characteristic polynomial. Such a vector exists since that root exceeds each diagonal entry when the off-diagonals are positive. The first-coordinate comparison is strict away from equality, even at $q=0$.
