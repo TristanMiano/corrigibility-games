@@ -5,15 +5,15 @@
   "floor_seconds": 14400,
   "theory_share_min": 0.75,
   "accounting": "Observed nonoverlapping UTC bounds. Active estimates deduct latency, file management, context recovery and uncertainty. Gaps and preparation, reporting and publication receive no credit.",
-  "active_seconds_estimate": 10439,
+  "active_seconds_estimate": 10849,
   "category_seconds_estimate": {
-    "theory": 9650,
-    "computation": 610,
+    "theory": 10027,
+    "computation": 643,
     "literature": 179
   },
-  "elapsed_seconds": 12890,
-  "gap_seconds": 1250,
-  "within_segment_exclusions": 1201,
+  "elapsed_seconds": 13538,
+  "gap_seconds": 1436,
+  "within_segment_exclusions": 1253,
   "segments": [
     {
       "id": "L01",
@@ -1238,6 +1238,90 @@
       "exclusion": "File, timing and verification overhead.",
       "artifact": "tests/test_r0010_credit.py",
       "work": "Independently optimize over the early closing mixtures for 36 stock and welfare combinations. Check every title tick, both service incentives and the surplus of the waiver."
+    },
+    {
+      "id": "T91",
+      "category": "theory",
+      "start_utc": "2026-12-09T19:50:12Z",
+      "end_utc": "2026-12-09T19:51:08Z",
+      "wall_seconds": 56,
+      "excluded_seconds": 8,
+      "active_seconds_estimate": 48,
+      "exclusion": "Clock, file handling and navigation.",
+      "artifact": "research/notes/392-paying-for-help-or-the-right-to-choose.md",
+      "work": "Recalculate the physical conversion, scaling limits, poor H's late partner prices and actual control in 390–392. Add a paid late-correction alternative, testing a preset, prediction, and a standing instruction at the same price."
+    },
+    {
+      "id": "T92",
+      "category": "theory",
+      "start_utc": "2026-12-09T19:53:28Z",
+      "end_utc": "2026-12-09T19:54:31Z",
+      "wall_seconds": 63,
+      "excluded_seconds": 8,
+      "active_seconds_estimate": 55,
+      "exclusion": "Navigation, clock and update.",
+      "artifact": "research/notes/396-buying-the-risk-that-makes-a-demand-credible.md",
+      "work": "Recheck 393–398’s contest prices, private, coordinated and threshold resets and cap restrictions. Derive the noncontributor diversion bound and check joint threats with rights over the late draw."
+    },
+    {
+      "id": "T93",
+      "category": "theory",
+      "start_utc": "2026-12-09T19:54:31Z",
+      "end_utc": "2026-12-09T19:56:03Z",
+      "wall_seconds": 92,
+      "excluded_seconds": 8,
+      "active_seconds_estimate": 84,
+      "exclusion": "Tool overhead and checks.",
+      "artifact": "research/notes/435-letting-a-peer-choose-what-it-would-do-after-a-win.md",
+      "work": "Construct an original lottery with an option on each noncontributor’s win. Prove the exact implementable frontier against arbitrary jointly monotone resets including AB and H–peer deviations. Optimize paid concern and extend the lower bound with collateral."
+    },
+    {
+      "id": "T94",
+      "category": "theory",
+      "start_utc": "2026-12-09T19:56:03Z",
+      "end_utc": "2026-12-09T19:56:28Z",
+      "wall_seconds": 25,
+      "excluded_seconds": 5,
+      "active_seconds_estimate": 20,
+      "exclusion": "File and clock handling.",
+      "artifact": "research/notes/399-two-peers-pay-for-an-early-human-authorization.md",
+      "work": "Reconstruct the three offices’ early fallback, transaction prices, allocation, root and strict consent and paid manager comparisons. Check the fixed authorized lift is affordable throughout and audit shortage cases in 435."
+    },
+    {
+      "id": "T95",
+      "category": "theory",
+      "start_utc": "2026-12-09T19:56:28Z",
+      "end_utc": "2026-12-09T19:57:55Z",
+      "wall_seconds": 87,
+      "excluded_seconds": 8,
+      "active_seconds_estimate": 79,
+      "exclusion": "Reviewing time and communication.",
+      "artifact": "research/notes/435-letting-a-peer-choose-what-it-would-do-after-a-win.md",
+      "work": "Test necessity of the routing choice. Construct two disjoint threshold demands, derive their exact forced minimum probabilities and build a strict impossibility for all fixed lotteries at a positive premium. Derive the matched sufficient small-diversion condition."
+    },
+    {
+      "id": "T96",
+      "category": "theory",
+      "start_utc": "2026-12-09T19:57:55Z",
+      "end_utc": "2026-12-09T19:59:35Z",
+      "wall_seconds": 100,
+      "excluded_seconds": 9,
+      "active_seconds_estimate": 91,
+      "exclusion": "Clock, drafting overhead and file handling.",
+      "artifact": "research/notes/436-how-much-discretion-a-lottery-can-replace.md",
+      "work": "Generalize to a necessary and sufficient price test over fixed lotteries using monotonicity and disjoint high-threshold events. Optimize the one- and two-holder price under joint pressure for the three competing instruments and recheck numeric margins."
+    },
+    {
+      "id": "C12",
+      "category": "computation",
+      "start_utc": "2026-12-09T19:59:49Z",
+      "end_utc": "2026-12-09T20:00:28Z",
+      "wall_seconds": 39,
+      "excluded_seconds": 6,
+      "active_seconds_estimate": 33,
+      "exclusion": "Test harness and clock.",
+      "artifact": "tests/test_r0010_titles.py",
+      "work": "Check early consent and delivery bounds against old rankings, program the revised draw, price both incompatible demands, and evaluate the competing admission prices at exact kinks in the one-holder example."
     }
   ]
 }

@@ -21,7 +21,7 @@ In the [transferable filing class](367-what-the-peers-can-keep-and-what-two-riva
 \[
             [P_{AH}+P_{BH}-V]_+\le x_H\le V-P_{AB}                  \tag{1}
 \]
-at the two ends. This requires a nonempty unblocked set and a government attaining the best total. For example **every** such division is below fraction $\epsilon$ exactly when
+at the two ends. This requires a nonempty unblocked set and a government attaining the best total. For example **every** such division has a ratio no greater than $\epsilon$ exactly when
 \[
        b_H+p_H Q+V-P_{AB}\le\epsilon\left(\sum b_i+Q+V\right).
 \]
@@ -53,7 +53,7 @@ The holdings and the fraction therefore have the following limits under the peac
 | $\alpha=1$ | Increases to $20/C$ from below | Tends to zero | Exactly for $D<20/C$ |
 | $\alpha>1$ | Asymptotic to $c_\alpha M^{1-\alpha}$, tending to zero | Tends to zero | No |
 
-All fractional limits hold uniformly over the local cost. Setting $C=99$ recovers the earlier strength at 20. Already at $\alpha=1$ the limiting amount then falls below one, while $C=10$ gives a limit of two under exactly the same exponent. Equation (2) is a prediction under **maintained influence over the entire recoverable stock**. A growing fixed stock of protected human assets would add to both the numerator and denominator. For any broader scaling, the precise condition for the reservation to disappear in amount is $p_H Q\to0$. A condition on the probability alone cannot determine the product.
+All fractional limits hold uniformly over the local cost. Setting $C=99$ recovers the earlier strength at 20. Already at $\alpha=1$ the limiting amount then falls below one, while $C=10$ gives a limit of two under exactly the same exponent. Equation (2) is a prediction under **maintained influence over the entire recoverable stock**. If separately protected human assets grow with the site, include them in both numerator and denominator. For any broader scaling, the precise condition for the reservation to disappear in amount is $p_H Q\to0$. A condition on the probability alone cannot determine the product.
 
 A contested resolution with the same expected human holding gives H zero with probability $1-p_H$ and the full $Q$ with probability $p_H$. For $Q\ge D>0$ deprivation now has probability $1-p_H$. This tends to one even when $0<\alpha<1$ and the expected holding diverges. At exact indifference H could exercise this lottery itself. With no post-closing intervention changing the side jobs, all contestants have a chance only at the site. An independent strictly positive cost of initiating or an agreed strictly positive margin changes the tie. The risk calculation says what the distribution would be, not that a party will pay for an indifferent dispute.
 
