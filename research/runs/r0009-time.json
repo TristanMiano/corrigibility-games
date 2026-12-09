@@ -850,17 +850,65 @@
       "work": "Checked the outcome-by-outcome incumbent goals on 5,808 lottery comparisons and the preemption game across 1,521 price schedules. Verified the three original accounts and both strict competitive equilibria.",
       "artifact": "experiments/r0009_exit.py",
       "excluded_seconds": 22
+    },
+    {
+      "id": "T55",
+      "track": 3,
+      "category": "theory",
+      "start_utc": "2026-12-09T07:19:27Z",
+      "end_utc": "2026-12-09T07:24:34Z",
+      "wall_seconds": 307,
+      "active_seconds_estimate": 294,
+      "work": "Solved the incumbent's retention offer followed by a supplier discount. Derived when capacity purchases induce more departures and how the shape of the bill changes that choice. Verified strict gains and the constrained supplier funding optimum.",
+      "artifact": "research/notes/351-can-the-replacement-supplier-pay-for-its-own-change.md",
+      "excluded_seconds": 13
+    },
+    {
+      "id": "T56",
+      "track": 3,
+      "category": "theory",
+      "start_utc": "2026-12-09T07:24:43Z",
+      "end_utc": "2026-12-09T07:27:13Z",
+      "wall_seconds": 150,
+      "active_seconds_estimate": 142,
+      "work": "Proved a global two-stage funding and design bound via a common multiplier and positive polynomial remainder. A feasible rational allocation reverses the supplier-weight direction from fixing the meter size.",
+      "artifact": "research/notes/352-reopening-the-size-of-the-retention-system.md",
+      "excluded_seconds": 8
+    },
+    {
+      "id": "C09",
+      "track": 3,
+      "category": "computation",
+      "start_utc": "2026-12-09T07:27:19Z",
+      "end_utc": "2026-12-09T07:28:08Z",
+      "wall_seconds": 49,
+      "active_seconds_estimate": 42,
+      "work": "Validated the polynomial certificate by exact rational interpolation at seven evaluations, and integrated original party receipts for a strict transfer-restricted upgrade.",
+      "artifact": "tests/test_r0009_exit.py",
+      "excluded_seconds": 7
+    },
+    {
+      "id": "T57",
+      "track": 3,
+      "category": "theory",
+      "start_utc": "2026-12-09T07:28:14Z",
+      "end_utc": "2026-12-09T07:32:50Z",
+      "wall_seconds": 276,
+      "active_seconds_estimate": 266,
+      "work": "Derived joint and pair amendment tests at the current goals. A unilateral, publicly verified threshold appointment breaks the first amendment via a credible fallback. Proved a bound across arbitrary new preferences and funded a strict repair while keeping revision available.",
+      "artifact": "research/notes/354-when-an-office-buys-a-tougher-bargaining-goal.md",
+      "excluded_seconds": 10
     }
   ],
   "category_seconds_estimate": {
-    "theory": 10585,
+    "theory": 11287,
     "literature": 405,
-    "computation": 715
+    "computation": 757
   },
   "track_seconds_estimate": {
     "1": 5393,
     "2": 3449,
-    "3": 2863
+    "3": 3607
   },
-  "active_seconds_estimate": 11705
+  "active_seconds_estimate": 12449
 }
