@@ -5,15 +5,15 @@
   "floor_seconds": 14400,
   "theory_share_min": 0.75,
   "accounting": "Observed nonoverlapping UTC bounds. Active estimates deduct latency, file management, context recovery and uncertainty. Gaps and preparation, reporting and publication receive no credit.",
-  "active_seconds_estimate": 6310,
+  "active_seconds_estimate": 6872,
   "category_seconds_estimate": {
-    "theory": 5926,
-    "computation": 205,
+    "theory": 6345,
+    "computation": 348,
     "literature": 179
   },
-  "elapsed_seconds": 7855,
-  "gap_seconds": 747,
-  "within_segment_exclusions": 798,
+  "elapsed_seconds": 8567,
+  "gap_seconds": 841,
+  "within_segment_exclusions": 854,
   "segments": [
     {
       "id": "L01",
@@ -722,6 +722,66 @@
       "exclusion": "Background lookup, clock, user update and file operation.",
       "artifact": "research/notes/406-would-the-recipient-pay-to-find-the-reviewers-error.md",
       "work": "Check the residual likelihood and tail calculations. Sharpen the break-even price under fixed and metered evidence by tilting the finite record law and retaining the stopped-information slack."
+    },
+    {
+      "id": "T55",
+      "category": "theory",
+      "start_utc": "2026-12-09T18:27:08Z",
+      "end_utc": "2026-12-09T18:30:17Z",
+      "wall_seconds": 189,
+      "excluded_seconds": 12,
+      "active_seconds_estimate": 177,
+      "exclusion": "Exploratory symbolic and numerical checks, including an encoding retry, and progress and file overhead.",
+      "artifact": "research/notes/415-buying-a-better-test-with-a-refundable-deposit.md",
+      "work": "Derive the sharp grade-contingent payment and launch tests, compare trimming with imitation, and develop the all-rule upper envelope for partial mixed supply."
+    },
+    {
+      "id": "T56",
+      "category": "theory",
+      "start_utc": "2026-12-09T18:30:17Z",
+      "end_utc": "2026-12-09T18:32:15Z",
+      "wall_seconds": 118,
+      "excluded_seconds": 10,
+      "active_seconds_estimate": 108,
+      "exclusion": "Checking examples in Python, file handling and clock.",
+      "artifact": "research/notes/416-three-trials-and-a-bond-can-buy-a-human-vote.md",
+      "work": "Prove the sharp participation threshold over every bounded launch and payment schedule, price lower test counts on both interfaces, and recalculate human votes, selected appointments and shortfall risk."
+    },
+    {
+      "id": "T57",
+      "category": "theory",
+      "start_utc": "2026-12-09T18:32:15Z",
+      "end_utc": "2026-12-09T18:34:50Z",
+      "wall_seconds": 155,
+      "excluded_seconds": 21,
+      "active_seconds_estimate": 134,
+      "exclusion": "Previously read examples, repeated start attempt, arithmetic, feedback and note management.",
+      "artifact": "research/notes/417-who-would-expand-the-human-offices-authority.md",
+      "work": "Optimize a pre-agenda investment in the enforcement limit, prove the selection jump by strict convexity, and solve for one seller, two signatures, and free-riding under refundable pledges."
+    },
+    {
+      "id": "C05",
+      "category": "computation",
+      "start_utc": "2026-12-09T18:35:01Z",
+      "end_utc": "2026-12-09T18:36:04Z",
+      "wall_seconds": 63,
+      "excluded_seconds": 5,
+      "active_seconds_estimate": 58,
+      "exclusion": "Script invocation and file overhead.",
+      "artifact": "tests/test_r0010_accounts.py",
+      "work": "Check all binary grant and transfer vertices on selected cutoffs, certify incentive, price, convexity and capacity intervals with exact polynomials, and enumerate actual proposals and costs."
+    },
+    {
+      "id": "C06",
+      "category": "computation",
+      "start_utc": "2026-12-09T18:36:04Z",
+      "end_utc": "2026-12-09T18:37:37Z",
+      "wall_seconds": 93,
+      "excluded_seconds": 8,
+      "active_seconds_estimate": 85,
+      "exclusion": "Running tests, correcting a transposed expected row in the test, recording and feedback.",
+      "artifact": "tests/test_r0010_review.py",
+      "work": "Enumerate reviewer and applicant best-reply supports, price every latent-state and observation branch separately, and certify the change of the preferred investigation at both sides of the crossing."
     }
   ]
 }
