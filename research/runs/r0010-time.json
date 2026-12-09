@@ -1,0 +1,163 @@
+{
+  "run_id": "r0010",
+  "status": "PARTIAL",
+  "input_commit": "bb27a6eccd08e261994ab9b609dad7ad669b202c",
+  "floor_seconds": 14400,
+  "theory_share_min": 0.75,
+  "accounting": "Observed nonoverlapping UTC bounds. Active estimates deduct latency, file management, context recovery and uncertainty. Gaps and preparation, reporting and publication receive no credit.",
+  "active_seconds_estimate": 1781,
+  "category_seconds_estimate": {
+    "theory": 1602,
+    "computation": 0,
+    "literature": 179
+  },
+  "elapsed_seconds": 1933,
+  "gap_seconds": 7,
+  "within_segment_exclusions": 145,
+  "segments": [
+    {
+      "id": "L01",
+      "category": "literature",
+      "start_utc": "2026-12-09T16:14:50Z",
+      "end_utc": "2026-12-09T16:18:21Z",
+      "wall_seconds": 211,
+      "excluded_seconds": 32,
+      "active_seconds_estimate": 179,
+      "exclusion": "Web and shell latency, locating comment anchors, update and file work",
+      "artifact": "research/notes/365-which-decisions-can-the-other-party-change.md",
+      "work": "Reconstruct and separate the three conjectures. Audit the formal proof, bounded-search and simulation premises and compare counterfactuals."
+    },
+    {
+      "id": "T01",
+      "category": "theory",
+      "start_utc": "2026-12-09T16:18:28Z",
+      "end_utc": "2026-12-09T16:24:10Z",
+      "wall_seconds": 342,
+      "excluded_seconds": 27,
+      "active_seconds_estimate": 315,
+      "exclusion": "Brief progress note, clock, path checks and formatting",
+      "artifact": "research/notes/366-the-common-site-and-the-three-founders.md",
+      "work": "Build one three-party formation game from reserve recovery, optional side services and distinct founding votes. Derive the exact funding constraints, post-transfer contest and cash bounds."
+    },
+    {
+      "id": "T02",
+      "category": "theory",
+      "start_utc": "2026-12-09T16:24:10Z",
+      "end_utc": "2026-12-09T16:26:38Z",
+      "wall_seconds": 148,
+      "excluded_seconds": 10,
+      "active_seconds_estimate": 138,
+      "exclusion": "Progress, clock and file overhead",
+      "artifact": "research/notes/367-what-the-peers-can-keep-and-what-two-rivals-must-offer.md",
+      "work": "Derive the unblocked filing set, forced and possible human receipts, the empty set boundary and the exact group tests when funding floors bind."
+    },
+    {
+      "id": "T03",
+      "category": "theory",
+      "start_utc": "2026-12-09T16:26:38Z",
+      "end_utc": "2026-12-09T16:28:34Z",
+      "wall_seconds": 116,
+      "excluded_seconds": 6,
+      "active_seconds_estimate": 110,
+      "exclusion": "Progress note and recording",
+      "artifact": "research/notes/368-who-gets-to-name-a-coalition.md",
+      "work": "Solve the two-window appointment game, connect its supported divisions to every core vertex and price the two sides of a transfer of agenda control."
+    },
+    {
+      "id": "T04",
+      "category": "theory",
+      "start_utc": "2026-12-09T16:28:34Z",
+      "end_utc": "2026-12-09T16:30:33Z",
+      "wall_seconds": 119,
+      "excluded_seconds": 8,
+      "active_seconds_estimate": 111,
+      "exclusion": "Update, clock and file overhead",
+      "artifact": "research/notes/369-a-release-that-depends-on-the-action-it-buys.md",
+      "work": "Derive an actual service supply curve from ordered private costs, a successor ranking, ordinary implementation and the supplier's strategic choice of conditional compliance under a paid gate."
+    },
+    {
+      "id": "T05",
+      "category": "theory",
+      "start_utc": "2026-12-09T16:30:33Z",
+      "end_utc": "2026-12-09T16:32:14Z",
+      "wall_seconds": 101,
+      "excluded_seconds": 6,
+      "active_seconds_estimate": 95,
+      "exclusion": "File and clock overhead",
+      "artifact": "research/notes/370-how-many-conditional-tests-buy-reciprocity.md",
+      "work": "Prove minimum independent computation for full delivery against every conditional gate over the grades. Bound partial compliance by its score and derive the cost comparison with smaller tests."
+    },
+    {
+      "id": "T06",
+      "category": "theory",
+      "start_utc": "2026-12-09T16:32:14Z",
+      "end_utc": "2026-12-09T16:34:10Z",
+      "wall_seconds": 116,
+      "excluded_seconds": 7,
+      "active_seconds_estimate": 109,
+      "exclusion": "Progress and recording",
+      "artifact": "research/notes/371-the-same-order-through-two-interfaces.md",
+      "work": "Construct a common-stakes separation in pilot capacity. Bound every adaptive short rule's payoff against strategic imitation and check reverse ordinary supply."
+    },
+    {
+      "id": "T07",
+      "category": "theory",
+      "start_utc": "2026-12-09T16:34:10Z",
+      "end_utc": "2026-12-09T16:36:56Z",
+      "wall_seconds": 166,
+      "excluded_seconds": 10,
+      "active_seconds_estimate": 156,
+      "exclusion": "Update, file and recording overhead",
+      "artifact": "research/notes/372-the-price-of-a-vote-and-the-price-of-a-side-sale.md",
+      "work": "Derive the technology and individual vetoes of the nonvoting side market and voting port. Check each mixed counteroffer, residual price and three governance regions."
+    },
+    {
+      "id": "T08",
+      "category": "theory",
+      "start_utc": "2026-12-09T16:36:56Z",
+      "end_utc": "2026-12-09T16:39:11Z",
+      "wall_seconds": 135,
+      "excluded_seconds": 9,
+      "active_seconds_estimate": 126,
+      "exclusion": "Update and file overhead",
+      "artifact": "research/notes/373-from-computation-to-government-and-human-receipts.md",
+      "work": "Compose the program incentives, both mixed outside transactions, queue and unblocked filings. Establish threshold, slope and poor-outsider versions with live contest."
+    },
+    {
+      "id": "T09",
+      "category": "theory",
+      "start_utc": "2026-12-09T16:39:11Z",
+      "end_utc": "2026-12-09T16:41:11Z",
+      "wall_seconds": 120,
+      "excluded_seconds": 8,
+      "active_seconds_estimate": 112,
+      "exclusion": "Progress, time and recording",
+      "artifact": "research/notes/374-will-the-human-office-pay-to-understand-a-second-partner.md",
+      "work": "Price H's own verification investment and the alternative of selling access. Derive counterbids, two strict equilibria, a mixed equilibrium, credit and second-channel incentives."
+    },
+    {
+      "id": "T10",
+      "category": "theory",
+      "start_utc": "2026-12-09T16:41:11Z",
+      "end_utc": "2026-12-09T16:44:52Z",
+      "wall_seconds": 221,
+      "excluded_seconds": 13,
+      "active_seconds_estimate": 208,
+      "exclusion": "Update, recording and editing",
+      "artifact": "research/notes/375-when-caring-about-a-rival-raises-the-bid.md",
+      "work": "Reoptimize all later prices under genuine unequal concern. Recheck coverage against partial programs, both later mixed bids, negative monetary transfers and spending by a rival."
+    },
+    {
+      "id": "T11",
+      "category": "theory",
+      "start_utc": "2026-12-09T16:44:52Z",
+      "end_utc": "2026-12-09T16:47:03Z",
+      "wall_seconds": 131,
+      "excluded_seconds": 9,
+      "active_seconds_estimate": 122,
+      "exclusion": "Progress, file and clock overhead",
+      "artifact": "research/notes/376-a-peer-agreement-to-decline-an-outside-offer.md",
+      "work": "Price retained monetary vetoes and derive strict bilateral adoption of strategic concern before the late choice to fund a human interface. Compare every mixture of the specified ordinary and editing controls."
+    }
+  ]
+}
