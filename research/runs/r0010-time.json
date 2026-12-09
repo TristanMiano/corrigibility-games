@@ -5,15 +5,15 @@
   "floor_seconds": 14400,
   "theory_share_min": 0.75,
   "accounting": "Observed nonoverlapping UTC bounds. Active estimates deduct latency, file management, context recovery and uncertainty. Gaps and preparation, reporting and publication receive no credit.",
-  "active_seconds_estimate": 3327,
+  "active_seconds_estimate": 3653,
   "category_seconds_estimate": {
-    "theory": 2943,
+    "theory": 3269,
     "computation": 205,
     "literature": 179
   },
-  "elapsed_seconds": 4098,
-  "gap_seconds": 348,
-  "within_segment_exclusions": 423,
+  "elapsed_seconds": 4458,
+  "gap_seconds": 362,
+  "within_segment_exclusions": 443,
   "segments": [
     {
       "id": "L01",
@@ -386,6 +386,42 @@
       "exclusion": "Execution latency, file checks and communication",
       "artifact": "tests/test_r0010_credit.py",
       "work": "Independently optimize over funded lottery vertices for 60 stock-premium pairs around the risk crossover and enumerate the option choices and all earlier price checks."
+    },
+    {
+      "id": "T27",
+      "category": "theory",
+      "start_utc": "2026-12-09T17:23:22Z",
+      "end_utc": "2026-12-09T17:25:08Z",
+      "wall_seconds": 106,
+      "excluded_seconds": 5,
+      "active_seconds_estimate": 101,
+      "exclusion": "Recording and tool overhead",
+      "artifact": "research/notes/390-how-small-is-the-human-allocation.md",
+      "work": "Compute realized and relative human consumption, bounds across stable offers, and physical limits as site growth and relative power diverge. Separate severe risk after a contest from the mean."
+    },
+    {
+      "id": "T28",
+      "category": "theory",
+      "start_utc": "2026-12-09T17:25:08Z",
+      "end_utc": "2026-12-09T17:26:48Z",
+      "wall_seconds": 100,
+      "excluded_seconds": 6,
+      "active_seconds_estimate": 94,
+      "exclusion": "Communication and tool overhead",
+      "artifact": "research/notes/391-when-the-savings-from-peace-grow-with-the-prize.md",
+      "work": "Solve the simultaneous and sequential formation tests as physical losses and side production grow at separate rates, including poor H's exact mixed price constraint and the limiting controlled resource fractions."
+    },
+    {
+      "id": "T29",
+      "category": "theory",
+      "start_utc": "2026-12-09T17:26:48Z",
+      "end_utc": "2026-12-09T17:29:08Z",
+      "wall_seconds": 140,
+      "excluded_seconds": 9,
+      "active_seconds_estimate": 131,
+      "exclusion": "Communication and tool overhead",
+      "artifact": "research/notes/392-paying-for-help-or-the-right-to-choose.md",
+      "work": "Separate unit count, usefulness and local direction. Derive the best verification and authority prices, the three filing regions and a control decline with positive expected gains."
     }
   ]
 }
