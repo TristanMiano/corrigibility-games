@@ -5,15 +5,15 @@
   "floor_seconds": 14400,
   "theory_share_min": 0.75,
   "accounting": "Observed nonoverlapping UTC bounds. Active estimates deduct latency, file management, context recovery and uncertainty. Gaps and preparation, reporting and publication receive no credit.",
-  "active_seconds_estimate": 3653,
+  "active_seconds_estimate": 4565,
   "category_seconds_estimate": {
-    "theory": 3269,
+    "theory": 4181,
     "computation": 205,
     "literature": 179
   },
-  "elapsed_seconds": 4458,
-  "gap_seconds": 362,
-  "within_segment_exclusions": 443,
+  "elapsed_seconds": 5460,
+  "gap_seconds": 399,
+  "within_segment_exclusions": 496,
   "segments": [
     {
       "id": "L01",
@@ -422,6 +422,90 @@
       "exclusion": "Communication and tool overhead",
       "artifact": "research/notes/392-paying-for-help-or-the-right-to-choose.md",
       "work": "Separate unit count, usefulness and local direction. Derive the best verification and authority prices, the three filing regions and a control decline with positive expected gains."
+    },
+    {
+      "id": "T30",
+      "category": "theory",
+      "start_utc": "2026-12-09T17:29:38Z",
+      "end_utc": "2026-12-09T17:32:03Z",
+      "wall_seconds": 145,
+      "excluded_seconds": 10,
+      "active_seconds_estimate": 135,
+      "exclusion": "Progress updates, writing overhead and scope corrections",
+      "artifact": "research/notes/393-a-claim-negotiated-before-the-balance-of-power-changes.md",
+      "work": "Derive the largest credible human title after a power shift, including salvage decisions and two-party objections. Analyze the public reset and rescue mechanism to be checked next."
+    },
+    {
+      "id": "T31",
+      "category": "theory",
+      "start_utc": "2026-12-09T17:32:03Z",
+      "end_utc": "2026-12-09T17:33:54Z",
+      "wall_seconds": 111,
+      "excluded_seconds": 7,
+      "active_seconds_estimate": 104,
+      "exclusion": "Recording and overhead",
+      "artifact": "research/notes/394-what-the-promise-survives-when-a-peer-can-change-back.md",
+      "work": "Prove the exact public-revision bound, identify the maximum with endogenous contributing subsets, check peer collusion and derive the additional test for a mixed coalition to appropriate a rival's old gain."
+    },
+    {
+      "id": "T32",
+      "category": "theory",
+      "start_utc": "2026-12-09T17:33:54Z",
+      "end_utc": "2026-12-09T17:36:01Z",
+      "wall_seconds": 127,
+      "excluded_seconds": 8,
+      "active_seconds_estimate": 119,
+      "exclusion": "Communication, recording and tool overhead",
+      "artifact": "research/notes/395-the-credible-demand-for-a-minimum.md",
+      "work": "Construct an own-good threshold reset attaining every unit of the savings. Prove the bound against richer preferences and all indicated coordinated appointments. Derive the candidate lottery repair."
+    },
+    {
+      "id": "T33",
+      "category": "theory",
+      "start_utc": "2026-12-09T17:36:01Z",
+      "end_utc": "2026-12-09T17:38:07Z",
+      "wall_seconds": 126,
+      "excluded_seconds": 6,
+      "active_seconds_estimate": 120,
+      "exclusion": "Communication and tool overhead",
+      "artifact": "research/notes/396-buying-the-risk-that-makes-a-demand-credible.md",
+      "work": "Prove the sharp reset ceiling under a simultaneous draw and dispatch, including joint resets, randomized original claims under the own-output menu, and the reversal with induced aversion to the destination."
+    },
+    {
+      "id": "T34",
+      "category": "theory",
+      "start_utc": "2026-12-09T17:38:14Z",
+      "end_utc": "2026-12-09T17:41:00Z",
+      "wall_seconds": 166,
+      "excluded_seconds": 8,
+      "active_seconds_estimate": 158,
+      "exclusion": "Progress and tool overhead",
+      "artifact": "research/notes/397-how-much-concern-and-how-much-protection.md",
+      "work": "Derive the least revision barrier against individual and joint resets and optimize the weights. Prove the concentration result and the capacity-limited two-founder solution, including strategic overprotection comparisons."
+    },
+    {
+      "id": "T35",
+      "category": "theory",
+      "start_utc": "2026-12-09T17:41:00Z",
+      "end_utc": "2026-12-09T17:43:52Z",
+      "wall_seconds": 172,
+      "excluded_seconds": 8,
+      "active_seconds_estimate": 164,
+      "exclusion": "Communication, recording and tool overhead",
+      "artifact": "research/notes/398-who-actually-buys-the-human-claim.md",
+      "work": "Derive a lower bound for every hybrid of protected early payment, ordinary forfeitable stock and a change of preferences. Construct the matching solutions under unilateral, mixed and peer revision."
+    },
+    {
+      "id": "T36",
+      "category": "theory",
+      "start_utc": "2026-12-09T17:43:52Z",
+      "end_utc": "2026-12-09T17:45:50Z",
+      "wall_seconds": 118,
+      "excluded_seconds": 6,
+      "active_seconds_estimate": 112,
+      "exclusion": "Progress and tool overhead",
+      "artifact": "research/notes/399-two-peers-pay-for-an-early-human-authorization.md",
+      "work": "Solve the actual faster-project offer against inherited terms and partner departures, price implementation under both current and changed rankings, and compare late rights and alternative ordinary prices."
     }
   ]
 }
