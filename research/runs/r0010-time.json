@@ -5,15 +5,15 @@
   "floor_seconds": 14400,
   "theory_share_min": 0.75,
   "accounting": "Observed nonoverlapping UTC bounds. Active estimates deduct latency, file management, context recovery and uncertainty. Gaps and preparation, reporting and publication receive no credit.",
-  "active_seconds_estimate": 4565,
+  "active_seconds_estimate": 4998,
   "category_seconds_estimate": {
-    "theory": 4181,
+    "theory": 4614,
     "computation": 205,
     "literature": 179
   },
-  "elapsed_seconds": 5460,
-  "gap_seconds": 399,
-  "within_segment_exclusions": 496,
+  "elapsed_seconds": 6191,
+  "gap_seconds": 665,
+  "within_segment_exclusions": 528,
   "segments": [
     {
       "id": "L01",
@@ -506,6 +506,66 @@
       "exclusion": "Progress and tool overhead",
       "artifact": "research/notes/399-two-peers-pay-for-an-early-human-authorization.md",
       "work": "Solve the actual faster-project offer against inherited terms and partner departures, price implementation under both current and changed rankings, and compare late rights and alternative ordinary prices."
+    },
+    {
+      "id": "T37",
+      "category": "theory",
+      "start_utc": "2026-12-09T17:50:16Z",
+      "end_utc": "2026-12-09T17:51:26Z",
+      "wall_seconds": 70,
+      "excluded_seconds": 6,
+      "active_seconds_estimate": 64,
+      "exclusion": "Communication and recording overhead",
+      "artifact": "research/notes/400-what-if-this-very-computation-answered-differently.md",
+      "work": "Prove the fixed-call sensitivity test and the live versus reviewed input matrix, including strict endpoints, an asymmetric local optimum and the continuation interpretation for goal change."
+    },
+    {
+      "id": "T38",
+      "category": "theory",
+      "start_utc": "2026-12-09T17:51:26Z",
+      "end_utc": "2026-12-09T17:53:00Z",
+      "wall_seconds": 94,
+      "excluded_seconds": 7,
+      "active_seconds_estimate": 87,
+      "exclusion": "Timing, recording and communication overhead",
+      "artifact": "research/notes/401-how-much-can-a-trace-of-the-review-change.md",
+      "work": "Characterize the entire range of live delivery and launch across trace distributions at a given sensitivity. Optimize sender payoffs, check both directions of information refinement, and derive the voluntary trace purchase comparison."
+    },
+    {
+      "id": "T39",
+      "category": "theory",
+      "start_utc": "2026-12-09T17:53:00Z",
+      "end_utc": "2026-12-09T17:54:49Z",
+      "wall_seconds": 109,
+      "excluded_seconds": 6,
+      "active_seconds_estimate": 103,
+      "exclusion": "Communication and execution overhead",
+      "artifact": "research/notes/402-how-often-would-the-reviewer-actually-check.md",
+      "work": "Optimize the purchase of effective checks against a priced ability to identify unresponsive releases. Bound disclosure designs, price calls separately, and solve the simultaneous review subgame for further testing."
+    },
+    {
+      "id": "T40",
+      "category": "theory",
+      "start_utc": "2026-12-09T17:54:49Z",
+      "end_utc": "2026-12-09T17:56:17Z",
+      "wall_seconds": 88,
+      "excluded_seconds": 6,
+      "active_seconds_estimate": 82,
+      "exclusion": "Recording and communication overhead",
+      "artifact": "research/notes/403-checking-when-the-reviewer-can-skip-the-check.md",
+      "work": "Classify every strictly profitable equilibrium of the uncommitted review game away from ties, and locate the additional zero-return and refusal equilibria. Reprice the private benefit of committing the frequency."
+    },
+    {
+      "id": "T41",
+      "category": "theory",
+      "start_utc": "2026-12-09T17:56:17Z",
+      "end_utc": "2026-12-09T17:58:01Z",
+      "wall_seconds": 104,
+      "excluded_seconds": 7,
+      "active_seconds_estimate": 97,
+      "exclusion": "Communication and recording overhead",
+      "artifact": "research/notes/404-from-a-trace-of-review-to-an-operating-coalition.md",
+      "work": "Integrate strategic detection of skipped reviews with voluntary choice of technology, operating governments, appointments, human award bounds and tail risk."
     }
   ]
 }
