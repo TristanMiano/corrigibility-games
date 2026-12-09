@@ -46,13 +46,50 @@
       "work": "Derive the exact public-outcome bond requirements and joint edit, credit and installment optimum. Solve interior teacher rents, a chosen storage constraint, and buyer-funded replacement for quadratic and general convex losses.",
       "artifact": "research/notes/292-which-earlier-deliveries-can-be-put-at-risk.md",
       "excluded_seconds": 8
+    },
+    {
+      "id": "T04",
+      "track": 1,
+      "category": "theory",
+      "start_utc": "2026-12-09T03:41:37Z",
+      "end_utc": "2026-12-09T03:46:26Z",
+      "wall_seconds": 289,
+      "active_seconds_estimate": 282,
+      "work": "Prove an envelope for arbitrary lessons, optimize endogenous teaching extent and stock creation, and solve five strength regions including deliberate increases or reductions of independence and a collateral repair.",
+      "artifact": "research/notes/293-how-much-of-the-process-do-they-choose-to-transfer.md",
+      "excluded_seconds": 7
+    },
+    {
+      "id": "L01",
+      "track": 1,
+      "category": "literature",
+      "start_utc": "2026-12-09T03:46:43Z",
+      "end_utc": "2026-12-09T03:48:31Z",
+      "wall_seconds": 108,
+      "active_seconds_estimate": 90,
+      "work": "Compare the apprenticeship proof in Garicano–Rayo, disclosure and wealth in Anton–Yao, the outside option in Hörner–Skrzypacz and Powell’s shifting-power inequality with the productive instruction game. Verify manuscript identifiers.",
+      "artifact": "research/LITERATURE.md",
+      "excluded_seconds": 18
+    },
+    {
+      "id": "T05",
+      "track": 1,
+      "category": "theory",
+      "start_utc": "2026-12-09T03:48:40Z",
+      "end_utc": "2026-12-09T03:55:41Z",
+      "wall_seconds": 421,
+      "active_seconds_estimate": 409,
+      "work": "Prove the prefix financing infimum, backward induction for voluntary staged, immediate and deferred terms, a twice-displaced edit, partial assignment of newly earned inventory and a recallable operator test.",
+      "artifact": "research/notes/294-can-the-first-lessons-pay-for-the-rest.md",
+      "excluded_seconds": 12
     }
   ],
   "category_seconds_estimate": {
-    "theory": 956
+    "theory": 1647,
+    "literature": 90
   },
   "track_seconds_estimate": {
-    "1": 956
+    "1": 1737
   },
-  "active_seconds_estimate": 956
+  "active_seconds_estimate": 1737
 }
