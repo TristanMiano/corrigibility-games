@@ -5,15 +5,15 @@
   "floor_seconds": 14400,
   "theory_share_min": 0.75,
   "accounting": "Observed nonoverlapping UTC bounds. Active estimates deduct latency, file management, context recovery and uncertainty. Gaps and preparation, reporting and publication receive no credit.",
-  "active_seconds_estimate": 9129,
+  "active_seconds_estimate": 9931,
   "category_seconds_estimate": {
-    "theory": 8426,
-    "computation": 524,
+    "theory": 9169,
+    "computation": 583,
     "literature": 179
   },
-  "elapsed_seconds": 11343,
-  "gap_seconds": 1165,
-  "within_segment_exclusions": 1049,
+  "elapsed_seconds": 12270,
+  "gap_seconds": 1195,
+  "within_segment_exclusions": 1144,
   "segments": [
     {
       "id": "L01",
@@ -1022,6 +1022,138 @@
       "exclusion": "Timing, file operations, test latency and progress.",
       "artifact": "tests/test_r0010_formation.py",
       "work": "Check 40 pairs of operative objectives and countersignatures. Recompute the paid purchase and private posting decisions from 101 underlying prices across three interruption procedures and both later proposals."
+    },
+    {
+      "id": "T75",
+      "category": "theory",
+      "start_utc": "2026-12-09T19:24:23Z",
+      "end_utc": "2026-12-09T19:25:24Z",
+      "wall_seconds": 61,
+      "excluded_seconds": 9,
+      "active_seconds_estimate": 52,
+      "exclusion": "Clock, source retrieval and file operations.",
+      "artifact": "research/notes/380-when-even-a-good-order-can-fail-its-pilot.md through 383",
+      "work": "Check the moment-concentration and score calculations, both asymptotic thresholds, the price optimum and the stopped-score construction. Separate a partial target from a physical scope constraint. Identify the missing price of strategic imitation."
+    },
+    {
+      "id": "T76",
+      "category": "theory",
+      "start_utc": "2026-12-09T19:25:24Z",
+      "end_utc": "2026-12-09T19:26:59Z",
+      "wall_seconds": 95,
+      "excluded_seconds": 13,
+      "active_seconds_estimate": 82,
+      "exclusion": "Progress, time and summary overhead.",
+      "artifact": "research/notes/429-when-the-supplier-can-pay-to-look-convincing.md",
+      "work": "Derive the indistinguishable-submission bound including partial follow-through and rich payment rules. Find an attaining finite pilot by checking both ends of the imitation interval. Compose the protected-inventory price and provisional welfare thresholds."
+    },
+    {
+      "id": "T77",
+      "category": "theory",
+      "start_utc": "2026-12-09T19:26:59Z",
+      "end_utc": "2026-12-09T19:28:02Z",
+      "wall_seconds": 63,
+      "excluded_seconds": 7,
+      "active_seconds_estimate": 56,
+      "exclusion": "Clock, writing and progress overhead.",
+      "artifact": "research/notes/429-when-the-supplier-can-pay-to-look-convincing.md",
+      "work": "Prove the full piecewise order price against arbitrary imitation, conditional payments and partial performance. Certify the attaining finite experiment by convexity and distinguish strict installation from the fake tie."
+    },
+    {
+      "id": "T78",
+      "category": "theory",
+      "start_utc": "2026-12-09T19:28:02Z",
+      "end_utc": "2026-12-09T19:29:03Z",
+      "wall_seconds": 61,
+      "excluded_seconds": 8,
+      "active_seconds_estimate": 53,
+      "exclusion": "Time, progress and moving between proof sections.",
+      "artifact": "research/notes/430-when-the-second-credible-partner-costs-humans-a-vote.md",
+      "work": "Derive the four thresholds for membership, stable human income and actual nomination outcomes. Solve the two original peers' irreversible certification game over the middle interval and the competition to limit authorization."
+    },
+    {
+      "id": "T79",
+      "category": "theory",
+      "start_utc": "2026-12-09T19:29:03Z",
+      "end_utc": "2026-12-09T19:30:22Z",
+      "wall_seconds": 79,
+      "excluded_seconds": 7,
+      "active_seconds_estimate": 72,
+      "exclusion": "Timing, writing and update overhead.",
+      "artifact": "research/notes/430-when-the-second-credible-partner-costs-humans-a-vote.md",
+      "work": "Prove the four price thresholds, derive all asymmetric queue branches and the endogenous purchases by both peers. Test joint, unilateral and mixed incentives and a later attempt to undo H's restriction."
+    },
+    {
+      "id": "T80",
+      "category": "theory",
+      "start_utc": "2026-12-09T19:30:22Z",
+      "end_utc": "2026-12-09T19:31:39Z",
+      "wall_seconds": 77,
+      "excluded_seconds": 8,
+      "active_seconds_estimate": 69,
+      "exclusion": "Time, user communication and scope checks.",
+      "artifact": "research/notes/431-who-can-insure-a-real-change-against-a-failed-release.md",
+      "work": "Calculate the full range of human shortfalls and derive a priced insurance choice. Check possible imitations, cheaper partial designs and mixed filings under a current goal giving a premium for meeting a local need."
+    },
+    {
+      "id": "T81",
+      "category": "theory",
+      "start_utc": "2026-12-09T19:31:39Z",
+      "end_utc": "2026-12-09T19:33:51Z",
+      "wall_seconds": 132,
+      "excluded_seconds": 11,
+      "active_seconds_estimate": 121,
+      "exclusion": "Tool, timing and progress overhead.",
+      "artifact": "research/notes/431-who-can-insure-a-real-change-against-a-failed-release.md",
+      "work": "Optimize H's current threshold objective over every privately chosen cutoff and either partner. Prove the bound by combining recipient and supplier prices, check the insurance payment after imitation, and derive the supporting inequality for prepaid lotteries."
+    },
+    {
+      "id": "T82",
+      "category": "theory",
+      "start_utc": "2026-12-09T19:33:51Z",
+      "end_utc": "2026-12-09T19:35:26Z",
+      "wall_seconds": 95,
+      "excluded_seconds": 9,
+      "active_seconds_estimate": 86,
+      "exclusion": "Update, clock and file overhead.",
+      "artifact": "research/notes/431-who-can-insure-a-real-change-against-a-failed-release.md",
+      "work": "Prove the optimal advance lottery against random projects and alternative partners. Derive a conditional price for a later account using unpledgeable delivery and a joint bound on activation and welfare loss."
+    },
+    {
+      "id": "T83",
+      "category": "theory",
+      "start_utc": "2026-12-09T19:35:26Z",
+      "end_utc": "2026-12-09T19:37:14Z",
+      "wall_seconds": 108,
+      "excluded_seconds": 10,
+      "active_seconds_estimate": 98,
+      "exclusion": "Time, progress and artifact work.",
+      "artifact": "research/notes/432-paying-for-the-account-only-on-selected-assignments.md",
+      "work": "Solve the full menu of conditional account assignments. Derive the piecewise supporting inequality using unpledgeable service. Check each payment after both a failed pilot and an independent withholding of release, including collusion incentives."
+    },
+    {
+      "id": "T84",
+      "category": "theory",
+      "start_utc": "2026-12-09T19:37:14Z",
+      "end_utc": "2026-12-09T19:38:14Z",
+      "wall_seconds": 60,
+      "excluded_seconds": 6,
+      "active_seconds_estimate": 54,
+      "exclusion": "Clock, progress and file overhead.",
+      "artifact": "research/notes/432-paying-for-the-account-only-on-selected-assignments.md",
+      "work": "Prove the exact boundary in the original preference for depth of a shortfall across all ordinary, changed, insured, mixed and advance-lottery assignments. Verify equality and strict risk elimination."
+    },
+    {
+      "id": "C10",
+      "category": "computation",
+      "start_utc": "2026-12-09T19:38:14Z",
+      "end_utc": "2026-12-09T19:39:20Z",
+      "wall_seconds": 66,
+      "excluded_seconds": 7,
+      "active_seconds_estimate": 59,
+      "exclusion": "Timing, test latency, file and progress work.",
+      "artifact": "tests/test_r0010_imitation.py",
+      "work": "Compare all ordered pairs of actual and apparent coverage on exact grids. Calculate actual appointment outcomes and solve the advance lottery again from portfolios of early balances on both sides of release."
     }
   ]
 }
