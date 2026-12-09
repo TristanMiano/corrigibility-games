@@ -5,15 +5,15 @@
   "floor_seconds": 14400,
   "theory_share_min": 0.75,
   "accounting": "Observed nonoverlapping UTC bounds. Active estimates deduct latency, file management, context recovery and uncertainty. Gaps and preparation, reporting and publication receive no credit.",
-  "active_seconds_estimate": 684,
+  "active_seconds_estimate": 1466,
   "category_seconds_estimate": {
-    "theory": 684,
+    "theory": 1466,
     "computation": 0,
     "literature": 0
   },
-  "elapsed_seconds": 739,
-  "gap_seconds": 0,
-  "within_segment_exclusions": 55,
+  "elapsed_seconds": 1756,
+  "gap_seconds": 34,
+  "within_segment_exclusions": 256,
   "segments": [
     {
       "id": "T01",
@@ -74,6 +74,78 @@
       "exclusion": "User update, time, write and editing operations; allowance for uncertainty.",
       "artifact": "research/notes/460-who-pays-to-disable-a-threat-to-abandon-the-restart.md",
       "work": "Allow targeted public surrender after partial nonperformance and human emergency capital limits. Prove the hardest omitted fraction, the joint feasibility table, optimal protection against every mixture and a priced ordering reversal."
+    },
+    {
+      "id": "T06",
+      "category": "theory",
+      "start_utc": "2026-12-09T22:49:38Z",
+      "end_utc": "2026-12-09T22:53:23Z",
+      "wall_seconds": 225,
+      "excluded_seconds": 12,
+      "active_seconds_estimate": 213,
+      "exclusion": "Progress and tool calls, note creation and uncertainty.",
+      "artifact": "research/notes/461-a-user-can-be-the-last-person-to-act.md",
+      "work": "Construct a terminal complementary use as an alternative source of positive balances with live diversion. Price restricted versus genuinely user-directed receipts with delayed private information, including the degree of control at an outside bid."
+    },
+    {
+      "id": "T07",
+      "category": "theory",
+      "start_utc": "2026-12-09T22:53:23Z",
+      "end_utc": "2026-12-09T22:56:33Z",
+      "wall_seconds": 190,
+      "excluded_seconds": 10,
+      "active_seconds_estimate": 180,
+      "exclusion": "Time checks, message, file handling, boundary wording and uncertainty.",
+      "artifact": "research/notes/462-one-real-check-when-either-side-can-skip-work.md",
+      "work": "Derive all profitable-application outcomes with hidden preparation and arbitrary adaptive inspections. Prove the elimination of interior defect sets without a symmetry assumption and retain the second zero-return equilibrium."
+    },
+    {
+      "id": "T08",
+      "category": "theory",
+      "start_utc": "2026-12-09T22:56:33Z",
+      "end_utc": "2026-12-09T22:59:28Z",
+      "wall_seconds": 175,
+      "excluded_seconds": 150,
+      "active_seconds_estimate": 25,
+      "exclusion": "Deduct context compaction, tool handling and uncertainty.",
+      "artifact": "research/notes/463-how-small-a-real-pilot-can-select-the-useful-deal.md",
+      "work": "Construct physical pilot selection and compare limits from partial offers and inference following unexpected success."
+    },
+    {
+      "id": "T09",
+      "category": "theory",
+      "start_utc": "2026-12-09T22:59:35Z",
+      "end_utc": "2026-12-09T23:02:07Z",
+      "wall_seconds": 152,
+      "excluded_seconds": 10,
+      "active_seconds_estimate": 142,
+      "exclusion": "Communications, file checks and uncertainty.",
+      "artifact": "research/notes/463-how-small-a-real-pilot-can-select-the-useful-deal.md",
+      "work": "Prove endpoint selection with freely conditioned tests, including the independent source alternative, pessimistic sequential beliefs, and an adverse sampling equilibrium."
+    },
+    {
+      "id": "T10",
+      "category": "theory",
+      "start_utc": "2026-12-09T23:02:07Z",
+      "end_utc": "2026-12-09T23:04:13Z",
+      "wall_seconds": 126,
+      "excluded_seconds": 9,
+      "active_seconds_estimate": 117,
+      "exclusion": "Status message, path operations, clock and uncertainty.",
+      "artifact": "research/notes/464-how-often-the-costly-components-must-be-tested.md",
+      "work": "Derive the necessary and sufficient sampling shares with heterogeneous costs. Prove selection via the set structure of best preparations and test a profitable partial pilot."
+    },
+    {
+      "id": "T11",
+      "category": "theory",
+      "start_utc": "2026-12-09T23:04:13Z",
+      "end_utc": "2026-12-09T23:06:08Z",
+      "wall_seconds": 115,
+      "excluded_seconds": 10,
+      "active_seconds_estimate": 105,
+      "exclusion": "Progress note, output handling and uncertainty.",
+      "artifact": "research/notes/465-how-much-independent-evidence-survives-mistakes.md",
+      "work": "Prove a shortfall bound for joint approximate best responses and match the order of independent support needed via two adverse constructions."
     }
   ]
 }
