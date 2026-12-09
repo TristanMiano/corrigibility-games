@@ -1,4 +1,4 @@
-"""Independent closing-price and probability checks for E11, notes 367-389.
+"""Independent closing-price and probability checks for E11, notes 367–389 and 433–434.
 
 Run python -m unittest discover -s tests -p test_r0010_credit.py from the root.
 The continuum of mixed pilot choices is bounded in experiments/r0010_credit.py.
@@ -136,6 +136,62 @@ class HumanOutcomes(unittest.TestCase):
             self.assertEqual(a + b - 9, surplus)
             rival_gain = best_total(MIXED, F("6.98") + h) - h - b
             self.assertEqual(rival_gain, F(".5332") if premium == 0 else F(".5117"))
+
+
+class EarlyDelivery(unittest.TestCase):
+    def test_welfare_and_mixed_plans(self):
+        critical = F("4.956")/F("5.319")
+        prices = (F(".01"), F(".7"), critical-F(".0001"), critical,
+                  critical+F(".0001"), F("1.8"))
+        mixed = ((F(2), F(4)), (F(12), F(10)))
+        for b, premium in product(map(F, ("1", "1.8", "2", "4", "5.5", "6.1")), prices):
+            safe, unsafe, _ = whole_branches(premium)
+            programs = safe, unsafe, (F(12), F("14.9"))
+            slope = min(F("5.9")/(12-RESERVE),
+                        (F("5.9")+premium)/(12+(1-WIN)*premium))
+            low = max(0, ((F("1.2")-slope)*b+12*slope-F("9.3"))/(slope-F(".2")))
+            high = (F("5.9")-slope*(12-b))/(1-slope)
+            self.assertLessEqual(low, high)
+            for y in (low-F(".0001"), low, (low+high)/2, high, high+F(".0001")):
+                budget = b+y
+                available = best_total(programs, budget)
+                pair = best_total(mixed, max(2, budget))-y
+                stable = y >= 0 and available-y >= max(9, 2*pair)
+                self.assertEqual(stable, low <= y <= high)
+                if not stable or budget >= 12:
+                    continue
+                for closed in (safe, unsafe):
+                    pi = (budget-closed[0])/(12-closed[0])
+                    value = (1-pi)*closed[1]+pi*F("14.9")
+                    selected = premium >= critical if closed == safe else premium <= critical
+                    self.assertEqual(value == available, selected)
+        self.assertLess(CRITICAL, F(".70"))
+        self.assertGreater(critical, F(".70"))
+
+    def test_incentive_to_deliver_before_site_dispatch(self):
+        # With four at risk and no amendment, delivery is optimal even
+        # without an appointment. With an amendment, recompute the lost award.
+        premium, early, late = F(".7"), F("4.5"), F("4.65")
+        m = premium*WIN
+        chance = F(2000, 3993)
+        self.assertEqual(chance*(4-m), 2)
+        for title in (F(j, 100) for j in range(401)):
+            loss = title-(chance*(4-m) if title > 2 else 0)
+            self.assertLessEqual(loss, 2)
+        q = F(19, 24)
+        for z in (F(j, 100) for j in range(101)):
+            cost = 2*z+z*z
+            self.assertLessEqual(5-cost-4*(1-z), 2)
+            net = (q+(1-q)*z)**5*(5-cost-2*(1-z))-F(z > 0, 2)
+            self.assertLessEqual(net, F("1.5"))
+            if z < 1:
+                self.assertLess(net, F("1.5"))
+        # No local slope can support an order beating 7.8 at four trials.
+        z = F(15, 16)
+        self.assertLess(4*(1-q)*(3-z*z)-(q+(1-q)*z)*2*z, 0)
+        self.assertEqual(2*early+F("4.7"), F("13.7"))
+        self.assertEqual(2*late+F("5.2")+F(".4"), F("14.9"))
+        self.assertTrue(early < late and F("7.4")+F("5.2")-12 < RESERVE)
 
 
 if __name__ == "__main__":

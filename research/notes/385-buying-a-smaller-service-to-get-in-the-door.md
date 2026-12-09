@@ -42,6 +42,8 @@ A necessary slope test is
 \]
 Indeed the score for $l$ failures is $(n\delta(1-z)-l)/(p(1-z))$. The accepted mean score must be at least $c/D$. Rearrange the resulting inequality by subtracting the score at $j$ failures. The most the positive terms can contribute is obtained by accepting every count with $l<j$. At $z=1$, the first test is the endpoint condition in 370 and the other bounds just say $\pi\le1$.
 
+A supplier could also randomize among tied best responses at a given gate. This cannot lower the entry price. In every positive best response the required stock $B$ is $5+3.1+f+nh$ minus the **same** maximal supplier earnings $\pi D-k$. This is also the calculation for a tied fake, using zero appointment expense and the common reserved input of five when the mixture can release. A mixture with $X>0$ therefore has a positive-service component with at least that $X$ and the same $B$. At the attaining optimum the strict comparisons below remove any ambiguity.
+
 ## Exact certificate and the winning gate
 
 The [rational check](../../experiments/r0010_credit.py) proves the following polynomial inequalities. They are a finite arithmetic part of this proof. No grid of possible cutoffs is assumed.

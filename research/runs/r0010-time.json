@@ -5,15 +5,15 @@
   "floor_seconds": 14400,
   "theory_share_min": 0.75,
   "accounting": "Observed nonoverlapping UTC bounds. Active estimates deduct latency, file management, context recovery and uncertainty. Gaps and preparation, reporting and publication receive no credit.",
-  "active_seconds_estimate": 9931,
+  "active_seconds_estimate": 10439,
   "category_seconds_estimate": {
-    "theory": 9169,
-    "computation": 583,
+    "theory": 9650,
+    "computation": 610,
     "literature": 179
   },
-  "elapsed_seconds": 12270,
-  "gap_seconds": 1195,
-  "within_segment_exclusions": 1144,
+  "elapsed_seconds": 12890,
+  "gap_seconds": 1250,
+  "within_segment_exclusions": 1201,
   "segments": [
     {
       "id": "L01",
@@ -1154,6 +1154,90 @@
       "exclusion": "Timing, test latency, file and progress work.",
       "artifact": "tests/test_r0010_imitation.py",
       "work": "Compare all ordered pairs of actual and apparent coverage on exact grids. Calculate actual appointment outcomes and solve the advance lottery again from portfolios of early balances on both sides of release."
+    },
+    {
+      "id": "T85",
+      "category": "theory",
+      "start_utc": "2026-12-09T19:39:58Z",
+      "end_utc": "2026-12-09T19:41:44Z",
+      "wall_seconds": 106,
+      "excluded_seconds": 14,
+      "active_seconds_estimate": 92,
+      "exclusion": "Review navigation, progress, reading and time checks.",
+      "artifact": "research/notes/387-the-value-of-keeping-enough-to-live-on.md",
+      "work": "Audit the interval certificate, mixed-plan price bounds and cash constraints. Identify the contingent loss of a site award as an omitted service incentive when H sees a failure. Derive the delayed-information repair and a full-delivery counterexample."
+    },
+    {
+      "id": "T86",
+      "category": "theory",
+      "start_utc": "2026-12-09T19:41:44Z",
+      "end_utc": "2026-12-09T19:43:08Z",
+      "wall_seconds": 84,
+      "excluded_seconds": 9,
+      "active_seconds_estimate": 75,
+      "exclusion": "File, accounting and user update overhead.",
+      "artifact": "research/notes/387-the-value-of-keeping-enough-to-live-on.md",
+      "work": "Separate the timing of the site from local delivery in the old proof and close the private-mixing loophole in the entry argument. For early execution, derive an upper bound on total service using the second claimant's incentive to withhold and the grade change bound."
+    },
+    {
+      "id": "T87",
+      "category": "theory",
+      "start_utc": "2026-12-09T19:43:08Z",
+      "end_utc": "2026-12-09T19:44:47Z",
+      "wall_seconds": 99,
+      "excluded_seconds": 8,
+      "active_seconds_estimate": 91,
+      "exclusion": "Time, tools and progress overhead.",
+      "artifact": "research/notes/433-when-a-failed-delivery-can-still-cost-the-supplier-its-claim.md",
+      "work": "Build the ordinary delivery equilibrium at the earlier information date and exclude the alternative of using both mixed orders. Bound the change in transcript and the direct site incentive under every small reduction."
+    },
+    {
+      "id": "T88",
+      "category": "theory",
+      "start_utc": "2026-12-09T19:44:47Z",
+      "end_utc": "2026-12-09T19:45:48Z",
+      "wall_seconds": 61,
+      "excluded_seconds": 6,
+      "active_seconds_estimate": 55,
+      "exclusion": "Clock, update and file handling.",
+      "artifact": "research/notes/433-when-a-failed-delivery-can-still-cost-the-supplier-its-claim.md",
+      "work": "Reprice the safe and risky assignments for immediate delivery. Establish sharp whole and mixed affine bounds, the nonempty set of stable human prices at low stock, and a switch in both safety and adopted goals at a common premium."
+    },
+    {
+      "id": "T89",
+      "category": "theory",
+      "start_utc": "2026-12-09T19:45:48Z",
+      "end_utc": "2026-12-09T19:47:32Z",
+      "wall_seconds": 104,
+      "excluded_seconds": 9,
+      "active_seconds_estimate": 95,
+      "exclusion": "Time, progress and writing overhead.",
+      "artifact": "research/notes/434-which-owner-gets-to-reopen-a-failed-order.md",
+      "work": "Solve renegotiation after failed work as a function of proposal rights. Derive the effective exposure, the original no-edit cutoff and the five-trial price. Construct a jointly funded waiver and check competing risk allocations and jobs."
+    },
+    {
+      "id": "T90",
+      "category": "theory",
+      "start_utc": "2026-12-09T19:47:32Z",
+      "end_utc": "2026-12-09T19:48:51Z",
+      "wall_seconds": 79,
+      "excluded_seconds": 6,
+      "active_seconds_estimate": 73,
+      "exclusion": "Time, progress and file handling.",
+      "artifact": "research/notes/434-which-owner-gets-to-reopen-a-failed-order.md",
+      "work": "Optimize over the initial allocation of site stakes with an extra hearing. Bound the supplier's incentives under all trial counts and show strict participation in a paid waiver from the best initial offer."
+    },
+    {
+      "id": "C11",
+      "category": "computation",
+      "start_utc": "2026-12-09T19:49:08Z",
+      "end_utc": "2026-12-09T19:49:40Z",
+      "wall_seconds": 32,
+      "excluded_seconds": 5,
+      "active_seconds_estimate": 27,
+      "exclusion": "File, timing and verification overhead.",
+      "artifact": "tests/test_r0010_credit.py",
+      "work": "Independently optimize over the early closing mixtures for 36 stock and welfare combinations. Check every title tick, both service incentives and the surplus of the waiver."
     }
   ]
 }
