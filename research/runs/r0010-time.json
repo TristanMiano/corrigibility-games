@@ -5,15 +5,15 @@
   "floor_seconds": 14400,
   "theory_share_min": 0.75,
   "accounting": "Observed nonoverlapping UTC bounds. Active estimates deduct latency, file management, context recovery and uncertainty. Gaps and preparation, reporting and publication receive no credit.",
-  "active_seconds_estimate": 12800,
+  "active_seconds_estimate": 13684,
   "category_seconds_estimate": {
-    "theory": 11891,
-    "computation": 730,
+    "theory": 12718,
+    "computation": 787,
     "literature": 179
   },
-  "elapsed_seconds": 16167,
-  "gap_seconds": 1902,
-  "within_segment_exclusions": 1465,
+  "elapsed_seconds": 17193,
+  "gap_seconds": 1941,
+  "within_segment_exclusions": 1568,
   "segments": [
     {
       "id": "L01",
@@ -1682,6 +1682,138 @@
       "exclusion": "Brief user update and recording overhead.",
       "artifact": "research/notes/447-when-better-grades-must-help.md",
       "work": "Prove the sharp monotone price over randomized increasing tests. Locate the lowest consequential derivative terms, calibrate a scaled threshold and bound both directions of genuine and fake deviations, then optimize trial capacity."
+    },
+    {
+      "id": "T125",
+      "category": "theory",
+      "start_utc": "2026-12-09T20:44:50Z",
+      "end_utc": "2026-12-09T20:45:46Z",
+      "wall_seconds": 56,
+      "excluded_seconds": 9,
+      "active_seconds_estimate": 47,
+      "exclusion": "File loading and context navigation.",
+      "artifact": "research/notes/425-who-benefits-when-a-reversal-can-be-seen.md",
+      "work": "Check signed agenda rankings, post-silence screening including peer misreports, refusal and rent inequalities in 424–426. Recompute the posting cutoffs and continuous sale against the altered prices of 375–379 and 427–428, including earlier refusal and the blind order."
+    },
+    {
+      "id": "T126",
+      "category": "theory",
+      "start_utc": "2026-12-09T20:45:46Z",
+      "end_utc": "2026-12-09T20:46:59Z",
+      "wall_seconds": 73,
+      "excluded_seconds": 11,
+      "active_seconds_estimate": 62,
+      "exclusion": "Command, reading navigation and user update.",
+      "artifact": "research/notes/434-which-owner-gets-to-reopen-a-failed-order.md",
+      "work": "Recheck all payments, conditional insurance and lottery bounds in 429–432. Identify the possible early objection before a hearing in 433–434, including a provider whose failure can increase its own expected title and change effort."
+    },
+    {
+      "id": "T127",
+      "category": "theory",
+      "start_utc": "2026-12-09T20:46:59Z",
+      "end_utc": "2026-12-09T20:48:19Z",
+      "wall_seconds": 80,
+      "excluded_seconds": 7,
+      "active_seconds_estimate": 73,
+      "exclusion": "Clock, message and topic navigation.",
+      "artifact": "research/notes/434-which-owner-gets-to-reopen-a-failed-order.md",
+      "work": "Investigate whether an early challenge can affect a live local choice through the sign of the prospective amendment payment. Bound the adverse sign near an equal title division. Develop a robustness test using title-dependent recognition and derive the no-change opportunity when the loss exceeds two."
+    },
+    {
+      "id": "T128",
+      "category": "theory",
+      "start_utc": "2026-12-09T20:48:19Z",
+      "end_utc": "2026-12-09T20:49:51Z",
+      "wall_seconds": 92,
+      "excluded_seconds": 9,
+      "active_seconds_estimate": 83,
+      "exclusion": "Progress note, tool and clock handling.",
+      "artifact": "research/notes/434-which-owner-gets-to-reopen-a-failed-order.md",
+      "work": "Derive the optimized stake envelope including test capacity switches and continuous partial-service bands. Derive the participation ceiling on three tests and identify where H’s ability to collect the full price undermines its leverage."
+    },
+    {
+      "id": "T129",
+      "category": "theory",
+      "start_utc": "2026-12-09T20:49:51Z",
+      "end_utc": "2026-12-09T20:51:13Z",
+      "wall_seconds": 82,
+      "excluded_seconds": 6,
+      "active_seconds_estimate": 76,
+      "exclusion": "User update and clock recording.",
+      "artifact": "research/notes/434-which-owner-gets-to-reopen-a-failed-order.md",
+      "work": "Compute the human-initiated operating and transfer frontier for a proportional remedy. Track the corrective payment on failure, the two-order bound, truthful versus mixed supplier responses and the late shortfall premium. Locate the distinct price at which H would switch."
+    },
+    {
+      "id": "T130",
+      "category": "theory",
+      "start_utc": "2026-12-09T20:51:13Z",
+      "end_utc": "2026-12-09T20:52:23Z",
+      "wall_seconds": 70,
+      "excluded_seconds": 8,
+      "active_seconds_estimate": 62,
+      "exclusion": "Tool and editing overhead.",
+      "artifact": "research/notes/448-can-a-party-gain-by-disputing-the-site-sooner.md",
+      "work": "Check immediate observation of earlier objections, separating pre-commission choices from the live controller. Construct a negative-title-incentive counterexample, prove a sign criterion and cap the largest holder’s priority in 434 while retaining the five-trial allocation."
+    },
+    {
+      "id": "T131",
+      "category": "theory",
+      "start_utc": "2026-12-09T20:52:23Z",
+      "end_utc": "2026-12-09T20:54:39Z",
+      "wall_seconds": 136,
+      "excluded_seconds": 13,
+      "active_seconds_estimate": 123,
+      "exclusion": "Tooling, file management and timing.",
+      "artifact": "research/notes/449-how-much-of-a-claim-should-depend-on-delivery.md",
+      "work": "Prove the full productivity frontier from proportional rights. Optimize over partial releases by the conditional count, price the competing unmodified strategy and verify private early challenges and funding on the attaining offers."
+    },
+    {
+      "id": "T132",
+      "category": "theory",
+      "start_utc": "2026-12-09T20:54:39Z",
+      "end_utc": "2026-12-09T20:56:14Z",
+      "wall_seconds": 95,
+      "excluded_seconds": 8,
+      "active_seconds_estimate": 87,
+      "exclusion": "Tool and file overhead.",
+      "artifact": "research/notes/450-how-much-of-the-price-can-the-humans-collect.md",
+      "work": "Carry the operating incentives through the human first offer. Price the high-residual remedy, real and nominal participation, identical-income choice of government and nonattainment at a strict crisis, including private mixtures and rival providers."
+    },
+    {
+      "id": "T133",
+      "category": "theory",
+      "start_utc": "2026-12-09T20:56:14Z",
+      "end_utc": "2026-12-09T20:57:52Z",
+      "wall_seconds": 98,
+      "excluded_seconds": 10,
+      "active_seconds_estimate": 88,
+      "exclusion": "Loading, navigation and input handling.",
+      "artifact": "research/notes/450-how-much-of-the-price-can-the-humans-collect.md",
+      "work": "Find the agenda lottery restoring ordinary delivery with rare ten-test compensation from the protected accounts. Calculate minimum inventory and the frontier at high prices, derive a pooled bound for simultaneous orders and compare candidates for the supporting line."
+    },
+    {
+      "id": "T134",
+      "category": "theory",
+      "start_utc": "2026-12-09T20:57:52Z",
+      "end_utc": "2026-12-09T21:00:11Z",
+      "wall_seconds": 139,
+      "excluded_seconds": 13,
+      "active_seconds_estimate": 126,
+      "exclusion": "Navigation, communication and editing overhead.",
+      "artifact": "research/notes/451-paying-the-customer-on-a-different-assignment.md",
+      "work": "Solve and prove the advance lottery optimum on the interior range of hearing probabilities, including price after earmarking balances, two mixed gates, mixed pair deviations, peak inventory, minimum and actual delivery. Verify the supporting inequalities and both parties’ ex ante budget."
+    },
+    {
+      "id": "C15",
+      "category": "computation",
+      "start_utc": "2026-12-09T21:00:17Z",
+      "end_utc": "2026-12-09T21:01:23Z",
+      "wall_seconds": 66,
+      "excluded_seconds": 9,
+      "active_seconds_estimate": 57,
+      "exclusion": "Command overhead and test harness handling.",
+      "artifact": "tests/test_r0010_hearing.py",
+      "work": "Independently reconstruct the cap, cutoff bands and price crossings for 448–451. Bound the six close partial roots with rational brackets, price early challenge at negative loss and solve the individual payment equations at each quoted threshold."
     }
   ]
 }

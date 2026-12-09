@@ -176,8 +176,9 @@ class EarlyDelivery(unittest.TestCase):
         chance = F(2000, 3993)
         self.assertEqual(chance*(4-m), 2)
         for title in (F(j, 100) for j in range(401)):
-            loss = title-(chance*(4-m) if title > 2 else 0)
-            self.assertLessEqual(loss, 2)
+            priority = min(chance, title/4) if title > 2 else 0
+            loss = title-priority*(4-m)
+            self.assertTrue(0 <= loss <= 2)
         q = F(19, 24)
         for z in (F(j, 100) for j in range(101)):
             cost = 2*z+z*z
