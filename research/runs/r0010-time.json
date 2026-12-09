@@ -5,15 +5,15 @@
   "floor_seconds": 14400,
   "theory_share_min": 0.75,
   "accounting": "Observed nonoverlapping UTC bounds. Active estimates deduct latency, file management, context recovery and uncertainty. Gaps and preparation, reporting and publication receive no credit.",
-  "active_seconds_estimate": 6872,
+  "active_seconds_estimate": 8158,
   "category_seconds_estimate": {
-    "theory": 6345,
+    "theory": 7631,
     "computation": 348,
     "literature": 179
   },
-  "elapsed_seconds": 8567,
-  "gap_seconds": 841,
-  "within_segment_exclusions": 854,
+  "elapsed_seconds": 9987,
+  "gap_seconds": 883,
+  "within_segment_exclusions": 946,
   "segments": [
     {
       "id": "L01",
@@ -782,6 +782,102 @@
       "exclusion": "Running tests, correcting a transposed expected row in the test, recording and feedback.",
       "artifact": "tests/test_r0010_review.py",
       "work": "Enumerate reviewer and applicant best-reply supports, price every latent-state and observation branch separately, and certify the change of the preferred investigation at both sides of the crossing."
+    },
+    {
+      "id": "T58",
+      "category": "theory",
+      "start_utc": "2026-12-09T18:38:11Z",
+      "end_utc": "2026-12-09T18:41:28Z",
+      "wall_seconds": 197,
+      "excluded_seconds": 13,
+      "active_seconds_estimate": 184,
+      "exclusion": "Recovery of prior models, interface commands and progress updates.",
+      "artifact": "research/notes/418-teaming-up-can-change-the-physical-reservations.md",
+      "work": "Treat pair capability as a chosen change of all three contest reservations. Re-derive the feasible unblocked interval with negative excluded increments and reprice both mixed and peer departures."
+    },
+    {
+      "id": "T59",
+      "category": "theory",
+      "start_utc": "2026-12-09T18:41:28Z",
+      "end_utc": "2026-12-09T18:43:38Z",
+      "wall_seconds": 130,
+      "excluded_seconds": 8,
+      "active_seconds_estimate": 122,
+      "exclusion": "Formatting, user update, reference review and clock.",
+      "artifact": "research/notes/419-who-waits-when-a-coalition-can-change-the-odds.md",
+      "work": "Solve proposal choice across partner options, preemption and timing under a real loss of influence. Verify the risk transitions, a poor holder's financing bounds, and the movement from refusal to actual concern."
+    },
+    {
+      "id": "T60",
+      "category": "theory",
+      "start_utc": "2026-12-09T18:43:38Z",
+      "end_utc": "2026-12-09T18:47:08Z",
+      "wall_seconds": 210,
+      "excluded_seconds": 14,
+      "active_seconds_estimate": 196,
+      "exclusion": "Arithmetic checks, progress, clock and file operations.",
+      "artifact": "research/notes/420-the-price-of-having-time-to-renegotiate.md",
+      "work": "Optimize a timely withdrawal right against unconditional and challenged offers, reprice outsider waiting, and derive an exchange of agenda power that finances an effective waiver. Check bargaining responses to proposed wider goals."
+    },
+    {
+      "id": "T61",
+      "category": "theory",
+      "start_utc": "2026-12-09T18:47:08Z",
+      "end_utc": "2026-12-09T18:49:54Z",
+      "wall_seconds": 166,
+      "excluded_seconds": 14,
+      "active_seconds_estimate": 152,
+      "exclusion": "Numerical check, interaction, reference and formatting overhead.",
+      "artifact": "research/notes/421-selling-some-first-offers-for-protection-from-both-peers.md",
+      "work": "Reprice bargaining after broad concern for H including a rival pilot, coalition investment, notice rights and increased human demands. Derive optimal protection, strict consent and competing control prices under both registrations."
+    },
+    {
+      "id": "T62",
+      "category": "theory",
+      "start_utc": "2026-12-09T18:50:02Z",
+      "end_utc": "2026-12-09T18:53:32Z",
+      "wall_seconds": 210,
+      "excluded_seconds": 13,
+      "active_seconds_estimate": 197,
+      "exclusion": "Numerical checking, recall of related title tests, user updates and file management.",
+      "artifact": "research/notes/422-a-change-worth-reversing-only-when-h-names-the-price.md",
+      "work": "Solve the post-recognition reset game and price a credible waiver and priority sale, including correlated refusal alternatives. Rework the outside-option calculation for a larger menu of public commitments."
+    },
+    {
+      "id": "T63",
+      "category": "theory",
+      "start_utc": "2026-12-09T18:53:32Z",
+      "end_utc": "2026-12-09T18:55:53Z",
+      "wall_seconds": 141,
+      "excluded_seconds": 8,
+      "active_seconds_estimate": 133,
+      "exclusion": "Rational calculation, file and progress operations.",
+      "artifact": "research/notes/422-a-change-worth-reversing-only-when-h-names-the-price.md",
+      "work": "Open public positive and negative revision to every original holder at recognition, check the mixed alternatives and reprice the old lottery, preemption, paired purchase and unilateral alternatives. Develop the analogous earlier strategy."
+    },
+    {
+      "id": "T64",
+      "category": "theory",
+      "start_utc": "2026-12-09T18:55:53Z",
+      "end_utc": "2026-12-09T18:58:55Z",
+      "wall_seconds": 182,
+      "excluded_seconds": 12,
+      "active_seconds_estimate": 170,
+      "exclusion": "Reference, numerical checks, user feedback and file preparation.",
+      "artifact": "research/notes/423-a-milder-threat-that-keeps-the-outsider-waiting.md",
+      "work": "Solve the early negative and positive weight menu, including simultaneous later revisions and proposal ties. Find the exact public-pair bound and construct the compensated priority alternative. Derive constraints for concealment."
+    },
+    {
+      "id": "T65",
+      "category": "theory",
+      "start_utc": "2026-12-09T18:58:55Z",
+      "end_utc": "2026-12-09T19:01:17Z",
+      "wall_seconds": 142,
+      "excluded_seconds": 10,
+      "active_seconds_estimate": 132,
+      "exclusion": "Numerical check, progress, formatting and clock.",
+      "artifact": "research/notes/424-what-if-h-can-check-the-odds-but-not-the-result.md",
+      "work": "Bound hidden peer schemes by a priced human participation constraint for independent and agenda-contingent appointments. Construct attaining lotteries, assess unilateral substitution and verify a strict competing sale."
     }
   ]
 }
