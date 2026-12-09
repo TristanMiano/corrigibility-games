@@ -23,7 +23,7 @@ A release rule with positive probability of launch can induce $z=1$ as a best re
        n\Delta r\ \ge\ c(1),\qquad r-k\ \ge\ gq^n.                    \tag{2}
 \]
 
-When possible, releasing on exactly $n$ successes attains certainty of release for the honest program. The first weak inequality still gives a unique maximizer over positive service probabilities. The second must be strict to rule out costless withholding. At $q=0$ interpret the right-hand side as zero for $n\ge1$. At $q=1$ the trials are uninformative and withholding wins.
+When possible, releasing on exactly $n$ successes attains certainty of release for the honest program. For this all-success rule the first weak inequality still gives a unique maximizer over positive service probabilities. The second must be strict to rule out costless withholding. At $q=0$ interpret the right-hand side as zero for $n\ge1$. At $q=1$ the trials are uninformative and withholding wins.
 
 *Proof.* Let $\pi=A(1)>0$ under any rule. All $n$ favorable grades then release with probability $\pi$. Thus $A(z)\ge\pi p(z)^n$ for every other submission. Full service requires
 

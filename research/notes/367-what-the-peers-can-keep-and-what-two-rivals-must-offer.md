@@ -70,4 +70,6 @@ The first inequality pays all unavoidable receipts and matches each incumbent pa
 
 Similarly if unilateral licensed alternatives can actually secure increments $a_i\ge0$ after a broken agreement, replace the lower bounds in (2) by $a_i$, provided unilateral refusals leave those alternatives available and the same pair and total budgets apply after reoptimization. Feasibility additionally requires $a_i\le U_i$ and $\sum a_i\le V$. The human interval becomes $[\max(a_H,V-U_A-U_B),\min(U_H,V-a_A-a_B)]$. A new independent source can change the **other** opportunities too. When a departure automatically triggers a new agreement between the remaining parties the protocol below prices that response explicitly.
 
+When early signatures or the ownership of an asset allow an additional joint contract, include the best credible deviation it finances. The test holds a nonparticipant's filing fixed. It neither relies on the outsider's willingness to waive an available counteroffer nor assumes a new power for it to write one after the deadline.
+
 The geometry in (2)–(4) is standard three-player core arithmetic. The research question is when the costly mechanisms, actual outsider responses, competing control arrangements and physical fallback of the site produce these inequalities, and whether an actual bargaining process will realize them.
