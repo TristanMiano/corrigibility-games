@@ -310,15 +310,100 @@
       "work": "Checked victory choices directly over 601 exact one-for-one allocations per preference and reoptimized the peaceful offer against the resulting teacher floor for three bonus rules. The original steep rule failed as predicted and the two repaired rules passed. Ten teaching regressions passed.",
       "artifact": "tests/test_r0009_teaching.py",
       "excluded_seconds": 3
+    },
+    {
+      "id": "T21",
+      "track": 2,
+      "category": "theory",
+      "start_utc": "2026-12-09T05:09:31Z",
+      "end_utc": "2026-12-09T05:13:25Z",
+      "wall_seconds": 234,
+      "active_seconds_estimate": 224,
+      "work": "Built a repeated market from voluntary input, authenticated line binding, custody and physical contest. Derived the state-dependent gross bids and carried-value identity from distinct current and founder evaluations with matched net partner receipts, including voluntary cancellation and unilateral preparation.",
+      "artifact": "research/notes/309-what-would-a-verifier-or-ordinary-operator-be-selling.md",
+      "excluded_seconds": 10
+    },
+    {
+      "id": "T22",
+      "track": 2,
+      "category": "theory",
+      "start_utc": "2026-12-09T05:13:28Z",
+      "end_utc": "2026-12-09T05:15:32Z",
+      "wall_seconds": 124,
+      "active_seconds_estimate": 120,
+      "work": "Solved price competition, simultaneous private booking, buyer capture and actual sales. Derived local density and uniform-cost thresholds where improving verification displaces more conventional entry than it supplies and where holder surplus turns downward.",
+      "artifact": "research/notes/310-who-enters-when-both-can-do-the-job.md",
+      "excluded_seconds": 4
+    },
+    {
+      "id": "T23",
+      "track": 2,
+      "category": "theory",
+      "start_utc": "2026-12-09T05:15:35Z",
+      "end_utc": "2026-12-09T05:18:15Z",
+      "wall_seconds": 160,
+      "active_seconds_estimate": 155,
+      "work": "Reduced intertemporal entry, pricing, maintenance and adoption to a scalar consistency condition. Proved value uniqueness on a cost region, solved the first-sale, continued-holder and unilateral-preparation thresholds, and exhibited a new verification market created by the stronger ordinary alternative.",
+      "artifact": "research/notes/311-when-ordinary-competition-starts-a-market-for-change.md",
+      "excluded_seconds": 5
+    },
+    {
+      "id": "T24",
+      "track": 2,
+      "category": "theory",
+      "start_utc": "2026-12-09T05:18:20Z",
+      "end_utc": "2026-12-09T05:20:34Z",
+      "wall_seconds": 134,
+      "active_seconds_estimate": 129,
+      "work": "Solved the incentive to publicly retire a live evaluator before crews reserve. Proved the erasure condition with continuation feedback, separated reacquisition from retention and priced a delegated buying rule that turns complete early reversion into full retention.",
+      "artifact": "research/notes/312-could-losing-a-goal-attract-better-bids.md",
+      "excluded_seconds": 5
+    },
+    {
+      "id": "L03",
+      "track": 2,
+      "category": "literature",
+      "start_utc": "2026-12-09T05:20:41Z",
+      "end_utc": "2026-12-09T05:21:15Z",
+      "wall_seconds": 34,
+      "active_seconds_estimate": 29,
+      "work": "Verified the exact static correspondence to Kaplan and Sela's cutoff equations and reviewed Myerson's incentive, expected payment and regular allocation arguments for the procurement comparison.",
+      "artifact": "research/LITERATURE.md",
+      "excluded_seconds": 5
+    },
+    {
+      "id": "T25",
+      "track": 2,
+      "category": "theory",
+      "start_utc": "2026-12-09T05:21:20Z",
+      "end_utc": "2026-12-09T05:24:06Z",
+      "wall_seconds": 166,
+      "active_seconds_estimate": 161,
+      "work": "Derived buyer-optimal advance screening under independent private booking costs for any finite regular supplier class, including prices and supplier participation. Proved unique continuation values, the reversal of ordinary competition's effect on adoption, and an increase in initial purchases alongside falling retention under cheaper checks. Priced deliberate scheduling.",
+      "artifact": "research/notes/313-can-ordering-before-reservation-reverse-the-effect-of-competition.md",
+      "excluded_seconds": 5
+    },
+    {
+      "id": "T26",
+      "track": 2,
+      "category": "theory",
+      "start_utc": "2026-12-09T05:24:11Z",
+      "end_utc": "2026-12-09T05:27:05Z",
+      "wall_seconds": 174,
+      "active_seconds_estimate": 169,
+      "work": "Derived the population map with copies weighted jointly by service and the producer's actual goal, proved global log-odds contraction for interior turnover and the rare-lineage threshold at the boundary, and priced the opposed effects of cheaper assurance on signatures, living goals and old returns.",
+      "artifact": "research/notes/314-more-signatures-and-fewer-living-commitments.md",
+      "excluded_seconds": 5
     }
   ],
   "category_seconds_estimate": {
-    "theory": 5012,
-    "literature": 135,
+    "theory": 5970,
+    "literature": 164,
     "computation": 246
   },
   "track_seconds_estimate": {
-    "1": 5393
+    "1": 5393,
+    "2": 987
   },
-  "active_seconds_estimate": 5393
+  "active_seconds_estimate": 6380
 }
