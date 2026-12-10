@@ -5,15 +5,15 @@
   "floor_seconds": 14400,
   "theory_share_min": 0.75,
   "accounting": "Observed nonoverlapping UTC bounds. Active estimates deduct latency, file management, context recovery and uncertainty. Gaps and preparation, reporting and publication receive no credit.",
-  "active_seconds_estimate": 12979,
+  "active_seconds_estimate": 13763,
   "category_seconds_estimate": {
-    "theory": 12236,
-    "computation": 336,
+    "theory": 12793,
+    "computation": 563,
     "literature": 407
   },
-  "elapsed_seconds": 15805,
-  "gap_seconds": 1041,
-  "within_segment_exclusions": 1785,
+  "elapsed_seconds": 16634,
+  "gap_seconds": 1059,
+  "within_segment_exclusions": 1812,
   "segments": [
     {
       "id": "T01",
@@ -1334,6 +1334,54 @@
       "exclusion": "File and clock operations.",
       "artifact": "research/notes/527-how-much-working-cash-do-renewed-agreements-require.md",
       "work": "Minimize the cash needed to back repeated actual offers with learning retained between uses, solving partial upgrades and cash-constrained continuation values. Separate a first-only shortage from a permanently recurring line and test the comparison with peer selection."
+    },
+    {
+      "id": "C06",
+      "category": "computation",
+      "start_utc": "2026-12-10T03:00:35Z",
+      "end_utc": "2026-12-10T03:03:16Z",
+      "wall_seconds": 161,
+      "excluded_seconds": 7,
+      "active_seconds_estimate": 154,
+      "exclusion": "Clock, tests and reading extra files.",
+      "artifact": "tests/test_r0011_renewal.py",
+      "work": "Recompute the finite-horizon values using intermediate rates and actual actions, check all-cash minima directly, then trace who can approve or sell the ability to exercise the repeated operating decision."
+    },
+    {
+      "id": "T99",
+      "category": "theory",
+      "start_utc": "2026-12-10T03:03:16Z",
+      "end_utc": "2026-12-10T03:12:11Z",
+      "wall_seconds": 535,
+      "excluded_seconds": 12,
+      "active_seconds_estimate": 523,
+      "exclusion": "Exclude clock and progress, recording and file operations.",
+      "artifact": "research/notes/528-who-can-consent-for-the-people-on-a-renewed-job.md",
+      "work": "Solve individually voluntary redirection with several human veto holders and peer counteroffers; price conditional cash, changed interests and each holder's own outside fit. Derive the dynamic contest correction and test less durable fallback repairs."
+    },
+    {
+      "id": "T100",
+      "category": "theory",
+      "start_utc": "2026-12-10T03:12:11Z",
+      "end_utc": "2026-12-10T03:12:50Z",
+      "wall_seconds": 39,
+      "excluded_seconds": 5,
+      "active_seconds_estimate": 34,
+      "exclusion": "Edit, clock and file handling.",
+      "artifact": "research/notes/529-when-winning-today-changes-tomorrows-rights.md",
+      "work": "Audit the dynamic contest proof against future receipts rather than next price alone, the single-use ordinary replacement, partial upgrades, and the previously omitted incentive to catch up."
+    },
+    {
+      "id": "C07",
+      "category": "computation",
+      "start_utc": "2026-12-10T03:12:50Z",
+      "end_utc": "2026-12-10T03:14:06Z",
+      "wall_seconds": 76,
+      "excluded_seconds": 3,
+      "active_seconds_estimate": 73,
+      "exclusion": "Tests, files and clock.",
+      "artifact": "tests/test_r0011_ownership.py",
+      "work": "Compare explicit joint offers and refusals, gifts by the changed winner, operators' best mixtures of pledged cash and changed interests, and both histories with a transferable future claim."
     }
   ]
 }
