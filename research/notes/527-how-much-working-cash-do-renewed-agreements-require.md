@@ -25,7 +25,7 @@ $$
 $$
 when feasible, or at the better feasible endpoint otherwise. This proves a minimum over divisible rates, efforts and partial purchases. The roots are interior at the targets below. A prior opportunity to convert future savings into immediately usable credit can reduce H's own peak. Its supplier then needs capital and a repayment mechanism.
 
-At $\mu=.10$, N needs rate $9.96671$ and gross output $2.94550$ for the trained alternative it could buy; E needs $9.76327$ and $2.88538$. Including activation, the least first late balances are **$.983749$ and $.695710$**, respectively. The specified E sequence therefore needs $.740710$ including its earlier deficit of $.045$, above the earlier peaks and below N by $.243039$. Later ordinary operating liquidity must still be real. These are minima for the stated *late* target conditional on the two histories; changing the publicly known initial balance can alter the choice to sign the first trial, as in [509](509-when-less-cash-induces-more-preparation.md).
+At $\mu=.10$, N needs rate $9.96671$ and gross output $2.94550$ for the trained alternative it could buy. E needs $9.76327$ and $2.88538$. Including activation, the least first late balances are **$.983749$ and $.695710$**, respectively. The specified E sequence therefore needs $.740710$ including its earlier deficit of $.045$, above the earlier peaks and below N by $.243039$. Later ordinary operating liquidity must still be real. These are minima for the stated *late* target conditional on the two histories. Changing the publicly known initial balance can alter the choice to sign the first trial, as in [509](509-when-less-cash-induces-more-preparation.md).
 
 ## A balance ceiling at every order
 

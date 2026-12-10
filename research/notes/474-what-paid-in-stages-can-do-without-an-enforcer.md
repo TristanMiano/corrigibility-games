@@ -73,7 +73,7 @@ $$
 $$
 To check this, for $y<T_{12}$ choose an optimizing $x$. Owner 2 completes (or there is no additional input needed) and owner 1 can secure at least $T_{12}$ net. For $y>T_{12}$ owner 2 will not make an improvement unaided. Any positive first input followed by completion either yields at most the floor net to owner 1 or would require owner 2 to prefer stopping. A first input alone cannot help either, since both terms inside (4) are at least $D(x)-x/w_1$. Thus the earlier posted floor can prevent any actual spending, with the threshold convention at equality as above. The upper value cannot decrease with either capacity. Increasing $L_2$ improves or preserves both the maximal last net and the output used to compute the first net.
 
-At fixed $L_2$ the least required $L_1$ for target $t$ is exactly the smallest $x$ for which **both** terms inside (4) reach $t$. This involves only three intervals:
+At fixed $L_2$ the least required $L_1$ for target $t$ is exactly the smallest $x$ for which **both** terms inside (4) reach $t$. The three possible intervals give the following cases.
 
 * below $n_2-L_2$, use $q=x+L_2$,
 * from $\max(0,n_2-L_2)$ through $n_2$, use $q=n_2$,
