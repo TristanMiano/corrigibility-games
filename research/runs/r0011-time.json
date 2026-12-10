@@ -5,15 +5,15 @@
   "floor_seconds": 14400,
   "theory_share_min": 0.75,
   "accounting": "Observed nonoverlapping UTC bounds. Active estimates deduct latency, file management, context recovery and uncertainty. Gaps and preparation, reporting and publication receive no credit.",
-  "active_seconds_estimate": 6890,
+  "active_seconds_estimate": 7302,
   "category_seconds_estimate": {
-    "theory": 6687,
+    "theory": 7099,
     "computation": 0,
     "literature": 203
   },
-  "elapsed_seconds": 8335,
-  "gap_seconds": 502,
-  "within_segment_exclusions": 943,
+  "elapsed_seconds": 8861,
+  "gap_seconds": 570,
+  "within_segment_exclusions": 989,
   "segments": [
     {
       "id": "T01",
@@ -782,6 +782,54 @@
       "exclusion": "Progress, arithmetic checks, clock, file operations and uncertainty.",
       "artifact": "research/notes/494-will-the-first-signers-pay-for-an-adaptive-goal.md",
       "work": "Solve the displaced-goal comparison with extra voluntary release loss, distinguish marginal loss from real setup cost, reprice both histories at an ordinary winning design and identify the contingent collateral issue."
+    },
+    {
+      "id": "T62",
+      "category": "theory",
+      "start_utc": "2026-12-10T00:56:55Z",
+      "end_utc": "2026-12-10T00:59:20Z",
+      "wall_seconds": 145,
+      "excluded_seconds": 13,
+      "active_seconds_estimate": 132,
+      "exclusion": "Progress, timing, file operations and estimation margin.",
+      "artifact": "research/notes/495-when-training-reduces-the-price-of-a-later-agreement.md",
+      "work": "Derive the lower envelope of late retraining and effort, including optional purchases at all stages, the maximizing productive quantity and exact inverse working cash for a bounded independent process."
+    },
+    {
+      "id": "T63",
+      "category": "theory",
+      "start_utc": "2026-12-10T00:59:20Z",
+      "end_utc": "2026-12-10T01:00:29Z",
+      "wall_seconds": 69,
+      "excluded_seconds": 10,
+      "active_seconds_estimate": 59,
+      "exclusion": "Clock, file operations, progress and uncertainty.",
+      "artifact": "research/notes/495-when-training-reduces-the-price-of-a-later-agreement.md",
+      "work": "Prove two opposed comparative statics for funding and actual terms, invert the exact target on the retained production curve, and compare direct rights, hiring, genuine changes and cheaper ordinary substitutes."
+    },
+    {
+      "id": "T64",
+      "category": "theory",
+      "start_utc": "2026-12-10T01:00:29Z",
+      "end_utc": "2026-12-10T01:02:47Z",
+      "wall_seconds": 138,
+      "excluded_seconds": 11,
+      "active_seconds_estimate": 127,
+      "exclusion": "Planning overhead, clock, progress, file operations and uncertainty.",
+      "artifact": "research/notes/496-can-the-first-small-job-pay-for-the-next-step.md",
+      "work": "Construct three priced paired uses with a minimum human request increment, solve early consent and an independent catch-up coalition after the missing first transaction, and retain the later investments and productive grant on each branch."
+    },
+    {
+      "id": "T65",
+      "category": "theory",
+      "start_utc": "2026-12-10T01:02:47Z",
+      "end_utc": "2026-12-10T01:04:33Z",
+      "wall_seconds": 106,
+      "excluded_seconds": 12,
+      "active_seconds_estimate": 94,
+      "exclusion": "Progress, clock, file operations and uncertainty.",
+      "artifact": "research/notes/496-can-the-first-small-job-pay-for-the-next-step.md",
+      "work": "Price financing prefixes, stocks and incidence of the changed distribution, solve the last privately and collectively funded start dates, and derive a chosen deal worsening both later comparisons once an early alternative becomes cheap."
     }
   ]
 }
