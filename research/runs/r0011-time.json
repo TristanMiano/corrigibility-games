@@ -5,15 +5,15 @@
   "floor_seconds": 14400,
   "theory_share_min": 0.75,
   "accounting": "Observed nonoverlapping UTC bounds. Active estimates deduct latency, file management, context recovery and uncertainty. Gaps and preparation, reporting and publication receive no credit.",
-  "active_seconds_estimate": 7989,
+  "active_seconds_estimate": 8888,
   "category_seconds_estimate": {
-    "theory": 7745,
+    "theory": 8584,
     "computation": 0,
-    "literature": 244
+    "literature": 304
   },
-  "elapsed_seconds": 9710,
-  "gap_seconds": 652,
-  "within_segment_exclusions": 1069,
+  "elapsed_seconds": 10988,
+  "gap_seconds": 767,
+  "within_segment_exclusions": 1333,
   "segments": [
     {
       "id": "T01",
@@ -926,6 +926,114 @@
       "exclusion": "Web and file latency, clock, navigation and uncertainty.",
       "artifact": "research/notes/500-what-a-working-local-copy-requires.md",
       "work": "Examine first-party ALMA and STScI documentation on reproducible processing, access, version migration and limits of offline capability. Translate those facts into tests of the actual independent use."
+    },
+    {
+      "id": "T73",
+      "category": "theory",
+      "start_utc": "2026-12-10T01:20:10Z",
+      "end_utc": "2026-12-10T01:23:05Z",
+      "wall_seconds": 175,
+      "excluded_seconds": 155,
+      "active_seconds_estimate": 20,
+      "exclusion": "Exclude compaction, context recovery, file and time handling.",
+      "artifact": "research/notes/501-how-much-of-a-joint-decision-has-to-cross-the-interface.md",
+      "work": "Derive the best finite alphabet with a late noisy observation and an erasure, include the default choice and identify joint reliability and cost tests."
+    },
+    {
+      "id": "T74",
+      "category": "theory",
+      "start_utc": "2026-12-10T01:23:16Z",
+      "end_utc": "2026-12-10T01:24:20Z",
+      "wall_seconds": 64,
+      "excluded_seconds": 14,
+      "active_seconds_estimate": 50,
+      "exclusion": "Context read, arithmetic and file calls, time recording and uncertainty.",
+      "artifact": "research/notes/501-how-much-of-a-joint-decision-has-to-cross-the-interface.md",
+      "work": "Prove optimal performance over all one-shot messages and decoders. Derive bit, time, accuracy, risk and amortization tests and compare small and large lists on two matched tasks."
+    },
+    {
+      "id": "T75",
+      "category": "theory",
+      "start_utc": "2026-12-10T01:24:20Z",
+      "end_utc": "2026-12-10T01:26:08Z",
+      "wall_seconds": 108,
+      "excluded_seconds": 10,
+      "active_seconds_estimate": 98,
+      "exclusion": "Navigation, arithmetic and file operations, progress update and uncertainty.",
+      "artifact": "research/notes/502-who-pays-for-a-reliable-final-choice.md",
+      "work": "Solve visible and hidden complementary investments. Establish the sharp rate of access for robust implementation, the lower rate for existence, actual pricing under two continuations, and incentive checks under imitation."
+    },
+    {
+      "id": "T76",
+      "category": "theory",
+      "start_utc": "2026-12-10T01:26:08Z",
+      "end_utc": "2026-12-10T01:29:26Z",
+      "wall_seconds": 198,
+      "excluded_seconds": 14,
+      "active_seconds_estimate": 184,
+      "exclusion": "Prior-work and ledger navigation, progress and time calls, writing and uncertainty.",
+      "artifact": "research/notes/503-a-human-decision-that-both-other-owners-would-reverse.md",
+      "work": "Construct and solve a local decision over a common interval with two separate complementary peer owners. Identify willingness to reprice, block or repurchase the right and the conditions preserving the same independent price game."
+    },
+    {
+      "id": "T77",
+      "category": "theory",
+      "start_utc": "2026-12-10T01:29:26Z",
+      "end_utc": "2026-12-10T01:31:38Z",
+      "wall_seconds": 132,
+      "excluded_seconds": 10,
+      "active_seconds_estimate": 122,
+      "exclusion": "Prior-note lookup, update, file and time handling, uncertainty.",
+      "artifact": "research/notes/504-buying-the-answer-while-keeping-the-decision.md",
+      "work": "Solve responsive appointment and arrears-free trade alternatives for the joint interval, including peer repurchase, a second independent reading, setup combinations, credible early loading and the price of preventing override."
+    },
+    {
+      "id": "T78",
+      "category": "theory",
+      "start_utc": "2026-12-10T01:31:38Z",
+      "end_utc": "2026-12-10T01:34:18Z",
+      "wall_seconds": 160,
+      "excluded_seconds": 15,
+      "active_seconds_estimate": 145,
+      "exclusion": "Prior work and arithmetic retrieval, progress, timer, file management and uncertainty.",
+      "artifact": "research/notes/505-one-job-three-tests-and-a-real-peer-bid.md",
+      "work": "Combine matching, formation and control with training. Compute both grants, deviations to a real third peer, full census, minimum conditional funds and joint risk. Reprice a spot purchase, ordinary control and genuine change."
+    },
+    {
+      "id": "L05",
+      "category": "literature",
+      "start_utc": "2026-12-10T01:34:29Z",
+      "end_utc": "2026-12-10T01:35:50Z",
+      "wall_seconds": 81,
+      "excluded_seconds": 21,
+      "active_seconds_estimate": 60,
+      "exclusion": "Search and retrieval overhead, time and file operations, selection and uncertainty.",
+      "artifact": "research/notes/506-decision-rights-and-the-kind-of-evidence-that-matters.md",
+      "work": "Check primary accounts of effective authority and strategic communication, and audit the full-support pure-equilibrium proof for imperfectly observed action. Contrast its hypotheses with the access experiment."
+    },
+    {
+      "id": "T79",
+      "category": "theory",
+      "start_utc": "2026-12-10T01:35:55Z",
+      "end_utc": "2026-12-10T01:37:36Z",
+      "wall_seconds": 101,
+      "excluded_seconds": 9,
+      "active_seconds_estimate": 92,
+      "exclusion": "Context read, numerical and file calls, timing and uncertainty.",
+      "artifact": "research/notes/507-imperfect-readings-of-an-uncertain-installation.md",
+      "work": "Replace deterministic effort revelation by full-support tests of stochastic readiness. Prove a sharp two-endpoint robust investment test, calculate the useful prior interval and price actual uptake against all available stakes."
+    },
+    {
+      "id": "T80",
+      "category": "theory",
+      "start_utc": "2026-12-10T01:37:36Z",
+      "end_utc": "2026-12-10T01:40:00Z",
+      "wall_seconds": 144,
+      "excluded_seconds": 16,
+      "active_seconds_estimate": 128,
+      "exclusion": "Arithmetic tooling and overhead, progress update, writing and timing uncertainty.",
+      "artifact": "research/notes/508-when-five-readings-beat-six-and-what-has-to-stay-hidden.md",
+      "work": "Derive the sharp priced diagnostic design comparison with common failures, raw observations and credible binary summaries. Optimize peak and expected use over all fixed counts, verify willingness to pay and bound private reopening."
     }
   ]
 }
