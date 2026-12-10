@@ -5,15 +5,15 @@
   "floor_seconds": 14400,
   "theory_share_min": 0.75,
   "accounting": "Observed nonoverlapping UTC bounds. Active estimates deduct latency, file management, context recovery and uncertainty. Gaps and preparation, reporting and publication receive no credit.",
-  "active_seconds_estimate": 11753,
+  "active_seconds_estimate": 12979,
   "category_seconds_estimate": {
-    "theory": 11189,
-    "computation": 157,
+    "theory": 12236,
+    "computation": 336,
     "literature": 407
   },
-  "elapsed_seconds": 14525,
-  "gap_seconds": 1032,
-  "within_segment_exclusions": 1740,
+  "elapsed_seconds": 15805,
+  "gap_seconds": 1041,
+  "within_segment_exclusions": 1785,
   "segments": [
     {
       "id": "T01",
@@ -1262,6 +1262,78 @@
       "exclusion": "Deduct web retrieval latency, file saving and source registration.",
       "artifact": "research/notes/523-a-station-that-can-observe-on-its-own.md",
       "work": "Distinguish authority over a new time block, private data rights and the necessary local processing using approved policy, proposal guidance and a performed experiment. Identify the unsupported costs and ownership claims."
+    },
+    {
+      "id": "C03",
+      "category": "computation",
+      "start_utc": "2026-12-10T02:39:06Z",
+      "end_utc": "2026-12-10T02:40:15Z",
+      "wall_seconds": 69,
+      "excluded_seconds": 7,
+      "active_seconds_estimate": 62,
+      "exclusion": "Tool lookups, disk and test startup.",
+      "artifact": "tests/test_r0011_training.py",
+      "work": "Search feasible dated payments and private catch-up paths and independently optimize continuous physical efforts. Test discontinuous selection, risk, working cash and competing acquisition of a portable copy."
+    },
+    {
+      "id": "C04",
+      "category": "computation",
+      "start_utc": "2026-12-10T02:40:15Z",
+      "end_utc": "2026-12-10T02:41:02Z",
+      "wall_seconds": 47,
+      "excluded_seconds": 3,
+      "active_seconds_estimate": 44,
+      "exclusion": "Clock and test startup.",
+      "artifact": "tests/test_r0011_decisions.py",
+      "work": "Exhaustively evaluate small observation encoders with a free optimal decoder; enumerate extreme response probabilities for correlated diagnostics and joint operating outcomes."
+    },
+    {
+      "id": "C05",
+      "category": "computation",
+      "start_utc": "2026-12-10T02:41:02Z",
+      "end_utc": "2026-12-10T02:42:19Z",
+      "wall_seconds": 77,
+      "excluded_seconds": 4,
+      "active_seconds_estimate": 73,
+      "exclusion": "Test startup and clock.",
+      "artifact": "tests/test_r0011_appointments.py",
+      "work": "Maximize defended grants over continuous physical sales in both reply orders; rederive least funding via feasibility and solve the changed lender's repayment, disposal and rival-payoff choices."
+    },
+    {
+      "id": "T96",
+      "category": "theory",
+      "start_utc": "2026-12-10T02:42:19Z",
+      "end_utc": "2026-12-10T02:53:11Z",
+      "wall_seconds": 652,
+      "excluded_seconds": 18,
+      "active_seconds_estimate": 634,
+      "exclusion": "Exclude file setup, clock lookups and progress.",
+      "artifact": "research/notes/524-when-late-training-can-be-bought-once-and-reused.md",
+      "work": "Solve the stand-alone investment and the continuation-value prices for genuinely repeated negotiations. Allow persistent late upgrades, private early substitutes and loss of earlier learning; locate the joint, private and pure late-only regions."
+    },
+    {
+      "id": "T97",
+      "category": "theory",
+      "start_utc": "2026-12-10T02:53:11Z",
+      "end_utc": "2026-12-10T02:56:39Z",
+      "wall_seconds": 208,
+      "excluded_seconds": 7,
+      "active_seconds_estimate": 201,
+      "exclusion": "Clock, lookup and file handling.",
+      "artifact": "research/notes/526-the-price-of-keeping-a-human-control-working-on-every-job.md",
+      "work": "Derive the sharp all-dates control criterion under unknown dependence and solve the human or peer financing and assignment decisions with a priced fallback, including cash grants after fit is repriced."
+    },
+    {
+      "id": "T98",
+      "category": "theory",
+      "start_utc": "2026-12-10T02:56:39Z",
+      "end_utc": "2026-12-10T03:00:17Z",
+      "wall_seconds": 218,
+      "excluded_seconds": 6,
+      "active_seconds_estimate": 212,
+      "exclusion": "File and clock operations.",
+      "artifact": "research/notes/527-how-much-working-cash-do-renewed-agreements-require.md",
+      "work": "Minimize the cash needed to back repeated actual offers with learning retained between uses, solving partial upgrades and cash-constrained continuation values. Separate a first-only shortage from a permanently recurring line and test the comparison with peer selection."
     }
   ]
 }
