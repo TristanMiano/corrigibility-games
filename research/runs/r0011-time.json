@@ -5,15 +5,15 @@
   "floor_seconds": 14400,
   "theory_share_min": 0.75,
   "accounting": "Observed nonoverlapping UTC bounds. Active estimates deduct latency, file management, context recovery and uncertainty. Gaps and preparation, reporting and publication receive no credit.",
-  "active_seconds_estimate": 10088,
+  "active_seconds_estimate": 11078,
   "category_seconds_estimate": {
-    "theory": 9754,
+    "theory": 10744,
     "computation": 0,
     "literature": 334
   },
-  "elapsed_seconds": 12412,
-  "gap_seconds": 866,
-  "within_segment_exclusions": 1458,
+  "elapsed_seconds": 13533,
+  "gap_seconds": 946,
+  "within_segment_exclusions": 1509,
   "segments": [
     {
       "id": "T01",
@@ -1142,6 +1142,54 @@
       "exclusion": "Web latency, search screening, writing and time recording, uncertainty.",
       "artifact": "research/notes/514-a-reward-due-only-if-the-human-customer-leaves.md",
       "work": "Inspect original supplier-credit timing and third-party renegotiation games, checking differences in observability and sequencing for the comparisons in 511 and 514."
+    },
+    {
+      "id": "T89",
+      "category": "theory",
+      "start_utc": "2026-12-10T02:05:04Z",
+      "end_utc": "2026-12-10T02:10:41Z",
+      "wall_seconds": 337,
+      "excluded_seconds": 18,
+      "active_seconds_estimate": 319,
+      "exclusion": "Earlier note inspection, user update, corrections, file and clock operations and uncertainty.",
+      "artifact": "research/notes/517-keeping-the-option-to-contest-at-every-live-decision.md",
+      "work": "Formalize physical contest opportunities at every live information set, including strategic change and irreversible transfers. Prove the complete-continuation criterion and a conservative nonempty embedding with explicit salvage, reserve and share accounting."
+    },
+    {
+      "id": "T90",
+      "category": "theory",
+      "start_utc": "2026-12-10T02:10:41Z",
+      "end_utc": "2026-12-10T02:15:04Z",
+      "wall_seconds": 263,
+      "excluded_seconds": 10,
+      "active_seconds_estimate": 253,
+      "exclusion": "Clock, brief navigation, file management and uncertainty.",
+      "artifact": "research/notes/518-what-it-costs-to-keep-an-independent-fallback-peaceful.md",
+      "work": "Derive equilibrium prices when a costly physical contest can interrupt independent operation. Price the cheapest credible payment to separate, bargaining priority, nonoccurrence of a threatened fight and the strength cutoff for both learned histories."
+    },
+    {
+      "id": "T91",
+      "category": "theory",
+      "start_utc": "2026-12-10T02:15:04Z",
+      "end_utc": "2026-12-10T02:18:59Z",
+      "wall_seconds": 235,
+      "excluded_seconds": 12,
+      "active_seconds_estimate": 223,
+      "exclusion": "Progress, time and file operations and uncertainty.",
+      "artifact": "research/notes/519-buying-peace-before-a-loss-of-power.md",
+      "work": "Solve the early settlement and contingent advance problem across a power shift. Test present splits, binding lotteries, financing and acquisitions, and reoptimize the initial human and future-owner incentives when a valuable contest is available."
+    },
+    {
+      "id": "T92",
+      "category": "theory",
+      "start_utc": "2026-12-10T02:18:59Z",
+      "end_utc": "2026-12-10T02:22:25Z",
+      "wall_seconds": 206,
+      "excluded_seconds": 11,
+      "active_seconds_estimate": 195,
+      "exclusion": "Progress, clock, file handling and uncertainty.",
+      "artifact": "research/notes/520-a-guarantee-that-also-pays-after-combat.md",
+      "work": "Recompute both sides' fight incentives after a negotiated preference change, including an actual material allocation to the loser. Optimize the bounded preference and advance against ordinary controls, and test the temporary state before the shift."
     }
   ]
 }
