@@ -5,15 +5,15 @@
   "floor_seconds": 14400,
   "theory_share_min": 0.75,
   "accounting": "Observed nonoverlapping UTC bounds. Active estimates deduct latency, file management, context recovery and uncertainty. Gaps and preparation, reporting and publication receive no credit.",
-  "active_seconds_estimate": 11078,
+  "active_seconds_estimate": 11753,
   "category_seconds_estimate": {
-    "theory": 10744,
-    "computation": 0,
-    "literature": 334
+    "theory": 11189,
+    "computation": 157,
+    "literature": 407
   },
-  "elapsed_seconds": 13533,
-  "gap_seconds": 946,
-  "within_segment_exclusions": 1509,
+  "elapsed_seconds": 14525,
+  "gap_seconds": 1032,
+  "within_segment_exclusions": 1740,
   "segments": [
     {
       "id": "T01",
@@ -1190,6 +1190,78 @@
       "exclusion": "Progress, clock, file handling and uncertainty.",
       "artifact": "research/notes/520-a-guarantee-that-also-pays-after-combat.md",
       "work": "Recompute both sides' fight incentives after a negotiated preference change, including an actual material allocation to the loser. Optimize the bounded preference and advance against ordinary controls, and test the temporary state before the shift."
+    },
+    {
+      "id": "T93",
+      "category": "theory",
+      "start_utc": "2026-12-10T02:23:41Z",
+      "end_utc": "2026-12-10T02:26:40Z",
+      "wall_seconds": 179,
+      "excluded_seconds": 176,
+      "active_seconds_estimate": 3,
+      "exclusion": "Exclude context truncation, compaction and recovery.",
+      "artifact": "research/notes/457-how-far-a-small-last-service-can-carry-an-exchange.md",
+      "work": "Begin comparing dated refusal constraints to the support calculation."
+    },
+    {
+      "id": "C01",
+      "category": "computation",
+      "start_utc": "2026-12-10T02:26:50Z",
+      "end_utc": "2026-12-10T02:27:38Z",
+      "wall_seconds": 48,
+      "excluded_seconds": 5,
+      "active_seconds_estimate": 43,
+      "exclusion": "Clock and reading file listings.",
+      "artifact": "tests/test_r0011_exchange.py",
+      "work": "Reconstruct the attainable-work polygon and paid restart choices for distinct computational tests, checking the signed support and fractional cases against the proofs."
+    },
+    {
+      "id": "C02",
+      "category": "computation",
+      "start_utc": "2026-12-10T02:27:38Z",
+      "end_utc": "2026-12-10T02:29:44Z",
+      "wall_seconds": 126,
+      "excluded_seconds": 12,
+      "active_seconds_estimate": 114,
+      "exclusion": "Exclude correcting the prior segment category, reading indexes, progress and tool operations.",
+      "artifact": "tests/test_r0011_exchange.py",
+      "work": "Run the signed support and fractional refusal tests and trace priced appointments, training and the two-state liquidity calculations to their generating choices."
+    },
+    {
+      "id": "T94",
+      "category": "theory",
+      "start_utc": "2026-12-10T02:29:44Z",
+      "end_utc": "2026-12-10T02:36:58Z",
+      "wall_seconds": 434,
+      "excluded_seconds": 17,
+      "active_seconds_estimate": 417,
+      "exclusion": "Exclude setup of files, protocol lookup, clock and progress.",
+      "artifact": "research/notes/521-who-can-buy-up-the-local-alternatives.md",
+      "work": "Derive the minimum set of effective closures when a competing producer can buy upstream slots, distinguish positive shop margins from gross equipment expense, and reprice the training comparison against prepaid retirement."
+    },
+    {
+      "id": "T95",
+      "category": "theory",
+      "start_utc": "2026-12-10T02:36:58Z",
+      "end_utc": "2026-12-10T02:37:32Z",
+      "wall_seconds": 34,
+      "excluded_seconds": 9,
+      "active_seconds_estimate": 25,
+      "exclusion": "Recording, editing ledgers and clock.",
+      "artifact": "research/notes/522-what-the-future-buyer-would-pay-to-keep-training-open.md",
+      "work": "Check current and original payoffs after a negotiated anti-exclusion interest, including free self-revision, matched refusal and a live contest at booking. Verify the transfer, two awards and fixed-terms cash peak."
+    },
+    {
+      "id": "L07",
+      "category": "literature",
+      "start_utc": "2026-12-10T02:37:32Z",
+      "end_utc": "2026-12-10T02:38:57Z",
+      "wall_seconds": 85,
+      "excluded_seconds": 12,
+      "active_seconds_estimate": 73,
+      "exclusion": "Deduct web retrieval latency, file saving and source registration.",
+      "artifact": "research/notes/523-a-station-that-can-observe-on-its-own.md",
+      "work": "Distinguish authority over a new time block, private data rights and the necessary local processing using approved policy, proposal guidance and a performed experiment. Identify the unsupported costs and ownership claims."
     }
   ]
 }
