@@ -5,15 +5,15 @@
   "floor_seconds": 14400,
   "theory_share_min": 0.75,
   "accounting": "Observed nonoverlapping UTC bounds. Active estimates deduct latency, file management, context recovery and uncertainty. Gaps and preparation, reporting and publication receive no credit.",
-  "active_seconds_estimate": 13763,
+  "active_seconds_estimate": 14418,
   "category_seconds_estimate": {
-    "theory": 12793,
-    "computation": 563,
+    "theory": 13355,
+    "computation": 656,
     "literature": 407
   },
-  "elapsed_seconds": 16634,
-  "gap_seconds": 1059,
-  "within_segment_exclusions": 1812,
+  "elapsed_seconds": 17333,
+  "gap_seconds": 1070,
+  "within_segment_exclusions": 1845,
   "segments": [
     {
       "id": "T01",
@@ -1382,6 +1382,78 @@
       "exclusion": "Tests, files and clock.",
       "artifact": "tests/test_r0011_ownership.py",
       "work": "Compare explicit joint offers and refusals, gifts by the changed winner, operators' best mixtures of pledged cash and changed interests, and both histories with a transferable future claim."
+    },
+    {
+      "id": "T101",
+      "category": "theory",
+      "start_utc": "2026-12-10T03:14:17Z",
+      "end_utc": "2026-12-10T03:19:57Z",
+      "wall_seconds": 340,
+      "excluded_seconds": 9,
+      "active_seconds_estimate": 331,
+      "exclusion": "Exclude links, clock and source listing.",
+      "artifact": "research/notes/530-what-if-the-new-interest-does-not-reach-the-lender.md",
+      "work": "Audit pooled original and current willingness in 492–494. Derive and stress-test the actual attempt, diagnosis, ordinary repair and risk-sensitive financing policies when a negotiated evaluation can fail to reach the active resource."
+    },
+    {
+      "id": "T102",
+      "category": "theory",
+      "start_utc": "2026-12-10T03:19:57Z",
+      "end_utc": "2026-12-10T03:21:49Z",
+      "wall_seconds": 112,
+      "excluded_seconds": 7,
+      "active_seconds_estimate": 105,
+      "exclusion": "Clock, file and navigation operations.",
+      "artifact": "research/notes/531-the-range-of-outside-values-that-secures-all-three-outcomes.md",
+      "work": "Derive interval (1) and cancel the fitted benefit from its width, test the budget and peer-price endpoints before and after the upgrade, and audit fit, liquidity and full-horizon contest reservations in 528–530."
+    },
+    {
+      "id": "C08",
+      "category": "computation",
+      "start_utc": "2026-12-10T03:21:49Z",
+      "end_utc": "2026-12-10T03:22:26Z",
+      "wall_seconds": 37,
+      "excluded_seconds": 3,
+      "active_seconds_estimate": 34,
+      "exclusion": "Test start and recording.",
+      "artifact": "tests/test_r0011_frontier.py",
+      "work": "Compare all buy, diagnose, repair and direct control options from physical stocks; exhaust approval subsets on a finite tick and compare actual coalition profit and cash with both interval endpoints."
+    },
+    {
+      "id": "T103",
+      "category": "theory",
+      "start_utc": "2026-12-10T03:22:26Z",
+      "end_utc": "2026-12-10T03:23:44Z",
+      "wall_seconds": 78,
+      "excluded_seconds": 5,
+      "active_seconds_estimate": 73,
+      "exclusion": "File edits, wording and clock.",
+      "artifact": "research/notes/530-what-if-the-new-interest-does-not-reach-the-lender.md",
+      "work": "Derive the sharp risk-constrained minimum over observable screening, attempted change and direct control; optimize lotteries at the two funding thresholds and distinguish actual adoption from attempt and adequate receipt."
+    },
+    {
+      "id": "C09",
+      "category": "computation",
+      "start_utc": "2026-12-10T03:23:44Z",
+      "end_utc": "2026-12-10T03:24:46Z",
+      "wall_seconds": 62,
+      "excluded_seconds": 3,
+      "active_seconds_estimate": 59,
+      "exclusion": "Clock, test and file overhead.",
+      "artifact": "tests/test_r0011_frontier.py",
+      "work": "Enumerate extreme mixtures of attempts, direct controls and checks under the five-percent shortfall constraint and reproduce actual adoption at each liquidity boundary."
+    },
+    {
+      "id": "T104",
+      "category": "theory",
+      "start_utc": "2026-12-10T03:24:46Z",
+      "end_utc": "2026-12-10T03:25:45Z",
+      "wall_seconds": 59,
+      "excluded_seconds": 6,
+      "active_seconds_estimate": 53,
+      "exclusion": "Tool, clock and file overhead.",
+      "artifact": "research/notes/531-the-range-of-outside-values-that-secures-all-three-outcomes.md",
+      "work": "Intersect feasible reservation ranges across possible jobs; calculate the exact affordable state-contingent physical fitting and check selection relative to a cheaper unconditional acquisition and actual later bargains on both histories."
     }
   ]
 }
