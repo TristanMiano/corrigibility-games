@@ -1,0 +1,40 @@
+# How much working cash do renewed agreements require?
+
+**E12, a matched minimum when the second and third agreements matter.** In [526](526-the-price-of-keeping-a-human-control-working-on-every-job.md) improved fit lowers the fixed cash grant to $D=Y-.0416$. A human-directed award of $4.20$ thus requires $Y\ge4.2416$ at **each** negotiation. A future opportunity to use today's calibration can make less cash sufficient now. The last negotiation has no such opportunity. Here are two answers to the liquidity question, under the same productive technology, working backup and grants at all three dates.
+
+## A shortage on the first of several orders
+
+Condition on the already acquired base rate $a$ and home $h$. Allow only $K$ in usable funds for the first late preparation, beyond $.25$ reserved for operating. At later dates enough liquid product will be available to cover the full private alternative. This can follow from renewed separate inputs or receipt and retention of enough of the first usable award. An inaccessible remainder of initial stock still counts in any full stock census. Keep the perishable and reusable alternatives, prices and deadline from 524.
+
+Spend $x=\lambda(v-a)$ to improve the rate to $v$, and $e=b^2/(2v)$ on a gross independent increment $b\le3$. The same dollars cannot fund both. If that calibration survives into the next opportunity it saves **exactly** $x$ of the next full upgrade cost. By the proof of 524, it would have been worth buying the rest of the full upgrade there anyway. Put $\mu=\delta\sigma$, $0\le\mu\le1$. The best current bid consistent with postponing private use equals the larger of the $h+2$ ready offer and
+$$
+ h+\max_{\substack{a\le v\le10,\ 0\le b\le3\\
+                  \lambda(v-a)+b^2/(2v)\le K}}
+             \left[b-\frac{b^2}{2v}-(1-\mu)\lambda(v-a)\right].       \tag{1}
+$$
+The real cash requirement includes the **whole** price of the upgrade even when the human decision values its future reuse. An unavailable promise to pay for the future savings does not meet this bill. Here and below the other one-use operators cost at least $.75$ and offer no larger combined value near the indicated minima. The fresh private base trial buys only two units of rate for $.35$, well above its maximum discounted benefit of $.252$ at even the earliest date. Price cheaper financing and long-term assignments separately if available.
+
+For a required increment $g>2$, the least $K$ in (1) minimizes $x+e$ over deals satisfying the corresponding price. With $a\ge10/3$, all relevant outputs are smaller than $v$. For each feasible $v$, the smaller root of
+$$
+             b-b^2/(2v)=g+(1-\mu)\lambda(v-a)
+$$
+is the cheapest $b$. Discard rates for which this root does not exist or exceeds three. The bill at the root simplifies to $b-g+\mu\lambda(v-a)$. The feasible rates form an interval by convexity of the perspective $b^2/v$. Write $t=b/v$. Implicit differentiation gives the sign of the bill's derivative as the sign of $\lambda-\mu\lambda t-t^2/2$. For the targets here $g>(1-\mu)\lambda a$, and $t$ is decreasing in $v$. Hence the minimum is at
+$$
+ t_*=\sqrt{2\lambda+\mu^2\lambda^2}-\mu\lambda,\qquad
+ v_*=\frac{g-(1-\mu)\lambda a}{t_*-t_*^2/2-(1-\mu)\lambda}           \tag{2}
+$$
+when feasible, or at the better feasible endpoint otherwise. This proves a minimum over divisible rates, efforts and partial purchases. The roots are interior at the targets below. A prior opportunity to convert future savings into immediately usable credit can reduce H's own peak. Its supplier then needs capital and a repayment mechanism.
+
+At $\mu=.10$, N needs rate $9.96671$ and gross output $2.94550$ for the trained alternative it could buy. E needs $9.76327$ and $2.88538$. Including activation, the least first late balances are **$.983749$ and $.695710$**, respectively. The specified E sequence therefore needs $.740710$ including its earlier deficit of $.045$, above the earlier peaks and below N by $.243039$. Later ordinary operating liquidity must still be real. These are minima for the stated *late* target conditional on the two histories. Changing the publicly known initial balance can alter the choice to sign the first trial, as in [509](509-when-less-cash-induces-more-preparation.md).
+
+## A balance ceiling at every order
+
+Now suppose $K$ limits additional preparation at **each** window, regardless of whether the previous award could be spent elsewhere. Compute $V_m(v)$ as the best independent discounted utility from an available rate $v$, with the option to invest in more calibration, use the ready order or produce as in (1). The upgrade above the underlying base survives with probability $\sigma$ after each date. Holding a better rate never costs extra, and it can be ignored. Consequently $V_m(v)\ge V_m(a)$ at $v\ge a$. The same reasoning applies when H can combine purchase with a ready operation if advantageous.
+
+On the unaugmented path, the current price compensating H for postponing private purchases is $V_m(a)-\delta V_{m-1}(a)$. Performing its best **single-window** action today and then using its new state is available. That price therefore weakly exceeds $V_1(a)$. At the last window it is exactly $V_1(a)$. Thus for the same required grant at every date the **least recurring line** is the one-date line, provided the buyers actually choose the compensated mixed arrangements throughout. This argument needs neither the numerical survival probability nor a parametric solution of the whole constrained dynamic program. It does need the monotone continuation and the absence of side effects from holding one's calibration. If an improved rate can make another supplier leave tomorrow, verify the underlying independent guarantee after that departure.
+
+Here $4.2416$ corresponds in the middle region of [495](495-when-training-reduces-the-price-of-a-later-agreement.md) to $K=.7464$ on N and $.4464$ on E. Including activation gives **$.9964 and $.6964**. H must be able to furnish these sums repeatedly, for example from a revolving working inventory. The largest H balance required along the specified E path is $.7414$ after adding previously consumed resources. A must finance its own $.010$ setup and $.016$ arming at each use, as well as the actual offers and other operating costs. The human balance required starting from scratch and the margin available for the buyer's own investment measure different bottlenecks.
+
+For the particular assignment in 526, smaller funds for independent human production restrict the aggregate feasible alternatives to the mixed operation. They cannot increase the best *combined* increment $W$ from a peer adapter in 525. H always secures its actual constrained independent value, whichever method is selected. On the all-mixed path the buyer can pay the continuation differences and obtain the rest. Thus the combined bounds proving that committed human backup beats the $.12$ adapter at full liquidity still suffice at these fixed late balances. After the equipment is bought, the same check applies to each shorter suffix with its cost sunk. In particular the unimproved peer assignment supplies no positive joint increment without the adapter at any unaugmented suffix even at full human funds. The observed menu, human acceptance on indifference and absence of an earlier binding reallocation of future bidding power are important here. Where a new method is financed out of the same constrained line as the buyer rather than H's own, one cannot simply shrink the human strategy set in this proof.
+
+A target on **new directed product** can thus require different credit lines for a first surprise shortage and a recurrent shortage even when deposits never leave the account on the chosen path. Protecting only the actual dispatch without financing the option on rejection would leave the price calculation unsupported. Conversely, if H is free to keep part of the first award for the next job and the buyer can see and use that fact, imposing the same low ceiling every time overprices a sustainable path.

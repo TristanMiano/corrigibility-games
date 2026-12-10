@@ -22,6 +22,8 @@ We distinguish terminal-goal preservation, utility-freezing preferences, policy 
 
 ## Start here
 
+- **[What can an early agreement buy people later?](research/reports/r0011-findings.md)** The eleventh round gives separate answers for working well with powerful peers, keeping a real operating right, and receiving an adequate grant people can direct. It prices the first investment and the best late substitute on both histories. [Proof guide](research/models/E12.md) · [Research map](research/MAP.md)
+
 - **[Tenth-round findings on powerful coalitions and human welfare](research/reports/r0010-findings.md)**. When does superior coordination lead two producers to govern alone? When will they pay to change what they value about the people left outside? The [model guide](research/models/E11.md) links each step to its proof.
 
 - **[Ninth-round findings on teaching a partner to do without you](research/reports/r0009-findings.md)**. Who changes when a lesson removes the teacher's leverage? Who will pay to keep an agreement alive, and which decisions will a founder leave to successors? The [research map](research/MAP.md) places these questions alongside earlier results.
@@ -57,6 +59,8 @@ Research is not an automatically scheduled service; each recurrence is explicitl
 ## Status and checks
 
 The [run index](research/runs/README.md) links the latest handoff. The summaries below record what each round established and the questions open at the time.
+
+**[R0011 is complete](research/runs/r0011.md)** with 4h 00m 18s of estimated active research, including 3h 42m 35s of theory (92.63%). Both histories reach a later bargain. Earlier practice raises people’s new grant when it leaves them able to produce independently. Joint commissioning can also make a genuine change in a lender’s priorities worth buying. The next open question is who can keep two independent sites operating after the supplier changes. See the [findings](research/reports/r0011-findings.md) and [frontier](research/runs/r0011.md#frontier).
 
 **[R0010 is complete](research/runs/r0010.md)** with 4h 00m 14s of estimated active research, including 3h 43m of theory (92.83%). The [findings](research/reports/r0010-findings.md) separate peer coordination, exclusive government and human deprivation. An earlier human right can buy a protected change in a peer's goals. Authority split among several human groups remains open.
 
