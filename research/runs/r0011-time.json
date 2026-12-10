@@ -5,15 +5,15 @@
   "floor_seconds": 14400,
   "theory_share_min": 0.75,
   "accounting": "Observed nonoverlapping UTC bounds. Active estimates deduct latency, file management, context recovery and uncertainty. Gaps and preparation, reporting and publication receive no credit.",
-  "active_seconds_estimate": 4616,
+  "active_seconds_estimate": 5592,
   "category_seconds_estimate": {
-    "theory": 4413,
+    "theory": 5389,
     "computation": 0,
     "literature": 203
   },
-  "elapsed_seconds": 5680,
-  "gap_seconds": 370,
-  "within_segment_exclusions": 694,
+  "elapsed_seconds": 6831,
+  "gap_seconds": 433,
+  "within_segment_exclusions": 806,
   "segments": [
     {
       "id": "T01",
@@ -470,6 +470,150 @@
       "exclusion": "Navigation, progress message, timing, file operations and uncertainty.",
       "artifact": "research/notes/486-the-price-of-buying-the-slot-before-the-holder-changes.md",
       "work": "Optimize the developmental calibration and advance purchase on N with a private job, bound fractional prepayments and loss of the job, and recheck original participation and timing of the cash saving."
+    },
+    {
+      "id": "T36",
+      "category": "theory",
+      "start_utc": "2026-12-10T00:12:21Z",
+      "end_utc": "2026-12-10T00:14:25Z",
+      "wall_seconds": 124,
+      "excluded_seconds": 11,
+      "active_seconds_estimate": 113,
+      "exclusion": "Progress, navigation, file operations, clock handling and uncertainty.",
+      "artifact": "research/notes/487-who-keeps-the-proceeds-of-a-more-flexible-agreement.md",
+      "work": "Derive the incumbent's joint bill, endogenous counteroffer and implementable two-step goal, including refusal priority and the late purchaser's ability to share the private rent."
+    },
+    {
+      "id": "T37",
+      "category": "theory",
+      "start_utc": "2026-12-10T00:14:25Z",
+      "end_utc": "2026-12-10T00:16:09Z",
+      "wall_seconds": 104,
+      "excluded_seconds": 9,
+      "active_seconds_estimate": 95,
+      "exclusion": "Progress, clock, file operations and estimation margin.",
+      "artifact": "research/notes/487-who-keeps-the-proceeds-of-a-more-flexible-agreement.md",
+      "work": "Solve the attainable bill with a binding matching line and reoptimize the later-only assignment, initial job, working capital, calibration and carried purchase when B can contribute to conversion out of future gain."
+    },
+    {
+      "id": "T38",
+      "category": "theory",
+      "start_utc": "2026-12-10T00:16:09Z",
+      "end_utc": "2026-12-10T00:17:59Z",
+      "wall_seconds": 110,
+      "excluded_seconds": 10,
+      "active_seconds_estimate": 100,
+      "exclusion": "Progress, recording, file handling and uncertainty.",
+      "artifact": "research/notes/487-who-keeps-the-proceeds-of-a-more-flexible-agreement.md",
+      "work": "Maximize the original signer's gain subject to later human consent, alternative funding and control dates, compare the human proposer, and separate the matching line, welfare and stock shares."
+    },
+    {
+      "id": "T39",
+      "category": "theory",
+      "start_utc": "2026-12-10T00:18:09Z",
+      "end_utc": "2026-12-10T00:20:18Z",
+      "wall_seconds": 129,
+      "excluded_seconds": 9,
+      "active_seconds_estimate": 120,
+      "exclusion": "Clock, navigation, progress, file operations and uncertainty.",
+      "artifact": "research/notes/488-can-users-name-a-price-before-anyone-takes-control.md",
+      "work": "Derive the feasible price of a voluntary human acceptance restriction under operator-by-operator reversals, a real late supply window and costly public withdrawal of capacity. Distinguish a ready fallback from one relying on a takeover."
+    },
+    {
+      "id": "T40",
+      "category": "theory",
+      "start_utc": "2026-12-10T00:20:18Z",
+      "end_utc": "2026-12-10T00:21:46Z",
+      "wall_seconds": 88,
+      "excluded_seconds": 10,
+      "active_seconds_estimate": 78,
+      "exclusion": "Clock, file operations, source navigation and estimation margin.",
+      "artifact": "research/notes/488-can-users-name-a-price-before-anyone-takes-control.md",
+      "work": "Invert all feasible waivers, optimize approval thresholds and individual expenditures with a capacity clock, and compare early public and private inducements to a coordinator with competing human co-funding."
+    },
+    {
+      "id": "T41",
+      "category": "theory",
+      "start_utc": "2026-12-10T00:21:46Z",
+      "end_utc": "2026-12-10T00:22:32Z",
+      "wall_seconds": 46,
+      "excluded_seconds": 9,
+      "active_seconds_estimate": 37,
+      "exclusion": "Progress, file operations and timing margin.",
+      "artifact": "research/notes/488-can-users-name-a-price-before-anyone-takes-control.md",
+      "work": "Distinguish an opening order tied to the original setup from transferable stock, reprice every response after receipt and solve the switch of sponsoring configuration at the new opening price."
+    },
+    {
+      "id": "T42",
+      "category": "theory",
+      "start_utc": "2026-12-10T00:22:36Z",
+      "end_utc": "2026-12-10T00:24:47Z",
+      "wall_seconds": 131,
+      "excluded_seconds": 10,
+      "active_seconds_estimate": 121,
+      "exclusion": "Progress, clock, file operations and estimation margin.",
+      "artifact": "research/notes/489-how-cheap-must-refusal-be-to-replace-a-new-interest.md",
+      "work": "Compose physical refusal, later appointment and response before every purchase, test early capacity retirement against adaptive minimum claims and verify the original owner's late conversion incentive."
+    },
+    {
+      "id": "T43",
+      "category": "theory",
+      "start_utc": "2026-12-10T00:24:47Z",
+      "end_utc": "2026-12-10T00:26:02Z",
+      "wall_seconds": 75,
+      "excluded_seconds": 9,
+      "active_seconds_estimate": 66,
+      "exclusion": "Clock, short algebra check, file operations and uncertainty.",
+      "artifact": "research/notes/489-how-cheap-must-refusal-be-to-replace-a-new-interest.md",
+      "work": "Optimize the actual prices over ordinary investment, a new appointment, simultaneous use of both and activation after development. Locate the peak complementarity and solve the supplement and rejection boundaries."
+    },
+    {
+      "id": "T44",
+      "category": "theory",
+      "start_utc": "2026-12-10T00:26:02Z",
+      "end_utc": "2026-12-10T00:26:45Z",
+      "wall_seconds": 43,
+      "excluded_seconds": 8,
+      "active_seconds_estimate": 35,
+      "exclusion": "Timer, file operations and estimation margin.",
+      "artifact": "research/notes/489-how-cheap-must-refusal-be-to-replace-a-new-interest.md",
+      "work": "Invert the human target on the realized developmental path, solve the liquidity jump at loss of the ordinary option, and compare the tied calibration, total setup and transfer-adjusted peak."
+    },
+    {
+      "id": "T45",
+      "category": "theory",
+      "start_utc": "2026-12-10T00:26:45Z",
+      "end_utc": "2026-12-10T00:28:29Z",
+      "wall_seconds": 104,
+      "excluded_seconds": 9,
+      "active_seconds_estimate": 95,
+      "exclusion": "Progress, timer, file operations and uncertainty.",
+      "artifact": "research/notes/490-who-knows-whether-the-price-will-hold.md",
+      "work": "Solve unknown versus privately known intervention efficacy with a paid reversible inquiry, derive the mixed offer/inspection equilibrium and rule out lower positive on-path quotes."
+    },
+    {
+      "id": "T46",
+      "category": "theory",
+      "start_utc": "2026-12-10T00:28:29Z",
+      "end_utc": "2026-12-10T00:29:54Z",
+      "wall_seconds": 85,
+      "excluded_seconds": 9,
+      "active_seconds_estimate": 76,
+      "exclusion": "Progress, clocks, file operations and estimation margin.",
+      "artifact": "research/notes/490-who-knows-whether-the-price-will-hold.md",
+      "work": "Derive the supplier's public incentive to acquire information and the net reliability thresholds, check when a high inspection option leads to blind purchase, and solve a candidate equilibrium under secret acquisition."
+    },
+    {
+      "id": "T47",
+      "category": "theory",
+      "start_utc": "2026-12-10T00:29:54Z",
+      "end_utc": "2026-12-10T00:30:43Z",
+      "wall_seconds": 49,
+      "excluded_seconds": 9,
+      "active_seconds_estimate": 40,
+      "exclusion": "Numerical spot check, clock, file operations and uncertainty.",
+      "artifact": "research/notes/490-who-knows-whether-the-price-will-hold.md",
+      "work": "Prove the overlap of no inspection and secret acquisition equilibria, check hidden deviations and derive the expense a supplier voluntarily bears to set a certain early price before resolution."
     }
   ]
 }

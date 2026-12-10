@@ -1,0 +1,102 @@
+# Who keeps the proceeds of a more flexible agreement?
+
+**E12, wider negotiation in both histories.** A producer that signs a strong commitment to human provision may still prefer a division that also brings it business. What can the initial signers collect when a private job for the producer is cheaper for the incumbent than a comparable grant to the human users? Give H the ability to make a last real counteroffer to the producer, and also let H bargain for a share of the proceeds on a late purchase **without** early collaboration. This test gives an example where early and late funding differ sharply and where nearly the full welfare gain can go to someone other than H.
+
+## The joint bill after an appointment
+
+Use the one-use market of [479](../notes/479-the-same-human-target-with-and-without-an-early-agreement.md) and the kind of private work in [486](../notes/486-the-price-of-buying-the-slot-before-the-holder-changes.md). Write $m=h+3$ for maximum attainable independent use. Let $D$ be the actual human award after the operating charge, $s\in[0,L]$ the *net* private product received by the appointed B from a competing job for A, and $\lambda s$ its cost to A. Take $0<\lambda<1$. Include remaining capacity, consumption of work, supervision and activation on those jobs in these prices. A price advantage in this direction can arise when A and B have complementary uses for the same time slot. The limit $L$ charges the scarcity of that opportunity. Initially no conditional return sale from B to A is needed.
+
+A can always offer $m$ to H, without a job, and get the activation. On this branch H cannot force more than $m$ by investing in independent work. Use the stated price bound on other ways to refuse. Thus, with deterministic usable proposals and a price-minimizing incumbent,
+$$
+                            D+\lambda s\le m.                         \tag{1}
+$$
+If the operation instead charges B real expense $t$ and produces at most $\lambda t$ for A, replace $s$ by B's **net** earnings. Wasted work undertaken by B can only weaken the bound on the original owner's receipts. The bound applies to any new goal whatever its complexity within this arrangement. It requires that H has not already acquired a separate power to bind rejection above $m$. We account for that device below.
+
+Here is an implementation on the boundary when $s>0$, $d=m-\lambda s$ exceeds H's net alternative without the slot, and all the required advances and counteroffers can be made. Specify a high benefit $b$ for $D\ge m$. Give credit for effective provision as in [484](../notes/484-a-lottery-can-make-the-sponsor-pay-even-on-certain-service.md), covering B's cost when it actually completes an otherwise missing independent alternative to $m$. A benefit paid on mere expense would give new opportunities for diversion. This credit gives B current value $b$ for building the alternative and likewise for retaining its processing upon a sufficiently high ordinary grant. Let there be a second step in the criterion, giving $b-r$ for $d\le D<m$, with $r\ge0$, and no outcome benefit below $d$. Add private product at unit weight. Make B unwilling to pay A to provide the award as in 479. Use $b>L$ and enough to reverse the ranking of costly provision against no award. The high benefit and the step are values of actual use, including service from the incumbent. B's ranking over outcomes without any peer job has changed.
+
+The last procedure matters.
+
+1. A places a real human offer $y$ and a proposed private job worth $q$ to B. It can avoid making the job available. Any prior human floor is honored. Either side can suggest terms earlier. B can still choose the other operation instead of the private job.
+2. H can propose an immediate payment $x$ to B for completing the independent work. H can withhold the input unless the work is chosen, and cannot subsequently recover it from a completed operation. B cannot collect $x$ while using the slot for the other job. Give H the final chance to offer this input after seeing the quoted job and while the slot is still usable. A can cover a successful rival operation with $m$ as usual. A cannot post a different *private* job after the slot's use. H's common activation charge is set aside.
+3. B acts. A can still increase a direct grant. H uses its best actual offer. Use private job take-up on B's tie at the last response, and let H abstain from a useless or merely indifferent counteroffer. At an equal bill let A take the negotiated split when comparing attainability. A slightly smaller private demand gives it strict savings.
+
+Consider $d\le y<m$. B would accept the private job only at $q\ge r+x$ when H offers $x$ for the other task. H would pay up to $m-y$ for the difference. If H can fund this, A has to post at least
+$$
+                             q=r+m-y                                \tag{2}
+$$
+to induce actual work on its job. Otherwise H can pay just above the difference when needed and will get a strictly better result. With no smallest such payment in a continuum, use a grid and the corresponding adjacent quotes, or give a competing human order priority at a positive tie. A willing positive tie at equal payoff for H must also be specified. A price below $d$ fails when $b>L$. The least bill within the intermediate interval is at its **lower** endpoint. In fact
+$$
+                   y+\lambda(r+m-y)=(1-\lambda)y+\lambda(r+m)
+$$
+increases in $y$. Set $r=(1-\lambda)s$. Then (2) at $d$ is exactly $s$, and the bill equals $m$. Take the tie as stated or decrease $r$ by a small amount to approximate it strictly. Even if H makes the last human bid only when it would win strictly, the continuous boundary is obtained in the limit. For exact continuous choices below we give H's positive counteroffer priority at equal value for B and let H keep $y$ at its own indifference. At $q=r$ and $x=0$, give immediate independent work priority when a positive price difference remains. This removes the need to make a least strictly positive payment.
+
+On the exact boundary the extra cash H could need to bid covers **$m-d$**, although it makes no such expenditure. When H has less, replace $m-y$ by the cash bound in (2), with priority for the job on an exactly matched, exhausted line if necessary. A job that wins a contest against an unfunded human bid can be much cheaper. If a party can instead make the slot accept a conditional payment enforceable after A raises its offer, or A can commit never to propose such a job, the opportunity is different. In particular, if precommitment to direct dealings costs less than the saving in the price before an appointment, the late purchaser's ability to sell a prospective job needs rechecking.
+
+With a known amount $k$ of cash available for the last counteroffer, set instead
+$$
+                      r=s-\min(k,\lambda s).
+$$
+This remains nonnegative. Give B's job priority when the actual positive cash limit binds at equality strictly below $m-y$, and independent work priority at $q=r,x=0$ only when H has a positive line to bid with. With zero cash use job priority. These conventions give $q=r+\min(k,m-y)$ and the same boundary $s$ at $d$. The bill increases in $y$ on both portions of this expression. The result is also the limit with unfavorable priority and a small reduction in $r$. An applied version demanding a strict profit should keep positive slack. The equality argument uses the ability to see whether the matching capacity is exhausted. A pricing rule with permanent priority for the job and a small tick gives the same limiting comparison without that observation.
+
+There are two important tests of this design.
+
+* Extra human work that lowers B's cost of providing the alternative does not raise B's reservation **utility** above $b$ under full credit. It can make it possible to reach $m$ directly without B. That costs H at least $9/4.8$ on the best ordinary rate, and is unprofitable at the quoted awards. Extra spending out of the matching line can reduce the private job price but cannot raise $d$ while the full-capacity task remains feasible. A different ability to tie H's own acceptance is priced separately. If H can promise a transfer merely for **revising** B's goal, on an ample line the old interest at the negotiated split is worth $b+s-r=b+m-d$. An outcome at $m$ without the job needs the very gain $m-d$ to compensate B. A simple bilateral offer therefore leaves H no positive profit from such revision.
+* At $\lambda\ge1$, with ample matching funds and an interest in $m$ at least as strong as in any $d<m$, the term $m-y$ alone makes paying for a job at least as costly as giving $m$. This is a protection for H when it has both the ability and the last chance to compensate B. Outcomes on a cost tie or with insufficient funds require their own comparison. If the job can be concluded before any such counteroffer, even the term $m-y$ can disappear.
+
+## Let H claim the proceeds on N
+
+Use the stocks of 479 and $\lambda=0.8,L=1$. A still has the earlier chance from 486 to hire the **unchanged** B for $s_0\in[0,1]$. This first posting uses accelerated placement at a cost **one** per unit, while a later job costs $0.8$. A's ability to place the latter after conversion remains a real option. No promise to refrain from it binds. Only one job uses the slot. Use $0.04$ in carrying cost to make an independent whole assignment before the late negotiation. H can choose its calibrated home value and can buy later through a joint configuration. B can provide an input from its $0.50$ liquid stock **at** the conversion and has no second means of assigning away the goods from its future job. A later contingent forwarding service would expand the menu. H can also pay B. Let $x$ be the net contribution to H in this transaction, so the parties have to finance $p-x$ and $x$ respectively if $x\ge0$, where $p=0.75$. The private job gives B no independent right against H's receipt.
+
+The old owner consents to conversion only if $s-x\ge s_0$. Given (1), the best net return H can demand from such an assignment is bounded by
+$$
+ \begin{split}
+ V(s_0)&=m-p-\lambda s_0+(1-\lambda)\min(0.50,1-s_0),\\
+ x_*&=\min(0.50,1-s_0),\qquad s_*=s_0+x_* .                        \tag{3}
+ \end{split}
+$$
+Indeed $D-p+x\le m-p-\lambda s_0+(1-\lambda)x$, increasing in $x$. Equality is attainable with the design above whenever $K\ge p-x_*$ after reserving the human run expense. Use $k=K-p+x_*$ and $d=m-\lambda s_*$. These prices stay above the alternative net price of at most four at $m=5$. H can actually propose the application and its terms at the late cutoff. If an earlier human floor is already at or above the necessary price, H can simply take it. Otherwise it is below $d$ and does not keep A from implementing the split. In the example it is sufficient to use this argument at prices below $V(s_0)$.
+
+At ample balances the incumbent can pay $V(0)=4.35$ directly to H. Making the initial job proposal and preempting the purchase instead costs at least $V(s_0)+s_0$. This increases from $4.35$ to $4.45$ up to $s_0=0.5$, then stays at $4.45$. If there are other choices for H, A must cover the larger value. Actually inducing purchase on the boundary costs $m=5$. More generally the cheapest accepted appointment returning H at least $V(s_0)$ net has bill at least $V(s_0)+p-x+\lambda(s_0+x)\ge m$ under these terms. Therefore **A gives H $4.35$ and B earns zero**. Independent rights and the gate still give at most four net. Without calibration deferred conversion can yield at most $4.25$. The calibration for $0.05$ is worthwhile. Independent whole acquisition in advance also gives at most $4.35-0.04$ with calibration and the same possible contribution by B. No part prepayment can improve the bound in (3) net of its cost or increase B's liquid stock. H's all-date value is now $4.30$.
+
+What prevents the lower bound on working cash from falling to $0.25$ plus activation? If $0.25\le K<0.75$, A can offer a first job just above $1-(0.75-K)=0.25+K$. No affordable $x$ can then leave the old holder its outside value, even with a full later job. The gate is unaffordable and the best other price is $Y_0(K)=2+\sqrt{4.8K}-K$ as in 486. The total bill to A approaches
+$$
+                    2.25+\sqrt{4.8K}<4.15 .
+$$
+This beats **any** price providing $4.20$ to H. If $K<0.25$, even the maximum contribution cannot fund the conversion. At $K=0.75$ (3) is again affordable at every earlier job. Thus the least required late balance remains **one including activation**. This statement prices the late market with A able to post first at the realized development history. If the first job had no accelerated placement cost and cost only $0.8s_0$, even at ample balances the cheapest initial post could change. In (3) the sum $V(s_0)+0.8s_0$ is first constant, then decreasing. With competing floor four, $s_0=0.4375$ gives the same minimum $4.35$ as zero at the calibrated balance. Human terms on ties can therefore matter even with full funding.
+
+## Reoptimize the early design
+
+Return to E. The first product is worth $0.70$ to B for a common input of $0.10$. H's input costs $0.50$ and gives it $0.10$ in earlier goods. B can choose the criterion or a comparably capable ordinary controller. Use complete setup prices $c=0.15$ and $0.25$ respectively, as in 479. Let $u$ be B's additional **net** contribution to H. The still transferable stock limits $u\le0.40-c$. A job produced after the last opportunity for a transfer cannot fund it. Count transfers in both directions, and require no extra credit in the calculation. In particular H can offer B supplementing work but cannot collect the later income unless a real way to do so is available. A enters only after calibration has closed.
+
+The early H participation test against the new N value is
+$$
+                            D+u\ge4.75                               \tag{4}
+$$
+with calibration, and $D+u\ge4.70$ without. Charge any added operation expense to its payer. In the calibrated case (1) gives an upper bound on B's **original** gain
+$$
+       0.60-c-u+s
+               \ \le\ 0.60-c-u+(0.05+u)/0.8 .                       \tag{5}
+$$
+Additional uncompensated human costs only decrease this bound. Transfers to B also raise the minimum required human price. With no calibration, $m=4.70$ and the numerator $0.05+u$ becomes $u$. These bounds refer to the slot. A separate binding acceptance restriction at $1.50$ would net H at most four, and even the full early balance available for transfers cannot then secure participation. Independent purchases without an early whole appointment give at most $4.80-0.75+0.10=4.15$ before charging calibration and the first transaction. This upper bound gives them even the entire original $0.50$ as possible input to (3), in addition to an early supplement of at most $0.40$. They fall short too. Partial commitments at those prices cannot close the gap. An option cheaper than the quoted whole appointment must be compared afresh.
+
+The right side of (5) increases in $u$, and at its maximum strictly decreases in $c$. When B has the last early proposal, it therefore **spends all its transferable balance**. Use $c=0.15,u=0.25$. Specify
+$$
+                d=4.50,\qquad s=0.375,\qquad r=0.075 .
+$$
+Use $b=5$ and condition both interests and work credit on actual calibration of the relevant process. This makes the uncalibrated service less desirable for B, and ensuring the calibrated route remains valuable for H. Without that condition the second step could continue to pay even when $m$ was impossible and H preferred to skip preparation. H strictly chooses the calibration here. It retains $1.35$ beyond activation, more than enough to finance $m-d=0.30$ in the counteroffer. The incumbent gives H $4.50$, gives B a job worth $0.375$ and expends $4.80$ in total. B's initial gain is $0.575$, above $0.45$ for the old full-grant criterion. The upper bound for an ordinary mechanism priced at $0.25$ is $0.45$ under (5). H receives its **exact participation value** $4.30$. Use the stated ties for the selected equilibrium. Hardware that merely checks a grant can be cheaper than either implementation. The example establishes the effect of negotiated terms conditional on prices.
+
+| Actual proposal rights | D | Supplement from B | Later private job | H value over both dates | Original B gain |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| No first project, independent development | 4.35 | 0 | 0 | 4.30 | 0 |
+| B prices first deal, H accepts indifference | 4.50 | 0.25 | 0.375 | 4.30 | 0.575 |
+| H prices first deal instead | 4.80 | 0.25 | 0 | 4.60 | 0.20 |
+
+For the final row give H the same physically configurable opportunity to release a complete paired operation at the first cutoff, with no unobserved substitution. H chooses full service and the largest early transfer. No other feasible terms can beat $m+0.25$ before costs, B still accepts **strictly** and the best ordinary cap is lower. For example, an approval station with a single remaining operation may be configured by the party with the last input, and the other party can supply or withhold its part. Giving that power to H rather than to B needs an actual allocation of the last configuration right. If H can spend a nonrecoverable amount to secure it in advance and B cannot undo this, the privately profitable range against the second row is below $0.30$, subject to available balances and any effect on the later matching line. B would spend up to $0.375$ of private value to prevent the switch if it could finance this and retain its desired terms. A purchase that uses its scarce early balance changes (5).
+
+Equations (4)–(5) give an additional way to see the fragility of the exact tie. For an agreed surplus of $\epsilon>0$ to H, raise $d$ by $\epsilon$, reduce $s$ by $\epsilon/0.8$ and set $r$ again. Both parties then gain for small $\epsilon$. This is feasible, not an optimum with an unrestricted last B offer and take-up at indifference. A share **guaranteed** by a party's power to refuse, its opportunity to make the last offer and a preferred tie among equally profitable offers must be reported separately.
+
+On the middle row at the realized history, even a zero line for the final counteroffer still gives H $4.50$. The criterion is already set at $r=0.075$. With no line A would have to pay only $0.075$ for the job, and any smaller human grant would still require more than the feasible private payment. Thus $0.25$ suffices for the common human target. Preserving the actual **private** income at the same terms against A's response requires another $0.30$. If both signers must plan for a known lower line, the adjustment of $r$ above is available when the new amount and control can be certified. With $u$ usable in the paired input, the least H starting stock along the stated purchases is $0.25+0.05+0.25=0.55$ for human provision and $0.85$ with the actual matching line, compared with $1.05$ on N. B needs all $0.50$ initially and usable processing later. Requiring H to fund the entire first use before receiving the supplement would raise an intermediate cash demand. The actual setup, calibration and operation work still totals $1.05$ on E versus $0.30$ on N. The supplemental transfer redistributes goods. The middle row also turns $0.30$ of A's productive resources into $0.375$ for B, already reflected in their accounts.
+
+At the census of 479, complete holdings $(H,B,A)$ are $(6.20,2,9.15)$ on N and $(6.10,1.875,8.70)$ on that E row. The first use has also supplied the $0.10$ already consumed by H. The later grants alone are about $25.1\%$ and $27.0\%$ of the respective totals. H's larger grant, smaller required line, equal all-date evaluation and smaller remaining stock can all be true at once.
+
+The enlarged comparison depends on a real separation of control dates. A distinct ability to dictate H's later acceptance, to reserve a job while preventing new offers, to collect B's eventual proceeds, to offer on human calibration itself or to reassign the processor can change either side of the comparison. The incumbents are willing to pay the common high bill here because they have no cheaper departure. A high-value human activation and the ability of H or B to set terms are separate burdens. The procedure used to preserve the latter is a natural place to look for a cheaper way to obtain the former.
