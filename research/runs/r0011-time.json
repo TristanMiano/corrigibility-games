@@ -5,15 +5,15 @@
   "floor_seconds": 14400,
   "theory_share_min": 0.75,
   "accounting": "Observed nonoverlapping UTC bounds. Active estimates deduct latency, file management, context recovery and uncertainty. Gaps and preparation, reporting and publication receive no credit.",
-  "active_seconds_estimate": 7302,
+  "active_seconds_estimate": 7989,
   "category_seconds_estimate": {
-    "theory": 7099,
+    "theory": 7745,
     "computation": 0,
-    "literature": 203
+    "literature": 244
   },
-  "elapsed_seconds": 8861,
-  "gap_seconds": 570,
-  "within_segment_exclusions": 989,
+  "elapsed_seconds": 9710,
+  "gap_seconds": 652,
+  "within_segment_exclusions": 1069,
   "segments": [
     {
       "id": "T01",
@@ -830,6 +830,102 @@
       "exclusion": "Progress, clock, file operations and uncertainty.",
       "artifact": "research/notes/496-can-the-first-small-job-pay-for-the-next-step.md",
       "work": "Price financing prefixes, stocks and incidence of the changed distribution, solve the last privately and collectively funded start dates, and derive a chosen deal worsening both later comparisons once an early alternative becomes cheap."
+    },
+    {
+      "id": "T66",
+      "category": "theory",
+      "start_utc": "2026-12-10T01:05:21Z",
+      "end_utc": "2026-12-10T01:07:23Z",
+      "wall_seconds": 122,
+      "excluded_seconds": 11,
+      "active_seconds_estimate": 111,
+      "exclusion": "Clock, progress, file operations and uncertainty.",
+      "artifact": "research/notes/497-how-much-working-skill-has-to-survive.md",
+      "work": "Bound the effect of correlated loss of experience, price voluntary protection of working capability, and solve supplier inspection versus several public prices when only H initially knows the result."
+    },
+    {
+      "id": "T67",
+      "category": "theory",
+      "start_utc": "2026-12-10T01:07:23Z",
+      "end_utc": "2026-12-10T01:08:49Z",
+      "wall_seconds": 86,
+      "excluded_seconds": 10,
+      "active_seconds_estimate": 76,
+      "exclusion": "Progress, timer, arithmetic, file operations and uncertainty.",
+      "artifact": "research/notes/497-how-much-working-skill-has-to-survive.md",
+      "work": "Solve the private preparation and inspection mixture, compare visible investment and stop decisions at every completed prefix, and price entry and sponsor intervention at the earlier choice rather than only the later subgame."
+    },
+    {
+      "id": "T68",
+      "category": "theory",
+      "start_utc": "2026-12-10T01:08:49Z",
+      "end_utc": "2026-12-10T01:10:18Z",
+      "wall_seconds": 89,
+      "excluded_seconds": 9,
+      "active_seconds_estimate": 80,
+      "exclusion": "Time, finite enumeration check, file operations and uncertainty.",
+      "artifact": "research/notes/497-how-much-working-skill-has-to-survive.md",
+      "work": "Optimize a selective verified-claim challenge with deposits, re-solve all public copy and stopping choices, and price who would establish it at the selected state distribution."
+    },
+    {
+      "id": "T69",
+      "category": "theory",
+      "start_utc": "2026-12-10T01:10:28Z",
+      "end_utc": "2026-12-10T01:12:32Z",
+      "wall_seconds": 124,
+      "excluded_seconds": 10,
+      "active_seconds_estimate": 114,
+      "exclusion": "Progress, clock, file operations and estimation margin.",
+      "artifact": "research/notes/498-when-the-early-provider-owns-a-share-of-the-later-rent.md",
+      "work": "Solve the ownership-weighted dynamic consent recursion, derive the all-suffix condition, and examine the incentives for negotiated restraint, including why later supply must still have a credible minimum."
+    },
+    {
+      "id": "T70",
+      "category": "theory",
+      "start_utc": "2026-12-10T01:12:32Z",
+      "end_utc": "2026-12-10T01:15:05Z",
+      "wall_seconds": 153,
+      "excluded_seconds": 13,
+      "active_seconds_estimate": 140,
+      "exclusion": "Progress, editing, time operations and uncertainty.",
+      "artifact": "research/notes/498-when-the-early-provider-owns-a-share-of-the-later-rent.md",
+      "work": "Prove the best attainable prefix under stated refusal bounds, construct a negotiated two-output criterion for a continuing purchaser and bound the weight needed to withstand voluntary later amendments."
+    },
+    {
+      "id": "T71",
+      "category": "theory",
+      "start_utc": "2026-12-10T01:15:05Z",
+      "end_utc": "2026-12-10T01:15:37Z",
+      "wall_seconds": 32,
+      "excluded_seconds": 7,
+      "active_seconds_estimate": 25,
+      "exclusion": "Clock, file operations and uncertainty.",
+      "artifact": "research/notes/498-when-the-early-provider-owns-a-share-of-the-later-rent.md",
+      "work": "Check which future shareholders can pay to displace even one job, including illiquid shares and earlier credit. Construct a full-owner repair via productivity and re-evaluate acquisition of stronger late authority."
+    },
+    {
+      "id": "T72",
+      "category": "theory",
+      "start_utc": "2026-12-10T01:15:44Z",
+      "end_utc": "2026-12-10T01:17:35Z",
+      "wall_seconds": 111,
+      "excluded_seconds": 11,
+      "active_seconds_estimate": 100,
+      "exclusion": "Progress, algebra check, timing, file operations and uncertainty.",
+      "artifact": "research/notes/499-the-last-date-and-the-last-capability-stage.md",
+      "work": "Prove the sale cutoff with a matchable net but unmatchable gross fallback. Derive date and capability boundaries, launch times and the opportunity cost of delaying a now-available service."
+    },
+    {
+      "id": "L04",
+      "category": "literature",
+      "start_utc": "2026-12-10T01:17:52Z",
+      "end_utc": "2026-12-10T01:18:42Z",
+      "wall_seconds": 50,
+      "excluded_seconds": 9,
+      "active_seconds_estimate": 41,
+      "exclusion": "Web and file latency, clock, navigation and uncertainty.",
+      "artifact": "research/notes/500-what-a-working-local-copy-requires.md",
+      "work": "Examine first-party ALMA and STScI documentation on reproducible processing, access, version migration and limits of offline capability. Translate those facts into tests of the actual independent use."
     }
   ]
 }
