@@ -5,15 +5,15 @@
   "floor_seconds": 14400,
   "theory_share_min": 0.75,
   "accounting": "Observed nonoverlapping UTC bounds. Active estimates deduct latency, file management, context recovery and uncertainty. Gaps and preparation, reporting and publication receive no credit.",
-  "active_seconds_estimate": 3892,
+  "active_seconds_estimate": 4616,
   "category_seconds_estimate": {
-    "theory": 3689,
+    "theory": 4413,
     "computation": 0,
     "literature": 203
   },
-  "elapsed_seconds": 4687,
-  "gap_seconds": 311,
-  "within_segment_exclusions": 484,
+  "elapsed_seconds": 5680,
+  "gap_seconds": 370,
+  "within_segment_exclusions": 694,
   "segments": [
     {
       "id": "T01",
@@ -386,6 +386,90 @@
       "exclusion": "Retrieval latency, selection and formatting of source excerpts, clock and uncertainty.",
       "artifact": "research/notes/482-a-small-visible-controller-and-the-limits-of-the-evidence.md",
       "work": "Check what the seL4 project established and assumed, and compare RFC 9334's appraisal and timing model with the conditions needed for a live authority."
+    },
+    {
+      "id": "T29",
+      "category": "theory",
+      "start_utc": "2026-12-09T23:55:50Z",
+      "end_utc": "2026-12-09T23:58:52Z",
+      "wall_seconds": 182,
+      "excluded_seconds": 11,
+      "active_seconds_estimate": 171,
+      "exclusion": "Status, clock and file operations and uncertainty.",
+      "artifact": "research/notes/483-can-the-supplier-buy-the-right-to-randomize-the-grant.md",
+      "work": "Optimize a binding lottery against every bounded nondecreasing human interest. Solve endogenous user investment and price preemption before and after a conversion, including an intervening commitment."
+    },
+    {
+      "id": "T30",
+      "category": "theory",
+      "start_utc": "2026-12-09T23:58:52Z",
+      "end_utc": "2026-12-10T00:00:13Z",
+      "wall_seconds": 81,
+      "excluded_seconds": 9,
+      "active_seconds_estimate": 72,
+      "exclusion": "Status, clock and file operations and uncertainty.",
+      "artifact": "research/notes/483-can-the-supplier-buy-the-right-to-randomize-the-grant.md",
+      "work": "Solve the benefit needed for a five-percent shortfall limit after reopening, compare ordinary-price displacement and high-goal selection, and recompute matched minimum balances."
+    },
+    {
+      "id": "T31",
+      "category": "theory",
+      "start_utc": "2026-12-10T00:00:13Z",
+      "end_utc": "2026-12-10T00:02:12Z",
+      "wall_seconds": 119,
+      "excluded_seconds": 9,
+      "active_seconds_estimate": 110,
+      "exclusion": "Progress update, file handling, clock and uncertainty.",
+      "artifact": "research/notes/484-a-lottery-can-make-the-sponsor-pay-even-on-certain-service.md",
+      "work": "Optimize joint random waivers and private payments, construct actual certainty at a prohibitive founder cost, and derive a repair by crediting effective independent provision."
+    },
+    {
+      "id": "T32",
+      "category": "theory",
+      "start_utc": "2026-12-10T00:02:12Z",
+      "end_utc": "2026-12-10T00:04:37Z",
+      "wall_seconds": 145,
+      "excluded_seconds": 12,
+      "active_seconds_estimate": 133,
+      "exclusion": "Progress, editing, clock and file operations and uncertainty.",
+      "artifact": "research/notes/485-how-robust-is-credit-for-a-working-alternative.md",
+      "work": "Jointly bound the end user's shortfall and original sponsor's loss under approximate response, then verify robust consent and late financing bounds for a pair of later deals."
+    },
+    {
+      "id": "T33",
+      "category": "theory",
+      "start_utc": "2026-12-10T00:04:37Z",
+      "end_utc": "2026-12-10T00:06:51Z",
+      "wall_seconds": 134,
+      "excluded_seconds": 10,
+      "active_seconds_estimate": 124,
+      "exclusion": "Progress, clocks and artifact operations and uncertainty.",
+      "artifact": "research/notes/486-the-price-of-buying-the-slot-before-the-holder-changes.md",
+      "work": "Solve pre-conversion slot hiring with an active counteroffer, scarce funds, a price grid and voluntary upper reserve pricing. Derive the case in which a dormant restriction restores the late option."
+    },
+    {
+      "id": "T34",
+      "category": "theory",
+      "start_utc": "2026-12-10T00:06:51Z",
+      "end_utc": "2026-12-10T00:09:40Z",
+      "wall_seconds": 169,
+      "excluded_seconds": 147,
+      "active_seconds_estimate": 22,
+      "exclusion": "Exclude compaction, context recovery, file and time handling.",
+      "artifact": "research/notes/486-the-price-of-buying-the-slot-before-the-holder-changes.md",
+      "work": "Derive how the possible late private job changes the decision to calibrate and the price for a purchase before the incumbent can make an offer."
+    },
+    {
+      "id": "T35",
+      "category": "theory",
+      "start_utc": "2026-12-10T00:09:48Z",
+      "end_utc": "2026-12-10T00:11:32Z",
+      "wall_seconds": 104,
+      "excluded_seconds": 12,
+      "active_seconds_estimate": 92,
+      "exclusion": "Navigation, progress message, timing, file operations and uncertainty.",
+      "artifact": "research/notes/486-the-price-of-buying-the-slot-before-the-holder-changes.md",
+      "work": "Optimize the developmental calibration and advance purchase on N with a private job, bound fractional prepayments and loss of the job, and recheck original participation and timing of the cash saving."
     }
   ]
 }

@@ -1,0 +1,89 @@
+# The price of buying the slot before the holder changes
+
+**E12, a challenge to the late-only benchmark.** A sponsor that would refuse to abandon people after changing its objective can still want an ordinary private job **before** changing. Let the incumbent make that offer when H wants a conversion. The cost of paying the incumbent's rival may be high, yet a small real job can prevent the purchase when H is short of funds. We also examine the first owners' incentive to sign in anticipation of the payment.
+
+## A real opportunity to hire B
+
+Use the deterministic market of [479](../notes/479-the-same-human-target-with-and-without-an-early-agreement.md). While B is still disinterested, A can post an alternative operation with value $s$ to B net of using its slot otherwise, at expense $\lambda s$ to A, $\lambda>0$. A local collaboration could use the same processing time as a human assignment. The job must consume that resource or be otherwise conditional on no sale of the competing use. It is launched at the same last physical decision as the conversion. B can then choose between jobs, each with the necessary input present. H sees the offered operation while it can still match its value. No payer can take away a committed input while the other is choosing. A has exactly one such last posting. A fully separate task that B can take in either case would raise neither the reservation price nor the risk of exclusion.
+
+Initially H has $K$ usable late funds **after** setting aside the common run cost. The whole conversion costs $p$ to prepare, and H can provide B additional value unit for unit. It can do that only with actual available funds. A counteroffer by H covering $s$ wins a tie. Once accepted the new criterion in 479 gives gross human output $m$ on a prompt offer, and B retains the rest of its processing on this path. If the incumbent has already posted at least $m$, H has no reason to acquire it. Take an equally powerful ordinary service through that same slot at a weakly higher price, subject to the same competing demand. Other means of raising A's bid that do not require this slot contribute a price $Y_0(K)$ in the absence of the conversion. Use the optimal stand-alone value with the available funding and real receipt, as in 477. If some independent supplier can also sell a full option, include it there.
+
+Assume $K\ge p$ and $U=m-p>Y_0(K)$. Put $Z=K-p$, $\Delta=U-Y_0(K)$. If B can accept only whole assignments, H can match the private offer and prepare the conversion exactly when $s\le Z$. The credible net price due to this option is then $U-s$. The price paid to people under the best initial offer by A at fixed $s$ is
+$$
+       Y(s)=
+          \begin{cases}
+             \max(Y_0(K),U-s)&s\le Z,\\
+             Y_0(K)&s>Z .
+          \end{cases}                                                \tag{1}
+$$
+Charging B to stand ready is not enough. H must be able to divert the actual private job to the conversion in the same slot. An agreement after the slot is consumed is too late. Direct partial rights that H can obtain at an input cost of at least $1.25$ per unit with productivity three add no higher net price at the $2.4$ alternative supporting slope of 479. With enough own funds to attain that slope's price or the gate, (1) applies also with those rights. With smaller funds it suffices here that H's own rate is $2.4$, so buying a unit at $1.25$ has exactly the same effect as putting that budget into its own available task. A partial order requiring the same slot cannot overcome the budget shortage.
+
+Equation (1) assumes A prefers preempting H to triggering the counteroffer and avoiding its own bill to B. The latter would cost A the full $m$ if B serves H. It also assumes the job is supplied while the option remains live, with no later opportunity to reduce its price. In optimizing A can always get $U$ at zero extra job expense, below $m$. Any choice resulting in that full conversion is worse than this. A nonconversion route that leaves B free for its slot pays the posted expense as well as the price needed by H. Thus it suffices to minimize $Y(s)+\lambda s$ and compare the outside opportunity. For the example allow the same fixed expansive reserves for A before every response.
+
+## Exact thresholds
+
+When $Z\ge\Delta$, using $s=\Delta$ instead of zero replaces $\Delta$ of human price by a private job. A does that strictly at $\lambda<1$, and gives all of $U$ to H at $\lambda>1$. At $\lambda=1$ every $s\in[0,\Delta]$ ties.
+
+When $0\le Z<\Delta$, let $\tilde Z$ be the smallest allowed job strictly larger than $Z$. Use a price tick for this paragraph. A's best bill without exhausting H's funds is
+$$
+                   U-\max(1-\lambda,0)Z
+$$
+when $Z$ is on the grid. The least bill exhausting them is $Y_0(K)+\lambda\tilde Z$, if such a job can be offered. Choose the cheaper. This comparison includes leaving some of H's advantage intact. On a coarser grid replace the last affordable amount by the greatest one actually available at or below $Z$. The same linear comparison with any cap on the job gives the solution when the necessary transfer cannot be made.
+
+With arbitrarily fine steps the boundary away from ties is especially simple. The incumbent buys away the entire competitive increment for
+$$
+                   \lambda\min(Z,\Delta)<\Delta .                    \tag{2}
+$$
+For $\lambda>1$ and a sufficiently large line for A, H needs
+$$
+                      K\ \ge\ p+\frac{U-Y_0(K)}{\lambda}              \tag{3}
+$$
+to retain $U$, with the convention at the boundary specified by the discrete offers. If a continuum has no least unaffordable bid, (2) describes an infimum approached by progressively smaller excess offers. It is incorrect to posit a minimum positive increment in a divisible good. At $\lambda<1$ with ample funding on both sides the lost increment is replaced by a job even if H can match the payment. A has a cheaper way to compensate the initially unchanged B than to supply the equivalent human product.
+
+There is a second timing check. A can wait until H has sunk part of its budget on self-help. Then apply (1)–(3) with the remaining cash, the currently ready option and the new menu. To establish the preceding value when H can invest at several earlier dates, note that retaining all funds always leaves the stated opportunity until the posting. Spending $x$ before it cannot make the conversion more effective than $m$ or raise the cash available to buy B, unless that spending changes the bidding technology. In the capacity case where A could buy the slot at $K$, it can offer the **same** displacing job after any such expense unless H had an earlier chance to secure a competing assignment. The optimum value of the remaining independent choices after the sunk work, less that work's cost, cannot exceed $Y_0(K)$ when those combinations were included from the beginning. If the new independent price is high enough that A prefers skipping the peer job, the upper-bound argument has to include the expense it saves. This is why the concrete calculation next uses one simultaneous posting before self-help and a final decision on B **before** any separate self-help. A separate right to invest ahead of that posting can matter.
+
+## Numbers for a matched comparison
+
+Under the stated order, with calibration on N, take $m=5,p=0.75$, H's own effective rate $2.4$, the same binding acceptance option at $1.50$ and no cheap unrelated whole service. The human price without B is
+$$
+ Y_0(K)=\max\left(2+\sqrt{4.8x}-x,\quad
+                   4\text{ if }K\ge1.50\right),
+                  \qquad x=\min(K,1.2).
+$$
+The gate can force a gross price of $5.5$ at a private price of $1.5$. The first term is $3.2$ at and above $1.2$. Now $U=4.25$.
+
+* At $\lambda=2$ the least $K$ for the target $4.20$ on N in the small-step limit is $1.275$. At that value $2(K-0.75)=1.05$, and at any smaller value the left side decreases while $4.25-Y_0(K)$ can only increase. Use a grid on which $1.275$ is available for the boundary and the match rule above. A strictly larger job would cost too much. The total required late balance including the run is now $1.525$, compared with one when the extra job was unavailable. This is **off-path cash**. At the initial balance of 479, $K=1.60$, no job is offered and both earlier and later prices are unchanged.
+* At $\lambda=1.2$, (3) first holds when $K=1.50$. The independent right now matters precisely because it makes the **gain to removing** the preferred counterparty too small. The required balance including operation is $1.75$ although the acceptance restriction is never installed. Thus an ordinary control can protect a genuine alternative without displacing it.
+* At $\lambda=0.8$ with $K=1.60$ and no earlier assignment, A offers $0.25$ for the slot and gives H four, total cost $4.20$. H does not buy the conversion. B gets $0.25$ in private product on N, despite losing the human work. E can still give $4.80$ if B agreed to the protected interest in time. The deterministic appointment alone allows a troubling comparison. Paying $0.8(5-1.5)=2.8$ costs **less** than the three needed to give H the full improvement. At that transfer rate the original five-unit benefit needs an additional condition, which the next paragraph makes explicit.
+
+For the last case, if the same unbounded peer payment is available **after** appointment, the cheaper $2.8$ job actually wins against an unprepared standalone base. A simple repair for the deterministic comparison is a real limit on the peer job below $3.5$, for example one unit. This covers the earlier $0.25$ purchase but cannot displace the installed response. Alternatively use a benefit above $1.5+3/0.8=5.25$, or the effective credited provision of 484 with $\lambda b>3$. The numerical purchase calculation uses a limit of one when the same channel persists. The price of protecting the role cannot be inferred from the price of buying it when still disinterested.
+
+## The first price when an independent purchase can be made in advance
+
+Reoptimize development. Keep $\lambda=0.8$, the job cap one, and the initial stock $1.90$. H can also make a firm offer for an independent whole appointment **before** deciding on the calibration or **after** it. A complete advance purchase costs $0.75+f$ to implement, with a carrying expense $f\ge0$. The other whole controller costs at least as much. The old B can refuse and take its continuation, including other dates' offers. The current assignment has to replace actual foregone private income. Transfers cost H one per unit and B accepts equality. There is no later side payment for already performed work. The firm configurations at the two cutoffs are set by H using the same physical input opportunity as in 479. A arrives only at the posting date. Changes in this ordering are a substantial issue for credible reservations.
+
+First close the advance opportunities. If H defers, the displacing job is $0.25$ after calibration and **$0.15$** without. The gross offer to people is four either way. They now strictly skip calibration. Opening only the second advance opportunity does nothing at positive $f$. At that point H could pay the corresponding private value and get $5-0.75-0.25-f$ or $4.9-0.75-0.15-f$. Both are worse than deferring. At equality let H defer.
+
+Now consider purchase before calibration. The foregone private income from refusing H's offer is only $0.15$. With the purchase, the adjustment to $m=5$ is anticipated and adding $0.10$ to attainable production for $0.05$ is privately worthwhile. The parties can specify the full threshold. H can therefore get
+$$
+                       5-0.75-0.15-f-0.05=4.05-f.                    \tag{4}
+$$
+B accepts because it has been compensated for an actual prospect, and subsequently earns no job income. The ability to set the later terms **after** learning that H calibrated had been the source of the other $0.10$ in the price. Paying ahead is strictly chosen below $f=0.05$. At $f=0.04$ it gives $4.01$. For higher carrying costs than the boundary the deferred grant of four wins. Equation (4) optimizes over the complete assignments at the specified opportunities. A higher stated threshold cannot get H more than physical capacity, and a lower price to B fails to cover its actual outside option.
+
+Here are conditions under which fractional purchases do not upset the comparison. At each advance cutoff allow a complete offer or ordinary partial rights, including part payment of a later assignment. A right to $z$ units of processed work costs $1.25z$ in lost use and setup, and leaves an available private job of size up to $1-z/1.5$. B keeps the same private opportunities on any remaining work. Prior installation expenditure $w$ can be credited one for one against the later bill but confers no priority. Contributions made together can be priced as one package. Consider the period after the last whole advance opportunity, with sunk expenses $C\ge w+1.25z$. Without the complete conversion, the bound from 479 gives at most four **net of these expenses**. With conversion the gross price can be at most $U+w$ before any job payment. When $U+w-C>4$,
+$$
+                U+w-C-4\le 0.25-1.25z\le 1-z/1.5.
+$$
+Thus a job large enough to bring the net price down to four is available. On the part where conversion sets the price A saves strictly by increasing the job until the other option binds, H runs out of funds, or this cap binds. Any one of the three gives at most four net. If H runs out exactly at an endpoint use the next job tick when needed, as in (2). This argument even gives advance access to improving the stand-alone work. No earlier restriction on H's own acceptance is cheaper than the one already priced. We require that H cannot **first** change B's reservation income for free and **then** obtain another offer at the same advance cutoff. With a further opportunity to reconfigure we must price both jobs again.
+
+At the earlier cutoff, a partial purchase with a later whole opportunity has one further possible effect. H could hope to reduce the private premium at that second purchase. If the return after all payments were above four, the gross conversion advantage over that bound, $U+w-C-4$, would be positive. In the absence of a completed assignment, the incumbent must offer B at least that much on refusing the second purchase, **or** buy B away by breaking H's cash constraint at a still smaller payment. The latter exception cannot occur here for a potentially profitable combination of rights and prepayment. With $K_0\ge1.60$ before those purchases the residual match capacity is $K_0-C-0.75+w\ge U+w-C-4$. At that refusal there is no further calibration choice. Hence even the second purchase must cover this advantage, exhausting it. If a partial right would by itself make an indivisible private job physically impossible, this reasoning fails. At the first cut where that right could be obtained B must consider its full loss of future income. Excluding it for free, or assuming it can always be sold at the proportional price, understates the expense.
+
+These conclusions use deterministic, sufficiently fine divisible prices with the stated tie rules. The displayed numerical whole choices and jobs are exact on a thousandth grid. For partial divisions, one can take a limit with an error of at most a price tick in each linear comparison. A tiny bound on precision matters if asking for strict selection at zero surplus.
+
+## When is the late-only purchase itself early?
+
+At $f=0.04$ an actual late deal still occurs in both histories. In the comparison **without the first co-production deal**, H can now get a binding appointment by independent purchase during development. It pays $0.94$, spends $0.05$ on calibration, then needs $0.25$ for use. Its total required funds along that plan are $1.24$ and the later grant is five. At the same full-threshold terms on E, H pays $0.55$ before that use, needs the same $0.25$ and gets $4.8$. The first project lowers the earlier bill and raises the all-date human evaluation from $4.01$ to $4.35$. It leaves **no difference at all** between the remaining required balances. The original strictly late-only comparison in 479 applies without this additional purchase incentive. A comparison removing every opportunity to purchase during development would exaggerate the benefit of the first deal here.
+
+If carrying costs instead keep the advance purchase out, at the stated cheap job rate the later deal for four fails the $4.20$ test. This is an enabling comparison against that selected branch. At the higher rates $2$ and $1.2$ with the original balances and $f=0.04$, calibrated H still prefers deferral at $4.20$ over paying in advance for at most $4.16$. The working balances above price the late stage **at the realized development history**. Anticipating a credit squeeze from the start might induce a different history.
+
+For the early offer on E at $f=0.04$, B's private benefit of $0.45$ from the full change still exceeds the new refusal value of $0.15$. Without any early appointment even a direct supplement of $x\le0.40$ cannot buy H's consent. After calibration the complete independent fallback nets at most $4.05-0.05$ before supplements, and without calibration at most $3.95$. The binding restriction nets four, and the other controls give less. Even a one-for-one prepayment cannot bring the total above $4+0.40-0.40=4<4.01$. Such a bid fails even if it would create a lucrative private job. Within the original full threshold menu, an ordinary controller costing $0.25$ earns less for B, and $4.80$ remains an optimal selection. If a criterion can instead demand a private job as well as some provision for H, this last optimality argument needs revision. So does the outside option if H can collect the proceeds of such a job.
