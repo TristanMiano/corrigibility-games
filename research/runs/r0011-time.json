@@ -5,15 +5,15 @@
   "floor_seconds": 14400,
   "theory_share_min": 0.75,
   "accounting": "Observed nonoverlapping UTC bounds. Active estimates deduct latency, file management, context recovery and uncertainty. Gaps and preparation, reporting and publication receive no credit.",
-  "active_seconds_estimate": 8888,
+  "active_seconds_estimate": 10088,
   "category_seconds_estimate": {
-    "theory": 8584,
+    "theory": 9754,
     "computation": 0,
-    "literature": 304
+    "literature": 334
   },
-  "elapsed_seconds": 10988,
-  "gap_seconds": 767,
-  "within_segment_exclusions": 1333,
+  "elapsed_seconds": 12412,
+  "gap_seconds": 866,
+  "within_segment_exclusions": 1458,
   "segments": [
     {
       "id": "T01",
@@ -1034,6 +1034,114 @@
       "exclusion": "Arithmetic tooling and overhead, progress update, writing and timing uncertainty.",
       "artifact": "research/notes/508-when-five-readings-beat-six-and-what-has-to-stay-hidden.md",
       "work": "Derive the sharp priced diagnostic design comparison with common failures, raw observations and credible binary summaries. Optimize peak and expected use over all fixed counts, verify willingness to pay and bound private reopening."
+    },
+    {
+      "id": "T81",
+      "category": "theory",
+      "start_utc": "2026-12-10T01:41:16Z",
+      "end_utc": "2026-12-10T01:43:36Z",
+      "wall_seconds": 140,
+      "excluded_seconds": 11,
+      "active_seconds_estimate": 129,
+      "exclusion": "Calculation and file calls, progress update, time records and uncertainty.",
+      "artifact": "research/notes/509-when-less-cash-induces-more-preparation.md",
+      "work": "Reoptimize all early choices as initial liquidity varies. Bound every word's return, derive the two active histories after a miss, the gap with no incumbent sale and the minimum initial balances for the matched targets."
+    },
+    {
+      "id": "T82",
+      "category": "theory",
+      "start_utc": "2026-12-10T01:43:36Z",
+      "end_utc": "2026-12-10T01:45:17Z",
+      "wall_seconds": 101,
+      "excluded_seconds": 21,
+      "active_seconds_estimate": 80,
+      "exclusion": "Progress, brief break between mathematical steps, retrieval, time logging and uncertainty.",
+      "artifact": "research/notes/510-who-will-cover-the-missing-part-of-a-trial.md",
+      "work": "Price voluntary inputs by each of two subsequent beneficiaries. Prove the stock lower bound, compare last-moment filling by H with fixed batch commitment, and check every remaining alternative and initial cutoff."
+    },
+    {
+      "id": "T83",
+      "category": "theory",
+      "start_utc": "2026-12-10T01:45:17Z",
+      "end_utc": "2026-12-10T01:48:04Z",
+      "wall_seconds": 167,
+      "excluded_seconds": 14,
+      "active_seconds_estimate": 153,
+      "exclusion": "Prior-work lookup, alerts, file and clock operations and uncertainty.",
+      "artifact": "research/notes/511-how-a-credit-offer-can-raise-a-price-without-a-loan.md",
+      "work": "Derive a two-party funding frontier for credit secured by the actual independent product. Compare exclusive expiry and overlapping offers with a profit-seeking lender, including strategic timing and a discrete price tick."
+    },
+    {
+      "id": "T84",
+      "category": "theory",
+      "start_utc": "2026-12-10T01:48:04Z",
+      "end_utc": "2026-12-10T01:51:40Z",
+      "wall_seconds": 216,
+      "excluded_seconds": 12,
+      "active_seconds_estimate": 204,
+      "exclusion": "Progress, earlier note retrieval, time and file handling and uncertainty.",
+      "artifact": "research/notes/512-when-the-customer-gains-by-giving-up-the-older-offer.md",
+      "work": "Optimize repayment, subsidy and effort under a negotiated lender objective. Solve expiry, live comparison, purchase of extra time, private diversion offers on the equilibrium operation and irreversible withdrawal by users."
+    },
+    {
+      "id": "T85",
+      "category": "theory",
+      "start_utc": "2026-12-10T01:51:40Z",
+      "end_utc": "2026-12-10T01:53:56Z",
+      "wall_seconds": 136,
+      "excluded_seconds": 12,
+      "active_seconds_estimate": 124,
+      "exclusion": "Prior-work retrieval, arithmetic and file operations, clock and uncertainty.",
+      "artifact": "research/notes/513-a-joint-installation-while-the-equipment-is-open.md",
+      "work": "Construct two active histories with old and new role choices on a funded single training job. Reprice later rights, optional extension, stronger ordinary devices and higher interests. Derive the late and whole-path thresholds with the same third-party input and census."
+    },
+    {
+      "id": "T86",
+      "category": "theory",
+      "start_utc": "2026-12-10T01:53:56Z",
+      "end_utc": "2026-12-10T01:57:22Z",
+      "wall_seconds": 206,
+      "excluded_seconds": 14,
+      "active_seconds_estimate": 192,
+      "exclusion": "Progress, arithmetic checks, clock, file operations and uncertainty.",
+      "artifact": "research/notes/514-a-reward-due-only-if-the-human-customer-leaves.md",
+      "work": "Test arbitrary partial offers, repayments and lotteries paid on loss. Derive the withdrawal price envelope, compare both earlier signers' substitutions and bound the effect of a stronger criterion or a later negotiated release."
+    },
+    {
+      "id": "T87",
+      "category": "theory",
+      "start_utc": "2026-12-10T01:57:31Z",
+      "end_utc": "2026-12-10T02:00:42Z",
+      "wall_seconds": 191,
+      "excluded_seconds": 14,
+      "active_seconds_estimate": 177,
+      "exclusion": "Readback, arithmetic, time and file work, updates and uncertainty.",
+      "artifact": "research/notes/515-who-pays-when-the-fallback-has-to-run.md",
+      "work": "Solve initial compensation for an uncertain call. Derive state-dependent willingness to provide, optimal timing of repayment, its effect on human shortfall and the convex bound for a randomized appointment."
+    },
+    {
+      "id": "T88",
+      "category": "theory",
+      "start_utc": "2026-12-10T02:00:42Z",
+      "end_utc": "2026-12-10T02:02:45Z",
+      "wall_seconds": 123,
+      "excluded_seconds": 12,
+      "active_seconds_estimate": 111,
+      "exclusion": "User-facing update, readback and clock operations, file handling and uncertainty.",
+      "artifact": "research/notes/516-why-a-lender-might-want-a-narrower-interest.md",
+      "work": "Challenge the use of arbitrarily high concern by solving an outside seller's optimal charge. Compare refusal before and after pricing and catch a low-weight tie where a commitment to the lower threshold changes extension."
+    },
+    {
+      "id": "L06",
+      "category": "literature",
+      "start_utc": "2026-12-10T02:02:59Z",
+      "end_utc": "2026-12-10T02:03:44Z",
+      "wall_seconds": 45,
+      "excluded_seconds": 15,
+      "active_seconds_estimate": 30,
+      "exclusion": "Web latency, search screening, writing and time recording, uncertainty.",
+      "artifact": "research/notes/514-a-reward-due-only-if-the-human-customer-leaves.md",
+      "work": "Inspect original supplier-credit timing and third-party renegotiation games, checking differences in observability and sequencing for the comparisons in 511 and 514."
     }
   ]
 }
