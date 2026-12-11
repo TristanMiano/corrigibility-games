@@ -22,6 +22,8 @@ We distinguish terminal-goal preservation, utility-freezing preferences, policy 
 
 ## Start here
 
+**Why Would an Agent Agree to Change Its Goals?** An expository paper follows three worked cases from the first eleven recurrences. Two rivals divide a damaged or intact plant, paperclip producers bargain over shared research, and a human site seeks a grant and an operating right from more powerful partners. Each chapter introduces the decision before working through its incentives. [Read the paper in Markdown](paper/corrigibility-games.md) · [Download the PDF](output/pdf/corrigibility-games.pdf) · [Build from source](paper/README.md)
+
 - **[What can an early agreement buy people later?](research/reports/r0011-findings.md)** The eleventh round gives separate answers for working well with powerful peers, keeping a real operating right, and receiving an adequate grant people can direct. It prices the first investment and the best late substitute on both histories. [Proof guide](research/models/E12.md) · [Research map](research/MAP.md)
 
 - **[Tenth-round findings on powerful coalitions and human welfare](research/reports/r0010-findings.md)**. When does superior coordination lead two producers to govern alone? When will they pay to change what they value about the people left outside? The [model guide](research/models/E11.md) links each step to its proof.
