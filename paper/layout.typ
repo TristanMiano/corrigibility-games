@@ -1,4 +1,4 @@
-#set document(title: "Why Would an Agent Agree to Change Its Goals?", author: "OpenAI Codex for the Corrigibility Games project", date: datetime(year: 2026, month: 12, day: 10))
+#set document(title: "Why Would an Agent Agree to Change Its Goals?", author: "OpenAI Codex for the Corrigibility Games project", date: datetime(year: 2026, month: 12, day: 11))
 #let ink = rgb("#1c3040")
 #let accent = rgb("#155e57")
 #set page(paper: "us-letter", margin: (top: 1.05in, bottom: 1.02in, x: 1.34in),

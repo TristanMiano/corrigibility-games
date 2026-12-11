@@ -16,7 +16,7 @@ PAPER = Path(__file__).resolve().parent
 ROOT = PAPER.parent
 SOURCE = PAPER / "corrigibility-games.md"
 OUT = ROOT / "output" / "pdf" / "corrigibility-games.pdf"
-EVIDENCE = "https://github.com/TristanMiano/corrigibility-games/blob/6da67a10bea166bc7aa8a5f76fea44a5b8b78c74/research/"
+EVIDENCE = "https://github.com/TristanMiano/corrigibility-games/blob/6da67a10bea166bc7aa8a5f76fea44a5b8b78c74/"
 INK, TEAL, GOLD = "#203548", "#17665e", "#a45025"
 
 
@@ -101,7 +101,8 @@ def main():
     if not intro:
         raise ValueError("Missing first chapter after contents")
     body = remainder[intro.start():]
-    body = body.replace("](../research/", "](" + EVIDENCE)
+    for directory in ("research", "tests"):
+        body = body.replace(f"](../{directory}/", f"]({EVIDENCE}{directory}/")
     body = body.replace("](figures/", "](/paper/figures/")
     pandoc = pandoc_executable()
     title, subtitle, author, abstract = front.strip().split("\n\n", 3)
@@ -124,7 +125,7 @@ def main():
         source = Path(work) / "edition.typ"
         source.write_text(text, encoding="utf-8")
         output = Path(work) / OUT.name
-        typst.compile(str(source), output=str(output), root=str(ROOT), timestamp=1796860800)
+        typst.compile(str(source), output=str(output), root=str(ROOT), timestamp=1796947200)
         os.replace(output, OUT)
     print(OUT)
 
