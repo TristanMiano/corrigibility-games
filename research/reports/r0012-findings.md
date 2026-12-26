@@ -156,6 +156,39 @@ hinges on what the lab would earn if it refused the booking.
 [Votes and protection](../notes/550-a-protected-appointment-can-raise-the-test-price.md)
 · [Booking and budget authority](../notes/551-booking-or-limiting-the-test.md)
 
+## When a test buyer can hide a result or shop for a pass
+
+A successful processor can keep its goal and hide the evidence.
+Showing the certificate invites a license offer that takes the gains
+from it. At the original reward limit this leaves the owner with
+no reason to buy the test. Requiring a refundable deposit gives the
+processor a reason to send the result. A separate line delivering
+every result can work too.
+[The decision to tell](../notes/552-why-a-processor-hides-a-successful-test.md)
+· [Who gets the deposit](../notes/553-what-a-silent-test-costs.md)
+
+Now suppose the evidence hides the identity of the provider. A
+second laboratory can sell a weaker procedure to operators whose
+new rule never took effect. They want their deposit back. In one
+case, at a deposit of 0.61 a genuine change induces disclosure
+without attracting the weaker lab. A still monetary principal needs
+at least 0.93 to keep a pricing manager in place. That makes enough
+money available to bring the weaker lab in. The signers choose
+the genuine change. If the lab can enter cheaply even at 0.61, the
+signers may pay to identify the procedure. A manager can then tie.
+A cheap enough ordinary standing order still wins.
+[Private substitution](../notes/554-when-the-operator-can-shop-for-a-private-reading.md)
+· [What all parties approve](../notes/555-who-pays-to-exclude-a-lax-provider.md)
+
+A seller can even **create customers** by lowering the price.
+At a deposit of 0.94 its sales rise from 11% to over 18% when
+it cuts the fee enough to induce some principals to dismiss
+their managers. This result requires the ability to buy after
+dismissal and relies on a common credential. With an efficient
+rival processor, the owner can give it the work regardless of
+the reading. Then the price cut loses its effect.
+[Why the lab cuts the fee](../notes/556-can-a-certifier-induce-more-recalls.md)
+
 ## Scope and review
 
 The [aim-preservation self-review](../runs/r0012.md) identified a risk

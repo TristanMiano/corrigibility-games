@@ -415,6 +415,8 @@ class Evidence(unittest.TestCase):
                     scores.append(revenue-y*passed-F(".02")*(i > 0))
                 values.append((min(scores), y))
             self.assertEqual(max(values)[1], best)
+
+
 def diagnostic(a, b, rival, protected):
     """549–550. Compute willingness above the untargeted selective price."""
     p, dedicated = F(".89"), F("6.1")
@@ -481,3 +483,94 @@ class Competition(unittest.TestCase):
             self.assertEqual(best, fallback)
             self.assertEqual(offers[best], F(price))
             self.assertEqual(max(values)-offers[best]-F(".004"), F(gain))
+
+    def test_hidden_certificate(self):
+        p, ceiling = F(".89"), F(".6")
+        for a in (F(".8"), F(".95"), F(".995")):
+            b = 1-a
+            submit = F("5.46")*(1-p)*b / (F(".64")*p*a)
+            self.assertTrue(0 < submit < 1)
+            mass = p*a*submit + (1-p)*b
+            self.assertEqual(p*a*submit / mass, F("5.46") / F("6.1"))
+            for cents in range(1, 61):
+                pay = F(cents, 100)
+                use = pay / ceiling
+                self.assertEqual(ceiling*(1-use)+pay, ceiling)
+                self.assertEqual(use*F("6.1")*p*a*submit, use*F("5.46")*mass)
+            paid = p*a + (1-p)*b
+            net = diagnostic(a, b, False, True) - paid*F(".61") - F(".02")
+            self.assertEqual(net > 0, a == F(".995"))
+            if net > 0:
+                self.assertEqual(net, F(".003228"))
+
+    def test_escrow_price_and_recall(self):
+        prices = {}
+        for i in range(61, 101):
+            bond = F(i, 100)
+            willingness = []
+            for a in (F(".8"), F(".95")):
+                passed = F(".89")*a+F(".11")*(1-a)
+                value = diagnostic(a, 1-a, False, True)
+                willingness.append(value + bond*(1-passed))
+            low, high = willingness
+            price = high-low+F(".005")
+            prices[i] = price
+            self.assertEqual(price > F(".07"), i <= 94)
+            keep = F(".12") + F(".95")*(bond-1)-F(".05")*bond
+            self.assertEqual(keep >= 0, i >= 93)
+        self.assertEqual(prices[95], F(".06938"))
+        best = min(v for v in prices.values() if v > F(".07"))
+        self.assertEqual(F(".9915") - F(".16") - best, F(".76095"))
+
+    def test_lab_after_delayed_link(self):
+        for cost, entry in [(".01", True), (".02112", False), (".04", False)]:
+            link = F(cost)
+            values = [diagnostic(a, 1-a, False, False)-link
+                      for a in [F(".8"), F(".95")]]
+            self.assertEqual(values[1]-max(0, values[0]-F(".005")) > F(".07"), entry)
+
+
+class PrivateTestChoice(unittest.TestCase):
+    def test_posterior_and_votes(self):
+        a, b, p = F(".95"), F(".05"), F(".89")
+        for rival, m in [(False, F("4.2")), (True, F("4.5"))]:
+            s = m + F(".6") * F("2.1")
+            cutoff = (F("6.1") - s) * p*a / (s*(1-p))
+            self.assertGreater(cutoff, b)
+            self.assertEqual(cutoff < F(".5"), rival)
+            for false, cost in [(b, 0), (F(".5"), F(".2745"))]:
+                if false > cutoff:
+                    continue
+                passed = p*a+(1-p)*false
+                deposit = F(".61")
+                r_loss = p*a + deposit*(1-passed)+(1-p)*cost
+                bill = F("2.4")*p*a
+                # O receives only 4 after a true D and nothing after a false D.
+                owner = (4*p*a-m*passed + bill - r_loss +
+                         deposit*(1-passed) - F(".16") - F(".07") - F(".025"))
+                target = ".4812" if rival else (".73650" if false == b else ".498405")
+                self.assertEqual(owner, F(target))
+
+    def test_private_deviation_profit(self):
+        # Demand in units of 1/166900. Enumerate all positive-profit price
+        # ticks, including the larger sale volume just below indifference.
+        r = F("5.46")*F(".5") / (F(".64")*F(".95") + F("5.46")*F(".5"))
+        self.assertEqual(r, F(1365, 1669))
+        efficient = []
+        rival = []
+        for cents in range(93, 101):
+            limit = 450*cents
+            sales = 1669*11
+            profits = [((t-10000)*(30400 if 12000+limit+t < 95000 else sales), t)
+                       for t in range(10001, limit+1)]
+            gross, price = max(profits)
+            self.assertEqual(price, 83000-limit-1)
+            if cents == 94:
+                self.assertEqual(price, 40699)
+            efficient.append(F(gross, 166900*100000))
+            rival.append(F((limit-10000)*sales, 166900*100000))
+        self.assertEqual(min(efficient), (1-r)*F(".27999"))
+        self.assertEqual(min(rival), F(".035035"))
+        self.assertLess(min(rival), F(".04"))
+        self.assertGreater(min(efficient), F(".04"))
+        self.assertEqual((F(".61")*F(".45")-F(".10"))*F(".11"), F(".019195"))

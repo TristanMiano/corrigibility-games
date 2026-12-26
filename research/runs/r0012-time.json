@@ -315,12 +315,172 @@
       "category": "computation",
       "artifact": "tests/test_r0012_renewal.py",
       "work": "Compute provider values and delivery, verify opening gains, cap and reservation thresholds. Exclude wrapper and test execution."
+    },
+    {
+      "start_utc": "2026-12-26T22:55:22Z",
+      "end_utc": "2026-12-26T22:56:30Z",
+      "wall_seconds": 68,
+      "excluded_seconds": 4,
+      "credited_seconds": 64,
+      "category": "theory",
+      "artifact": "552",
+      "work": "Derive all release outcomes with one-sided discretionary evidence, including successor objectives, silent history and the pooling cutoff."
+    },
+    {
+      "start_utc": "2026-12-26T22:56:38Z",
+      "end_utc": "2026-12-26T22:57:34Z",
+      "wall_seconds": 56,
+      "excluded_seconds": 5,
+      "credited_seconds": 51,
+      "category": "theory",
+      "artifact": "552",
+      "work": "Prove reward and accuracy boundary, recalculate appointment disclosure and recall under both authorities, compare initial proposals."
+    },
+    {
+      "start_utc": "2026-12-26T22:57:41Z",
+      "end_utc": "2026-12-26T22:58:43Z",
+      "wall_seconds": 62,
+      "excluded_seconds": 5,
+      "credited_seconds": 57,
+      "category": "theory",
+      "artifact": "553",
+      "work": "Design voluntary release escrow. Derive total vs relative willingness, mixed concealment bound, entry discontinuity and constraint from monetary recall."
+    },
+    {
+      "start_utc": "2026-12-26T22:58:52Z",
+      "end_utc": "2026-12-26T22:59:45Z",
+      "wall_seconds": 53,
+      "excluded_seconds": 4,
+      "credited_seconds": 49,
+      "category": "theory",
+      "artifact": "553",
+      "work": "Compute entry price and full-disclosure transfers. Check monetary-manager deviations, including changed proportion of failed reports under mixed recall."
+    },
+    {
+      "start_utc": "2026-12-26T22:59:53Z",
+      "end_utc": "2026-12-26T23:00:44Z",
+      "wall_seconds": 51,
+      "excluded_seconds": 4,
+      "credited_seconds": 47,
+      "category": "theory",
+      "artifact": "553",
+      "work": "Derive absolute income cap with a false certificate, price of indifference and off-path submission rule for appointments."
+    },
+    {
+      "start_utc": "2026-12-26T23:00:52Z",
+      "end_utc": "2026-12-26T23:01:44Z",
+      "wall_seconds": 52,
+      "excluded_seconds": 4,
+      "credited_seconds": 48,
+      "category": "theory",
+      "artifact": "553",
+      "work": "Prove delegated-release cap via the other lab\u2019s price and recall choices. Supply finite continuation existence including private recall."
+    },
+    {
+      "start_utc": "2026-12-26T23:01:51Z",
+      "end_utc": "2026-12-26T23:02:16Z",
+      "wall_seconds": 25,
+      "excluded_seconds": 2,
+      "credited_seconds": 23,
+      "category": "theory",
+      "artifact": "553",
+      "work": "Compare early and late transmission, entry breakpoints and signatures against standing order."
+    },
+    {
+      "start_utc": "2026-12-26T23:02:28Z",
+      "end_utc": "2026-12-26T23:02:47Z",
+      "wall_seconds": 19,
+      "excluded_seconds": 3,
+      "credited_seconds": 16,
+      "category": "computation",
+      "artifact": "tests/test_r0012_renewal.py",
+      "work": "Check disclosure posteriors, lab price and recall boundaries and late relay on rational inputs. Exclude test execution and formatting."
+    },
+    {
+      "start_utc": "2026-12-26T23:03:17Z",
+      "end_utc": "2026-12-26T23:03:53Z",
+      "wall_seconds": 36,
+      "excluded_seconds": 5,
+      "credited_seconds": 31,
+      "category": "theory",
+      "artifact": "554",
+      "work": "Specify hidden choice of evidence supplier, derive best response and false-positive threshold with a late Z buyer. Exclude looking up framing."
+    },
+    {
+      "start_utc": "2026-12-26T23:04:00Z",
+      "end_utc": "2026-12-26T23:04:47Z",
+      "wall_seconds": 47,
+      "excluded_seconds": 3,
+      "credited_seconds": 44,
+      "category": "theory",
+      "artifact": "554",
+      "work": "Prove retention, coverage and original monetary gain over private alternative tests, set a profitable entrant\u2019s price and compare thresholds."
+    },
+    {
+      "start_utc": "2026-12-26T23:04:55Z",
+      "end_utc": "2026-12-26T23:05:51Z",
+      "wall_seconds": 56,
+      "excluded_seconds": 3,
+      "credited_seconds": 53,
+      "category": "theory",
+      "artifact": "554\u2013555",
+      "work": "Derive two threshold cases with entry and set up sharp signers\u2019 upper bound and delegation equality conditions."
+    },
+    {
+      "start_utc": "2026-12-26T23:06:02Z",
+      "end_utc": "2026-12-26T23:06:47Z",
+      "wall_seconds": 45,
+      "excluded_seconds": 2,
+      "credited_seconds": 43,
+      "category": "theory",
+      "artifact": "555",
+      "work": "Set matching instruments and bound aggregate financed gains at full submission and fit. Price individual signatures with both processor options."
+    },
+    {
+      "start_utc": "2026-12-26T23:07:00Z",
+      "end_utc": "2026-12-26T23:07:44Z",
+      "wall_seconds": 44,
+      "excluded_seconds": 3,
+      "credited_seconds": 41,
+      "category": "theory",
+      "artifact": "555",
+      "work": "Prove strict mandate exclusion at intermediate entry cost, price a reader and derive lab revenue and productive bounds surviving endogenous recall."
+    },
+    {
+      "start_utc": "2026-12-26T23:07:59Z",
+      "end_utc": "2026-12-26T23:08:43Z",
+      "wall_seconds": 44,
+      "excluded_seconds": 3,
+      "credited_seconds": 41,
+      "category": "theory",
+      "artifact": "555\u2013556",
+      "work": "Compare paid safeguard, genuine change with private substitution and ordinary order. Derive price cut inducing mixed recall for a revocable manager."
+    },
+    {
+      "start_utc": "2026-12-26T23:08:52Z",
+      "end_utc": "2026-12-26T23:09:33Z",
+      "wall_seconds": 41,
+      "excluded_seconds": 2,
+      "credited_seconds": 39,
+      "category": "theory",
+      "artifact": "556",
+      "work": "Solve W\u2019s discontinuous demand, recall mixing, strategic price, founder adoption regions and pricing-only delegated challenge."
+    },
+    {
+      "start_utc": "2026-12-26T23:09:47Z",
+      "end_utc": "2026-12-26T23:10:03Z",
+      "wall_seconds": 16,
+      "excluded_seconds": 2,
+      "credited_seconds": 14,
+      "category": "computation",
+      "artifact": "tests/test_r0012_renewal.py",
+      "work": "Check receipt conservation and thresholds with private purchase. Enumerate profitable price ticks across viable manager deposits."
     }
   ],
   "credited_by_category": {
-    "theory": 2781,
-    "computation": 133,
+    "theory": 3412,
+    "computation": 163,
     "literature": 92
   },
-  "credited_seconds": 3006
+  "credited_seconds": 3667
 }
