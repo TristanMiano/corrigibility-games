@@ -287,3 +287,81 @@ class Backup(unittest.TestCase):
                 bound = sum(max(0, g-k) for g, k in zip(gains, charges))
                 for need in (bound, bound+1):
                     self.assertEqual(respond(gains, charges, need), need <= bound)
+def state_bills(prob, cap=66):
+    return {LOT*((1-prob)*n+prob*m) for n in range(cap+1) for m in range(cap+1)}
+
+
+def minimum_rent(prob, bills):
+    paid = []
+    for i, j in product(range(100, 103), (167, 168)):
+        b = F(i, 100), F(j, 100)
+        retain = sum(q*v for q, v in zip(Q, b)) - F(".12")
+        handover = sum(q*v for q, v in zip(Q, b)) + F(".06")
+        # Original processor's income without an opening transfer.
+        fit = F(".20")-sum(b)+handover-F(".06")
+        no_fit = retain - sum(b)
+        loss = prob*F(".20")-(prob*fit+(1-prob)*no_fit)
+        paid.append(min(t for t in bills if t >= loss)-loss)
+    return min(paid)
+
+
+class Resale(unittest.TestCase):
+    def test_paid_target(self):
+        cases = [
+            (".03", ".06", ".10", "keep"),
+            (".20", ".06", ".10", "edit"),
+            (".20", ".10", ".04", "appoint"),
+            (".20", ".12", ".12", "bare"),
+        ]
+        old_bonus = sum(q*b for q, b in zip(Q, WEIGHTS))
+        for extra, edit, mandate, target in cases:
+            f = F(extra)
+            outside = f+old_bonus
+            options = [(0, "bare")]
+            for route, cost in [("keep", F(".02")), ("edit", F(edit)), ("appoint", F(mandate))]:
+                for new in product((0, 1, WEIGHTS[0]), (0, F(5, 3), WEIGHTS[1])):
+                    if route == "keep" and new != WEIGHTS:
+                        continue
+                    rows = two_sites(new)
+                    if route == "keep":
+                        price = sum(row[6] for row in rows)
+                        setup = 0
+                    else:
+                        price = f+sum(row[6] for row in rows)
+                        setup = cost
+                    value = price-setup+sum(b*row[1] for b, row in zip(WEIGHTS, rows))
+                    bid = max(0, outside-value)
+                    self.assertLessEqual(bid, 3)
+                    net = sum(row[0] for row in rows)-bid-(cost if route == "keep" else 0)
+                    options.append((net-F("9.1")*sum(Q), route))
+            self.assertEqual(max(options)[1], target)
+
+    def test_expected_replacement(self):
+        for fit, rent, preferred in [(".25", ".042", True), (".40", ".060", False),
+                                     (".56", ".00095", True), (".75", ".012", False)]:
+            p = F(fit)
+            actual = minimum_rent(p, state_bills(0))
+            self.assertEqual(actual, F(rent))
+            self.assertEqual(F(".08")-F(".12")*p > actual, preferred)
+
+    def test_witness(self):
+        for fit, rent, preferred in [(".40", ".006", True), (".50", ".027", False),
+                                     (".56", "0", True)]:
+            p = F(fit)
+            available = state_bills(p)
+            actual = minimum_rent(p, available)
+            self.assertEqual(actual, F(rent))
+            self.assertEqual(F(".08")-F(".12")*p > actual, preferred)
+            self.assertGreater(sum(max(t for t in available if t <= 4*q) for q in Q),
+                               F("4.77")+F(".02"))
+
+    def test_mandate(self):
+        p = F(".56")
+        for q, value in zip(Q, map(F, [".0072", ".0684"])):
+            full, capped = [max(t for t in state_bills(p, k) if t <= 4*q) for k in (66, 27)]
+            self.assertEqual(full-capped, value)
+            risks = []
+            for n, m in product(range(67), repeat=2):
+                if LOT*((1-p)*n+p*m) == full:
+                    risks.append((1-p)*(LOT*n > F("2.45")) + p*(LOT*m > F("2.45")))
+            self.assertEqual(min(risks), F(".44"))

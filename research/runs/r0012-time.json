@@ -205,12 +205,52 @@
       "category": "computation",
       "artifact": "tests/test_r0012_renewal.py",
       "work": "Construct exhaustive small donor recursion, retirement bids and price checks. Deduct wrapper and execution."
+    },
+    {
+      "start_utc": "2026-12-26T22:27:03Z",
+      "end_utc": "2026-12-26T22:29:49Z",
+      "wall_seconds": 166,
+      "excluded_seconds": 9,
+      "credited_seconds": 157,
+      "category": "theory",
+      "artifact": "544",
+      "work": "Derive two-sided sale prices, mandate and fresh goal options, O upper bound against all configurations and five-party attack check. Deduct boundaries and lookup."
+    },
+    {
+      "start_utc": "2026-12-26T22:30:01Z",
+      "end_utc": "2026-12-26T22:32:45Z",
+      "wall_seconds": 164,
+      "excluded_seconds": 8,
+      "credited_seconds": 156,
+      "category": "theory",
+      "artifact": "545",
+      "work": "Optimize the original offers under a probabilistic sale, establish the full-coverage envelope and compare billing thresholds to transferable dispatch. Deduct lookups, edit and boundaries."
+    },
+    {
+      "start_utc": "2026-12-26T22:32:59Z",
+      "end_utc": "2026-12-26T22:35:11Z",
+      "wall_seconds": 132,
+      "excluded_seconds": 12,
+      "credited_seconds": 120,
+      "category": "theory",
+      "artifact": "546",
+      "work": "Derive binding exposure and cap choices. Check pricing-rule reversals, probability neighborhood and individual risks. Exclude numerical exploration, tool boundaries and formatting."
+    },
+    {
+      "start_utc": "2026-12-26T22:35:22Z",
+      "end_utc": "2026-12-26T22:35:46Z",
+      "wall_seconds": 24,
+      "excluded_seconds": 2,
+      "credited_seconds": 22,
+      "category": "computation",
+      "artifact": "tests/test_r0012_renewal.py",
+      "work": "Enumerate resale targets, ex ante payments, state bills and site risks. Exclude test execution and wrapper."
     }
   ],
   "credited_by_category": {
-    "theory": 1657,
-    "computation": 81,
+    "theory": 2090,
+    "computation": 103,
     "literature": 92
   },
-  "credited_seconds": 1830
+  "credited_seconds": 2285
 }
