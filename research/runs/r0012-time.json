@@ -115,12 +115,62 @@
       "category": "theory",
       "artifact": "532\u2013539",
       "work": "Proof audit of equal-margin coverage tie, switch authority, income and participation bounds and sufficient signal assumptions. Exclude duplicate edit, prose work, file navigation and tool boundaries."
+    },
+    {
+      "start_utc": "2026-12-26T22:10:58Z",
+      "end_utc": "2026-12-26T22:12:37Z",
+      "wall_seconds": 99,
+      "excluded_seconds": 6,
+      "credited_seconds": 93,
+      "category": "theory",
+      "artifact": "540",
+      "work": "Re-solve prices, revision, grid premiums and original approvals under adverse tie-breaking, derive error band and power-shift check. Deduct timing boundaries."
+    },
+    {
+      "start_utc": "2026-12-26T22:12:49Z",
+      "end_utc": "2026-12-26T22:13:05Z",
+      "wall_seconds": 16,
+      "excluded_seconds": 3,
+      "credited_seconds": 13,
+      "category": "computation",
+      "artifact": "tests/test_r0012_renewal.py",
+      "work": "Test adverse-tie tariff grid and reservation payoffs at three resolutions. Deduct tool boundaries and test latency."
+    },
+    {
+      "start_utc": "2026-12-26T22:14:11Z",
+      "end_utc": "2026-12-26T22:16:36Z",
+      "wall_seconds": 145,
+      "excluded_seconds": 7,
+      "credited_seconds": 138,
+      "category": "theory",
+      "artifact": "541",
+      "work": "Compare matched local tariff powers with and without budget authority, optimize early and late payments and price protected mandate. Deduct timing calls and boundaries."
+    },
+    {
+      "start_utc": "2026-12-26T22:16:46Z",
+      "end_utc": "2026-12-26T22:16:56Z",
+      "wall_seconds": 10,
+      "excluded_seconds": 3,
+      "credited_seconds": 7,
+      "category": "computation",
+      "artifact": "tests/test_r0012_renewal.py",
+      "work": "Enumerate both sets of feasible cent weights and rounded appointment transfers. Exclude wrapper and execution."
+    },
+    {
+      "start_utc": "2026-12-26T22:17:00Z",
+      "end_utc": "2026-12-26T22:17:36Z",
+      "wall_seconds": 36,
+      "excluded_seconds": 13,
+      "credited_seconds": 23,
+      "category": "literature",
+      "artifact": "L176\u2013177",
+      "work": "Read delegation example and vertical tariff comparisons against existing literature. Exclude search, page latency and navigation."
     }
   ],
   "credited_by_category": {
-    "theory": 1228,
-    "computation": 49,
-    "literature": 30
+    "theory": 1459,
+    "computation": 69,
+    "literature": 53
   },
-  "credited_seconds": 1307
+  "credited_seconds": 1581
 }

@@ -183,3 +183,66 @@ class Renewal(unittest.TestCase):
                     if (high or activate) and 14-price-(bit-F(".1"))*4 >= F("5.55"):
                         success += prob
             self.assertEqual(success, expected)
+class AdverseTies(unittest.TestCase):
+    def test_selective_and_pooled_ticks(self):
+        for n in (5, 6, 9):
+            step = F(1, 10**n)
+            for q, b in zip(Q, WEIGHTS):
+                # Net of the largest fee allowing strict acceptance.
+                rents = []
+                for t in range(1, 2*q.denominator + 1):
+                    toll = 9 - step + b - t*step
+                    gross = q*(10-step-1-toll+b)
+                    self.assertGreater(gross, 6-step-1-toll+b)
+                    fee = ((gross - step/q.denominator)//step)*step
+                    rents.append(gross-fee)
+                self.assertEqual(min(rents), step/q.denominator)
+                # Last admissible pooling toll. One more tick loses coverage.
+                threshold = 5 + b - 4*q/(1-q) - step
+                toll = ((threshold - step/q.denominator)//step)*step
+                self.assertGreaterEqual(toll, 0)
+                for w in (F(0), toll, toll+step):
+                    margin = 6-step-1-w+b
+                    self.assertEqual(margin > q*(10-step-1-w+b), w <= toll)
+                    fee = margin-step
+                    self.assertGreaterEqual(fee, 0)
+                    self.assertLessEqual(fee, 7)
+                    self.assertEqual((w-2)+fee, 3+b-2*step)
+
+    def test_visit_bid_and_all_originals(self):
+        for n in (5, 6, 9):
+            step = F(1, 10**n)
+            r_outside = sum(step/q.denominator for q in Q)
+            revert = sum(q*b for q, b in zip(Q, WEIGHTS)) + r_outside - F(".12")
+            bid = (1+(revert-2*step)//F(".001"))*F(".001")
+            self.assertGreater(2*step+bid, revert)
+            self.assertEqual(bid, F("1.542"))
+            old_o = (7-step)*sum(Q)-r_outside
+            new_o = 6+sum(WEIGHTS)-4*step-bid+sum(bills(0))-F("1.17")-F(".18")
+            new_r = 2*step-sum(WEIGHTS)+bid+F("1.17")
+            self.assertEqual(new_o-old_o, F("2.003")-F("2.45")*step)
+            self.assertEqual(new_r, F(".012")+2*step)
+            self.assertGreater(35+F(".988")+new_r, 36)
+            self.assertLess(35+F(".99")+r_outside+F("2.45")*step, 36)
+            for q, bill in zip(Q, bills(0)):
+                self.assertGreater(4*q+(1-q)*step, bill)
+class LocalAppointments(unittest.TestCase):
+    def test_upper_billing_interval_and_withdrawal(self):
+        for visit, edit, appointment in [(F(".12"), F("2.003"), F("1.955")),
+                                         (F(".16"), F("1.953"), F("1.995"))]:
+            gains = {True: [], False: []}
+            for i, j in product(range(100, 103), range(167, 169)):
+                weights = (F(i, 100), F(j, 100))
+                for genuine in gains:
+                    switch = sum(q*b for q, b in zip(Q, weights)) if genuine else sum(weights)
+                    threshold = switch - visit
+                    bid = -((-threshold)//F(".001"))*F(".001")
+                    self.assertGreater(bid, F(".125"))
+                    self.assertLessEqual(bid, 3)
+                    loss = sum(weights) - bid
+                    bill = -(-loss // LOT)*LOT
+                    gains[genuine].append(F("2.195")-F(".18")-(bill-loss))
+            self.assertEqual(max(gains[True]), edit)
+            self.assertEqual(max(gains[False]), appointment)
+        self.assertEqual(sum(WEIGHTS), LOT*30)
+        self.assertEqual(F("2.195")-F(".16")-F(".032"), F("2.003"))
