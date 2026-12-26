@@ -107,6 +107,36 @@ expand early transfers restores peace there. The contrast depends
 on a narrow payment interval and the absence of enforceable future
 debt at that date. [The physical contest](../notes/537-who-can-afford-to-wait.md)
 
+## If a buyer arrives after the signatures
+
+The processor can **still care and sell the plant**. The buyer has
+its own priorities. When it brings 0.20 of extra output and installing
+a new criterion costs 0.06, the original owner funds a fresh change
+with the buyer's approval. If a credible ordinary mandate costs 0.04
+and the change costs 0.10, the mandate wins. When both cost 0.12 the
+buyer takes over without either and serves only high-paying customers.
+An existing certificate for the old holder cannot settle this question.
+[What each party receives in the sale](../notes/544-a-buyer-that-never-signed.md)
+
+Expecting a sale changes the size of the original bills. A rule that
+charges separately according to whether the equipment fits can raise
+the owner's receipts while exposing both sites to new risks. In one
+case each site pays to restrict its own spending line, keeping both
+changes and ensuring adequate output. The mechanism depends on the
+sizes of the billing units and whether the restriction can be bypassed.
+[Early votes](../notes/545-when-expecting-a-sale-changes-the-first-signatures.md)
+· [Choosing a spending limit](../notes/546-why-the-sites-limit-an-invoice.md)
+
+Even without a sale, a more visible change of controller can affect
+the next price. A processor that would keep its goal in private may
+pay for a public read and restore the old goal. The input owner can
+respond by funding a credible retention payment. When the read can
+be wrong, several different rates of retention can be consistent with
+the same test. A bid of 0.46 secures retention across those equilibria
+in one case. A cheaper alternative processor can make that guarantee
+too expensive. [Visibility](../notes/547-who-wants-the-last-read-public.md)
+· [A false positive](../notes/548-when-a-positive-read-can-be-wrong.md)
+
 ## Scope and review
 
 The [aim-preservation self-review](../runs/r0012.md) identified a risk
@@ -118,5 +148,5 @@ a failed informed vote could be repaired by later evidence and tracked
 the resulting personal downside. These are finite, self-checked
 examples with a known incoming processor, a reliable public link to
 a specified controller and assumed prices. They leave open the
-persistence of the agreements after unexpected replacement and how
+persistence of the agreements under repeated sales and private changes, and how
 often the necessary conditions arise.

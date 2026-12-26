@@ -365,3 +365,53 @@ class Resale(unittest.TestCase):
                 if LOT*((1-p)*n+p*m) == full:
                     risks.append((1-p)*(LOT*n > F("2.45")) + p*(LOT*m > F("2.45")))
             self.assertEqual(min(risks), F(".44"))
+class Evidence(unittest.TestCase):
+    def test_quotes_and_erasure(self):
+        a = F(".6")
+        for w, fee, pay in [(0, 6, 0), (0, F("5.4"), a), (9, 0, a)]:
+            for weight in (0, 1):
+                margin, demand, _ = retail(a, w, weight)
+                old = 0 if margin < fee else margin-fee+(1-weight)*demand
+                self.assertEqual(old, pay)
+        for tau, capacity, keep in [(F(".1"), 0, True), (F(".8"), F(".3"), False),
+                                    (F(".8"), F(".5"), True)]:
+            bids = [F(i, 100) for i in range(51) if F(i, 100) <= capacity]
+            offers = []
+            for y in bids:
+                retain = tau*(a-y) <= F(".12")
+                revenue = F("6.1") if retain else F("5.46")
+                offers.append((revenue - tau*y*retain - F(".02")*(y > 0), retain))
+            self.assertEqual(max(offers)[1], keep)
+
+    def test_bayes_and_guarantee(self):
+        a, b = F(".9"), F(".1")
+        for selective, best in [(F("5.46"), F(".46")), (F("5.76"), 0)]:
+            t = selective / F("6.1")
+            low = t*b/(a*(1-t)+t*b)
+            high = t*(1-b)/((1-a)*(1-t)+t*(1-b))
+            if selective == F("5.46"):
+                self.assertEqual((low, high), (F(91, 187), F(2457, 2489)))
+            values = []
+            for i in range(51):
+                y = F(i, 100)
+                z = (F(".12")+(a-b)*y)/(F(".6")*(a-b))
+                profiles = [(F(1), F(1), F(1))]
+                if z <= 1:
+                    profiles += [(low, z, 0), (high, 1, 1-z)]
+                scores = []
+                for r, pos, neg in profiles:
+                    passed = a*r + b*(1-r)
+                    revenue = 0
+                    for chance, joint, dedicated in [(passed, a*r, pos),
+                                                      (1-passed, (1-a)*r, neg)]:
+                        sale = F("6.1")*joint
+                        fallback = selective*chance
+                        actual = dedicated*sale+(1-dedicated)*fallback
+                        self.assertEqual(actual, max(sale, fallback))
+                        revenue += actual
+                    advantage = F(".6")*(a-b)*(pos-neg)-F(".12")-(a-b)*y
+                    self.assertEqual(advantage == 0, r < 1)
+                    self.assertLessEqual(advantage, 0)
+                    scores.append(revenue-y*passed-F(".02")*(i > 0))
+                values.append((min(scores), y))
+            self.assertEqual(max(values)[1], best)

@@ -245,12 +245,42 @@
       "category": "computation",
       "artifact": "tests/test_r0012_renewal.py",
       "work": "Enumerate resale targets, ex ante payments, state bills and site risks. Exclude test execution and wrapper."
+    },
+    {
+      "start_utc": "2026-12-26T22:36:11Z",
+      "end_utc": "2026-12-26T22:38:47Z",
+      "wall_seconds": 156,
+      "excluded_seconds": 8,
+      "credited_seconds": 148,
+      "category": "theory",
+      "artifact": "547",
+      "work": "Solve tariff envelope under erased reads, current deviation and posterior effect, equilibrium retention bid and two purchases with reserve response. Deduct timing and setup boundaries."
+    },
+    {
+      "start_utc": "2026-12-26T22:39:07Z",
+      "end_utc": "2026-12-26T22:41:13Z",
+      "wall_seconds": 126,
+      "excluded_seconds": 7,
+      "credited_seconds": 119,
+      "category": "theory",
+      "artifact": "548",
+      "work": "Solve full-support handover beliefs, equilibrium correspondence, evidence payments and outside processor response. Deduct timing and setup boundaries."
+    },
+    {
+      "start_utc": "2026-12-26T22:41:26Z",
+      "end_utc": "2026-12-26T22:41:42Z",
+      "wall_seconds": 16,
+      "excluded_seconds": 3,
+      "credited_seconds": 13,
+      "category": "computation",
+      "artifact": "tests/test_r0012_renewal.py",
+      "work": "Verify erased quote payoffs and full-support best replies under both suppliers at all 51 bids. Exclude wrappers and test execution."
     }
   ],
   "credited_by_category": {
-    "theory": 2090,
-    "computation": 103,
+    "theory": 2357,
+    "computation": 116,
     "literature": 92
   },
-  "credited_seconds": 2285
+  "credited_seconds": 2565
 }
