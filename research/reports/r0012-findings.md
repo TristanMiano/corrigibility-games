@@ -224,6 +224,29 @@ both failures coincide more often, above about 5.65% of jobs in the
 range studied, the cost of lost service outweighs the higher fee.
 [Why the chance of joint failure matters](../notes/562-when-the-common-offer-loses-a-local-job.md)
 
+## When the two institutions want different kinds of protection
+
+Keeping separate accounts or using a common installation can both
+avoid the lost jobs. At the same 80% reliability for each site, the
+two solutions have different risks. With separate accounts the chance
+of both sites operating is 85.1%, and the chance of neither is 0.6%.
+With a common installation they rise together to 87.5% and 3%.
+An institution needing a pair of observations can be willing to pay
+for common preparation. Another needing a single surviving archive
+can pay more for separate accounts. This example values a real
+option even when nobody uses it.
+[Changing the dependence](../notes/565-who-would-buy-a-common-fitting.md)
+· [Two different preferences](../notes/566-what-if-the-sites-disagree-about-common-failure.md)
+
+An office may approve an advance that leaves too little product on
+every completed job. It can sometimes pay to limit its own spending.
+In the example that restores adequate awards on 80% of jobs. But
+when public randomization costs only 0.02, the owner could shrink
+the offer to a lottery over which sites get a new criterion.
+Anticipating this response, the site declines to pay for the limit.
+It retains its command on 92.5% of jobs and misses its product target
+on all of them. [Why the lottery need never be drawn](../notes/567-can-a-spending-limit-reduce-access.md)
+
 ## Scope and review
 
 The [aim-preservation self-review](../runs/r0012.md) identified a risk

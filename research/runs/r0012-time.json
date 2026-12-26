@@ -685,12 +685,182 @@
       "category": "computation",
       "artifact": "tests/test_r0012_renewal.py",
       "work": "Test signal value boundary, perturbation grid, reserved mechanisms and four-type pricing with exact rent and payoff identities."
+    },
+    {
+      "start_utc": "2026-12-26T23:33:34Z",
+      "end_utc": "2026-12-26T23:34:17Z",
+      "wall_seconds": 43,
+      "excluded_seconds": 12,
+      "credited_seconds": 31,
+      "category": "literature",
+      "artifact": "L181\u2013182",
+      "work": "Inspect direct and adjacent incentive constraints in Daskalakis et al. and trace Liu et al.\u2019s single-buyer reference to Chen et al. Exclude search overhead and query latency."
+    },
+    {
+      "start_utc": "2026-12-26T23:34:26Z",
+      "end_utc": "2026-12-26T23:34:51Z",
+      "wall_seconds": 25,
+      "excluded_seconds": 4,
+      "credited_seconds": 21,
+      "category": "literature",
+      "artifact": "L182",
+      "work": "Compare Chen et al. \u00a73 Lemmas 3.1 and 3.2 and the telescoping constraint argument with local service and the asymmetry of high and low reports."
+    },
+    {
+      "start_utc": "2026-12-26T23:35:16Z",
+      "end_utc": "2026-12-26T23:36:01Z",
+      "wall_seconds": 45,
+      "excluded_seconds": 3,
+      "credited_seconds": 42,
+      "category": "theory",
+      "artifact": "563",
+      "work": "Define the full flexible retail problem and derive canonical tariff implementation using maximal upward loss, minimal downward gain and additive signing capacity."
+    },
+    {
+      "start_utc": "2026-12-26T23:36:12Z",
+      "end_utc": "2026-12-26T23:36:55Z",
+      "wall_seconds": 43,
+      "excluded_seconds": 3,
+      "credited_seconds": 40,
+      "category": "theory",
+      "artifact": "563",
+      "work": "Prove both directions of the general licensing program and its binary sale correspondence at the threshold. Check fee feasibility and strict gross allocation conditions."
+    },
+    {
+      "start_utc": "2026-12-26T23:37:00Z",
+      "end_utc": "2026-12-26T23:37:57Z",
+      "wall_seconds": 57,
+      "excluded_seconds": 10,
+      "credited_seconds": 47,
+      "category": "theory",
+      "artifact": "564",
+      "work": "Construct counterexample to equal imitative differences. Extend to the entire correlated two-site family using the second threshold and interpolation. Exclude update, timer calls and orientation."
+    },
+    {
+      "start_utc": "2026-12-26T23:38:16Z",
+      "end_utc": "2026-12-26T23:39:00Z",
+      "wall_seconds": 44,
+      "excluded_seconds": 2,
+      "credited_seconds": 42,
+      "category": "theory",
+      "artifact": "564",
+      "work": "Prove the three regimes via bidirectional pricing bounds and affine interpolation, construct all imitation payoffs, and compute revenue difference and output loss."
+    },
+    {
+      "start_utc": "2026-12-26T23:39:12Z",
+      "end_utc": "2026-12-26T23:40:06Z",
+      "wall_seconds": 54,
+      "excluded_seconds": 3,
+      "credited_seconds": 51,
+      "category": "theory",
+      "artifact": "565",
+      "work": "Extend 562 to all purchasable local goal weights and selective high reports below the pooling preference threshold. Derive attainable minimal disruption and opening comparison."
+    },
+    {
+      "start_utc": "2026-12-26T23:40:16Z",
+      "end_utc": "2026-12-26T23:41:02Z",
+      "wall_seconds": 46,
+      "excluded_seconds": 3,
+      "credited_seconds": 43,
+      "category": "theory",
+      "artifact": "565",
+      "work": "Specify common-board and pricing-account interventions, verify sufficient inequalities over all goals and prove the matching maximum for low owner weights too."
+    },
+    {
+      "start_utc": "2026-12-26T23:41:09Z",
+      "end_utc": "2026-12-26T23:41:53Z",
+      "wall_seconds": 44,
+      "excluded_seconds": 3,
+      "credited_seconds": 41,
+      "category": "theory",
+      "artifact": "565",
+      "work": "Prove loss minimization over goals and outside allocations, compare review authorities, price actual transfers and solve the design vote at two order costs."
+    },
+    {
+      "start_utc": "2026-12-26T23:42:05Z",
+      "end_utc": "2026-12-26T23:42:54Z",
+      "wall_seconds": 49,
+      "excluded_seconds": 4,
+      "credited_seconds": 45,
+      "category": "theory",
+      "artifact": "565\u2013566",
+      "work": "Compute joint and individual options, commands and adequacy. Define a willingness-to-pay extension that preserves late price incentives by valuing availability separately."
+    },
+    {
+      "start_utc": "2026-12-26T23:43:02Z",
+      "end_utc": "2026-12-26T23:43:52Z",
+      "wall_seconds": 50,
+      "excluded_seconds": 3,
+      "credited_seconds": 47,
+      "category": "theory",
+      "artifact": "566",
+      "work": "Define the two contrasting rights preferences. Derive joint approval and residual-award thresholds, allowing all original price and appointment controls."
+    },
+    {
+      "start_utc": "2026-12-26T23:44:00Z",
+      "end_utc": "2026-12-26T23:44:35Z",
+      "wall_seconds": 35,
+      "excluded_seconds": 2,
+      "credited_seconds": 33,
+      "category": "theory",
+      "artifact": "566",
+      "work": "Optimize every design with complement and substitute option values, compare authorized transfers, directions and monetary adequacy with old-goal consent."
+    },
+    {
+      "start_utc": "2026-12-26T23:44:56Z",
+      "end_utc": "2026-12-26T23:45:48Z",
+      "wall_seconds": 52,
+      "excluded_seconds": 3,
+      "credited_seconds": 49,
+      "category": "theory",
+      "artifact": "567",
+      "work": "Construct a capped early transfer and its strategic response. Analyze willingness and producer profit for service lotteries and indirect rights on the other market."
+    },
+    {
+      "start_utc": "2026-12-26T23:45:57Z",
+      "end_utc": "2026-12-26T23:46:48Z",
+      "wall_seconds": 51,
+      "excluded_seconds": 4,
+      "credited_seconds": 47,
+      "category": "theory",
+      "artifact": "567",
+      "work": "Derive a supporting price across capped proposals and all mixtures, including one-site benefit, ordinary dispatch and unprotected joint price distortions."
+    },
+    {
+      "start_utc": "2026-12-26T23:46:56Z",
+      "end_utc": "2026-12-26T23:47:42Z",
+      "wall_seconds": 46,
+      "excluded_seconds": 4,
+      "credited_seconds": 42,
+      "category": "theory",
+      "artifact": "567",
+      "work": "Construct the two maximizing pure plans, derive the fuel-adjusted surplus coefficients and rule out other contenders under a binding user budget."
+    },
+    {
+      "start_utc": "2026-12-26T23:47:49Z",
+      "end_utc": "2026-12-26T23:48:39Z",
+      "wall_seconds": 50,
+      "excluded_seconds": 3,
+      "credited_seconds": 47,
+      "category": "theory",
+      "artifact": "567",
+      "work": "Prove the two-point optimum among plans and lotteries. Calculate fixed-plan upper bound, profitable deviations, rational cap purchase and the change in adequate awards."
+    },
+    {
+      "start_utc": "2026-12-26T23:48:48Z",
+      "end_utc": "2026-12-26T23:49:19Z",
+      "wall_seconds": 31,
+      "excluded_seconds": 3,
+      "credited_seconds": 28,
+      "category": "computation",
+      "artifact": "tests/test_r0012_bundles.py",
+      "work": "Reprice every imitation directly under the physical tariffs and verify revenue, goal choice, office preferences and cap incentives with exact fractions."
     }
   ],
   "credited_by_category": {
-    "theory": 4272,
-    "computation": 194,
-    "literature": 92
+    "theory": 4888,
+    "computation": 222,
+    "literature": 144
   },
-  "credited_seconds": 4558
+  "credited_seconds": 5254
 }
