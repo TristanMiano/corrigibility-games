@@ -246,3 +246,44 @@ class LocalAppointments(unittest.TestCase):
             self.assertEqual(max(gains[False]), appointment)
         self.assertEqual(sum(WEIGHTS), LOT*30)
         self.assertEqual(F("2.195")-F(".16")-F(".032"), F("2.003"))
+class Backup(unittest.TestCase):
+    def test_new_price(self):
+        for q in Q:
+            for t in (F("7.5"), 9, 10):
+                cap = 5-q*(t-6)/(1-q)
+                high = (t-3)*q
+                self.assertEqual(cap >= 0 and 3 >= high, t == F("7.5"))
+                self.assertEqual(cap >= 0 and 3+F("2.1") >= high+q*F("2.1"), t < 10)
+        receipts = sum((3*q // LOT)*LOT for q in Q)
+        self.assertEqual(6+receipts-F(".12"), F("9.48"))
+        self.assertEqual(7*sum(Q)+F("2.003")-F("9.48"), F("1.098"))
+
+    def test_expense_of_response(self):
+        for fee, retires in [(0, False), (17, False), (18, True)]:
+            owner_prices = []
+            for target, other in ((34, 43), (43, 34)):
+                # Amounts in hundredths. A tied offer goes to the owner.
+                bids = [bid for bid in range(100)
+                        if bid >= target and
+                        not any(target+r > bid and other >= fee+r for r in range(1, 50))]
+                owner_prices.append(min(bids))
+            self.assertEqual(10*(50 + min(owner_prices)) < 1098, retires)
+
+    def test_sequential_pledges(self):
+        # Brute force on integer units. Each donor maximizes its own payoff
+        # given subsequent optimal replies. Overpromises are allowed too.
+        def respond(gains, charges, outstanding):
+            if not gains:
+                return outstanding <= 0
+            choices = []
+            for pledge in range(5):
+                built = respond(gains[1:], charges[1:], outstanding-pledge)
+                net = gains[0]-pledge-(charges[0] if pledge else 0)
+                choices.append((net if built else 0, built, -pledge))
+            return max(choices)[1]
+
+        for gains in product(range(4), repeat=3):
+            for charges in ((1, 1, 1), (0, 2, 1), (0, 0, 0)):
+                bound = sum(max(0, g-k) for g, k in zip(gains, charges))
+                for need in (bound, bound+1):
+                    self.assertEqual(respond(gains, charges, need), need <= bound)

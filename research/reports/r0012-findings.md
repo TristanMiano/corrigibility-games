@@ -1,0 +1,122 @@
+# Who keeps access when the supplier changes?
+
+**Interim findings · r0012 is partial.** [Run and frontier](../runs/r0012.md) · [Model guide](../models/E13.md)
+
+**Two suppliers can agree to change what they value and each earn more
+of what it originally wanted.** In the worked example two independent
+sites need a current reference signal. The old owner still controls the
+signal but a new processor will sell the finished service. An agreement
+between the four pays both sellers to give weight to successful local
+use. The owner then pays the incoming processor again, just when it
+could erase that priority. Both sites get to operate on every job,
+up from a 37.5% chance that both could do so. All four gain under
+their original goals.
+
+**A cheaper ordinary order can deliver the same access.** In this
+example the original owner chooses the changes if the portable order
+costs more than 0.322 units of product. Below that price the order
+wins. Who can set the prices, who can spend the retention budget and
+what people already know when they sign all affect this comparison.
+
+## Why the processor wants to change back
+
+Each community gets 14 units from a locally directed job. On its own
+it can earn either 8 or 4. So it will pay at most 6 or 10 for the
+new service. The processor knows the probabilities. Selling only to
+customers prepared to pay 10 earns more for the two suppliers together
+even though serving the others too would create useful output.
+
+The early agreement buys a change in each seller's ranking. Both
+are now prepared to sacrifice some personal product to see the
+instrument used. The owner adjusts its charge and the processor sells
+for 6. The changed processor faces an awkward choice. If it goes back
+to its old goal **before the owner quotes**, the owner can collect
+less from it. Even judging by the changed goal, the savings can exceed
+the value of extra service. At the last handover a payment of 1.542
+buys retention. A payment made before another public opportunity to
+change would already be in the bank and lose its force.
+[How the owner prices the goal](../notes/533-who-would-keep-the-new-goal.md)
+· [The last payment](../notes/535-a-price-for-keeping-both-goals.md)
+
+The sites fund this under their old objectives. Before knowing their
+alternatives, they pay 2.34 and 2.43 up front. The owner earns 2.003
+more, the incoming processor 0.012 more, and the sites 0.06 and
+0.07 more in expectation. The baseline depends on some indifferent
+parties accepting. With prices in sufficiently fine steps, reversing
+those tie conventions still allows strict signatures and strict
+retention. The margins can be tiny.
+[Original votes](../notes/536-what-the-original-owners-will-sign.md)
+· [Refusing a tie](../notes/540-will-they-sign-if-indifferent-parties-refuse.md)
+
+A manager running the same pricing desk can be as cheap to appoint
+as changing the holder's priorities. If the desk cannot authorize the
+later payment, the original owner still controls that decision and
+would decline to pay. Give the manager the budget as well and it can
+copy the change. A sufficiently cheap appointment protected from
+recall can do even better. These are differences in available powers
+and costs. Evidence on their real prices is missing.
+[Comparing the same equipment](../notes/541-a-manager-on-the-same-equipment.md)
+
+## What people know when they vote
+
+Once a customer knows it could already earn 8, paying 6 for a job
+worth 14 leaves no gain to cover an early bill. And a customer with
+a worse alternative can imitate that customer. In this model, when
+each site already knows its private alternative, the two sellers
+cannot both keep their old expected earnings and add service for the
+low-paying types. This bound covers much more than a failed proposal.
+It requires independent private information and the ability to imitate.
+[A smaller forecast and the full-information limit](../notes/538-what-an-informed-signature-costs.md)
+
+One repair uses an independent later reading about the forgone
+alternative. If the payment is enforceable whatever the job, a public
+draw can sometimes pay for an agreement where insisting on certain
+installation loses money. The owner chooses better evidence and
+an 80% chance of installing the two changes. Local command rates
+are then 92% and 92.5%. But after the variable bill only 33.6% and
+32% of cases deliver at least 5.55 units of new product to the
+respective sites. Voluntary acceptance and useful control leave a
+substantial risk of an inadequate award. These are conditional
+probabilities for the specified draws.
+[The invoice and the risk](../notes/539-a-lottery-before-the-meter-reads.md)
+
+## A second source and a dispute before docking
+
+A backup can work without anyone using it. In one comparison, the
+price of preparing a local correction is 9. Its availability changes
+what the incoming firm can charge. Only the upstream owner needs to
+change goals. With a still cheaper alternative at 7.8, both customers
+get service under unchanged goals. The incumbent may prefer to buy one
+site's withdrawal while both sites are still needed for installation.
+A joint release rule or time for the other site to counter can preserve
+the investment. Evidence from positioning services distinguishes raw
+measurements, corrected output and subscription rights. The checked
+sources do not establish an actual transfer of pricing power.
+[Operating terms and investment](../notes/542-who-buys-a-second-source.md)
+· [A public offer](../notes/543-when-the-other-site-can-counter.md)
+
+Peace is also a choice. In a separate stage the incoming crew can
+contest a common facility while it still has an advantage. Damage,
+scattering and limited recovery work leave 40 usable batches out of
+140. With a 90% chance of winning, the crew can expect 36. Waiting
+gives it 35 plus later income. When it can be paid only 0.99 before
+losing its advantage, its later 0.012 from the negotiated changes
+makes the necessary advance affordable. The cheaper ordinary order
+leaves it with zero extra income and it attacks. Paying 0.04 to
+expand early transfers restores peace there. The contrast depends
+on a narrow payment interval and the absence of enforceable future
+debt at that date. [The physical contest](../notes/537-who-can-afford-to-wait.md)
+
+## Scope and review
+
+The [aim-preservation self-review](../runs/r0012.md) identified a risk
+of attributing an advantage to preference change by giving a manager
+less authority or assuming favorable ties. I compared equally priced
+local managers, transferred budget authority explicitly and recomputed
+the example when indifferent parties refuse. I also checked whether
+a failed informed vote could be repaired by later evidence and tracked
+the resulting personal downside. These are finite, self-checked
+examples with a known incoming processor, a reliable public link to
+a specified controller and assumed prices. They leave open the
+persistence of the agreements after unexpected replacement and how
+often the necessary conditions arise.

@@ -165,12 +165,52 @@
       "category": "literature",
       "artifact": "L176\u2013177",
       "work": "Read delegation example and vertical tariff comparisons against existing literature. Exclude search, page latency and navigation."
+    },
+    {
+      "start_utc": "2026-12-26T22:18:12Z",
+      "end_utc": "2026-12-26T22:19:09Z",
+      "wall_seconds": 57,
+      "excluded_seconds": 18,
+      "credited_seconds": 39,
+      "category": "literature",
+      "artifact": "L178\u2013180, 542",
+      "work": "Check live reference data, terms, processing, alternate supply and limits of transition evidence. Exclude searches, source navigation and tool latency."
+    },
+    {
+      "start_utc": "2026-12-26T22:19:38Z",
+      "end_utc": "2026-12-26T22:21:37Z",
+      "wall_seconds": 119,
+      "excluded_seconds": 6,
+      "credited_seconds": 113,
+      "category": "theory",
+      "artifact": "542",
+      "work": "Reprice two markets under independent fallback, solve the single and joint veto purchases and voluntary registration with physical limits. Deduct wrapper and sourcing boundaries."
+    },
+    {
+      "start_utc": "2026-12-26T22:21:49Z",
+      "end_utc": "2026-12-26T22:23:19Z",
+      "wall_seconds": 90,
+      "excluded_seconds": 5,
+      "credited_seconds": 85,
+      "category": "theory",
+      "artifact": "543",
+      "work": "Solve contingent response against fixed transfers, timing and mandate choice and extend the pledge threshold to n complementary endpoints. Deduct clock and note setup."
+    },
+    {
+      "start_utc": "2026-12-26T22:23:37Z",
+      "end_utc": "2026-12-26T22:23:52Z",
+      "wall_seconds": 15,
+      "excluded_seconds": 3,
+      "credited_seconds": 12,
+      "category": "computation",
+      "artifact": "tests/test_r0012_renewal.py",
+      "work": "Construct exhaustive small donor recursion, retirement bids and price checks. Deduct wrapper and execution."
     }
   ],
   "credited_by_category": {
-    "theory": 1459,
-    "computation": 69,
-    "literature": 53
+    "theory": 1657,
+    "computation": 81,
+    "literature": 92
   },
-  "credited_seconds": 1581
+  "credited_seconds": 1830
 }
