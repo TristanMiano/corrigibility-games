@@ -574,3 +574,104 @@ class PrivateTestChoice(unittest.TestCase):
         self.assertLess(min(rival), F(".04"))
         self.assertGreater(min(efficient), F(".04"))
         self.assertEqual((F(".61")*F(".45")-F(".10"))*F(".11"), F(".019195"))
+
+
+class TwoReadings(unittest.TestCase):
+    def test_common_weight_cap(self):
+        for efficiency in (0, F(".5")):
+            for p in (F(".5"), F(".8"), F(".89"), F(".97"), F(17, 24), F(147, 172)):
+                possible = []
+                for q in Q:
+                    ceiling = 4*q/(1-q)
+                    price = {
+                        "both": 9*q-2+(q+(1-q)*p)*4,
+                        "active": p*(ceiling-2+4),
+                        "other": q*(7+efficiency+4),
+                        "legacy": F("4.5"),
+                    }
+                    possible.append(max(price.values()) == price["both"])
+                lower = F(17, 24) if efficiency else F(".5")
+                self.assertEqual(all(possible), lower <= p <= F(147, 172))
+
+    def test_information_bound(self):
+        p = F(".8")
+        for b, expected in [(F(".05"), F("1.295375")), (F(".2"), F("1.2475"))]:
+            upper = 0
+            for q in Q:
+                gain = 3+4*q-F("7.5")*q
+                loss = q*F(".5")
+                candidates = []
+                for a, false in product([b, 1-b], repeat=2):
+                    cells = [(a, false), (1-a, 1-false)]
+                    candidates.append(sum(max(0, p*k*gain-(1-p)*z*loss) for k,z in cells))
+                upper += max(candidates)
+            self.assertEqual(upper, expected)
+
+    def test_unread_grid(self):
+        step, p = F(1, 10000), F(".8")
+        for q, weight in zip(Q, WEIGHTS):
+            needed = 4*q/(1-q)-5
+            max_w = weight - needed - step
+            for eff, lam in [(0, 3), (F(".5"), F("3.6"))]:
+                best = []
+                for tick in range(int(max_w/step)+2):
+                    w = tick*step
+                    pool = 5-w-step+weight
+                    high = q*(9-w-step+weight)
+                    if pool <= high:
+                        continue
+                    unchanged = q*(9-w-step)
+                    fee = (-(-unchanged//step)-1)*step
+                    self.assertTrue(0 < unchanged-fee <= step)
+                    money = 5-w-step-fee
+                    self.assertLessEqual(money-(unchanged-fee), -F(".4"))
+                    best.append(fee+(w-2+lam)*(p+(1-p)*q))
+                self.assertGreater(max(best), max(q*(7+eff+lam), p*(3+weight+lam)))
+
+    def test_reserved_menu(self):
+        v = [q*b for q, b in zip(Q, WEIGHTS)]
+        self.assertEqual(v, [F(".612"), F("1.05")])
+        returns = [q*F("10.6") for q in Q]
+        returns[1] += Q[1]*F(".5")
+        for p, optimum in [(F(".8"), F(1)), (F(".9"), 1-v[0]/v[1])]:
+            # Vertices of the two squares cut along the outside rent line.
+            points = list(product([0, 1], repeat=2)) + [(1, 1-v[0]/v[1])]
+            def value(point):
+                receipt = sum(a*s for a,s in zip(point, returns))
+                rent = max(v[1], sum(a*b for a,b in zip(point, v)))
+                return (1-p)*receipt - p*rent
+            self.assertEqual(max(points, key=value), (1, optimum))
+            if p == F(".9"):
+                self.assertEqual(value((1, optimum))-value((1, 1)), F(10251, 70000))
+
+    def test_four_fit_types(self):
+        v = [q*b for q, b in zip(Q, WEIGHTS)]
+        s = [q*F("10.6") for q in Q]
+        boundary = 1/(1+s[0]/v[0]+s[1]/v[1])
+        self.assertEqual(boundary, F(238, 4213))
+        for empty in [F(".04"), boundary, F(".08")]:
+            one, both = F(".2")-empty, F(".6")+empty
+            slope = both
+            for rent, sale in zip(v, s):
+                self.assertGreater(one*sale, both*rent)
+                loss = empty*sale/rent-one
+                self.assertGreater(loss, 0)
+                slope -= loss
+            self.assertEqual(slope > 0, empty < boundary)
+            self.assertEqual(slope == 0, empty == boundary)
+            # Evaluate each type's choice in the implementing menu.
+            h = v[0] if slope > 0 else 0
+            saved_rent = 0
+            for flags in product([0, 1], repeat=2):
+                prior = [empty, one, both][sum(flags)]
+                standard = sum(active*rent for active, rent in zip(flags, v))
+                full = standard-h
+                spare = sum(active*(rent-h) for active, rent in zip(flags, v))
+                selected = full if any(flags) else spare
+                self.assertEqual(selected, max(0, spare, full))
+                saved_rent += prior*(standard-selected)
+            sacrificed = empty*sum(sale*h/rent for sale, rent in zip(s, v))
+            self.assertEqual(saved_rent-sacrificed, slope*h)
+            if h > 0:
+                lost = empty*sum(7*q*h/rent for q, rent in zip(Q, v))
+                self.assertEqual(lost, F(".27"))

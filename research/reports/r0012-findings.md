@@ -189,14 +189,50 @@ rival processor, the owner can give it the work regardless of
 the reading. Then the price cut loses its effect.
 [Why the lab cuts the fee](../notes/556-can-a-certifier-induce-more-recalls.md)
 
+## When the parties can dispense with the test
+
+In the two-site market, let the owner choose a stronger concern for
+use. At an 80% chance of a successful change there is a price the
+owner wants to offer and the processor wants to take whether the
+installation worked or failed. When it works the processor serves
+everyone. On failure it serves only the high-paying users. With
+a cheaper rival present the accurate diagnostic could save at most
+0.047875 in extra product. It costs 0.07. The original signers
+choose the broader goals with no test over an ordinary order above
+1.625. Small changes to prices that give every voter a strict gain
+preserve this conclusion away from the boundary.
+[The price range](../notes/557-which-objective-makes-a-common-offer-optimal.md)
+· [Individual outcomes](../notes/558-when-the-sellers-can-skip-the-test.md)
+· [Strict votes](../notes/559-strict-signatures-without-a-diagnostic.md)
+
+Keeping time for another processor after a refusal costs resources
+too. With this option a single quote can attract working controllers
+and send failed jobs to the more efficient processor. That saves
+0.1225 across the sites. If the owner can deliberately let the
+second slot expire after signing, the earlier parties can have a
+reason to pay to protect it.
+[When the fallback pays](../notes/560-who-can-learn-from-a-refusal.md)
+· [A joint offer](../notes/561-what-bundling-can-reveal-about-two-installations.md)
+
+A shared installation can instead work at only one interface. Hold
+each site's chance of successful fitting at 80%. Under a joint
+license, when both fits fail independently the owner can increase its
+later return by about 0.179 by sometimes leaving a site idle. The
+processor would otherwise find it too attractive to claim both fits
+had failed. The original signers together lose 0.27 in product. When
+both failures coincide more often, above about 5.65% of jobs in the
+range studied, the cost of lost service outweighs the higher fee.
+[Why the chance of joint failure matters](../notes/562-when-the-common-offer-loses-a-local-job.md)
+
 ## Scope and review
 
 The [aim-preservation self-review](../runs/r0012.md) identified a risk
 of attributing an advantage to preference change by giving a manager
 less authority or assuming favorable ties. I compared equally priced
 local managers, transferred budget authority explicitly and recomputed
-the example when indifferent parties refuse. I also checked whether
-a failed informed vote could be repaired by later evidence and tracked
+the example when indifferent parties refuse. I tested a wider choice of the owner's goal and joint
+licenses, since fixing either could artificially force expensive testing.
+I also checked whether a failed informed vote could be repaired by later evidence and tracked
 the resulting personal downside. These are finite, self-checked
 examples with a known incoming processor, specified links with known error rates to
 a particular controller and assumed costs. They leave open the

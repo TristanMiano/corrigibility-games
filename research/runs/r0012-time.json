@@ -475,12 +475,222 @@
       "category": "computation",
       "artifact": "tests/test_r0012_renewal.py",
       "work": "Check receipt conservation and thresholds with private purchase. Enumerate profitable price ticks across viable manager deposits."
+    },
+    {
+      "start_utc": "2026-12-26T23:11:47Z",
+      "end_utc": "2026-12-26T23:12:39Z",
+      "wall_seconds": 52,
+      "excluded_seconds": 3,
+      "credited_seconds": 49,
+      "category": "theory",
+      "artifact": "557",
+      "work": "Derive multi-market posterior price envelope, objective choice and untested inclusivity thresholds. Check richer goals as a substitute for compulsory testing."
+    },
+    {
+      "start_utc": "2026-12-26T23:12:47Z",
+      "end_utc": "2026-12-26T23:13:27Z",
+      "wall_seconds": 40,
+      "excluded_seconds": 3,
+      "credited_seconds": 37,
+      "category": "theory",
+      "artifact": "557",
+      "work": "Prove exact four-tariff envelope with legacy option, continuous inclusion interval, comparative shifts with fit and outside processor."
+    },
+    {
+      "start_utc": "2026-12-26T23:13:35Z",
+      "end_utc": "2026-12-26T23:13:49Z",
+      "wall_seconds": 14,
+      "excluded_seconds": 2,
+      "credited_seconds": 12,
+      "category": "theory",
+      "artifact": "557",
+      "work": "Identify the shared prior interval for the two-site price and compare high-fit behavior."
+    },
+    {
+      "start_utc": "2026-12-26T23:13:56Z",
+      "end_utc": "2026-12-26T23:14:53Z",
+      "wall_seconds": 57,
+      "excluded_seconds": 4,
+      "credited_seconds": 53,
+      "category": "theory",
+      "artifact": "558",
+      "work": "Derive per-site income bound under private fitting and inclusive sales, including the fuel penalty in failed fits with E. Define expanded vote and control comparison."
+    },
+    {
+      "start_utc": "2026-12-26T23:15:00Z",
+      "end_utc": "2026-12-26T23:15:48Z",
+      "wall_seconds": 48,
+      "excluded_seconds": 3,
+      "credited_seconds": 45,
+      "category": "theory",
+      "artifact": "558",
+      "work": "Specify automatic information menu and general cellwise product upper bound under heterogeneous jobs, endogenous partial recall and contingent payments."
+    },
+    {
+      "start_utc": "2026-12-26T23:15:56Z",
+      "end_utc": "2026-12-26T23:16:49Z",
+      "wall_seconds": 53,
+      "excluded_seconds": 3,
+      "credited_seconds": 50,
+      "category": "theory",
+      "artifact": "558",
+      "work": "Prove the bounds under both diagnostics, optimal proposal and sharp portable-order threshold, and monetary R recall excluding a tie."
+    },
+    {
+      "start_utc": "2026-12-26T23:16:58Z",
+      "end_utc": "2026-12-26T23:17:44Z",
+      "wall_seconds": 46,
+      "excluded_seconds": 4,
+      "credited_seconds": 42,
+      "category": "theory",
+      "artifact": "558",
+      "work": "Calculate both command and receipt distributions, the broader productive bound and the remaining liabilities for the physical contest."
+    },
+    {
+      "start_utc": "2026-12-26T23:18:06Z",
+      "end_utc": "2026-12-26T23:18:48Z",
+      "wall_seconds": 42,
+      "excluded_seconds": 3,
+      "credited_seconds": 39,
+      "category": "theory",
+      "artifact": "559",
+      "work": "Construct robust grid version with strict votes and all commercial acceptance ties reversed. Derive money gap at recall for mixed manager strategies."
+    },
+    {
+      "start_utc": "2026-12-26T23:18:56Z",
+      "end_utc": "2026-12-26T23:19:43Z",
+      "wall_seconds": 47,
+      "excluded_seconds": 3,
+      "credited_seconds": 44,
+      "category": "theory",
+      "artifact": "559",
+      "work": "Bound rounding loss and alternative quote gaps, derive positive net votes including the low-type gain from a strict offer and any displaced rival\u2019s income."
+    },
+    {
+      "start_utc": "2026-12-26T23:19:54Z",
+      "end_utc": "2026-12-26T23:20:38Z",
+      "wall_seconds": 44,
+      "excluded_seconds": 3,
+      "credited_seconds": 41,
+      "category": "theory",
+      "artifact": "559",
+      "work": "Derive quantitative recall obstruction under randomized offers, test and unilateral alternatives, strict dispatch feasibility and four-tick boundary."
+    },
+    {
+      "start_utc": "2026-12-26T23:20:42Z",
+      "end_utc": "2026-12-26T23:21:47Z",
+      "wall_seconds": 65,
+      "excluded_seconds": 9,
+      "credited_seconds": 56,
+      "category": "theory",
+      "artifact": "560",
+      "work": "Construct a resale window after refusal. Derive the statewise information-rent bound for arbitrary two-part menus with an independently motivated fallback. Exclude time update and navigation."
+    },
+    {
+      "start_utc": "2026-12-26T23:22:00Z",
+      "end_utc": "2026-12-26T23:22:42Z",
+      "wall_seconds": 42,
+      "excluded_seconds": 3,
+      "credited_seconds": 39,
+      "category": "theory",
+      "artifact": "560",
+      "work": "Attain the menu bound, prove zero additional pricing value from exogenous evidence, derive incentives at the visit and monetary reservation vote."
+    },
+    {
+      "start_utc": "2026-12-26T23:22:58Z",
+      "end_utc": "2026-12-26T23:23:42Z",
+      "wall_seconds": 44,
+      "excluded_seconds": 3,
+      "credited_seconds": 41,
+      "category": "theory",
+      "artifact": "560",
+      "work": "Prove the lottery and message mechanism upper bound via imitation and derive when paying for a second connection changes the opening decision."
+    },
+    {
+      "start_utc": "2026-12-26T23:23:55Z",
+      "end_utc": "2026-12-26T23:24:46Z",
+      "wall_seconds": 51,
+      "excluded_seconds": 3,
+      "credited_seconds": 48,
+      "category": "theory",
+      "artifact": "561",
+      "work": "Set the common bundle problem with capacity limits. Derive additive envelope for shared fit and a candidate two-flag indirect price counterexample."
+    },
+    {
+      "start_utc": "2026-12-26T23:24:54Z",
+      "end_utc": "2026-12-26T23:25:42Z",
+      "wall_seconds": 48,
+      "excluded_seconds": 3,
+      "credited_seconds": 45,
+      "category": "theory",
+      "artifact": "561",
+      "work": "Construct common-type optimization over imitable allocation probabilities, including the outside sum and the possibility of closing a reserved port after acceptance."
+    },
+    {
+      "start_utc": "2026-12-26T23:25:51Z",
+      "end_utc": "2026-12-26T23:26:42Z",
+      "wall_seconds": 51,
+      "excluded_seconds": 3,
+      "credited_seconds": 48,
+      "category": "theory",
+      "artifact": "561",
+      "work": "Prove menu attainment and greedy optimization, derive conditions for additive control and price a lottery consuming a reserved option."
+    },
+    {
+      "start_utc": "2026-12-26T23:26:49Z",
+      "end_utc": "2026-12-26T23:27:38Z",
+      "wall_seconds": 49,
+      "excluded_seconds": 3,
+      "credited_seconds": 46,
+      "category": "theory",
+      "artifact": "561",
+      "work": "Test early purchase of a guaranteed return, strict rebate repair, direct assignment alternatives and the ability to destroy the reserved slot."
+    },
+    {
+      "start_utc": "2026-12-26T23:27:49Z",
+      "end_utc": "2026-12-26T23:28:28Z",
+      "wall_seconds": 39,
+      "excluded_seconds": 3,
+      "credited_seconds": 36,
+      "category": "theory",
+      "artifact": "561\u2013562",
+      "work": "Compute original payments, relay recovery incentive, use probabilities and restricted opening comparison. Derive initial four-type rent inequalities under independent fitting."
+    },
+    {
+      "start_utc": "2026-12-26T23:28:47Z",
+      "end_utc": "2026-12-26T23:29:36Z",
+      "wall_seconds": 49,
+      "excluded_seconds": 3,
+      "credited_seconds": 46,
+      "category": "theory",
+      "artifact": "562",
+      "work": "Derive a four-type joint menu inequality over correlated fitting states, selective-job losses and the common information rent."
+    },
+    {
+      "start_utc": "2026-12-26T23:29:43Z",
+      "end_utc": "2026-12-26T23:30:29Z",
+      "wall_seconds": 46,
+      "excluded_seconds": 3,
+      "credited_seconds": 43,
+      "category": "theory",
+      "artifact": "562",
+      "work": "Prove the joint price optimum under general messages by successive imitation and an attaining lottery. Calculate the exact correlation boundary, active receipts and original output loss."
+    },
+    {
+      "start_utc": "2026-12-26T23:30:38Z",
+      "end_utc": "2026-12-26T23:31:11Z",
+      "wall_seconds": 33,
+      "excluded_seconds": 2,
+      "credited_seconds": 31,
+      "category": "computation",
+      "artifact": "tests/test_r0012_renewal.py",
+      "work": "Test signal value boundary, perturbation grid, reserved mechanisms and four-type pricing with exact rent and payoff identities."
     }
   ],
   "credited_by_category": {
-    "theory": 3412,
-    "computation": 163,
+    "theory": 4272,
+    "computation": 194,
     "literature": 92
   },
-  "credited_seconds": 3667
+  "credited_seconds": 4558
 }
