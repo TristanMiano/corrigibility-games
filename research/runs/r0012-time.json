@@ -55,12 +55,52 @@
       "category": "theory",
       "artifact": "536",
       "work": "Derive billing and approval equilibrium, bound all unbound proposals and portable commitments, optimize ordinary repricing and compute shortfall by site. Deduct file inspection and boundaries."
+    },
+    {
+      "start_utc": "2026-12-26T21:57:14Z",
+      "end_utc": "2026-12-26T22:00:27Z",
+      "wall_seconds": 193,
+      "excluded_seconds": 8,
+      "credited_seconds": 185,
+      "category": "theory",
+      "artifact": "537",
+      "work": "Design and verify physical settlement, recovery and power-shift contest. Solve advance, repair purchase, price-induced change of equilibrium and joint limits. Deduct reference navigation and call boundaries."
+    },
+    {
+      "start_utc": "2026-12-26T22:00:37Z",
+      "end_utc": "2026-12-26T22:03:46Z",
+      "wall_seconds": 189,
+      "excluded_seconds": 11,
+      "credited_seconds": 178,
+      "category": "theory",
+      "artifact": "538",
+      "work": "Construct interim deviation bound and forecast game, solve separating vote limits, specify off-path assessment, derive threshold with a protected standing order. Deduct editing and call boundaries."
+    },
+    {
+      "start_utc": "2026-12-26T22:03:56Z",
+      "end_utc": "2026-12-26T22:04:36Z",
+      "wall_seconds": 40,
+      "excluded_seconds": 10,
+      "credited_seconds": 30,
+      "category": "literature",
+      "artifact": "L174\u2013175, 539",
+      "work": "Compare full-rank side payments, independent signals and the buyer external signal benchmark. Deduct searches, page latency and navigation."
+    },
+    {
+      "start_utc": "2026-12-26T22:04:51Z",
+      "end_utc": "2026-12-26T22:07:36Z",
+      "wall_seconds": 165,
+      "excluded_seconds": 8,
+      "credited_seconds": 157,
+      "category": "theory",
+      "artifact": "539",
+      "work": "Prove the two-bit settlement bound and attaining joint lottery, compare activation and signal purchases including participation, access and shortfall. Deduct clock and setup boundaries."
     }
   ],
   "credited_by_category": {
-    "theory": 675,
+    "theory": 1195,
     "computation": 0,
-    "literature": 0
+    "literature": 30
   },
-  "credited_seconds": 675
+  "credited_seconds": 1225
 }
