@@ -13,8 +13,8 @@ which it bargains. This changes the renewal price.
 
 ## A test for all transfers on one bit
 
-Before pricing let a public register return a bit with probabilities of
-one $\pi_1$ after use and $\pi_0$ otherwise, $\eta=\pi_1-\pi_0>0$.
+Before pricing, connect a public register. After the job it returns
+a bit with probabilities of one $\pi_1$ after use and $\pi_0$ otherwise, $\eta=\pi_1-\pi_0>0$.
 Conditional on use, the distribution is independent of type, route,
 price and previous actions. Parties are risk neutral with sufficient
 settlement reserves. No one can alter the reading or recover a transfer
@@ -37,7 +37,7 @@ Take O and R weights $\lambda,\beta\ge0$ at the time of trade. The site
 now accepts through $L+s$ and $H+s$. First assume $L+s\ge0$, a feasible
 selective royalty $H+s-c+\beta+b\ge0$, sufficient settlement and operating
 stock for the optimizing bills, no binding retail cap beyond willingness,
-and a **positive** O value on the selective license relative to idling.
+and $d\ge k+c-\beta-b$. Assume a **positive** O value on the selective license relative to idling.
 There is no arbitrage through repeated registration. We use the same tie
 rules as 532. Define $C=(S-P_0)/(1-q)$ with the original $S,P_0$. A
 pooled license is selected if and only if
@@ -57,8 +57,8 @@ willingness is unchanged. The maximized pooled value to O is
 $P_0+s+b+\beta+\lambda+a$. Selective service yields
 $S+q(s+b+\beta+\lambda+a)$. Pooled legacy returns
 $P_D+s+\lambda+a$. Selective legacy could matter with a large *negative*
-R slope. Require $d\ge k+c-\beta-b$ so the license weakly dominates that
-option, breaking equal coverage ties toward the license. Otherwise add
+R slope. The bound on $d$ ensures the license weakly dominates that
+option, breaking equal coverage ties toward the license. Without it add
 the comparison with $q(H+s-d+\lambda+a)$ to (8). This proves the test
 by pairwise comparison with every available route. If a tariff or
 price bound rules out a maximizing quote the corresponding comparison
@@ -79,8 +79,8 @@ Two consequences within this class are useful.
    With $b=1,a=-1,s=0$ the license pools and now beats legacy.
    This changes the provider with coverage already complete.
 2. To supply the missing combined incentive with $C>\lambda+\beta$,
-   somebody **outside** the pricing triangle must have expected net
-   receipt lower on use than on nonuse by at least $C-\lambda-\beta$.
+   the aggregate expected net receipt **outside** the pricing triangle
+   must be lower on use than on nonuse by at least $C-\lambda-\beta$.
    A loss of pledged resources can play this role. With total external
    receipt range at most $K$ across register states, necessarily
    $\eta K\ge C-\lambda-\beta$. This bound concerns a difference in

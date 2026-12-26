@@ -95,12 +95,32 @@
       "category": "theory",
       "artifact": "539",
       "work": "Prove the two-bit settlement bound and attaining joint lottery, compare activation and signal purchases including participation, access and shortfall. Deduct clock and setup boundaries."
+    },
+    {
+      "start_utc": "2026-12-26T22:07:54Z",
+      "end_utc": "2026-12-26T22:08:47Z",
+      "wall_seconds": 53,
+      "excluded_seconds": 4,
+      "credited_seconds": 49,
+      "category": "computation",
+      "artifact": "tests/test_r0012_renewal.py",
+      "work": "Implement exact finite checks of pricing, approval, recovery and the reading lottery. Deduct command setup, execution and boundaries."
+    },
+    {
+      "start_utc": "2026-12-26T22:09:00Z",
+      "end_utc": "2026-12-26T22:10:12Z",
+      "wall_seconds": 72,
+      "excluded_seconds": 39,
+      "credited_seconds": 33,
+      "category": "theory",
+      "artifact": "532\u2013539",
+      "work": "Proof audit of equal-margin coverage tie, switch authority, income and participation bounds and sufficient signal assumptions. Exclude duplicate edit, prose work, file navigation and tool boundaries."
     }
   ],
   "credited_by_category": {
-    "theory": 1195,
-    "computation": 0,
+    "theory": 1228,
+    "computation": 49,
     "literature": 30
   },
-  "credited_seconds": 1225
+  "credited_seconds": 1307
 }

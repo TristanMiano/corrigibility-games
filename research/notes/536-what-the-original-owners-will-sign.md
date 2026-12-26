@@ -111,7 +111,9 @@ Available uses include the following.
   of $k_i$ by O and $-r_i$ by R also pool here, with a fresh spare
   deposit budget of 8 per holder, separate from port lines. The
   other market's delivery must be outside each local operator's
-  control. Fixed payment to the holder before its last revision is
+  control. For this option bind the ordinary post-deposit pricing
+  game of 534 through settlement. An appointment controls tariff
+  actions even if a principal privately revises. Fixed payment to the holder before its last revision is
   different from paying against that revision.
 
 In the proposal game allow a finite menu of such instruments with
@@ -203,7 +205,8 @@ The lower bound uses $.12+.4+.625$ before rounding. Thus R must
 receive at least $1.17$ in billing lots. O recoups most when R's
 loss is largest, attained at the proposed upper weights with $e=0$.
 No larger seller return is available in this class. Other O weights
-can tie. Choose 2.1 when optimal. This is strict preference for a
+can tie. Choose 2.1 when optimal. Among maximizing standing
+orders select the specific split and prices below when available. This is strict preference for a
 kind of package, not unique identification of a coefficient.
 
 **Portable alternative.** The upper bound for O after buying the

@@ -32,7 +32,8 @@ misreporting. The exact type is the site's only information about the
 signal. The bit arrives **after** allocation, affects only settlement
 and is available even if the site ran the other job. At fixed history
 and all other signals the site's total payment changes by at most
-$M_i$ between readings. Both signs of transfer must be affordable.
+$M_i$ between readings. Both signs of transfer must be affordable. The conditional law given
+type is unchanged by the other variables of the pre-reading history.
 Require risk neutrality, independent types, interim participation,
 and no combat on the branches being compared as in 538.
 
@@ -113,7 +114,8 @@ the signal service, choose $p$ and choose either the particular
 paired changes with retained R in 535–536, or an enforceable ordinary
 dispatch at 6 with R paid its operating cost. Both can use the same
 signal contract and public lottery. The book supports the centered
-invoices above and uniform discounts. Votes use the all-sign selection.
+invoices above and uniform discounts up to $.01$ per user, with
+that extra refund capacity separately funded. Votes use the all-sign selection.
 R gets $1.17$ from O on activation of the changes, giving a strict
 expected gain of $.012p$ for $p>0$. The dispatch gives R zero, accepted
 at equality. The votes, announcement of the draw, real commissioning,

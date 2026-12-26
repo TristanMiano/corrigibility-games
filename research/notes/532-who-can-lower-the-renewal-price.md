@@ -47,8 +47,8 @@ do not value an independent use at zero.
 Legacy service costs O $d$ per delivery. A licensed delivery costs O $k$
 and R $c$. Include conversion, transmission and transaction work at both
 ends in these costs. Treat the fixed expense of the scheduled quote and
-decision round as already reserved on all branches. Let
-$0\le k+c<d<H$. O chooses legacy price, inactivity or a two-part license:
+decision round as already reserved on all branches. Let $k,c\ge0$ and
+$k+c<d<H$. O chooses legacy price, inactivity or a two-part license:
 a fixed fee $f\in[0,B]$ and a per-delivery toll $w\ge0$. R chooses refusal
 or accepts and posts the renewal price. Both retail routes allow all
 nonnegative prices up to $H$ and no sale. Only actual deliveries can be
@@ -116,8 +116,9 @@ $$
 selecting more coverage at equality, then the new processor at equal
 receipts and the largest optimal royalty. O may therefore **restrict the
 rival even after adopting a concern for access**, by using legacy service
-if $P_D>P_R$ and (2) holds. A use bonus alone never selects a more
-expensive route for the same coverage. The derivation is backward
+if $P_D>P_R$ and (2) holds. Changing only the use bonus preserves O's ranking of
+routes of equal coverage. It may prefer the route burning more fuel if
+that avoids sharing rents. The derivation is backward
 induction with private acceptance thresholds. It needs no inference about
 type from a failure to purchase, since the slot then expires.
 

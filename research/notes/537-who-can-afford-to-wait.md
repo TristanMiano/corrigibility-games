@@ -44,9 +44,8 @@ example, with work units, batches, ticks and finished goods distinct.
   bounds for exact pricing in this idealized game are assumed, not
   measured device costs. Protected endowments supply the separate
   reserves specified there, plus the fuel and operating exposure of
-  every allowed route. No one borrows the same pack twice. In particular
-  the bid reserve of 3 covers the bid plus a **separately** budgeted
-  service fee in the sense that the 3 is available for payment alone.
+  every allowed route. No one borrows the same pack twice. The bid reserve
+  of 3 is available for payment alone. Budget the service fee separately.
 * Independently there are 140 organized batches at a common depot,
   a 140-unit charged work reserve and four production lines with
   throughput one batch per tick each. With no attack each party has

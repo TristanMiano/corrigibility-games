@@ -17,7 +17,8 @@ R is one organization. Before pricing it can keep its installed vector
 $\beta$ or reconfigure any subset in one workshop visit for cost $x>0$.
 The replacements range continuously over the same box. The same expense
 buys appointment of an ordinary tariff manager behaving as such a vector
-for the commercial decisions. Its product goes to R, its authority ends
+for the commercial decisions. Its tariff authority binds through all quotes
+and sales. Its product goes to R, its authority ends
 with the windows, and it does not edit R's objective. Rights to bind
 prices directly have separate costs. For the purpose of the response
 calculation a switch to a manager also costs $x$ when it copies the
@@ -49,7 +50,8 @@ $$
 
 Indeed the largest selective value is $q_i\beta_i$, and the best
 pooled alternative gives $\beta_i-m_i$. For the claimed switch impose
-$m_i\ge(1-q_i)\bar b_i$, strictly in the example. Then no partial
+$m_i>(1-q_i)\bar b_i$. With equality a pooled coordinate could tie
+the switch to zero and change O’s no-bid value in (9). Then no partial
 trim or mixed set of selective and pooled choices gives more, and the
 cost of the visit is the same. Positive $Y$ consequently calls for a
 payment of exactly $Y$ to keep the goals. The device must have capacity
@@ -147,8 +149,7 @@ engineering premises. One motivation for the order of moves is a
 processor with a replaceable module that must be connected before a
 live reference is priced. The owner retains its own port and can pay
 when the configuration is visible. R would pay for a different module
-to reduce the toll. The bid makes keeping it preferable under the stated
-tie rule. If the payment is made at an **earlier** inspection with a
+to reduce the toll. The bid makes keeping it optimal at indifference. If the payment is made at an **earlier** inspection with a
 further equally cheap public replacement available, keeping the payment
 and replacing still earns $Y$ more than keeping the payment and staying.
 This failure is specific to the last-read assumption. A second guarded

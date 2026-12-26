@@ -41,9 +41,8 @@ rules the alternatives are
 | Legacy, pooled | always | $P_D$ | 0 | 1 |
 
 Add the operative weights times coverage to get current utilities.
-Selective legacy and idling remain dominated for O. In particular the
-entire bonus is collected as income by O when R's change leaves the
-route unchanged. R's criterion is genuine even then. It prefers to
+Selective legacy and idling remain dominated for O. In particular on either licensed route the increase in O's income at fixed coverage
+equals R's added weight times coverage. R's criterion is genuine even then. It prefers to
 sacrifice product for use where the original would refuse. The site sees
 no retail saving on that branch, so financing the change for its own sake
 would require some additional motive.
@@ -100,7 +99,7 @@ $$
 Subtract $x$ on a switch. This prices the entire interval of replacement
 criteria. Each piece decreases, so the only serious challengers to keeping
 $\beta$ are zero and $m$. On an exact net tie keep the incumbent, then
-prefer greater coverage. For an installed pooled criterion $\beta\ge m$,
+prefer greater coverage and the edit over a matching appointment. For an installed pooled criterion $\beta\ge m$,
 retention is equivalent to
 
 $$
@@ -164,7 +163,7 @@ alter the interval. The strongest limiting conclusion here concerns
 
 ## Side offers
 
-In the pooled case with $\beta=m$, let O bid to induce a public return
+In the pooled case with $\beta=m>0$, let O bid to induce a public return
 to zero before the quote. Its gain before paying R is
 
 $$

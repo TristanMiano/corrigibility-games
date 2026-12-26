@@ -145,7 +145,7 @@ failed branches preserve selective play and have no transfers. Each
 site can refuse when pivotal, and R can refuse a commission involving
 it. The unedited R can secure zero by refusing licenses. O cannot
 gain more than the extra product in expectation, since the others'
-ex ante gains are nonnegative. This bound beats neither best proposal.
+ex ante gains are nonnegative. It cannot beat the $1.823$ unbound proposal.
 It uses independence and the selected pure vote strategies.
 
 **Off-path implementation of pure replies.** Here is one assessment
