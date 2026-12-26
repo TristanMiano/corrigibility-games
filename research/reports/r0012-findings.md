@@ -137,6 +137,25 @@ in one case. A cheaper alternative processor can make that guarantee
 too expensive. [Visibility](../notes/547-who-wants-the-last-read-public.md)
 · [A false positive](../notes/548-when-a-positive-read-can-be-wrong.md)
 
+## When a lab gets to set the price
+
+Suppose a new criterion reaches the controller only 89% of the time.
+Without a read the owner plays safe and only 60% of jobs are served.
+An accurate lab can enter, the owner pays for a favorable report and
+service rises to 93.49%. The actual probability of retaining the goal
+stays at 89%. On the same equipment a still monetary principal would
+recall its pricing manager too often for the owner to buy that test.
+[Buying a read](../notes/549-why-an-owner-pays-for-a-more-accurate-test.md)
+
+The parties can buy protection against recall. It also makes good
+evidence more valuable to the owner. The lab raises its fee from
+0.08150 to 0.18053, enough for the original signers to prefer a
+genuine change left open to revision. An early binding booking can
+keep the fee down and allow a protected manager to tie again. This
+hinges on what the lab would earn if it refused the booking.
+[Votes and protection](../notes/550-a-protected-appointment-can-raise-the-test-price.md)
+· [Booking and budget authority](../notes/551-booking-or-limiting-the-test.md)
+
 ## Scope and review
 
 The [aim-preservation self-review](../runs/r0012.md) identified a risk
@@ -146,7 +165,7 @@ local managers, transferred budget authority explicitly and recomputed
 the example when indifferent parties refuse. I also checked whether
 a failed informed vote could be repaired by later evidence and tracked
 the resulting personal downside. These are finite, self-checked
-examples with a known incoming processor, a reliable public link to
-a specified controller and assumed prices. They leave open the
+examples with a known incoming processor, specified links with known error rates to
+a particular controller and assumed costs. They leave open the
 persistence of the agreements under repeated sales and private changes, and how
 often the necessary conditions arise.

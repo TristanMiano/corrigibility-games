@@ -275,12 +275,52 @@
       "category": "computation",
       "artifact": "tests/test_r0012_renewal.py",
       "work": "Verify erased quote payoffs and full-support best replies under both suppliers at all 51 bids. Exclude wrappers and test execution."
+    },
+    {
+      "start_utc": "2026-12-26T22:43:35Z",
+      "end_utc": "2026-12-26T22:45:56Z",
+      "wall_seconds": 141,
+      "excluded_seconds": 8,
+      "credited_seconds": 133,
+      "category": "theory",
+      "artifact": "549",
+      "work": "Derive retention under compatibility risk and full-support readings, compute optimal test bids, supplier entry and effects of a competing processor. Deduct clock and boundaries."
+    },
+    {
+      "start_utc": "2026-12-26T22:46:08Z",
+      "end_utc": "2026-12-26T22:49:00Z",
+      "wall_seconds": 172,
+      "excluded_seconds": 11,
+      "credited_seconds": 161,
+      "category": "theory",
+      "artifact": "550",
+      "work": "Price initial signatures with replaceable and protected ordinary authority, solve endogeneity of fees, include rival and unused quotation branches. Exclude editing and tool boundaries."
+    },
+    {
+      "start_utc": "2026-12-26T22:49:10Z",
+      "end_utc": "2026-12-26T22:51:29Z",
+      "wall_seconds": 139,
+      "excluded_seconds": 9,
+      "credited_seconds": 130,
+      "category": "theory",
+      "artifact": "551",
+      "work": "Price binding reservations, public escrow and equilibrium outside options, verify best replies and compute release boundaries. Deduct setup, lookup and boundaries."
+    },
+    {
+      "start_utc": "2026-12-26T22:51:49Z",
+      "end_utc": "2026-12-26T22:52:09Z",
+      "wall_seconds": 20,
+      "excluded_seconds": 3,
+      "credited_seconds": 17,
+      "category": "computation",
+      "artifact": "tests/test_r0012_renewal.py",
+      "work": "Compute provider values and delivery, verify opening gains, cap and reservation thresholds. Exclude wrapper and test execution."
     }
   ],
   "credited_by_category": {
-    "theory": 2357,
-    "computation": 116,
+    "theory": 2781,
+    "computation": 133,
     "literature": 92
   },
-  "credited_seconds": 2565
+  "credited_seconds": 3006
 }

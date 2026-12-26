@@ -415,3 +415,69 @@ class Evidence(unittest.TestCase):
                     scores.append(revenue-y*passed-F(".02")*(i > 0))
                 values.append((min(scores), y))
             self.assertEqual(max(values)[1], best)
+def diagnostic(a, b, rival, protected):
+    """549–550. Compute willingness above the untargeted selective price."""
+    p, dedicated = F(".89"), F("6.1")
+    alternative = F("5.76") if rival else F("5.46")
+    true, false = p*a, (1-p)*b
+    assert dedicated*true > alternative*(true+false)
+    gross = dedicated*true - alternative*(true+false)
+    if protected:
+        return gross
+    # Use the minimum cent bid making restoration strictly worse.
+    bid = min(F(i, 100) for i in range(51)
+              if (a-b)*(F(".6")-F(i, 100)) < F(".12"))
+    return gross - bid*(true+false) - F(".02")
+
+
+class Competition(unittest.TestCase):
+    def test_provider_response(self):
+        for protected, rival, lab_fee in [(False, False, ".08150"), (True, False, ".18053"),
+                                           (True, True, ".14543"), (False, True, None)]:
+            low = diagnostic(F(".8"), F(".2"), rival, protected)
+            high = diagnostic(F(".95"), F(".05"), rival, protected)
+            if lab_fee is None:
+                self.assertLess(max(low, high), 0)
+            else:
+                quote_value = high - max(0, low - F(".005"))
+                self.assertEqual(quote_value, F(lab_fee))
+                self.assertGreater(quote_value, F(".07"))
+
+    def test_user_and_originals(self):
+        true = F(".89")*F(".95")
+        false = F(".11")*F(".05")
+        self.assertEqual(true + F(".6")*(1-true-false), F(".9349"))
+        reward = F(".47")*(true+false)
+        self.assertEqual(true-reward, F(".44553"))
+        for outside, fee, bid_cost, expected in [
+            ("4.2", ".0815", ".02", ".73"),
+            ("4.2", ".18053", "0", ".65097"),
+            ("4.5", ".14543", "0", ".43077"),
+        ]:
+            old = F(outside)
+            value = (3-old+F("2.4"))*true - old*false - F(".16")-F(fee)-F(bid_cost)
+            self.assertEqual(value, F(expected))
+
+    def test_feasible_cap_prices(self):
+        # In units of 1/100000. For each cap, only the largest feasible
+        # price on each side can maximize the test supplier's receipt.
+        for fee, d, expected in [(8150, 2000, 7001), (18053, 2000, 16053),
+                                  (18053, 10000, 8053), (8150, 0, 8150)]:
+            payments = []
+            for cap in range(4000, fee+1):
+                quote_value = max(cap, fee-d)
+                if quote_value > 7000:
+                    payments.append(quote_value + d*(quote_value > cap))
+            self.assertEqual(min(payments), expected)
+
+    def test_booking_after_outside_choice(self):
+        for release, fallback, price, gain in [
+            (".10", 1, ".08053", ".74197"), (".02", 0, ".07001", ".75249")
+        ]:
+            values = [F(".81150"), F(".82650")]
+            offers = [max(F(".07001"), v-F(release)) for v in [F(".0815"), F(".18053")]]
+            scores = [v-o-F(".006") for v, o in zip(values, offers)]
+            best = scores.index(max(scores))
+            self.assertEqual(best, fallback)
+            self.assertEqual(offers[best], F(price))
+            self.assertEqual(max(values)-offers[best]-F(".004"), F(gain))
