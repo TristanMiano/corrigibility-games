@@ -25,12 +25,42 @@
       "category": "theory",
       "artifact": "533",
       "work": "Solve two changed holders, downstream revision over a continuum, feasibility interval and side-offer inequalities. Deduct tool boundaries and source navigation."
+    },
+    {
+      "start_utc": "2026-12-26T21:48:48Z",
+      "end_utc": "2026-12-26T21:51:16Z",
+      "wall_seconds": 148,
+      "excluded_seconds": 9,
+      "credited_seconds": 139,
+      "category": "theory",
+      "artifact": "534",
+      "work": "Derive balance constraint, correction for buyer incentives, noisy cross-bond bound, test common control and correct sign and rent examples. Deduct editing and tool boundaries."
+    },
+    {
+      "start_utc": "2026-12-26T21:51:27Z",
+      "end_utc": "2026-12-26T21:54:10Z",
+      "wall_seconds": 163,
+      "excluded_seconds": 8,
+      "credited_seconds": 155,
+      "category": "theory",
+      "artifact": "535 and design for 536",
+      "work": "Solve funded handover, joint visit, optimality against retargeting, calculate the two-site bid, exposure and original shortfalls. Deduct book lookup and tool boundaries."
+    },
+    {
+      "start_utc": "2026-12-26T21:54:20Z",
+      "end_utc": "2026-12-26T21:56:57Z",
+      "wall_seconds": 157,
+      "excluded_seconds": 7,
+      "credited_seconds": 150,
+      "category": "theory",
+      "artifact": "536",
+      "work": "Derive billing and approval equilibrium, bound all unbound proposals and portable commitments, optimize ordinary repricing and compute shortfall by site. Deduct file inspection and boundaries."
     }
   ],
   "credited_by_category": {
-    "theory": 231,
+    "theory": 675,
     "computation": 0,
     "literature": 0
   },
-  "credited_seconds": 231
+  "credited_seconds": 675
 }
