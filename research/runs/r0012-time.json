@@ -855,12 +855,202 @@
       "category": "computation",
       "artifact": "tests/test_r0012_bundles.py",
       "work": "Reprice every imitation directly under the physical tariffs and verify revenue, goal choice, office preferences and cap incentives with exact fractions."
+    },
+    {
+      "start_utc": "2026-12-26T23:50:54Z",
+      "end_utc": "2026-12-26T23:51:40Z",
+      "wall_seconds": 46,
+      "excluded_seconds": 2,
+      "credited_seconds": 44,
+      "category": "theory",
+      "artifact": "568",
+      "work": "Define the exchangeable licensing problem, symmetrize all imitable mechanisms, and reduce to two-sided count incentives allowing arbitrary dependence."
+    },
+    {
+      "start_utc": "2026-12-26T23:51:48Z",
+      "end_utc": "2026-12-26T23:52:35Z",
+      "wall_seconds": 47,
+      "excluded_seconds": 2,
+      "credited_seconds": 45,
+      "category": "theory",
+      "artifact": "568",
+      "work": "Prove threshold optimality for any exchangeable fit by running maxima. Construct strict license selection, and calculate commands, installation and original compensation."
+    },
+    {
+      "start_utc": "2026-12-26T23:52:45Z",
+      "end_utc": "2026-12-26T23:53:27Z",
+      "wall_seconds": 42,
+      "excluded_seconds": 2,
+      "credited_seconds": 40,
+      "category": "theory",
+      "artifact": "569",
+      "work": "Derive the independent threshold rule from the binomial ratios, moderate-deviation location, displaced opportunity tail and transfer scaling."
+    },
+    {
+      "start_utc": "2026-12-26T23:53:41Z",
+      "end_utc": "2026-12-26T23:54:23Z",
+      "wall_seconds": 42,
+      "excluded_seconds": 3,
+      "credited_seconds": 39,
+      "category": "theory",
+      "artifact": "569",
+      "work": "Prove the moderate-deviation asymptotics by ratios, total and joint command probability limits, and original transfers. Embed finite problems in scaled dispute dynamics."
+    },
+    {
+      "start_utc": "2026-12-26T23:54:38Z",
+      "end_utc": "2026-12-26T23:55:08Z",
+      "wall_seconds": 30,
+      "excluded_seconds": 3,
+      "credited_seconds": 27,
+      "category": "computation",
+      "artifact": "tests/test_r0012_bundles.py",
+      "work": "Compute exact binomial cutoffs and missed-job and payment totals through 10,000 sites. Avoid rounding until the last displayed figure."
+    },
+    {
+      "start_utc": "2026-12-26T23:55:30Z",
+      "end_utc": "2026-12-26T23:56:18Z",
+      "wall_seconds": 48,
+      "excluded_seconds": 3,
+      "credited_seconds": 45,
+      "category": "theory",
+      "artifact": "570",
+      "work": "Design endogenous group sizes and early liquidity constraints. Identify a portable order as a competing late transfer source rather than treating the advance as a fixed obstruction."
+    },
+    {
+      "start_utc": "2026-12-26T23:56:25Z",
+      "end_utc": "2026-12-26T23:57:13Z",
+      "wall_seconds": 48,
+      "excluded_seconds": 3,
+      "credited_seconds": 45,
+      "category": "theory",
+      "artifact": "570",
+      "work": "Derive commercial separation and recall bounds for accounts with integrated monetary ownership. Specify dynamic commitments, dates and actual revenue splits."
+    },
+    {
+      "start_utc": "2026-12-26T23:57:22Z",
+      "end_utc": "2026-12-26T23:58:07Z",
+      "wall_seconds": 45,
+      "excluded_seconds": 3,
+      "credited_seconds": 42,
+      "category": "theory",
+      "artifact": "570",
+      "work": "Prove no productive unsealed monetary review path at an optimal licensing menu, construct the associated posterior equilibrium, and handle unilateral selective screening."
+    },
+    {
+      "start_utc": "2026-12-26T23:58:20Z",
+      "end_utc": "2026-12-26T23:59:06Z",
+      "wall_seconds": 46,
+      "excluded_seconds": 4,
+      "credited_seconds": 42,
+      "category": "theory",
+      "artifact": "570",
+      "work": "Prove integral feasibility via reassigned order shares and derive the seven-job attainable strict comparison. Exclude arithmetic helper calls."
+    },
+    {
+      "start_utc": "2026-12-26T23:59:14Z",
+      "end_utc": "2026-12-26T23:59:56Z",
+      "wall_seconds": 42,
+      "excluded_seconds": 2,
+      "credited_seconds": 40,
+      "category": "theory",
+      "artifact": "570",
+      "work": "Price the late assignment interface, compare the complete eight-site partition frontier when a seven fits, and compute actual commands and physical liabilities."
+    },
+    {
+      "start_utc": "2026-12-27T00:00:41Z",
+      "end_utc": "2026-12-27T00:00:56Z",
+      "wall_seconds": 15,
+      "excluded_seconds": 2,
+      "credited_seconds": 13,
+      "category": "theory",
+      "artifact": "571",
+      "work": "Define a dated unconditional debit for comparison, including the distinct funding location and destruction risk."
+    },
+    {
+      "start_utc": "2026-12-27T00:01:04Z",
+      "end_utc": "2026-12-27T00:01:43Z",
+      "wall_seconds": 39,
+      "excluded_seconds": 4,
+      "credited_seconds": 35,
+      "category": "theory",
+      "artifact": "571",
+      "work": "Reprice both signed repairs, solve supplier entry and price, and prove the failure of a specific revocable transfer under unchanged terminal actions."
+    },
+    {
+      "start_utc": "2026-12-27T00:01:57Z",
+      "end_utc": "2026-12-27T00:02:43Z",
+      "wall_seconds": 46,
+      "excluded_seconds": 3,
+      "credited_seconds": 43,
+      "category": "theory",
+      "artifact": "571\u2013572",
+      "work": "Develop a bilateral release as a repair. Derive the new terminal transfer, embedded utility shift, post-sale revision threat and alternative commissioning path."
+    },
+    {
+      "start_utc": "2026-12-27T00:02:51Z",
+      "end_utc": "2026-12-27T00:03:35Z",
+      "wall_seconds": 44,
+      "excluded_seconds": 2,
+      "credited_seconds": 42,
+      "category": "theory",
+      "artifact": "572",
+      "work": "Specify aligned authorizations and late price rights. Derive the exact release charge and pooling conditions with limited liquidity, current and original supplier returns."
+    },
+    {
+      "start_utc": "2026-12-27T00:03:54Z",
+      "end_utc": "2026-12-27T00:04:48Z",
+      "wall_seconds": 54,
+      "excluded_seconds": 3,
+      "credited_seconds": 51,
+      "category": "theory",
+      "artifact": "572",
+      "work": "Check all other appointments against monetary participation, locate the Y threshold and design the post-price public reversal test including below-cost retail deviations."
+    },
+    {
+      "start_utc": "2026-12-27T00:05:00Z",
+      "end_utc": "2026-12-27T00:05:51Z",
+      "wall_seconds": 51,
+      "excluded_seconds": 3,
+      "credited_seconds": 48,
+      "category": "theory",
+      "artifact": "572",
+      "work": "Compute paid-release commissioning vote and prove unraveling under a late public visit for every retail-price deviation, also under R and O appointments."
+    },
+    {
+      "start_utc": "2026-12-27T00:05:59Z",
+      "end_utc": "2026-12-27T00:06:43Z",
+      "wall_seconds": 44,
+      "excluded_seconds": 2,
+      "credited_seconds": 42,
+      "category": "theory",
+      "artifact": "572",
+      "work": "Prove bilateral lock stability with side payments at final veto, derive paid private barrier and compare commissioning against ordinary dispatch."
+    },
+    {
+      "start_utc": "2026-12-27T00:06:53Z",
+      "end_utc": "2026-12-27T00:07:38Z",
+      "wall_seconds": 45,
+      "excluded_seconds": 3,
+      "credited_seconds": 42,
+      "category": "theory",
+      "artifact": "572",
+      "work": "Audit monetary recall under the joint lock, price a smaller chosen goal and strict implementation, and bound remaining contest costs at the new decisions."
+    },
+    {
+      "start_utc": "2026-12-27T00:07:49Z",
+      "end_utc": "2026-12-27T00:08:06Z",
+      "wall_seconds": 17,
+      "excluded_seconds": 2,
+      "credited_seconds": 15,
+      "category": "computation",
+      "artifact": "tests/test_r0012_bundles.py",
+      "work": "Enumerate all eight-site partitions, dated funding constraints and late price responses for every cent price in five protection cases."
     }
   ],
   "credited_by_category": {
-    "theory": 4888,
-    "computation": 222,
+    "theory": 5586,
+    "computation": 264,
     "literature": 144
   },
-  "credited_seconds": 5254
+  "credited_seconds": 5994
 }

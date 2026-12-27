@@ -247,6 +247,39 @@ Anticipating this response, the site declines to pay for the limit.
 It retains its command on 92.5% of jobs and misses its product target
 on all of them. [Why the lottery need never be drawn](../notes/567-can-a-spending-limit-reduce-access.md)
 
+## How one ordinary order can finance a change on seven other jobs
+
+With many identical sites, an owner can offer a simple choice. Buy
+individual licenses only for the sites where the new rule works,
+or take all the licenses for one combined payment. Above a cutoff
+in the number of working installations, the processor takes the
+whole set. Below the cutoff even a willing high-price user can
+lose access. With independent installations the chance of any such
+loss goes to zero as group size grows. The expected number lost
+still grows, because a rare failure affects more sites at once.
+[How the cutoff is chosen](../notes/568-the-service-threshold-with-many-sites.md)
+· [The size comparison](../notes/569-how-many-high-price-jobs-are-lost.md)
+
+The incoming processor must be paid enough to attempt the change.
+In an eight-site example no money can reach it early. An ordinary
+order on one site can transfer enough later revenue to finance
+seven other attempts. When that order only reimburses costs, all
+eight sites instead get ordinary service. A separate delayed payment
+can fund the last change too, but the owner is willing to pay only
+0.01 more for it when the first order's receipts can be shared.
+[Who funds the other sites](../notes/570-can-an-ordinary-order-pay-for-a-change.md)
+· [Selling a later guarantee](../notes/571-when-a-later-claim-can-replace-an-order.md)
+
+In a separate one-site market the firms can reserve one more
+meeting after the user chooses a job. The processor can then
+ask the owner to pay it to release the final service. A changed
+owner's willingness to pay can induce low prices even with an
+unchanged processor. The owner can profit from publicly undoing
+its concern after the user accepts. Giving the processor a veto
+on reopening, or choosing a smaller change and a more costly
+return trip, can make the original agreement worthwhile.
+[The final meeting](../notes/572-when-a-last-veto-can-replace-two-changes.md)
+
 ## Scope and review
 
 The [aim-preservation self-review](../runs/r0012.md) identified a risk

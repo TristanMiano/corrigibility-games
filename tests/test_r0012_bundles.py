@@ -92,3 +92,93 @@ class UserRights(unittest.TestCase):
             self.assertEqual(site_gain > 0, purchased)
         self.assertLess(8-full_bill, F("5.55"))
         self.assertGreater(8-cap-F(".02"), F("5.55"))
+
+
+def independent_receipts(n):
+    """568–569. Identical offers, binomial fit 4/5. No floating point tails."""
+    denom = 5**n
+    above = denom
+    mass = 1
+    missing = 0
+    working_below = 0
+    for j in range(n+1):
+        above -= mass
+        if 6360*(n-j)*mass >= 612*above:
+            break
+        working_below += mass*j
+        missing += mass*(n-j)
+        mass = mass*4*(n-j)//(j+1)
+    below = denom-above-mass
+    excess = F(4*n,5)-j+F(j*below-working_below, denom)
+    advance = F(".816")-F(".612")*excess/n
+    return j, F(below, denom), F(missing, denom), advance
+
+
+class SiteCount(unittest.TestCase):
+    def test_binomial_approval(self):
+        for n, cutoff, prob, missing, per_site in [
+            (1, 0, "0", "0", ".3264"),
+            (2, 1, ".04", ".08", ".62016"),
+            (3, 1, ".008", ".024", ".528768"),
+            (4, 2, ".0272", ".0832", ".6279936"),
+        ]:
+            self.assertEqual(independent_receipts(n), (cutoff,F(prob),F(missing),F(per_site)))
+
+    def test_larger_commissions(self):
+        for n, r, probability, displaced, advance in [
+            (10, 5, ".0063694", ".0391629", ".6319523"),
+            (100, 70, ".0060593", ".1938417", ".7547262"),
+            (1000, 763, ".0018168", ".4384964", ".7933512"),
+            (10000, 7868, ".0005039", "1.0798984", ".8079213"),
+        ]:
+            cutoff, *values = independent_receipts(n)
+            self.assertEqual(cutoff, r)
+            for observed, expected in zip(values, [probability, displaced, advance]):
+                self.assertEqual(round(observed, 7), F(expected))
+
+
+def commercial_options(n, z):
+    values = {}
+    for i in range(1, n+1):
+        _, _, missed, transfer = independent_receipts(i)
+        values[i] = (i*transfer, F(".92")*i-F("4.2")*missed-F(".12"))
+
+    def remaining_choices(remaining, ceiling):
+        yield remaining*(F("1.2")-z), 0, remaining, ()
+        for m in range(1, min(remaining, ceiling)+1):
+            pay, value = values[m]
+            for gain, cost, orders, groups in remaining_choices(remaining-m, m):
+                yield value+gain, pay+cost, orders, (m,)+groups
+    return list(remaining_choices(n, n))
+
+
+class Compensation(unittest.TestCase):
+    def test_late_repair(self):
+        cases = commercial_options(8, F(".41"))
+        for early, upper, gain, orders, groups in [
+            ("0", 0, "6.32", 8, ()),
+            ("0", 5, "7.0102752", 1, (7,)),
+            ("4.444105728", 0, "7.0202752", 0, (7, 1)),
+            ("5.1", 5, "7.0202752", 0, (7, 1)),
+        ]:
+            best = max(t for t in cases if t[1] <= F(early) + t[2]*upper)
+            self.assertEqual((best[0], best[2], best[3]), (F(gain), orders, groups))
+        self.assertEqual(1+7*F(".92")-F(".6")*independent_receipts(7)[2], F("7.4257536"))
+
+    def test_approval_and_barrier(self):
+        for concern, reserve, closed, goal in [
+            ("3.6", "1.6", 0, 10), ("3.6", "1.6", "3.48", 6),
+            ("3.01", "1.6", "2.90", 6), ("3", "1.6", "2.88", 6),
+            ("3.6", ".99", 4, 10),
+        ]:
+            lam = F(concern)
+            allowed = min(lam, 2+F(reserve))
+            best = []
+            for tick in range(1001):
+                price = F(tick, 100)
+                floor = max(0, 3-price)
+                effective = floor if allowed-floor > F(".12")+F(closed) else allowed
+                q = F(1) if price <= 6 else F(".6")
+                best.append((q*max(0, price-3+effective), q, price))
+            self.assertEqual(max(best)[2], goal)
+        self.assertEqual(F("1.08")-F(".2")-F(".06")*F("2.88"), F(".7072"))
