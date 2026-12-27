@@ -1405,12 +1405,182 @@
       "category": "computation",
       "artifact": "tests/test_r0012_release.py",
       "work": "Construct exact tests of consent and renewed choices and enumerate cent charges with actual crew income transfers."
+    },
+    {
+      "start_utc": "2026-12-27T00:48:33Z",
+      "end_utc": "2026-12-27T00:48:58Z",
+      "wall_seconds": 25,
+      "excluded_seconds": 8,
+      "credited_seconds": 17,
+      "category": "literature",
+      "artifact": "L183\u2013185",
+      "work": "Compare Bergstrom\u2019s conditional transferability and normality argument, Deryugina and Kirwan\u2019s identification limits and the Lindbeck\u2013Weibull abstract on overlapping interests."
+    },
+    {
+      "start_utc": "2026-12-27T00:49:17Z",
+      "end_utc": "2026-12-27T00:50:27Z",
+      "wall_seconds": 70,
+      "excluded_seconds": 5,
+      "credited_seconds": 65,
+      "category": "theory",
+      "artifact": "582",
+      "work": "Test a manager subject to recall. Find the omitted fee deviation creating a profitable low-price license via a failed-sale recall and verify exploitation possibilities at both operating desks."
+    },
+    {
+      "start_utc": "2026-12-27T00:50:36Z",
+      "end_utc": "2026-12-27T00:51:01Z",
+      "wall_seconds": 25,
+      "excluded_seconds": 2,
+      "credited_seconds": 23,
+      "category": "theory",
+      "artifact": "582\u2013583",
+      "work": "Prove the recall interval and construct a genuine owner with an intermediate transfer capacity. Derive the stricter lower bound and response to replenishment."
+    },
+    {
+      "start_utc": "2026-12-27T00:51:16Z",
+      "end_utc": "2026-12-27T00:51:49Z",
+      "wall_seconds": 33,
+      "excluded_seconds": 3,
+      "credited_seconds": 30,
+      "category": "theory",
+      "artifact": "582",
+      "work": "Derive the common necessary and sufficient service inequalities for monotone relief rules and verify the construction for a revocable gift appointment."
+    },
+    {
+      "start_utc": "2026-12-27T00:52:21Z",
+      "end_utc": "2026-12-27T00:53:02Z",
+      "wall_seconds": 41,
+      "excluded_seconds": 2,
+      "credited_seconds": 39,
+      "category": "theory",
+      "artifact": "582",
+      "work": "Derive the transfer capacity threshold, optimize both institutions over license funds and prove sharp aggregate thresholds 4 and 2.4."
+    },
+    {
+      "start_utc": "2026-12-27T00:53:07Z",
+      "end_utc": "2026-12-27T00:53:33Z",
+      "wall_seconds": 26,
+      "excluded_seconds": 2,
+      "credited_seconds": 24,
+      "category": "theory",
+      "artifact": "582",
+      "work": "Establish the license selection and paid upgrade ceiling with either type of income protection. Distinguish manager recall at the gift from earlier removal."
+    },
+    {
+      "start_utc": "2026-12-27T00:53:53Z",
+      "end_utc": "2026-12-27T00:54:39Z",
+      "wall_seconds": 46,
+      "excluded_seconds": 3,
+      "credited_seconds": 43,
+      "category": "theory",
+      "artifact": "583",
+      "work": "Derive the emergency replenishment incentive, the revised costless pooling test and a deliberately large deficit that induces refill. Check price deviations despite a discontinuous gift rule."
+    },
+    {
+      "start_utc": "2026-12-27T00:54:52Z",
+      "end_utc": "2026-12-27T00:55:35Z",
+      "wall_seconds": 43,
+      "excluded_seconds": 2,
+      "credited_seconds": 41,
+      "category": "theory",
+      "artifact": "583",
+      "work": "Prove the exact no-refill threshold under all prices, and implement licensed pooling via the deliberate paid deficit on release."
+    },
+    {
+      "start_utc": "2026-12-27T00:55:51Z",
+      "end_utc": "2026-12-27T00:56:27Z",
+      "wall_seconds": 36,
+      "excluded_seconds": 2,
+      "credited_seconds": 34,
+      "category": "theory",
+      "artifact": "583",
+      "work": "Test paid emergency attainment against alternate commercial quotes, establish the selection bound and derive a region where genuine R adoption avoids the emergency cost."
+    },
+    {
+      "start_utc": "2026-12-27T00:56:43Z",
+      "end_utc": "2026-12-27T00:57:22Z",
+      "wall_seconds": 39,
+      "excluded_seconds": 4,
+      "credited_seconds": 35,
+      "category": "theory",
+      "artifact": "583",
+      "work": "Check the processor\u2019s public and private review costs as deficit changes, calculate the three commercial optima, and price dispatch against each."
+    },
+    {
+      "start_utc": "2026-12-27T00:57:35Z",
+      "end_utc": "2026-12-27T00:58:26Z",
+      "wall_seconds": 51,
+      "excluded_seconds": 9,
+      "credited_seconds": 42,
+      "category": "theory",
+      "artifact": "583\u2013584",
+      "work": "Price the optional bin and delay against the unrestricted line. Bound post-docking combat with fixed limits. Derive the effective reservation income when R can divert working assets."
+    },
+    {
+      "start_utc": "2026-12-27T00:58:38Z",
+      "end_utc": "2026-12-27T00:59:37Z",
+      "wall_seconds": 59,
+      "excluded_seconds": 13,
+      "credited_seconds": 46,
+      "category": "theory",
+      "artifact": "584",
+      "work": "Derive optimized diversion, the upward jump in O value from direct payment, selective and pooled returns and the preliminary bound against ordinary assignments."
+    },
+    {
+      "start_utc": "2026-12-27T00:59:43Z",
+      "end_utc": "2026-12-27T01:00:40Z",
+      "wall_seconds": 57,
+      "excluded_seconds": 10,
+      "credited_seconds": 47,
+      "category": "theory",
+      "artifact": "584",
+      "work": "Prove the adjusted licensing and commercial boundaries, selective transfer at a narrowly correct margin, and the actual displacement price with withdrawal and nonnegative fees."
+    },
+    {
+      "start_utc": "2026-12-27T01:00:48Z",
+      "end_utc": "2026-12-27T01:01:30Z",
+      "wall_seconds": 42,
+      "excluded_seconds": 10,
+      "credited_seconds": 32,
+      "category": "theory",
+      "artifact": "585",
+      "work": "Derive the stochastic asset record incentive, separate two transfer regimes by conversion effectiveness and test what a prior holder would require for a broader accounting agreement."
+    },
+    {
+      "start_utc": "2026-12-27T01:01:43Z",
+      "end_utc": "2026-12-27T01:02:44Z",
+      "wall_seconds": 61,
+      "excluded_seconds": 6,
+      "credited_seconds": 55,
+      "category": "theory",
+      "artifact": "585",
+      "work": "Derive the loss-inducing choice and verification reliability threshold. Price the broad target with an explicit first vote under the old cap, including displaced orders and the processor\u2019s refusal value."
+    },
+    {
+      "start_utc": "2026-12-27T01:02:51Z",
+      "end_utc": "2026-12-27T01:03:09Z",
+      "wall_seconds": 18,
+      "excluded_seconds": 1,
+      "credited_seconds": 17,
+      "category": "theory",
+      "artifact": "585",
+      "work": "Evaluate the audit price and adoption boundaries numerically. Check the reserve and remaining value bounds with pre-existing independent income."
+    },
+    {
+      "start_utc": "2026-12-27T01:03:17Z",
+      "end_utc": "2026-12-27T01:03:36Z",
+      "wall_seconds": 19,
+      "excluded_seconds": 1,
+      "credited_seconds": 18,
+      "category": "computation",
+      "artifact": "tests/test_r0012_release.py",
+      "work": "Enumerate all cent prices with the possible emergency transfer and optimize diversions at and to either side of the assurance threshold."
     }
   ],
   "credited_by_category": {
-    "theory": 6995,
-    "computation": 323,
-    "literature": 144
+    "theory": 7568,
+    "computation": 341,
+    "literature": 161
   },
-  "credited_seconds": 7462
+  "credited_seconds": 8070
 }

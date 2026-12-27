@@ -314,6 +314,16 @@ also make the payments. An ordinary claim can win when enough
 value fits the earlier channels.
 [Income and later choices](../notes/580-when-the-owner-agrees-to-care-about-crew-income.md) · [Both votes](../notes/581-will-they-sign-twice.md)
 
+The goal depends on what counts as crew income. A limited reserve
+can make the crew bear some risk on a failed sale. The owner can
+also pay to open an emergency supply. If the crew can convert
+working stock to outside goods, protecting only business earnings
+can make that loss profitable. In one case a portable order then
+wins at 0.30. A reliable enough record of outside earnings,
+coupled with a higher agreed target, can restore voluntary
+changes at both commercial desks.
+[Reserves](../notes/582-when-limited-protection-keeps-a-user.md) · [Actual losses](../notes/584-when-the-crew-can-move-the-loss.md) · [A broader account](../notes/585-which-earnings-they-agree-to-count.md)
+
 ## Scope and review
 
 The [aim-preservation self-review](../runs/r0012.md) identified a risk

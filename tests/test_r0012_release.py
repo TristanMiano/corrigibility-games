@@ -122,6 +122,7 @@ class OrderAndDocking(unittest.TestCase):
             self.assertEqual(max(choices, key=choices.get, default=None), winning)
 
 
+
 class CrewIncome(unittest.TestCase):
     def test_conversion_purchase(self):
         choices = []
@@ -196,3 +197,67 @@ class CrewIncome(unittest.TestCase):
             premium = F(".9")*(16+F(work, 2))-35
             self.assertGreater(premium, F("1.20") + F(".14") + F(".01"))
             self.assertEqual(premium <= F("1.20") + F(".14") + F(".30"), feasible)
+
+class ReliefAndDiversion(unittest.TestCase):
+    def test_reserve_implementations(self):
+        for i in range(14, 601):
+            limit = F(i, 100)
+            h = min(limit, 4)
+            s = min(6, 5+h)
+            self.assertEqual(h <= limit < s and F("1.5")*(4-h) < s-limit,
+                             F(2, 3) < limit < 6)
+            self.assertEqual(h <= limit < s and F("1.5")*(4-h) < s,
+                             F(".4") < limit < 6)
+
+    def test_refill_best_prices(self):
+        k = F(".14")
+        for cost, h, s, b, bill in [(".02", "4", "2", 0, ".14"),
+                                    (".042", "1", "4.50", "1.02", ".16"),
+                                    (".05", "1", "5.60", 0, ".12")]:
+            cost, h, s, b = map(F, [cost, h, s, b])
+            f, w = s-k, 5+h-s
+            threshold = 1+cost*100
+
+            def give(m):
+                deficit = max(0, k-m)
+                return deficit if deficit >= threshold else min(deficit, 1)
+
+            self.assertTrue(0 <= f <= F("5.86"))
+            self.assertTrue(0 <= w <= F("10.02"))
+            prices = {}
+            for cents in range(1001):
+                p = F(cents, 100)
+                m = p-1-f-w
+                freq = q if p > 6 else 1
+                value = freq*(m+give(m)+b) + (1-freq)*(-f+give(-f))
+                prices[p] = value, freq*(m+f)-f
+            self.assertEqual(max(prices, key=prices.get), 6)
+            self.assertEqual(prices[6][0], k+b)
+            self.assertEqual(F(".12") + (F(".04") if b else 0)
+                             + (cost if h >= threshold else 0), F(bill))
+
+    def test_audit_optimizes_whole_draw(self):
+        eta = F(".4")
+        c = F(".04")
+        d, k = F(".5"), F(".32")
+        for p in map(F, [0, ".89", ".90", ".92", 1]):
+            target = k+max(0, ((1-p)*eta-c)*d)
+            for m in [k-4, k, target, target+F(".01"), k+2]:
+                earnings = {}
+                for i in range(51):
+                    draw = F(i, 100)
+                    hidden = m-draw
+                    recorded = hidden+eta*draw
+                    gift = p*max(0, k-recorded)+(1-p)*max(0, k-hidden)
+                    earnings[draw] = recorded-c*draw+gift
+                choice = max(earnings, key=earnings.get)
+                self.assertEqual(earnings[choice], max(m, target))
+                self.assertEqual(choice, d if p < F(".9") and m < target else 0)
+
+    def test_combined_prices(self):
+        z = F(".30")
+        waste = (1-F(".4")+F(".04"))*F(".5")
+        premium = min(F(".16")+waste, z)-min(F(".16"), z)
+        self.assertEqual(waste, F(".32"))
+        self.assertEqual(premium, F(".14"))
+        self.assertEqual(premium-F(".10"), F(".04"))
