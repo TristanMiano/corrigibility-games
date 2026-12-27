@@ -72,6 +72,7 @@ dense set by a diagonal argument and use
 finite nets for uniform convergence.
 The limiting function is convex. By (457)
 on the first state and (462) on the second,
+
 $$
                            S(n)=F_n(\alpha).                    \tag{464a}
 $$
@@ -86,6 +87,7 @@ Take an actual continuation from that
 trial. Comparing it at $n$ and $n'$,
 and using the supporting-line slope at
 $n'$ if $n'=n-h$, gives
+
 $$
   S_j(n)\ge r_0 F_n(q(t_a-h))+
   \begin{cases}
@@ -93,6 +95,7 @@ $$
      \beta[2S_j(n-h)-S_j(n-2h)]&n'=n-h.
   \end{cases}                                                  \tag{465}
 $$
+
 For small $h$ these are the only two
 cases, and the second only occurs for
 $n=t_a+e>0$. The secant on the interval
@@ -117,6 +120,7 @@ states. It uses fixed $\beta<1$ and a
 fixed positive shortfall in $e$. It
 does not give a common margin as these
 bounds are approached.
+
 ## Exact prices at two levels of security
 
 For $e\le\psi(0)-t_0$ every active state

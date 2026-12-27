@@ -32,9 +32,11 @@ Index any nonempty finite set of
 pairs by $i$. Keep both $w_i$ and $l_i$
 nonnegative and $c>0$. We use
 normalized expected pairs
+
 $$
                A_i=(P_i,N_i),\qquad E_i=(P_i^+,N_i^+)
 $$
+
 of product and change count as in 650.
 $A_i$ is at a fresh opening. $E_i$
 is **after** the opening with standard
@@ -44,9 +46,11 @@ future season can select an $A$ state,
 a change before the survey an $E$ state.
 Write $r=1-\beta$, $[P,N]_l=P-lN$
 and use the supports
+
 $$
      S_i=\max_j[A_j]_{l_i},\qquad H_i=\max_j[E_j]_{l_i}.
 $$
+
 To find consistent continuations we
 temporarily even allow targeting the
 same standard on a counted solitary
@@ -54,6 +58,7 @@ change. We must check that no such
 fictitious choice is used. Given
 candidate pairs, determine the
 **unnormalized** current value by
+
 $$
  \begin{aligned}
      D_i&=\max(\beta V_i,\ \beta S_i/r-w_i),\\
@@ -61,6 +66,7 @@ $$
      V_i&=\max\{H_i/r-w_i-c,\ D_i+a(t_i)\}.                     \tag{256}
  \end{aligned}
 $$
+
 This is the decreasing-crossing equation
 of (59). For the same reason it has a
 unique continuous solution as the
@@ -76,6 +82,7 @@ hull of all $A_j$ achieving $S_i$ and
 $Z_i$ in the hull of all $E_j$ achieving
 $H_i$. Define a correspondence of
 **new candidate** pairs
+
 $$
 \begin{aligned}
    E_i^{\rm new}&=r(B_i,q_i)
@@ -83,6 +90,7 @@ $$
    A_i^{\rm new}&=p_i[Z_i+r(-c,1)]+(1-p_i)E_i .                \tag{257}
 \end{aligned}
 $$
+
 Here $p_i$ is the probability of a
 preliminary change in (256). It must be
 one if the first entry in the maximum
@@ -95,10 +103,12 @@ candidate data.
 
 Use the product of the following boxes
 over all pairs:
+
 $$
    A_i\in[-c,M]\times[0,2],\qquad
    E_i\in[-\beta c,M]\times[0,1+\beta].
 $$
+
 These bounds are preserved since $B_i$
 is nonnegative and at most $M$, and
 $q_i\le1$. The possible outputs are
@@ -163,6 +173,7 @@ and closed graph and convex values imply
 that this point belongs to its image.
 It is in the box and so is fixed for
 the original correspondence.
+
 ## Are these the actual values?
 
 Start with the formal process in (257),
@@ -184,27 +195,33 @@ Let $d_i,d_i^+$ be the expected discounted
 indicator of the first change from each
 start, excluding any past changes. They
 are in $[0,1]$, with
+
 $$
       d_i=p_i+(1-p_i)d_i^+,\qquad
       d_i^+=q_i+(1-q_i)\beta d_i .
 $$
+
 While the currently named client is
 already settled, the actual unnormalized
 values to the current holder are
+
 $$
       V_i=[A_i]_{l_i}/r-(w_i-l_i)d_i,\qquad
       V_i^+=[E_i]_{l_i}/r-(w_i-l_i)d_i^+.                       \tag{258}
 $$
+
 To verify that the first really equals
 (256), evaluate the first-change
 recursion under the selected actions.
 At opening the value is
 $p_i(H_i/r-w_i-c)+(1-p_i)V_i^+$.
 After opening it is
+
 $$
        B_i+q_i(\beta S_i/r-w_i)
                      +(1-q_i)\beta V_i .
 $$
+
 Using (256) this is $D_i+a(t_i)$ since
 $B_i=a(t_i)+t_i q_i$ and either
 $D_i=\beta V_i$ or $q_i=1$. This
@@ -218,10 +235,12 @@ the same pair if available. Its $V,V^+$
 equal those of $i$ since (256) depends
 only on those charges and their support
 values. By (258)
+
 $$
     [E_j]_{l_i}/r-w_i-c\le V_i^+-c,\qquad
     \beta[A_j]_{l_i}/r-w_i\le\beta V_i.
 $$
+
 Thus it is never an optimal opening
 change and can be ignored in the fallback.
 At a zero-threshold refusal use a real

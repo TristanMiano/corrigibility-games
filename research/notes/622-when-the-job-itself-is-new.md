@@ -234,6 +234,7 @@ at least .01 has the same upper bound. This includes
 a direct early shift of productive goals which does
 not use (21). The following test asks how many of
 the future choices can actually be avoided.
+
 ## How often must an owner change again?
 
 Consider **any** preliminary change whose expected

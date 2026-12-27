@@ -18,11 +18,13 @@ is $J$ and the voluntary holder's offer is
 $\ell=(z_*-pJ)/(1-p)$. The downward slope
 in (201), in the same units as a balanced
 production increment, is
+
 $$
            1+\mu=(1-p)\frac{M+(\gamma-1)z_*}{J-z_*}
                                      -p(\gamma-1).
                                                                   \tag{202}
 $$
+
 To check, use $1+\mu=(M+(\gamma-1)\ell)/
 (J-\ell)$ from (200). For fixed $J$
 with $\ell>0$, its infimum as $\gamma$
@@ -43,10 +45,12 @@ test and the achieved outputs at the
 target are unchanged in expectation,
 including the actual floor $x\ge1$.
 But this version needs
+
 $$
                 1+\mu=\frac{M+(\gamma-1)z_*}{J-z_*}
                          > \frac{M+r}{J-z_*}.                  \tag{203}
 $$
+
 Its prior willingness to deliver is itself
 a payoff it can be asked to sacrifice if
 the investor buys a higher minimum.
@@ -88,6 +92,7 @@ Multiplying every coefficient by the
 same positive number cannot reduce the
 required slope **relative to the value
 of a unit of additional balanced product**.
+
 ## A paid minimum can also implement the optimum
 
 Return to (178) and let $f=.01$. Keep
@@ -105,10 +110,12 @@ and slope 75 works.
 There is a different, less demanding
 solution in slope. Give the first holder
 the **unsigned** goal of this note, but use
+
 $$
                  \ell=.20,\qquad J=.35,\qquad
                  \gamma=4,\qquad \mu=7.
 $$
+
 Now it would deliver only $.20$ net on
 its own. The maximum value on release
 is $1.20>1.10$. Its sharpest downward

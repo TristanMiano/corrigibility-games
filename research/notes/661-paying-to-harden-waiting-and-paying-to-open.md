@@ -37,6 +37,7 @@ $$
   L&=.0098,\quad U=.2402,\quad a_K=.137214 .                   \tag{162}
  \end{aligned}
 $$
+
 In (160), $v_M$ is between .197 and .199,
 and $v_C$ between .145 and .1465. Check
 $v\rho(v)$ against one at $t=.060,.061$
@@ -74,15 +75,18 @@ contribution is nonnegative. Demand must be
 positive with positive probability for a
 paid best response. This contradiction proves
 the lower bound $v\ge v_C$ on both supports.
+
 ## The three decisions
 
 **More resistance at .348.** Against any
 $w\in[.145,.2402]$ the single paid deviation
 $t=.10$ beats waiting. It gives $v=.1718$,
 $B_v=.2034$. Its advantage is
+
 $$
  .2034 D_H(.1718,w)-.137214 D_H(.233036,w)-.014 .
 $$
+
 It is concave in $w$ on this interval.
 The waiting demand uses the competitive
 branch throughout and the other term is
@@ -133,9 +137,11 @@ At $.01$ the log slope on $[v_K,U]$ is now
 at least $1/(.01+.007164)>\rho(U)$.
 The best paid response is $U$ throughout.
 It wins against waiting by more than
+
 $$
               .14\frac{.007164}{.02}-.014>0
 $$
+
 since the product at $U$ is $.14>a_K$.
 This also verifies the symmetric equilibrium
 including any lower-$v$ deviation by the

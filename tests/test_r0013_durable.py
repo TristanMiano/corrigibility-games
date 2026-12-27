@@ -106,6 +106,8 @@ class DurableLesson(unittest.TestCase):
             now = 2*alpha/x-1
             self.assertTrue(0 < now < 1)
             self.assertEqual(x*(now+(1-now)/2), alpha)
+
+
 def cover_price(t):
     # (426) at beta=.5, t is the service weight above rho.
     return (flow(t)+(q(0)-q(t))*slope(t)-flow(0))/2
@@ -254,6 +256,8 @@ class OperatingChoices(unittest.TestCase):
         self.assertTrue(gain2+abs(derivative) < F(".035") < manager(k2)-F(".02"))
         control = RHO+manager(k2)+k2*alpha-LAUNCH-F(".02")
         self.assertLess(abs(control-F(".372459")), F(".0000005"))
+
+
 class RefusalRecords(unittest.TestCase):
     def test_erasure_boundary(self):
         self.assertEqual(slope(F(0)), F(18, 53))
@@ -299,6 +303,8 @@ class RefusalRecords(unittest.TestCase):
         self.assertGreater(slope(F(".025")), slope(LOW)+F(".0005"))
         self.assertGreater(q(F(".025")), F(".40"))
         self.assertEqual(F(".0005")*F(".40"), F(".0002"))
+
+
 class LessonInheritance(unittest.TestCase):
     def test_matched_markets(self):
         omega, beta = F(".4"), F(".5")
@@ -353,6 +359,8 @@ class LessonInheritance(unittest.TestCase):
                     self.assertEqual(slope_here < 0, high)
                     offer = utility(LOW, n, k)+slope_here*(free_x-alpha)
                     self.assertGreater(offer-free_y, FEE)
+
+
 def test_fixation_loss(self):
         alpha = q(LOW)
         x_star = F(".25")+RHO*alpha+flow(LOW)

@@ -7,16 +7,20 @@ First assume this distinction fits on the existing board. Allow any $g$ up to $.
 ## A unique operative resistance
 
 There is a unique **operative** threshold in populations passing the test of 752, even allowing mixed preferences. It solves
+
 $$
  \begin{aligned}
     x(T)&=.05\frac{5+B(T)/2}{1-.005(1-T)},\\
     .14+.86T-x(T)&=\frac{.86H(1-T)}{H+.72(1-T)^2}.               \tag{384}
  \end{aligned}
 $$
+
 It lies between $.12$ and $.16$. Each owner can be given any protection satisfying
+
 $$
              g\ge M_*-c-T-.07(1-T)^2,                           \tag{385}
 $$
+
 where $M_*$ is against an opponent at $T$. The right side is **strictly positive**. In other words the model now selects the numerical joint willingness and a lower bound on unilateral resistance, while allowing a distribution of protective preferences.
 **Proof.** The restrictions leading to (381) hold unchanged. At the largest threshold, increasing the charge slightly would still get some customers. Since the unrestricted score is now available this precludes a zero maximal score (and $.40$ has positive margin already). Thus on the support $t>a$, and the per-visitor score is $z(t)=(1-t)(R(t)-x)>0$.
 
@@ -25,8 +29,10 @@ On this part $z$ is strictly concave in $v$. It is $(1-x)y-.86 y^2$ with $y=\sqr
 A common threshold serves half the market in expectation. Both the reproductive price and the optimality equation $z'/z=.72(1-T)/H$ now give (384), with the derivative taken in $T$ at the fixed population price. The first equation is used for consistency only, since the rare entrant cannot move the price. On $[0,.40]$, $|x'(T)|<.021$ by (162), and the absolute derivative of the right side of the second equation is at most $.86H/(.72\cdot .60^2)<.00004$. Hence the difference is strictly increasing. It is negative at $.12$ and positive at $.16$ by (381). At its root the condition is sufficient by strict log concavity of $z$ and log concavity of (159) on its positive region. The remaining choices are dominated by $.40$ or earn nonpositive score, as in 753.
 
 The root is feasible for the promised $g$ by (379) with the additional opening term. Conversely a lower $g$ cannot keep it. In particular, using $T-3H$ to win all visits at the opening gives the lower bound
+
 $$
         M_*-c-T-.07(1-T)^2
            \ge .07-.14T-.93T^2-3H-c>.019
 $$
+
 on the required protection. Thus attaining the best terms for reproduction requires resistance to a different sort of preference change. This is a strict **positive** lower bound on a utility coefficient even though the holder need never pay it on the operative path.

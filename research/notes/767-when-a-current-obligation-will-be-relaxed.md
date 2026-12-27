@@ -22,9 +22,11 @@ $B(z)$, strictly increasing throughout. Let $P$ be
 the supremum of normalized expected excess over all
 starting weights, $P_0$ the excess starting at zero.
 By (408) and the optimizing next choice in 766,
+
 $$
               B(\bar z)\ge P\ge P_0=r_0 B(\bar z)+\beta P .
 $$
+
 Thus all these bounds are equal. Starting at zero
 achieves the largest possible displacement every
 season almost surely, since every expected shortfall
@@ -53,21 +55,27 @@ of the underlying weight.
 
 For a first active season at displacement $z$, define
 the normalized returns beginning **there**,
+
 $$
      Z(z)=r_0z+\beta\bar z,\qquad
      G(z)=r_0 B(z)+\beta B(\bar z),\qquad
      D(k)=\max_{0\le z\le\bar z}\{G(z)-kZ(z)\}.                 \tag{411}
 $$
+
 Use $z=0$ in the maximization as a limiting point.
 Actual service loss is $Z(z)$ and the excess in (409)
 is $G(z)-kZ(z)$. Let
+
 $$
          R_b=B(\bar z)/\bar z,\qquad k_h=B'(0).
 $$
+
 There is a unique cutoff $k_P$ with
+
 $$
          R_b<k_P<k_h,\qquad D(k_P)=0.                           \tag{412}
 $$
+
 Indeed $D$ is continuous and decreases at least
 $\beta\bar z$ per unit of $k$. At $R_b$ a strictly
 interior $z$ gives positive gain by strict concavity.
@@ -75,6 +83,7 @@ At $k_h$ all choices lose since $B(\bar z)<k_h\bar z$
 and no current choice gives a positive gain. In particular
 $k_P>t_0$ and the maximizing $z_P$ at $k_P$ is the unique
 interior solution of
+
 $$
               B'(z_P)=k_P=G(z_P)/Z(z_P).                        \tag{413}
 $$
@@ -131,15 +140,18 @@ cannot improve by planning a later deviation, by
 truncation with bounded flows and $\beta<1$. This
 verifies the choices without requiring the right
 to bind any later change.
+
 ## Patience and the temptation to change now
 
 At a fixed inactive $k\in(R_b,k_h)$ write
 $u_k=\max F_k(z)>0$, $v_k=F_k(\bar z)<0$.
 The strict test for becoming active at the next appointment
 is
+
 $$
                     \beta<\frac{u_k}{u_k-v_k}.                 \tag{414}
 $$
+
 Thus increasing patience **discourages** a first
 change by this holder. The next goal will itself want
 greater exposure to changes, which this holder foresees.

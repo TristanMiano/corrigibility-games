@@ -72,6 +72,7 @@ the **installed** $w_l$ in (58). A successor
 that already dislikes all subsequent changes
 can need a much smaller aversion to the first
 one to implement the very same actual resistance.
+
 ## The current holder can still have a reason to change
 
 For the initial $w$ write $\lambda=\beta/(1-\beta)$

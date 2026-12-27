@@ -68,9 +68,11 @@ Write $U(k)=[D(k)]_+$ with $D$ from (411). In
 a current holder's own evaluation the best
 normalized excess on all **future** seasons
 without the cover is $U(k)$. Define
+
 $$
        d_c(k)=\frac{\beta}{r_0}\,[U(k)-F_k(q(k))].              \tag{423}
 $$
+
 This is nonnegative. For $d>d_c(k)$ A retains
 the service criterion indefinitely. For $d<d_c(k)$
 it opens the housing at the very first final
@@ -92,9 +94,11 @@ holder that would keep now can expect to keep
 again under its own unchanged service comparison.
 More formally the unnormalized excess value $V$
 of the currently housed holder solves
+
 $$
       V= F_k(q(k))+\max\{\beta V,\ \beta U(k)/r_0-d\}.           \tag{424}
 $$
+
 The first branch uses the fact that along such
 retentions the preferences concerning **all
 remaining goods** agree. The second evaluates
@@ -109,13 +113,16 @@ same prospective gain. This verifies the
 subsequent incentive at every site. The proof
 does not use an initial party's wish for that
 protection as an instruction to a successor.
+
 ## More than one reason never to buy a strong cover
 
 For $k\le t_0$ one has $U(k)=B(\bar z)-k\bar z$.
 If the actual active displacement is $z$ then
+
 $$
               d_c(q^{-1}(z))=\frac{\beta}{r_0}\,d_2(z),         \tag{425}
 $$
+
 using (314). In particular at zero concern above the
 common $\rho$ there is no gain from release. Under
 condition 3 of 729, as in (408), $d_c$ rises strictly

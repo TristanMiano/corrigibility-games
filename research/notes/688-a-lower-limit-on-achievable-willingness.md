@@ -7,6 +7,7 @@ as in (58), can fail if every available goal
 responds to the loss of placement possibilities.
 Even so, a positive charge on every change
 need not rule out a very willing successor.
+
 ## A bound covering off-path responses too
 
 Use the stationary equilibrium class of
@@ -17,12 +18,15 @@ threshold for trade
 $\min(t,d)$. Here $t$ is the reservation
 for a change of goal, $d$ the cost of
 the protected order. Write
+
 $$
       f_l(t)=a(t)+(t-l)q(t),\quad
       b_l(h)=\max\{a(d),\max_{h\le t\le d} f_l(t)\}.
 $$
+
 When $h<\min(m,d)$ the following necessary
 condition holds, with $\lambda=\beta/(1-\beta)$:
+
 $$
                  m\le h+\lambda[b_m(h)-a(h)].                  \tag{211}
 $$
@@ -36,10 +40,12 @@ $U$ the sup over future opening states
 of expected product less $l$ times
 subsequent changes, for its own $l$.
 Then
+
 $$
    V\ge D_0+a(\min(t,d)),\quad D_0\ge\beta V,\quad
    t=w+D_0-\beta U\ge0 .
 $$
+
 Use the proposal and fallback argument of
 631, independent of the availability of
 the particular targets in that proof.
@@ -47,9 +53,11 @@ By the one-season bound, now taking account
 of **all** reachable thresholds and
 $l\ge m$,
 $U\le b_m(h)/(1-\beta)$. Hence for $t<d$,
+
 $$
        m\le w\le t+\lambda[b_m(h)-a(t)] .
 $$
+
 Take thresholds decreasing to the infimum
 and use continuity. This also proves the
 result when a particular best successor is
@@ -79,6 +87,7 @@ below its written charge, but it cannot
 produce an unlimited gain over the very
 thresholds this would induce in successive
 appointments.
+
 ## Attaining a continuing optimum by choosing another charge
 
 Take $m<d$. Use either $h_0=0$, or
@@ -86,6 +95,7 @@ $h_0=m$ with the preceding sufficient
 condition. Suppose there is some
 $s\in[m,d)$ with $q(s)>0$, $a(s)>a(d)$
 and
+
 $$
  \begin{aligned}
      L_s &= s + [a(s)-a(d)]/q(s),\\
@@ -94,12 +104,15 @@ $$
                        \quad(h_0\le t\le d).
  \end{aligned}                                                   \tag{212}
 $$
+
 Use $s=m$ when $h_0=m$. Let the two
 targets
+
 $$
    T_s=(s+\lambda(s-m)q(s),\ m),\qquad
    T_o=(w_o,l_o),\quad w_o>d,\quad l_o\ge L_s                  \tag{213}
 $$
+
 be available. Choose $T_s$ whenever
 $l<L_s$, and $T_o$ otherwise. These are
 choices **by the old holder**, with
@@ -116,9 +129,11 @@ stationary equilibrium can do better
 for that criterion's continuing score
 of product less $l$ per change. Its
 maximum per season is
+
 $$
           b_l(h_0)=\max\{f_l(s),a(d)\}.                         \tag{214}
 $$
+
 Every job at $T_s$ uses a genuine change
 and the standard is preserved through
 these changes. At $T_o$ only ordinary
@@ -155,9 +170,11 @@ deviations. If $h_0=m$, then
 $b_l(h_0)\le f_m(m)=a(m)$.
 Should $t<m$, the bound
 $V\ge a(t)/(1-\beta)$ implies
+
 $$
          t\ge w+\lambda[a(t)-b_l(h_0)]\ge m,
 $$
+
 a contradiction. Thus the conditional
 no-improvement bounds also apply to every
 prescribed state before we have verified

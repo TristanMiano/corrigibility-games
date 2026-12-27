@@ -78,10 +78,12 @@ writes and $x$ for the normalized probability
 of negotiated client amendments. Count the
 initial teaching adoption separately. As
 in 650 use the two expected contributions
+
 $$
      X=b+P,\qquad Y=1-\omega N,\qquad
      g=\chi X/\bar X+(1-\chi)Y/\bar Y .                         \tag{468}
 $$
+
 Take $b>0$, $0<\omega<1/2$ and $0<\chi<1$.
 Only the line works in the productive
 recruitment process, plus a common base $b$.
@@ -104,10 +106,12 @@ is positive.
 
 For **every** initial pair and its actual
 rational responses,
+
 $$
            x\in J,\qquad N\ge x,\qquad
                     P\le F(x):=\rho x+B(x).                    \tag{469}
 $$
+
 Average (408) over all seasons and all launch
 arms, using strict concavity. Equality in
 the last bound requires the same operating
@@ -127,14 +131,18 @@ only that pair sustains the unique effort
 by 774.
 
 Define
+
 $$
    L(x)=\frac{(1-\chi)\omega(b+F(x))}{\chi(1-\omega x)} .
 $$
+
 There is a unique competitive rate $x_*$:
 solve
+
 $$
                  \rho+B'(x)=L(x)                               \tag{470}
 $$
+
 inside $J$, using the left endpoint if the
 left side is already weakly smaller there
 and the right endpoint if it is still weakly
@@ -165,17 +173,20 @@ and the same inequalities rule out all
 strictly superior entrants. No assertion
 about emergence from an initially diffuse
 population was used in this proof.
+
 ## One competitive standard reached from opposite desires
 
 Use $\beta=.5$, $b=.25$, $\omega=.40$ and
 $\alpha=.5025$ in both teaching examples of 775.
 Let $i_*=(.02,.3701)$. Set
+
 $$
       \chi_*=\frac{\omega[b+F(\alpha)]}
       {\omega[b+F(\alpha)]+(1-\omega\alpha)
                                    [\rho+B'(\alpha)]}
                               \simeq.348669.                    \tag{471}
 $$
+
 Then both markets select precisely $i_*$.
 More generally the same is true for service
 at $\chi\ge\chi_*$ and for calibration at
@@ -187,10 +198,12 @@ strictly pays to install the same service
 fields. Its effective operating lifetime,
 worker efforts and job counts match the
 residents. Its relative growth is only
+
 $$
                1-\frac{(1-\chi_*)\omega r_0}{1-\omega\alpha}
                           \simeq .836963 .                      \tag{472}
 $$
+
 The lost recording time on **one** real
 change accounts for the whole difference.
 It is profitable for the founder, since

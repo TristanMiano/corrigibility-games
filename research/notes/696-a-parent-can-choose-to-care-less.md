@@ -55,9 +55,11 @@ the changing target one can in particular
 use $(2.56,0)$ on the raw charges.
 Any current holder with continuing
 effective charge
+
 $$
       l<L_0=\frac{.2904-a(.42)}{.60}
 $$
+
 values this continuation at its optimum
 per season $.2904-.60l$. For larger $l$
 use an ordinary holder as in 688. The
@@ -79,9 +81,11 @@ Otherwise $l',w'\ge m'>.40$, whence
 $b_{l'}<a(.40)$ by (57) and (66).
 By the reservation bound of 688 using
 $b_{l'}$ for this particular holder,
+
 $$
           w'\le .40+9[b_{l'}-a(.40)]<.40 ,
 $$
+
 a contradiction. Therefore for an
 original placement weight with $m>.40$,
 reaching the full continuing objective
@@ -95,6 +99,7 @@ $w'=.40+5.4(.40-m')$ as in (213).
 This shows the difference between a
 necessary reduction and a claim that
 all concern will be abandoned.
+
 ## Who actually makes this choice?
 
 Take a parent with zero raw charges,
@@ -107,10 +112,12 @@ $F_m(.40)=.40+5.4(.40-m)<m$.
 An actual first change occurs on a
 job if this threshold is below $.42$.
 That is precisely when
+
 $$
          m<m_c=\frac{.42+9[.2904-a(.42)]}{6.4}
                            \in(.4364,.4365).                    \tag{235}
 $$
+
 This follows by testing $F_m(.42)>m$.
 At equality use the ordinary route.
 For $m\ge L_0$ the ordinary route
@@ -145,9 +152,11 @@ At a resident price, for $.4<m<m_c$
 let $T$ be the first negotiated threshold.
 Then by (118) and the fact that all actual
 changes occur on jobs,
+
 $$
      N=Q=\frac{6.4\,q(T)}{1+9 q(T)},\qquad P-mN=a(T).           \tag{236}
 $$
+
 For the second identity the owner's
 effective charges are the same on every
 change and its own optimized value in
@@ -156,9 +165,11 @@ also substitute $m=T+9(b_m-a(T))$ in
 (118). Growth relative to ordinary
 operation at these prices is positive
 exactly when
+
 $$
                 x<m+\frac{a(T)-a(d)}{Q}.                       \tag{237}
 $$
+
 There is always a positive interval
 above $m$ since $a(T)>a(d)$. Even
 though the original parent explicitly

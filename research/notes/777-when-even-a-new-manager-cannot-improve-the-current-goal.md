@@ -54,6 +54,7 @@ the net division after a find.
 ## Two compact sets of productive choices
 
 For a current pair $i=(k,n)$ put
+
 $$
  \begin{aligned}
   H(t)&=\int_t^1 x\,dx=(1-t^2)/2,\qquad v(u)=I+Au,\\
@@ -63,13 +64,16 @@ $$
                            u=0\ \text{or}\ v(u)\le bH(t)\}.
  \end{aligned}                                                  \tag{443}
 $$
+
 $H$ here denotes productive capacity above a threshold.
 Fix the original teaching agreement, so B makes
 no new demands at this stage. Then
+
 $$
        N_i=\max_{\mathcal T_p} W_i(t,u),\qquad
        M_i=\max_{\mathcal T_1} W_i(t,u)-m                       \tag{444}
 $$
+
 are the best possible one-season excesses over
 $\rho$ evaluated at $i$ in the two operating
 modes. The first permits choosing another
@@ -111,9 +115,11 @@ To attain a positive $u$ on $\mathcal T_1$,
 pay the worker $(v(u)/H(t))x$ net above
 the threshold and use the upper tail.
 On $\mathcal T_p$ choose the extra goal with
+
 $$
                       \xi=1-\frac{v(u)}{pH(t)} .                \tag{445}
 $$
+
 On worker proposals the net payment is then
 $(1-\xi)x$ in the sale region. On A proposals
 it is zero. Effort is strictly optimal even
@@ -127,14 +133,17 @@ extra review can only reduce the upper bound.
 For full effort from an arbitrary operating
 goal, overpayment counts in actual receipts.
 It cannot raise (444).
+
 ## The difference between availability and sustained use
 
 For every earlier holder $i$ its normalized best
 excess from the start of **the next season**
 in an actual stationary equilibrium is
+
 $$
                             P_i=\max(N_i,M_i).                  \tag{446}
 $$
+
 An equilibrium exists with a renewal into the
 preferred operation after every decision.
 This result includes the extra review of 776
@@ -147,9 +156,11 @@ make the actual value strictly lower.
 To prove (446), first take any desired
 $(t,u)\in\mathcal T_p$ with $u>0$. Use (445)
 with $k=1$ on the excluded interval, and
+
 $$
                   n=t+H(t)-I-2Au.                              \tag{447}
 $$
+
 Here $M_k=t+H(t)\in[.5,1]$ in (433), so
 $.3508\le n\le.89$. At $u=0$ one can use $t=1$
 and service throughout. This is exactly (434)

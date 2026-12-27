@@ -67,9 +67,11 @@ leaves its goal in place. Write $s$ for the effort
 corresponding to $a$ and $n_*=k+3I+2As$ for (438).
 For displacement $x$, let $u(x)$ invert $z(u)$
 in (436) and put
+
 $$
                    L(x)=G_{k,n_0}(u(x)).                        \tag{439a}
 $$
+
 This is the **initial student's** excess over
 $\rho$, as a function of the actual expected
 agreement rate on a future site. Assume
@@ -77,9 +79,11 @@ $n_0-k<5I=.55$. Then $L$ is strictly concave.
 
 Indeed, apart from the positive factor $1/(z')^3$,
 its second derivative has numerator
+
 $$
       -10A z'(u)+(n_0-k+5I+10Au)z''(u).                          \tag{440}
 $$
+
 If the coefficient of $z''$ is nonpositive
 the sign is strict. Otherwise on the positive
 region the derivative of (440) is
@@ -93,12 +97,14 @@ For $n_0<n_*$ take the service requirement. For
 $n_0>n_*$ take the calibration requirement.
 Then the student strictly benefits from launching
 with a **different** goal if
+
 $$
  \begin{aligned}
      &0<f\le f_0=\beta[L(a)+L'(a)(x_0-a)-L(x_0)],\\
      &\rho+L(a)>\gamma+f .                                     \tag{441}
  \end{aligned}
 $$
+
 The unique optimal installation is $(k,n_*)$
 with probability one. It changes **only the weight
 on service when no alternative is found**. In the
@@ -114,10 +120,12 @@ with the student's original criterion *if taught*.
 in the second $L'(a)<0$ and $x_0<a$, by 774.
 Acting without any installation, the student
 would have mean displacement and excess
+
 $$
        X_0=r_0 a+\beta x_0,\qquad
        Y_0=r_0 L(a)+\beta L(x_0).
 $$
+
 This violates the teacher's condition on the
 appropriate side. The same calculation includes
 the possibility of changing **after discovery**
@@ -173,6 +181,7 @@ the two initial acceptance sets relies on
 the equality $\alpha=q(k)$. It is the way
 we isolate the benefit of inducing **future**
 openness.
+
 ## Equal first offers, opposite futures
 
 Take $\rho=.10$, $k=.02$, $\beta=.5$, $\gamma=.01$,

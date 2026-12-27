@@ -50,10 +50,12 @@ available discount. For each $l$, take
 $b_l$ as in (57). Assume that if $b_l>0$
 there is an operating maximizer $s_l$
 for which
+
 $$
        w_l=s_l+\frac{\alpha_0}{1-\alpha_0}
                        (s_l-l)q(s_l)\ \in [0,\bar W].           \tag{264}
 $$
+
 Also allow $\bar W>M$.
 
 **Continuing choice with different horizons.**

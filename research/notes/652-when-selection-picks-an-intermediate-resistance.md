@@ -15,10 +15,12 @@ when a new line starts.
 Use $Q$ now as an argument on $[0,.60]$. For
 $Q>0$ let $t(Q)$ be the inverse of (64) on
 $[.40,t_0)$ and set $t(0)=t_0$. Define
+
 $$
      H(Q)=Q\{.14+.86t(Q)\},\qquad
      \xi(Q)=\psi(t(Q)),                                         \tag{129}
 $$
+
 taking limits at the endpoints. These are
 product and its marginal increase along
 the curve of negotiated outcomes. In fact
@@ -63,6 +65,7 @@ it can supply the needed neighborhoods.
 ## Competition selects a point
 
 Define
+
 $$
        x(Q)=\frac{(1-\chi)\omega}{\chi}
                    \frac{b+H(Q)}{1-\omega Q}.                    \tag{130}
@@ -160,9 +163,11 @@ simply unprofitable standards can coexist.
 The pressure is reciprocal. A rare owner
 at a higher rate $Q_2$ grows against residents
 at $Q_1<Q_2$ on this curve just when
+
 $$
        x(Q_1)<\frac{H(Q_2)-H(Q_1)}{Q_2-Q_1}.
 $$
+
 For the reverse invasion reverse the inequality
 and use $x(Q_2)$. Both invasions can succeed
 when the secant lies between the two prices.

@@ -21,9 +21,11 @@ from $[.68,.72]$ with probability
 one, a remote one from $[.98,1.02]$
 with probability .40. Substitute
 in (288) the cost
+
 $$
        u[.01+.03h-Dh(1-h)]+D(u^2/2-u),\qquad D=.0006 .
 $$
+
 A dependable smaller tool and an
 unreliable large tool could give
 these different capacities, with
@@ -59,6 +61,7 @@ $t_0=.803$.
 Write $J(t)=t-9a(t)$ so
 $F_b=9b+J$. On the two full
 single-route regions we have
+
 $$
 \begin{array}{c|cccc}
  &a&Q&B&J\\ \hline
@@ -68,6 +71,7 @@ $$
     & .2-.2t &.4&.2+.2t&2.8t-1.8 .
 \end{array}                                                      \tag{299}
 $$
+
 On the transition use the convex
 combination weighted by $h$ on
 the remote route. There
@@ -80,15 +84,18 @@ $B$ falls from .36 to zero by
 the linear effort decline. The
 unique overall product maximum
 is $B_*=.649$ at .598.
+
 ## Exact range of attainable continuations
 
 The normalized best product in
 stationary equilibrium can be any
 $b$ in
+
 $$
       \left[\frac{8607}{13750},\ .649\right]
                         \simeq [.625964,.649]                    \tag{300}
 $$
+
 and no other. Write $b_-$ for
 the lower endpoint. The proof
 uses the two pieces in (299)
@@ -100,9 +107,11 @@ $t_b=2(b-.35)$ be the near-route
 threshold with $B=b$. It lies
 between $7589/13750$ and .598.
 The lower endpoint is chosen so
+
 $$
               J(t_b)\ge J(.602)=-.1144,
 $$
+
 with equality at $b_-$. For
 $t\ge.602$ the product is at
 most .36 and $L(t)\ge b-c$.
@@ -114,9 +123,11 @@ region supplies $\mathcal K_b$
 at every charge from $9b-.1144$
 upwards. In the near region use
 the interval
+
 $$
                    t_b-2c\le t\le t_b .
 $$
+
 It has $B=L\in[b-c,b]$ so yields
 all charges from $F_b(t_b-2c)$
 through $F_b(t_b)$ in $\mathcal K_b$.
@@ -132,9 +143,11 @@ $.35\le b<b_-$ to eliminate.
 Use the same $t_b$, now below
 $7589/13750$. At $w=F_b(t_b)=10t_b$
 we have
+
 $$
        L(s_w)\ge b-.5\beta c > b-c .
 $$
+
 Indeed $s_w=[t_b-\beta c]_+$ lies
 on the near branch. Take $w$ just
 above $10t_b$ so the strict
@@ -151,14 +164,17 @@ using the strict decrease over
 the transition. Hence this charge
 has **no witness** in (297).
 This completes the proof of (300).
+
 ## Retention and recurrence at one and the same charge
 
 By (295) the initial retention
 boundary ranges over
+
 $$
           [.803+9b_-,\ .803+9(.649)]
                            \simeq[6.436673,6.644].                \tag{301}
 $$
+
 An owner below the interval
 changes eventually under **every**
 stationary equilibrium and thereafter
@@ -180,10 +196,12 @@ since a preliminary edit would
 give $6.49-6.50-.01<0$. This time
 it accepts actual jobs. Its
 threshold satisfies
+
 $$
     6.50=t+9(.649-.2(1-t)u),
                   \qquad u=(.803-t)/.003 .
 $$
+
 Indeed $6.50-9b=.659$ exceeds
 the highest near $J$, and the
 remote $J$ brackets it between

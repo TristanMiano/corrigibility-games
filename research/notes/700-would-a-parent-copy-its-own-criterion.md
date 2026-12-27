@@ -20,9 +20,11 @@ values in Assumption 1 and (4), substituting
 these probabilities into (6) gives a benefit
 from increasing the direct probability by
 $\Delta d$ of
+
 $$
                  (1-q^i)(V^{ii}-V^{ij})\Delta d
 $$
+
 before cost. In that comparison a parent
 values a match positively. Their footnote
 12 expressly warns that the own-trait
@@ -43,6 +45,7 @@ valuation of product and recording time.
 Here we will compare identical initial
 rankings of the **whole** career, including
 the costs on individual later changes.
+
 ## Two dates of parental control
 
 Use the same worker and continuing
@@ -86,20 +89,24 @@ and the threshold $T$ and opening
 decision of (62). The parent can
 achieve $b_x$ before the fitting fee
 by selecting the pair
+
 $$
                  (.40+5.4(.40-x),x)                           \tag{248}
 $$
+
 with first effective reservation $.40$.
 These charges are all feasible by 633.
 This is optimal over all initial pairs.
 The advantage $G_x$ over copying its
 own criterion is
+
 $$
  G_x=\begin{cases}
        .1(x+c) &\text{if the copy pays at the opening},\\
        b_x-a(\min(T,d)) &\text{if it waits}.
       \end{cases}                                               \tag{249}
 $$
+
 Indeed with equal initial and continuing
 rates, (59) computes the parent's score
 on the same path as the placed child.
@@ -150,6 +157,7 @@ the starting preference intact.
   and $.00154$. Thus a price $.001$ is
   worthwhile on **both** sides of the
   comparison.
+
 ## If the child already exists
 
 Now the parent can offer intervention

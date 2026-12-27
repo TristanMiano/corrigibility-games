@@ -93,10 +93,12 @@ $F_*>bD>0$ and A prefers the upper value
 to $A_0$. Use the high-weight arrangement
 of 674, with the parameters of the upper
 offer now
+
 $$
     \ell=z_*,\qquad Y_f=D/e_*,\qquad
     g=(M-z_*-bY_f)/a,\qquad\theta>\ell+r.                       \tag{187}
 $$
+
 Use the cap in (181) with the same strict
 lower bound on $K$. Then $g>0$, the unique
 bare optimum pays $z_*$ and C searches at

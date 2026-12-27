@@ -38,6 +38,7 @@ opening probability $p_e$ of an
 immediate change there. For this
 convention the normalized pair
 $A_e$ satisfies
+
 $$
  \begin{aligned}
  E_e&=r(B(t_e),q(t_e))+
@@ -45,6 +46,7 @@ $$
  A_e&=p_e[R(l)+r(-c,1)]+(1-p_e)E_e .                            \tag{278}
  \end{aligned}
 $$
+
 Use $q(0)=1$. A miss at any higher
 threshold keeps. The equation for
 $A_e$ has positive denominator
@@ -67,6 +69,7 @@ supports. We can condition $p_e$ on
 the public record already carried
 by a goal, including the record
 carried forward at a hardware-only fit.
+
 ## Unequipped states
 
 Use a finite set of unequipped pairs
@@ -78,9 +81,11 @@ candidate pairs $A_i,E_i$ use (276)
 with the corresponding finite supports.
 At a sale choose $Y_i$ in the hull
 of the maximizing points of
+
 $$
           \{A_j\}_j\ \cup\ \{R(l_i)-(k,0)\}
 $$
+
 under the functional $P-l_i N$.
 Use the first line of (257) to
 generate the new $E_i$ with this
@@ -93,6 +98,7 @@ Generate the new $A_i$ in the convex
 hull of all the following **currently
 optimal** options, identified by
 the three entries in (276), in order.
+
 $$
  \begin{array}{ll}
      A_e(w_i,l_i,p_e)-(rf,0) &\text{fit and play equipped},\\
@@ -100,6 +106,7 @@ $$
      E_i &\text{retain}.
  \end{array}                                                     \tag{279}
 $$
+
 Again read the candidate $E$ points,
 not their updates, on the right.
 Take the boxes in 704 with product
@@ -130,6 +137,7 @@ by the same comparison with retaining.
 A hardware-only fit is **not**
 counted as a change. The optimality
 checks of 704 and 712 apply.
+
 ## Full access
 
 Take unequipped meshes tending to

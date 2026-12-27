@@ -57,6 +57,7 @@ changes, with fixed information there.
 Combining those two tests would require
 the changing composition to enter posterior
 beliefs before search.
+
 ## Competition over terms
 
 The change of direction in (161) has a
@@ -76,9 +77,11 @@ exactly (159). Solving (160) gives
 $v_M=s/2$, $v_C=s/3$ and, in the region
 $H\le 2s/3$, $v_H=s-H$. Thus the symmetric
 **prices** are
+
 $$
         s/2,\qquad s-H/2,\qquad H
 $$
+
 as travel expense falls through $s$ and
 $2s/3$. This recovers their symmetric branches,
 including the reversal in the middle.
@@ -104,6 +107,7 @@ for the stronger conclusions in 661–662.
 The market geometry by itself would not
 show that both pay to change what they
 would accept.
+
 ## What selection maximizes
 
 The dynamics without transmission of an
@@ -185,6 +189,7 @@ We do not infer an arbitrary-support limit
 from the behavior of two alternatives, nor
 attribute the survey or agreement mechanism
 to a population selection theorem.
+
 ## Preserving what the ancestor wanted
 
 Revisiting [Everitt et al., v1](https://arxiv.org/pdf/1605.03142v1#page=7),
@@ -242,6 +247,7 @@ constraint on *which* future interests
 may be sacrificed calls for a different
 choice of goals and an explicit continuation
 after refusal.
+
 ## Investment with renegotiation
 
 A powerful ordinary comparator is

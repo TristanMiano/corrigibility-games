@@ -66,9 +66,11 @@ In the initial absolutely continuous population
 of 786 we have $\mu_0(U)>0$. After even one
 generation with $\tau_0>0$ the atom of $i_*$
 has mass
+
 $$
                a_1\ge\tau_0\int_U g_0(i)\,d\mu_0(i)>0.          \tag{477}
 $$
+
 This calculation is for children **actually
 supplied** by the two recording processes.
 Neither $U$ nor the teacher's original
@@ -83,10 +85,12 @@ both copying routes deliver $i_*$ because
 that operator already wants the sustaining
 operation and need never change its service
 fields. Thus for its mass $a_j$,
+
 $$
         a_{j+1}\ge a_j g_j(i_*),\qquad
         \sum_{j\ge1}(\Phi_*-\Phi_j)\le-\log a_1 .               \tag{478}
 $$
+
 The second inequality follows by taking
 logs, applying (473) and summing, using
 $a_j\le1$. No monotonicity of the log
@@ -107,11 +111,13 @@ supply of the right state.
 
 Consequently for a constant probability
 $\tau>0$ and the stated initial density,
+
 $$
   \lim_{\tau\downarrow0}\lim_{j\to\infty}\Phi_j(\tau)=\Phi_*,
   \qquad
   \limsup_{j\to\infty}\lim_{\tau\downarrow0}\Phi_j(\tau)<\Phi_* . \tag{479}
 $$
+
 For the second assertion the one-generation
 population operator is continuous in the
 input law in total variation and in $\tau$.

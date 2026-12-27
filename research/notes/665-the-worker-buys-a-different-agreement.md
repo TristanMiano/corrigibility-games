@@ -40,9 +40,11 @@ as in 661.
 
 Ignoring link charges, the largest total
 return is
+
 $$
          G(K)-.1198-H/4=.49005-.1198-.0025=.36775 .             \tag{168}
 $$
+
 It is attained by both taking the opportunity
 to **wait**, secured at the same pair of
 appointments. Thus the link can be used

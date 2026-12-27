@@ -38,9 +38,11 @@ a job must also keep at least that amount
 and still wants to offer the worker just
 $r$. The unchanged founder's value per
 visiting worker is
+
 $$
                   B(t)-K q(t).                                \tag{165}
 $$
+
 The holder actually consents to the negotiated
 change, possibly strictly even as a responder.
 Above the ordinary cutoff there are no workers.
@@ -59,9 +61,11 @@ later distinct decisions.
 By 633, (165) has its maximum at $.40$.
 On $K\le t\le.40$ its negative log slope
 in $v$ is
+
 $$
          \frac{1.72 y-1+K}{.72 y^2(1-.86 y-K)},\quad y=1-t.
 $$
+
 The numerator is positive and at most $.73$.
 The denominator is at least $.72(.60)^2(.13)$,
 so this slope is less than 22.
@@ -123,6 +127,7 @@ fallback by a transfer. All maximizers giving
 positive total gain also admit strict division
 of a slightly smaller individual gain to the
 proposer.
+
 ## What will they buy?
 
 Write $b_H=B(t(H))$, using the inverse
@@ -130,6 +135,7 @@ of (156) on the efficient branch. In (162)
 this gives $y=\sqrt{.1298/.36}$ and
 $.29038<b_H<.29039$. The exact joint
 value **before link expense** is
+
 $$
      \max\left\{.2624,\quad .2844-2f,\quad b_H-.014-f\right\}.  \tag{166}
 $$

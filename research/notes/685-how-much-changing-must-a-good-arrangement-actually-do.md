@@ -34,9 +34,11 @@ use of receipts. Include zero so that
 withdrawal is covered. If $d>0$, require
 that C can secure a return per find
 arbitrarily close to
+
 $$
                        \min\{.60,d+.08\}                        \tag{204}
 $$
+
 by offering to take no less than this,
 at the quoted cost of the minimum.
 
@@ -80,10 +82,12 @@ preference change for a job. Count each
 attempt, including misses. The following
 bounds hold under (204) and the timing
 above.
+
 $$
              Q\ge 1/12-14\Delta,\qquad
              Q_G\ge 1/12-100\Delta                              \tag{205}
 $$
+
 where the second requires that every
 reassignment without a change cost the
 founders at least $.01$ in weighted fees
@@ -105,6 +109,7 @@ public mixtures of designs each satisfying
 (204), and do not rely on knowing whether
 the minimum or another intervention is
 used on the equilibrium path.
+
 ## Proof
 
 Condition on a design and a selected
@@ -125,10 +130,12 @@ to the founders, $s=E[(1-x)_+]$ and
 $L=.15625-u(.60-z)$ on this decision. Here
 $z$ counts actual receipts net of release,
 zero on withdrawal. By (194), (185),
+
 $$
   \Delta\ge L+.6s+P,\qquad
   L\ge .15625-e(v)(.60-v)\ge0.                                 \tag{206}
 $$
+
 When $v$ lies outside $[.30,.40]$, the
 last loss is at least $.00625$ by the
 quadratic on the interior of effort and
@@ -141,9 +148,11 @@ Otherwise $u\ge.5$ and $.30\le z\le.49$.
 When $d>0$, put $y=\min(.60,d+.08)$.
 By (204) and the definition of optimized
 investment value,
+
 $$
       W(z)\ge u z-C(u)-F_C\ge W(y)-.01 .
 $$
+
 Keeping the effort optimal at $z$ even
 at the higher reward gives
 $W(y)\ge W(z)+e(z)(y-z)$. Since $e(z)\ge.5$,
@@ -154,18 +163,22 @@ a net award at most $.60+[1-x]_+$ even
 if it gives B nothing. A successful find
 without reassignment pays at most $d$,
 so
+
 $$
        uz\le u d+(.60-d)Q+s .
 $$
+
 Since $.60-d\ge.17$ and the ratio
 $(z-d)/(.60-d)$ is minimized by maximizing
 $d$ for fixed $z<.60$ and then minimizing
 $z$, we obtain
+
 $$
        Q\ \ge\ u\frac{z-d}{.60-d}-\frac{s}{.60-d}
           \ \ge\ \frac12\frac{.06}{.60-.30+.06}
                           -\frac{s}{.17}.
 $$
+
 This proves $Q\ge 1/12-14(L+.6s)$ across
 the cases. Average over the selected
 decisions. Since $Q-Q_G\le100 E[P]$ under
@@ -173,6 +186,7 @@ the cost comparison, (206) gives both
 bounds in (205). The same proof permits
 a charge incurred only **in expectation**
 over design selection.
+
 ## When does a positive use bound disappear?
 
 Take $M>0$, a physical success inequality
@@ -187,9 +201,11 @@ $\Delta=a+F_*-a E[U_A]-b E[y_B]$ net of
 fees as above. Then with a minimum price
 $f$, the sharp cost boundary for forcing
 positive use near full value is
+
 $$
                     f_* = W(\min(M,z_*+\rho))-W(z_*).          \tag{207}
 $$
+
 Here use means effective reassignment.
 The converse needs the expressive and
 technical opportunities in 683, and the
@@ -200,9 +216,11 @@ for the attaining example.
 **Below (207)** choose $\eta>0$ small
 enough that $[z_*-\eta,z_*+\eta]\subset
 (0,M)$, $e(v)\ge e_*/2$ throughout, and
+
 $$
         W(\min(M,z_*-\eta+\rho))-f>W(z_*+\eta).
 $$
+
 Such a choice follows from continuity.
 Effort cost is increasing, so $F$ cannot
 approach its maximum outside $[0,M]$.
@@ -223,10 +241,12 @@ $\eta e_*/8$ in the previous paragraph.
 Participation then implies $d<z_*-\eta$
 by choice of $\eta$. In particular
 $z-d>\eta/2$. Set
+
 $$
            q_0=\frac{e_*\eta}{4M},\qquad
            K=\max\{q_0/\epsilon,\ 1/[\kappa(M-z_*)]\}.
 $$
+
 The delivery inequality gives
 $Q\ge q_0-a s/(M-z_*)$ in this range.
 On the rest $Q\ge0\ge q_0-KL$.

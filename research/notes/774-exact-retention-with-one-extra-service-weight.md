@@ -18,6 +18,7 @@ Write $I=.11$, $A=.0196$ for the worker's cost
 coefficients, $C(u)=Iu+Au^2/2$. Use $u$ to
 index every operative choice at positive effort,
 and include zero. Then
+
 $$
  \begin{aligned}
    &0\le u\le u_b=(.125-I)/A=75/98,\qquad
@@ -26,6 +27,7 @@ $$
      B(z(u))=z(u)-5u(I+Au).
  \end{aligned}                                                  \tag{436}
 $$
+
 Every $k\ge t_0$ gives $u=0$ with $k(0)=t_0$ one
 selection. The last identity uses
 $R(k)=1-.625y$ in (408), distinct from the effort
@@ -33,9 +35,11 @@ expense function of (433). If a holder values
 found service above $\rho$ by $k$ and missed
 service by $n$, the expected excess in a future
 operating season is
+
 $$
           G_{k,n}(u)=n+(k-n)u+(1-k)z(u)-5u(I+Au).               \tag{437}
 $$
+
 Indeed, service occurs on a mass $u-z(u)$ of
 finds and on every miss.
 
@@ -45,9 +49,11 @@ $0<z''=8A/y-16A^2u/y^3\le 8A/\sqrt{.88}<10A$.
 Every choice of $u$ can be maintained as a
 maximizing operation for its **own** holder by
 choosing
+
 $$
                 k=k(u),\qquad n=k+3I+2Au .                     \tag{438}
 $$
+
 Substitute $1-k=y$ in the derivative of (437).
 It vanishes at exactly that $n$, also given by
 (434) since $M_k=k+(1-k)^2/2$. All such $n$ fit
@@ -56,9 +62,11 @@ for every holder to select at the next change.
 
 In every stationary equilibrium the unique
 desired future effort of any $(k,n)$ is
+
 $$
              u^*=\arg\max_{[0,u_b]} G_{k,n}(u).                 \tag{439}
 $$
+
 It will obtain this effort on **all** later sites.
 The per-season upper bound follows from (437)
 and the opportunity to choose a new weight on

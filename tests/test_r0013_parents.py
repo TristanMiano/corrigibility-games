@@ -226,6 +226,8 @@ class Transmission(unittest.TestCase):
                 theta = m*O/((1-BETA)*chi*(x-m))
                 self.assertEqual(floor(chi, theta, O, 1), m)
                 self.assertGreater(sign*(p-x*jobs-A), 0)
+
+
 class Inheritance(unittest.TestCase):
     def test_operating_frontier(self):
         cutoff = price(S)

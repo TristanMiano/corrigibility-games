@@ -97,6 +97,7 @@ $$
 
 This construction says nothing yet about arrival
 at the stationary distribution.
+
 ## A global bound on the discrepancy
 
 Write $Z^m_i=Z_i(\nu_m)$ and $f_m=m/D$.
@@ -109,24 +110,30 @@ below, $f\ge m$ and $\int f\,d\rho\le1$.
 
 On the entrant part of the distribution the
 ratio $f'/f$ is
+
 $$
  \sum_i a_i z_i\,Z^m_i/Z_i(\nu)+D f_m/f .
 $$
+
 The weights $a_i z_i$ and $D$ sum to one.
 Apply log concavity and integrate against $\nu_m$.
 This gives
+
 $$
  L(\nu)-L(\nu')
  \ \ge\
  (1-m)\sum_i s_i\log\!\frac{Z^m_i}{Z_i(\nu)}
                   +m\int\log(f_m/f)\,d\rho.                    \tag{143}
 $$
+
 To see the sign, put $\ell(u)=u-1-\log u$.
 The right hand side is exactly
+
 $$
  (1-m)\sum_i s_i\ell(Z_i(\nu)/Z^m_i)
        +m\int\ell(f/f_m)\,d\rho +\int D\,d\nu^\perp .           \tag{144}
 $$
+
 Indeed the linear terms discarded in expanding
 the first two expressions sum to
 $\int a\cdot z\,d(\nu-\nu_m)+
@@ -143,9 +150,11 @@ $$
 $$
 
 Thus (144) is at least $\delta L(\nu)$ and
+
 $$
             L(\nu_n)\le(1-\delta)^{n-1}L(\nu_1),\quad n\ge1.   \tag{145}
 $$
+
 This proves uniqueness and convergence in total
 variation. For the latter conclusion one can
 use $\ell(u)\ge(u-1)^2/[2(u+1)]$ by differentiation,

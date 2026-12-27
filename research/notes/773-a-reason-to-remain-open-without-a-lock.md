@@ -18,10 +18,12 @@ $C$ with $C(0)=0$. Worker effort $u\in[0,1]$ is
 uncontractible and gives that probability of a
 find. Conditional on a find the law of $X$ is
 fixed. Extend the goods valuation to
+
 $$
                a+(\rho+k(X))b\quad\text{on discovery},\qquad
                a+(\rho+n)b\quad\text{otherwise}.                \tag{432}
 $$
+
 Both concern **service actually performed**, on
 every site including after a change. There is no
 reward for a failed search with no service.
@@ -65,15 +67,19 @@ A job is used when $X>k(X)$, so the worker
 can get $v=p\,E[(X-k(X))_+]$ per find as in
 766. Let $s$ denote the induced effort.
 Write
+
 $$
    M_k=E[\max\{X,k(X)\}],\qquad R(u)=u C'(u).                    \tag{433}
 $$
+
 Suppose $R$ is strictly convex and the available
 range for $n$ contains a nonnegative value
 such that
+
 $$
                M_k-n\ \in\ \partial R(s) .                      \tag{434}
 $$
+
 Here a supporting slope on $[0,1]$ means
 $R(u)\ge R(s)+(M_k-n)(u-s)$ for every $u$.
 At a smooth interior point choose
@@ -107,14 +113,18 @@ is at least zero. On finding $x$ the excess
 over $\rho$ available to A in the **evaluating**
 criterion plus the worker's net receipt is
 at most
+
 $$
           (1-y)k(x)+yx\le\max\{x,k(x)\}.
 $$
+
 On a miss it is at most $n$. Hence A's
 expected excess in this evaluation is at most
+
 $$
                      n+u(M_k-n)-R(u).                           \tag{435}
 $$
+
 Extra physical expenses only lower the bound.
 It holds also for ordinary work and credible
 management of payments under the same

@@ -19,9 +19,11 @@ Use $0<K<K_{\max}$ and the envelope in (427).
 Add $f$ to every arm for the calculation. Besides
 the curve $H_K$ all that is needed is one point
 $(\bar z,B(\bar z)+f)$. Write
+
 $$
      L_K(x)=H_K(x)+H'_K(x)(\bar z-x)-B(\bar z).                  \tag{429}
 $$
+
 If $f\ge L_K(0)$ use the line from zero to the
 additional point, achievable by a lottery with
 permanent protection by a high weight alone,
@@ -51,10 +53,12 @@ the result to zero for the option of declining
 the whole launch.
 On the segment from $v$ to $Z(v)$ the gap is
 constant. Substitution of (426) yields
+
 $$
  L_K(v)=B(v)-K+(\bar z-v)B'(v)-B(\bar z)
                             =\frac{r_0}{\beta}K .                \tag{430}
 $$
+
 Consequently, subject to launching,
 
 * If $f<r_0 K/\beta$ the entire range up
@@ -113,10 +117,12 @@ Thus (429) there has the required value $f$.
 By the strict support comparisons, A now
 **pays for both** a change to .03 and the
 housing with probability
+
 $$
                   \frac{\bar z-\alpha}{\bar z-q(.03)}
                           \simeq .33818,                         \tag{431}
 $$
+
 leaving its goal alone otherwise. Before
 $\rho-\gamma$, the resulting net excess is
 $B(\bar z)-B'(q(.03))(\bar z-\alpha)\simeq.237747$.

@@ -75,20 +75,25 @@ that itself secures the entire delivery,
 a concern for what happens under a signed
 undertaking, a different fallback or paid
 protection of C's release.
+
 ## Exactly what happens to the proposed repair
 
 For $V$ in (181) a holder choosing terms
 under this new option achieves
+
 $$
             R+\frac{r\theta}{r+\ell}.                           \tag{183}
 $$
+
 Indeed for $-r\le z<0$, $V\le R-z$.
 For $z\ge0$ use (182). Both bounds lie
 on or below
+
 $$
                    R+r-\left(1-\frac{\theta}{r+\ell}\right)
                                                        (z+r).
 $$
+
 This follows by comparing the affine pieces
 at $-r,0,\ell$ and their slopes beyond
 $\ell$. Equality requires $z=-r$ or $z=\ell$.

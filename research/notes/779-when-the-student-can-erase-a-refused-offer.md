@@ -85,9 +85,11 @@ job.
 
 After a rejected offer the best excess service
 value is exactly
+
 $$
                     t=\max\{k,n-e\}.                            \tag{451}
 $$
+
 It is this $t$ that enters the acceptance test
 and determines the productive change. The
 first term uses the registered opportunity.
@@ -116,18 +118,22 @@ of service is now **unmarked**. In the
 evaluation of any earlier pair $(k,n)$
 the excess at an operating rate $z=q(t)$,
 above $\rho+n$, is exactly
+
 $$
                       F_n(z)=B(z)-nz .                         \tag{452}
 $$
+
 The firm's preferred valuation of service on
 registered refusals has entirely disappeared
 from this continuing comparison. It can
 nevertheless still govern future behavior
 through (451). At a desired $0\le t\le 1$
 the feasible set of future concerns is exactly
+
 $$
                       0\le n\le\min(1,t+e).                    \tag{453}
 $$
+
 Indeed take $k=t$. Even at zero price the
 old two-field board can still be physically
 rewritten in any way. It can no longer give

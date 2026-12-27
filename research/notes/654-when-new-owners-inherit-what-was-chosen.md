@@ -125,9 +125,11 @@ $a$ and positive $c_1$. This means a bound
 at **one** fixed generation for all sufficiently
 small radii. Then (127) with $\epsilon=1/T$
 implies
+
 $$
                      \sum_{n<T}\Delta_n=O(\log T).              \tag{135}
 $$
+
 No monotonicity was needed for this argument.
 
 Here is why the lower density condition on birth
@@ -159,6 +161,7 @@ in $t$, and at the endpoints the supply values
 join continuously. This gives the polynomial
 mass bound. Only the neighborhood condition
 is used from here on.
+
 ## From the cumulative result to actual convergence
 
 Write $B$ for the birth pairs outside the

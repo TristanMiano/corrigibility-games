@@ -15,10 +15,12 @@ any partner for accepting a goal.
 
 Take $Z_P<\alpha<\bar z$ and the target $k_*$ of 768.
 Consider either $h=0$ or $k_*<h<t_0$. Let
+
 $$
      X_h=Z(q(h)),\quad Y_h=G(q(h)),\qquad
      T_h(x)=H(x)+H'(x)(X_h-x)-Y_h .                              \tag{420}
 $$
+
 These use the **actual** operating and successor choices
 if A does not edit. Put $f_*=T_h(\alpha)>0$. With
 $\gamma+f<\rho$, the unique direct change to $k_*$
@@ -45,6 +47,7 @@ $h\alpha$ and $f$ from the adjusted height at the
 binding constraint, then add $\rho+h-\gamma$, for
 the actual original utility. Compare with no lesson
 if that return is nonpositive.
+
 ## Paying for resistance when the teacher would walk away
 
 With $h=0$ let $f_b=k_P\bar z-B(\bar z)>0$. On
@@ -64,9 +67,11 @@ unchanged point has slope at least $k_P$, hence
 covers every other arm. Use the unchanged weight
 with probability $\alpha/\bar z$ and a permanently
 protective one otherwise. The actual net return is
+
 $$
              \rho+R_b\alpha-\gamma-f(1-\alpha/\bar z).          \tag{421}
 $$
+
 Even for expensive rewriting the option of **sometimes**
 being very resistant can be worth buying. No teaching
 is the choice if the optimized return after all
@@ -85,10 +90,12 @@ $[\alpha,\bar z]$. This time the later tangent
 is higher at the earlier contact point and has lower
 slope to its left, giving the result at $X_h$.
 Write
+
 $$
        f_e=T_h(\bar z),\qquad
        f_{\rm stop}=B(\bar z)-Y_h-h(\bar z-X_h)>f_e.            \tag{422}
 $$
+
 For $f_*<f<f_e$ mix the point at $x>\alpha$
 solving $T_h(x)=f$ with the unchanged arm. The
 probability of doing the initial change is
@@ -118,6 +125,7 @@ $\gamma+f\ge\rho$ as long as unchanged launch is
 profitable. In this comparison no ordinary method
 of redirecting a client at low cost has yet been
 offered.
+
 ## The same offer schedule attracts two directions of change
 
 Use (408), $\rho=.10$, $\beta=.5$, $\gamma=.01$,
@@ -126,10 +134,12 @@ $J=1-\alpha$ at $\alpha=Z(q(.02))\simeq .633903$.
 The required launch expense for a certain change
 is .022 actual packs from A and teaching uses about
 .7322 from B. Inverting (413) gives
+
 $$
    .38138<k_P<.38139,\qquad
    .53696<Z_P<.53697,\qquad .03554<q^{-1}(z_P)<.03555 .
 $$
+
 Here are choices against the entire launch lottery
 menu. The monetary returns in the table are normalized
 in personal product units. Unchanged values describe

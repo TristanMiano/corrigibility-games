@@ -14,20 +14,24 @@ independent public selection at ties, then remove it.
 Take the numerical family in 779–781. Denote an
 installed pair by $i=(k,n)$, with $t_i$ as in (451),
 $z_i=q(t_i)$. Use
+
 $$
     b_i=(B(z_i),z_i),\qquad
     [Y]_n=Y_1-nY_2,\qquad r_0=1-\beta.
 $$
+
 On any finite nonempty grid of pairs allow as
 candidate discounted outcomes $Y_i\in[0,1]^2$.
 Use the following correspondence of **new**
 outcomes, where the convex hulls refer to
 candidate outcomes at the old argument:
+
 $$
      Y_i^{\,\rm new}
        \in r_0 b_i+\beta\,\operatorname{co}
           \{Y_j:[Y_j]_{n_i}=\max_h [Y_h]_{n_i}\}.               \tag{463}
 $$
+
 Here $n_i$ denotes the second field at $i$.
 It maps the product box to nonempty compact
 convex subsets and has closed graph by the
@@ -53,11 +57,13 @@ in $n$, since the coefficients of the
 linear comparisons are uniformly bounded.
 For every $(i,Y)\in K$ there are witnesses
 in $K$ to
+
 $$
     Y=r_0 b_i+\beta V,\qquad
     V\in\operatorname{co}\{Y':(j,Y')\in K,\
                                 [Y']_{n_i}=S(n_i)\}.            \tag{464}
 $$
+
 Indeed take convergent subsequences of
 the two witnessing targets and the mixing
 probability along points tending to that
@@ -148,6 +154,7 @@ any predecessor**, up to equality of
 the two outcome coordinates. Inactive
 fibers can be assigned their smallest
 second coordinate for now.
+
 ## No indispensable inactive duplicate
 
 For any $m$, the two endpoints of the

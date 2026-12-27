@@ -46,9 +46,11 @@ can be part of such an optimum.
 and on a selected deadline decision. For
 each such branch measure the weighted
 performance
+
 $$
        a E[U_A(x)]+b E[y_B],
 $$
+
 where $y_B$ denotes B's product. The upper
 bound $a+F_*$ applies branch by branch
 without needing B to approve that particular
@@ -71,16 +73,20 @@ negative naked receipts. Thus the issue
 is a positive standing payment $d$.
 
 Without purchase we have $d=z$ and
+
 $$
                  k\ge W(pM+(1-p)d)-W(d).
 $$
+
 Pass to the limit to obtain $k\ge k_+$.
 With purchase let $J$ be the payment on
 C's offer as in 676. Since it can take
 at least $M$, the product budget implies
+
 $$
      a E[(1-x)_+]\ge e(z)p(J-M)\ge0.                            \tag{189}
 $$
+
 A release on an unfavorable lottery counts
 with its actual delivery and a refusal gives
 no receipt to C. Hence $J\to M$ and

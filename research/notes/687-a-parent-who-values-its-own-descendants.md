@@ -58,10 +58,12 @@ now. Since the hazard of retirement remains
 $1-\beta$ after every decision up to the
 retirement draw, the new term, up to a
 constant, is
+
 $$
  (1-\beta)\theta E\sum_{j\ge0}\beta^j
                 (A P_j-H\omega N_j).                           \tag{209}
 $$
+
 Here $P_j$ is the owner's net incremental
 product, $N_j$ its number of changes in
 season $j$ along continued operation.
@@ -75,11 +77,13 @@ cannot wait for the draw and then opt
 for less production or more recording.
 Dividing the entire criterion by
 $\sigma=1+(1-\beta)\theta A$, put
+
 $$
       m=\frac{(1-\beta)\theta H\omega}{\sigma},\qquad
       w=m+\frac{w^0}{\sigma},\quad
       l=m+\frac{l^0}{\sigma}.                                  \tag{210}
 $$
+
 Then the choice problem is exactly (56)
 with effective charges $(w,l)$. If the
 raw client priority is $L$ per unit up to
@@ -108,9 +112,11 @@ records of its current goal.
 The price $x$ in (122) still ranks the
 growth of birth types at fixed supplies.
 Indeed
+
 $$
                   m=(1-1/\sigma)x .
 $$
+
 Every operator in the price-taking problem
 therefore values one lost opportunity to
 copy at **less** than its full cost to

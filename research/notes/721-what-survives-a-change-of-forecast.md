@@ -21,9 +21,11 @@ Allow mixtures among tied owner
 choices, and take the owner state
 to be the first charge, with no
 public mark. Write
+
 $$
        t_0=\min\{t\ge0:Q(t)=0\}.
 $$
+
 By (281) this is the beginning
 of an interval of refusal with
 $Q=a=B=0$. Below it $Q>0$
@@ -38,20 +40,25 @@ is also the post-opening supremum
 by 628. Only physical opening
 expenses and genuine charges are
 counted. One has
+
 $$
                      a(0)\le b\le B_*.                          \tag{294}
 $$
+
 The upper bound is by conditioning
 on current choices before the job.
 For the lower bound use $w=0$ as
 in (48), with no assumption on
 monotonicity of $a$.
+
 ## A conclusion conditional only on $b$
 
 For every such equilibrium put
+
 $$
              W(b)=\lambda b+\max(t_0,b-c).                      \tag{295}
 $$
+
 Here $W(b)$ denotes a charge boundary,
 distinct from the project value in
 (280). Above this first charge the
@@ -121,10 +128,12 @@ real change yields product $b$ from
 the next season, and if keeping,
 the same state recurs. Therefore
 every such operating state satisfies
+
 $$
          b=r B(t)+\beta b,\qquad
          Q(t)\ge b/M\ge a(0)/M>0 ,                              \tag{296}
 $$
+
 using $B(t)\le M Q(t)$. This holds
 after every further change, even a
 solitary one. The probability of

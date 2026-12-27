@@ -129,6 +129,7 @@ restore the missing search if $\rho G(K)\le I$.
 A promise to install a release objective only
 after survey, under binding automatic execution
 arranged in advance, would be a different instrument.
+
 ## An exact worker response with conditional protection
 
 Assume the distribution of $x$ is nonatomic and both

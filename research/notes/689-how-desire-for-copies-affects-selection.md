@@ -33,6 +33,7 @@ the stability of a polymorphism under
 changes in prices.
 
 Put
+
 $$
  \begin{aligned}
        O&=b+a(d),\qquad \tau=(1-\beta)\theta,\\
@@ -40,6 +41,7 @@ $$
        L(s)&=s+[a(s)-a(d)]/q(s).
  \end{aligned}
 $$
+
 This definition includes $L(d)=d$.
 Below $d$ we have $L(s)>s$. As $s$
 increases, $L(s)$ strictly decreases:
@@ -50,6 +52,7 @@ with $a(d)$.
 Define the following functions **before**
 imposing price consistency. Use $\operatorname{clip}$
 for projection onto the indicated interval:
+
 $$
  \begin{aligned}
        Q(m)&=\operatorname{clip}_{[0,q(s)]}
@@ -58,11 +61,14 @@ $$
        X(m)&=O+L(s)Q(m),\qquad Y(m)=1-\omega Q(m).
  \end{aligned}                                                   \tag{215}
 $$
+
 Then the unique aggregate solution has
+
 $$
            m=\frac{\tau(1-\chi)\omega}
                         {Y(m)[1+\tau\chi/X(m)]}.                \tag{216}
 $$
+
 Its actual joint change rate is $Q(m)$
 and ordinary job rate
 $(1-Q(m)/q(s))q(d)$. There are no opening
@@ -72,9 +78,11 @@ composition need not be unique.
 **Proof of the test.** At fixed prices
 ranking entrants is equivalent to ranking
 $P-xN$, where
+
 $$
            x=\frac{(1-\chi)\omega\,\bar X}{\chi\,\bar Y}>m .
 $$
+
 By (119) with the permitted thresholds of
 688, every entrant is bounded by (214)
 at $l=x$ when $m<d$. This use of $x$
@@ -99,10 +107,12 @@ These are the strict comparisons of (65),
 when $s=m$. At $t=d$, a change cannot tie
 the ordinary maximum on the separating
 price, since $L(s)>d$. Thus (120) implies
+
 $$
  \bar X=O+L(s)Q,\qquad \bar Y=1-\omega Q,\quad
                        0\le Q\le q(s)
 $$
+
 for the mean actual joint change rate
 $Q$. The fraction of seasons at the
 changing outcome is $Q/q(s)$. The price
@@ -146,6 +156,7 @@ A claim about growth over several steps
 of a deviating lineage that can transmit
 a different standard would need to check
 the transitions as well.
+
 ## Children valued more, changes rarer, changing holders more common
 
 For fixed $\chi,\omega,b$, increasing the
@@ -157,10 +168,12 @@ holders can alter the raw prices they put
 on changes to compensate.
 
 In the region of coexistence, (215) implies
+
 $$
    X=\chi(O+L(s)/\omega),\qquad
    m=\frac{\tau L(s)}{O+L(s)/\omega+\tau}.                      \tag{217}
 $$
+
 Thus the sorting between kinds of jobs
 can adjust to $\chi$ while the actual
 floor is independent of it. The marginal
@@ -204,10 +217,12 @@ operators exposed to further change.
 For the **two-pair populations**, the
 chance of at least $k\ge1$ actual changes
 in an entering career is
+
 $$
       \frac{Q}{q(s)}\,D_s^k\beta^{k-1},\qquad
       D_s=\frac{q(s)}{1-\beta(1-q(s))}.                         \tag{218}
 $$
+
 Condition on whether the career starts
 at $T_s$. Geometric retirement gives
 probability $D_s$ of a first job, then

@@ -29,9 +29,11 @@ $.2844+.006(.98)=.29028<b_H$.
 This includes thresholds past the peak
 where $v$ and product are both smaller.
 For $L<v<H$ the upper bound becomes
+
 $$
                     .2844+(B_v-.2844)v/H.
 $$
+
 It increases strictly to $b_H$. In fact
 $B_v\ge b_H>.29038$, and
 $|B_v'|=\rho(v) B_v<.08$ throughout this
@@ -57,13 +59,16 @@ since the configurations are seen before
 the worker chooses. A device concealing
 which of several standards applies until
 arrival would have different effects.
+
 ## Choices after the initial agreement
 
 Define
+
 $$
                   f_1=.2984-b_H,\qquad
                   f_2=b_H-.2764 .                              \tag{167}
 $$
+
 These numbers are about $.00801$ and $.01399$.
 They are the crossings of the hybrid with
 the two equal-site terms in (166).

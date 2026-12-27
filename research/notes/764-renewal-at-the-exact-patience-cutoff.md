@@ -18,9 +18,11 @@ Use $\delta$ for the minimum available discount,
 $r=1-\delta$, $\lambda=\delta/r$.
 For every $l$ with $b_l>a(d)$ assume only that **some**
 maximizing threshold $s$ satisfies
+
 $$
              0\le w_l=s+\lambda(s-l)q(s)\le\bar W.             \tag{401}
 $$
+
 Take such a positive $s_0$ at $l=0$.
 Then the continuing bounds (57) are achieved in every
 stationary equilibrium in this class, simultaneously for
@@ -33,9 +35,11 @@ and the ordinary lower bound $S(l)\ge a(d)$. At $l=0$ we have
 $S(0)=b_0$ by the positive trial of 708. If $b_l=a(d)$ the
 ordinary target suffices. Take $b_l>a(d)$ and write
 $g=b_l-S(l)$. It suffices to rule out
+
 $$
                             0<g<c .                            \tag{402}
 $$
+
 Indeed $g$ is continuous on the whole interval of charges and
 starts at zero. The trial at $s$ from (267) is
 $w'=w_l-\lambda g$. Here $s>0$ since a maximizing zero at
@@ -48,12 +52,14 @@ strictly, is nonpositive at $s$ and positive at $d$.
 Choose its unique root $t\in[s,d)$ and try $(0,l,\delta)$.
 The forecast at this zero first charge is now **at least**
 the desired reservation. We have
+
 $$
  \begin{aligned}
     a(t)&=S(l)+t/\lambda,\\
     f_l(t)-S(l)&=t/\lambda+(t-l)q(t)>0 .                        \tag{403}
  \end{aligned}
 $$
+
 The second line is positive at $t=s$ since $f_l(s)=b_l$.
 For $t>s$ and $t<l$ its right side strictly increases from
 the value $w_l/\lambda\ge0$ at $s$, by monotonicity of $q$.
@@ -61,21 +67,26 @@ For $t\ge l$ positivity follows from $t>0$.
 
 At $V=a(t)/r$ the fallback is to keep and the threshold is $t$.
 A preliminary change gains at most
+
 $$
       H(l)/r-c-V\le b_l-a(t)-c=g-t/\lambda-c<0.                 \tag{404}
 $$
+
 Here the first inequality would only weaken if we replaced
 $\delta S(l)$ by $\delta a(t)$ in (266).
 Thus this is the actual crossing. At a sale its continuation
 attains $S(l)$ by the positive-surplus proposal argument. On
 a miss the holder strictly keeps. As in 708 its normalized
 continuing score $P'$ at $l$ must satisfy
+
 $$
        P'=r f_l(t)+\delta[(1-q(t))P'+q(t)S(l)].
 $$
+
 By (403) this implies $P'>S(l)$, a contradiction. The result
 follows by continuity and the change of evaluating discount
 argument of 708.
+
 ## Consequence for actual changes
 
 Take the uniform jobs in [709](709-a-sharp-cutoff-for-the-shortest-available-horizon.md).

@@ -58,15 +58,18 @@ the response to actual work and
 changes on the specified menu.
 They need not hold for a manager
 who can pay a discovery prize.
+
 ## Reachability of the best service-compatible policy
 
 The two price functions are
+
 $$
 \begin{aligned}
  d_1(z)&=B(z)-z B'(z),\\
  d_2(z)&=B(\bar z)-B(z)-j(z)(\bar z-z).
 \end{aligned}                                                    \tag{314}
 $$
+
 For a single proposal with keeping
 on review ties:
 
@@ -110,10 +113,12 @@ falls strictly and the later
 tangent exceeds the earlier
 frontier value at every smaller
 $z$. Equivalently for $v<z$
+
 $$
  d_1(z)-d_1(v)=
    B(z)-B(v)-(z-v)B'(z)+v(B'(v)-B'(z))>0 .
 $$
+
 For retention the weight must
 instead use $k=j(z)\le t_0$.
 It strictly prefers $\bar z$ to
@@ -135,9 +140,11 @@ the crossing.
 For initial weight $0\le\theta_0\le1$,
 the gross original benefit when
 taught at $z$ is
+
 $$
              \theta_0+B(z)+(1-\theta_0)z.
 $$
+
 It rises strictly in $z$. With an
 unchanged initial goal inadmissible
 to B and common preliminary

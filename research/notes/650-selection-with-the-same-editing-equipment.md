@@ -50,9 +50,11 @@ Use the selected stationary strategies of 631.
 At a change, the parties select the standard
 attaining the best continuation for the
 current $l$, say
+
 $$
                         C_l=(w_l,l).
 $$
+
 Choose the ordinary target $(2,l)$ where
 ordinary work wins, including at an outer
 tie. Choose the genuine direction on a
@@ -131,6 +133,7 @@ assignment installed.
 ## An upper bound over **all** starting preferences
 
 For any nonnegative relative price $x$, define
+
 $$
       b_x=\max\{a(d),\ \max_{0\le t\le d}
                               [B(t)-xq(t)]\} .
@@ -171,6 +174,7 @@ selection on this particular score** even
 when the incumbent strictly prefers to pay.
 We next derive when opportunities to reproduce
 actually use this score.
+
 ## Two actual sources of new operators
 
 Suppose new sites can be filled from **production**

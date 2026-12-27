@@ -34,6 +34,7 @@ and release, $a x+b y+(w-r)\le R$, and
 the same bound with C receiving zero holds
 if the design is withheld. Hence for any
 proposal accepted by B,
+
 $$
  \begin{aligned}
    aX+bY&\le a+e(z)(R-a-z),\\
@@ -112,6 +113,7 @@ the homogeneous choices in (171) with the
 stated later proposal powers. It has not
 excluded compensation with new objectives
 and different commitments.
+
 ## A costly risk that pays
 
 Use the physical quantities of 667 with
@@ -128,6 +130,7 @@ the square on $[.1,.5]$ and checking
 both tails. Investment is $.625$, C's
 expected gain after all costs $.078125$,
 and $F_*=.15625$. Then
+
 $$
          E_*=.9,\quad (i,j)=(.7848,.4608),\quad
                X=1.05625,\quad Y=.4 .

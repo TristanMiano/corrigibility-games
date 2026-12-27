@@ -2,17 +2,21 @@
 
 Use [779](779-when-the-student-can-erase-a-refused-offer.md).
 Let
+
 $$
            \psi(t)=B'(q(t)),\quad
            E(t)=\psi(t)-t\quad(0\le t\le t_0).                  \tag{454}
 $$
+
 For a positive interior agreement rate $z=q(t)$,
 $0<t<t_0$, there is a sharp test. An installed
 goal can sustain **this same rate in all later
 seasons** exactly when
+
 $$
                               e\ge E(t).                       \tag{455}
 $$
+
 For a given operating state at that threshold,
 the exact test is $n=\psi(t)$. For sufficiency
 the pair $(k,n)=(t,\psi(t))$ works in **every**
@@ -33,16 +37,20 @@ Fix any equilibrium. For each starting state
 $i$ let $G_i,Z_i$ be its expected normalized
 discounted sums of $B(z)$ and $z$. They are
 bounded. Consider the function
+
 $$
                  S(n)=\sup_i\{G_i-nZ_i\}.                       \tag{456}
 $$
+
 It is convex, nonincreasing and $\bar z$-Lipschitz.
 At every state with effective threshold $t$
 and future concern $n$ the realized excess
 **in its own evaluation** above $\rho+n$ is
+
 $$
                     r_0 F_n(q(t))+\beta S(n).                  \tag{457}
 $$
+
 The final opportunity to select any state
 on a miss is important. On a sale the same
 supremum is required by bargaining as in 766.
@@ -79,9 +87,11 @@ the continuing pair actually selected at
 the end of that trial state, averaged over
 any job outcomes. It achieves $S(n')$ in
 that evaluation. Then
+
 $$
         S(n)-[G'-nZ']=o(h) \quad(h\downarrow0).                \tag{458}
 $$
+
 If $n'=n$ there is no loss. Otherwise
 $n'=n-h$. Every selected slope $-Z'$ of
 a supporting line at $n-h$ tends to
@@ -99,10 +109,12 @@ response at $n$ is required.
 
 At the same time the gain on the first
 trial season is
+
 $$
      F_n(q(t-h))-F_n(q(t))
           =h[-q'(t)](\psi(t)-n)+o(h),                          \tag{459}
 $$
+
 with a strictly positive coefficient.
 Evaluate that trial **using $n$**. It
 gives at most $S(n)$ and by (458)–(459)

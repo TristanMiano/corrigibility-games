@@ -14,10 +14,12 @@ of 785. Write $\mu_j$ for the law of birth
 pairs at generation $j$. Then
 $\mu_{j+1}=g_j\mu_j$ by (468), with each
 type's $X,Y$ fixed. Let
+
 $$
   \Phi_j=\chi\log\bar X_j+(1-\chi)\log\bar Y_j,\qquad
   \Phi_*=\chi\log(b+F(x_*))+(1-\chi)\log(1-\omega x_*).
 $$
+
 The latter is the highest possible value
 by (469), concavity and (470). The former
 is nondecreasing. Indeed apply concavity
@@ -26,14 +28,18 @@ $\bar X_{j+1}/\bar X_j$, the mean of
 $g_j$ under the law reweighted by
 $X/\bar X_j$, and similarly for $Y$.
 Adding the two inequalities gives
+
 $$
           \Phi_{j+1}-\Phi_j\ge\int g_j\log g_j\,d\mu_j\ge0,
 $$
+
 where the last inequality uses mean
 growth one. At any fixed type $i$,
+
 $$
   \log g_j(i)\ \ge\ \chi\log X_i+(1-\chi)\log Y_i-\Phi_j         \tag{473}
 $$
+
 by the same concavity.
 
 Suppose for every $\epsilon>0$ the
@@ -61,10 +67,12 @@ The mean $x$ therefore tends to $x_*$
 by the strict maximum in (470). The
 gaps in (469) go to zero in the mean.
 Indeed
+
 $$
  \bar X\le b+\int F(x_i)d\mu(i)\le b+F(\bar x),\qquad
  \bar Y\le1-\omega\bar x .
 $$
+
 A persisting strict gap would reduce
 the weighted logs by a positive amount.
 Strict concavity makes the operating
@@ -95,6 +103,7 @@ unchanged launches off the curve
 persisted. Continuity on the curve
 now gives convergence of the second
 field as well.
+
 ## Why full support on both coordinates can fail
 
 Take instead a birth distribution with a
@@ -109,9 +118,11 @@ For any pair outside these sets there is
 a uniform lower bound on the **extra**
 changes needed to start a career with any
 worker agreements. Specifically,
+
 $$
   N_i-x_i\ \ge\ r_0(1-\bar z)\frac{x_i}{\bar z}.                 \tag{474}
 $$
+
 Condition on a launch arm. A paid arm already
 incurs $r_0$ extra in the normalized count.
 An unchanged active start must use a solitary
@@ -130,11 +141,13 @@ obtain (474).
 Put $d=r_0(1-\bar z)/\bar z$. The following
 bound holds at **every generation** from
 this diffuse start:
+
 $$
   \Phi_j\le\max_{x\in J}
    \left\{\chi\log(b+F(x))+
           (1-\chi)\log[1-\omega(1+d)x]\right\}<\Phi_*           \tag{475}
 $$
+
 whenever $x_*>0$. The logarithm is defined
 since $(1+d)\bar z\le1$. At positive $x$
 the quantity is strictly below the original
@@ -155,10 +168,12 @@ rewriting a slightly different one.
 
 For example in (471) with calibration,
 every cohort satisfies
+
 $$
        \bar N-\bar x\ge
              .5\,\frac{23}{75}(.5025)=.07705 .                 \tag{476}
 $$
+
 No amount of selecting within that initial
 law makes the excess disappear. Nor does
 this say the population will be unable
@@ -186,9 +201,11 @@ There are feasible ways to supply the
 missing choices. One production standard
 can encode $k$ and compute $n$ from (438)
 at commissioning. With (408) this uses just
+
 $$
                    n=k+I+.25(1-k)^2
 $$
+
 on the active interval. The identity follows
 from $Au=.125(1-k)^2-I$. Such a paired
 installation can be copied by the same

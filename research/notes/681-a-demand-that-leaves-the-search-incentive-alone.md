@@ -75,6 +75,7 @@ response let $u$ be the survey probability,
 $z$ the physical return per find and
 $\Gamma=a E[U_A]+b E[y_B]-a$ the old
 weighted increment. By (176),
+
 $$
  \begin{aligned}
   \bar C&=u z-C(u)-F_C\ge W(M)-f,\\
@@ -82,6 +83,7 @@ $$
                  uM-C(u)-W(M)+f-F_C\le f-F_C .                \tag{195}
  \end{aligned}
 $$
+
 The first inequality holds under optimization
 by the **original** C even if C actually
 changes its own preferences before surveying.
@@ -105,6 +107,7 @@ very strong position for a counterparty
 that can precommit to take all available
 surplus. Other classes of earlier goals
 and standing vetoes still need to be tested.
+
 ## A sharper boundary with the original investment incentives
 
 Keep (178) and $\kappa=.6$. Suppose C
@@ -112,14 +115,18 @@ can choose the demand above as well as
 the changes in 679. In every selected
 response $u=e(v)$ for some $v\le z$
 as in (194). In the range $f\ge.152$ put
+
 $$
        v_f=\max\left\{.35,\ .10+
                     \sqrt{.80[.30-f]_+}\right\}.
 $$
+
 Then
+
 $$
                    \Gamma\le .15625-(v_f-.35)^2/.4 .           \tag{196}
 $$
+
 Indeed for $v\ge v_f$ use (194) on the
 decreasing part, with $v_f<.45$ and
 the upper bound on the saturated tail
@@ -135,9 +142,11 @@ effort by an earlier change on C's side.
 
 Consequently a necessary condition for a
 deal, before extra founding costs, is
+
 $$
      f\ge .30-W\left(.35+\sqrt{.4(.15625-.152)}\right) .       \tag{197}
 $$
+
 In the favorable region an available signed
 design can reach the bound before its
 recording fee. Replace $z_*$ by $v_f$

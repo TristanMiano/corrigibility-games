@@ -36,9 +36,11 @@ a last offer.
 
 Write $d$ for the positive net receipt
 after a naked release in 675 and
+
 $$
              W(t)=\max_{0\le u\le1}\{ut-C(u)\}.
 $$
+
 With a return deadline, the incumbent on
 its own bid can invite that release as
 the deal and obtain the same maximum.
@@ -59,10 +61,12 @@ payment in an optimal bid.
 Then the investment return per find with
 the deadline, before the expense of buying
 it, and C's purchase condition are
+
 $$
        z_g=pJ+(1-p)d,\qquad
                    W(z_g)-W(d)\ge k .                          \tag{188}
 $$
+
 Without purchase C receives $d$ and acts
 accordingly. Strict inequality implies
 strict purchase. This test already includes

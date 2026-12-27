@@ -11,11 +11,14 @@ since $q(j_*)=\alpha=.5025$.
 By (311), an initial service goal
 that optimally replaces itself with
 this one has
+
 $$
          k_*=\psi(j_*)=\frac{36311}{100060}
                          \simeq.36289 .
 $$
+
 Use the following two prices:
+
 $$
 \begin{aligned}
  \delta_1&=D(k_*)=q(j_*)[R(j_*)-k_*]

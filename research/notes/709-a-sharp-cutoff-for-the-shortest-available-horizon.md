@@ -10,10 +10,12 @@ reaching the continuing bounds (57)
 **simultaneously** for every continuing
 charge and every evaluating discount
 if and only if
+
 $$
                      \delta\le\frac{87125}{93362}
                                \simeq .933196 .                  \tag{268}
 $$
+
 With strict inequality **every**
 stationary equilibrium reaches those
 bounds. In particular when an original
@@ -24,9 +26,11 @@ available discount of .90 suffices.
 
 For the unique positive-rate maximizers
 $s$ in 633 write
+
 $$
              \Gamma=\frac{q(s)(l-s)}s .
 $$
+
 Then (264) reads $w_l=s(1-\lambda\Gamma)$
 with $\lambda=\delta/(1-\delta)$.
 The upper constraint is slack since
@@ -35,19 +39,25 @@ the greatest $\Gamma$ occurs at
 $l=\psi(.40+)$. For $.40<s<t_0$
 let $y=1-s$. Subtracting $s$ in (65)
 gives
+
 $$
     \psi(s)-s=\frac{.0792y(1-2y^2)}{1.08y^2-.11} .
 $$
+
 So $\Gamma$ is a positive constant times
+
 $$
        \frac{y^2(1-2y^2)}{1-y}
                       \frac{.36y^2-.11}{1.08y^2-.11}.
 $$
+
 Its logarithmic derivative in $y$ is
+
 $$
     \frac2y-\frac{4y}{1-2y^2}+\frac1{1-y}
        +\frac{.72y(.22)}{(.36y^2-.11)(1.08y^2-.11)}>0 .
 $$
+
 Indeed $.55<y<.60$ so the negative term
 has magnitude less than 9 and the final
 one exceeds 15. The maximum across all
@@ -56,6 +66,7 @@ $6237/87125$. Hence (268) is equivalent
 to nonnegativity in (264) everywhere.
 Use 707 for existence and 708 with
 strict inequality, since $s\ge.40$.
+
 ## Why another design cannot attain all these values above the cutoff
 
 Suppose all these returns can be
@@ -89,10 +100,12 @@ keeps. Its actual value is therefore
 $a(s)/(1-\alpha)$ by (256). Inverting
 the threshold gives the necessary
 charge and horizon
+
 $$
    w=s+\frac{\alpha}{1-\alpha}(s-x)q(s),\qquad
    \alpha\le\frac1{1+q(s)(x-s)/s}.                              \tag{269}
 $$
+
 Let $s$ decrease to $.40$. Since
 $\delta\le\alpha$ the limiting
 inequality is precisely (268). The

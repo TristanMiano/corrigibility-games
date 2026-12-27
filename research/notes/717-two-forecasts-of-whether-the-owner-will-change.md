@@ -51,6 +51,7 @@ never beats withdrawal. Above .76
 the worker strictly prefers to do
 nothing. On each project's optimal
 interval the returns are
+
 $$
 \begin{array}{c|ccc}
   & a & Q & B\\ \hline
@@ -58,6 +59,7 @@ $$
    \text{remote}& .25-.25t & .5 & .25+.25t .
 \end{array}
 $$
+
 Thus the maximum $B_*=.44$ uses
 the remote project at .76 with
 worker indifference. Select the
@@ -96,6 +98,7 @@ The consent to work on that path
 is weak. The indifference about
 investment there does not leave
 the continuing **payoff** unsettled.
+
 ## The first decision
 
 Start instead at $w=.465$. The

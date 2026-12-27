@@ -38,9 +38,11 @@ and then changes on $.60$ of seasons.
 By (117) its $P'=.2894$ and $N'=.70$.
 In the parent's evaluation the higher
 raw charges improve the child score by
+
 $$
                 a(d)-(.2894-.50(.70))>.087 .                   \tag{230}
 $$
+
 Any $k$ strictly below this difference
 gives universal payment by parents and
 ordinary operation by children, including
@@ -53,6 +55,7 @@ over the two returns, prices follow from
 the stated supplies and (210), and the
 same upper bound on $m$ verifies the
 responses used in computing them.
+
 ## A parent can buy *more* resistance and continued change together
 
 Now use only the child's own product,
@@ -72,10 +75,12 @@ $F_{.04}(.33)>2.14$, its positive
 threshold $T$ on the waiting branch
 is between $.20$ and $.33$. The opening
 change is not worth making, because
+
 $$
        b_m-a(T)-T-c
             \le .2904-a(.20)-.20-.01<0 .
 $$
+
 The inequality uses the increasing
 function $a(T)+T$ here.
 
@@ -86,9 +91,11 @@ target at the first success. By (118)
 the parent's loss in child product from
 keeping this default instead of installing
 $T_s$ is strictly above
+
 $$
            .10\,[.2904-B(.33)]>.0006.
 $$
+
 So every parent pays. The supplied pair
 has effective initial charge
 $.40+5.4(.40-m)>2.34$, higher also in

@@ -78,9 +78,11 @@ Every state's blank and flag
 continuations, even if played
 with probability zero, have
 values in $[V_-,V_+]$. Also
+
 $$
           \beta V_G\ge\beta V_-+pt/\eta
 $$
+
 at any state. For positive $t$
 this follows from (322) even at
 the cap, and at zero it follows
@@ -88,10 +90,12 @@ directly from the lower bound.
 Insert this inequality and the
 upper bound on $V_G$ in (324)
 and pass to the limits:
+
 $$
    D(t_-)+pt_-/\eta
          \le (1-\beta)V_- < (1-\beta)V_+\le D(t_+).             \tag{332}
 $$
+
 The first expression is
 nondecreasing in $t_-$ by 734.
 Therefore $t_-<t_+$. At the

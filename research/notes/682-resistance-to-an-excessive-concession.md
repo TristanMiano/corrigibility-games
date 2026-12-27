@@ -50,24 +50,30 @@ restrictions.
 ## Giving the holder a reason to welcome limited payments
 
 Set
+
 $$
  \begin{aligned}
   \alpha&=1-bD/F_*\in(0,1),\\
   G_0(x,y)&=\min\{a(x-1)/\alpha,\ b y/(1-\alpha)\}.
  \end{aligned}                                                   \tag{198}
 $$
+
 The old line gives a unique maximum of zero
 at $(1,0)$. On releasing the input for
 net payment $z=w-r$ the increment satisfies
+
 $$
       G_0(x,y)\le a(x-1)+b y\le M-z.
 $$
+
 For $z\le M$ equality requires and is
 obtained at
+
 $$
      x=1+\alpha(M-z)/a,\qquad
      y=(1-\alpha)(M-z)/b.                                      \tag{199}
 $$
+
 The old claims are protected and the
 increment above them divided in a constant
 ratio of new costs. A strictly values
@@ -82,14 +88,17 @@ This is feasible because $W$ has slopes
 between zero and one, by the feasible
 range of effort. Also take $J$ close
 enough to $z_*$ that
+
 $$
      \ell=\frac{z_*-pJ}{1-p}>0 .
 $$
+
 The final installer can implement any
 agreed bundle as in 667. At the first
 change, take the following **actual**
 criterion over outputs and the record,
 with $1<\gamma<1+r/\ell$,
+
 $$
  \begin{aligned}
    \mu &=\frac{M-J+\gamma\ell}{J-\ell},\\
@@ -110,6 +119,7 @@ specified positive $c_C$ needs only a finite
 slope. For an upper bound on expressible
 slopes one must check the expense and
 availability of this condition.
+
 ## Solving all three decisions
 
 If C releases without any agreement, its
@@ -122,9 +132,11 @@ exchange C would withhold. The holder's
 offer can use a signed lottery before
 or after release. On a signed release the
 line criterion is at most
+
 $$
              M-z+\gamma\min\{z,\ell\}-\mu[z-\ell]_+ .
 $$
+
 This peaks strictly at $\ell$. The
 offer to deliver (199) there is accepted
 strictly by both. It attains the maximum
@@ -137,10 +149,12 @@ is the naked release already considered.
 
 For **any** realized delivery, with or
 without the signature,
+
 $$
               V_0\le M-z+\gamma\ell-\mu(z-\ell)
                     =(1+\mu)(J-z).                             \tag{201}
 $$
+
 This bound follows from both caps in
 (200). It implies $E[z]\le J$ on any
 approved exchange. Withdrawal gives zero

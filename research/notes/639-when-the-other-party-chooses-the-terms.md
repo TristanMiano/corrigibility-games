@@ -104,6 +104,7 @@ still falls short of (79). At the efficient
 unrestricted effort even the worker getting
 all the surplus of **every** worker proposal
 would earn too little to search that hard.
+
 ## Preparation and an actual control comparison
 
 With the .01 installation cost and either

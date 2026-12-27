@@ -31,9 +31,11 @@ the worker's hidden decision to register.
 With $t=\max(k,n-e)$ as in (451), the worker's
 conditional net gain from registration on
 seeing $x$ is
+
 $$
                p(x-t)_+-a .
 $$
+
 Thus the worker registers strictly just for
 $x>b=t+a/p$ up to null sets. Even some
 opportunities that would pass the last
@@ -45,12 +47,14 @@ before the expense of searching is
 $pE[(X-b)_+]$. In particular at the uniform
 jobs actual effort and changes are given by
 (408) at **$b$**, not at $t$. Put
+
 $$
  \begin{aligned}
        d&=a/p,\qquad z=q(b),\qquad \bar z_a=q(d),\\
        B_a(z)&=B(z)-az,\qquad 0\le z\le\bar z_a.
  \end{aligned}                                                  \tag{466}
 $$
+
 Indeed A's expected product on a registered
 job above $\rho$ is now
 $(1-p)E[X\mid X>b]+p t=R(b)-a$ using
@@ -72,10 +76,12 @@ highest possible find reward.
 
 For $d<b<t_0$ the test for maintaining
 the same actual rate is
+
 $$
    n=\psi(b)-a,\qquad
    e\ \ge\ E(b)+(1/p-1)a.                                       \tag{467}
 $$
+
 Thus even a small additional worker
 expense can increase how much protection
 **the other actor** needs to preserve an
@@ -108,6 +114,7 @@ $E(t+d)+(1/p-1)a$ and maximal rate
 $\bar z_a$. It requires no tie at a
 positive probability of private disclosure.
 Ties at the bargain itself are unchanged.
+
 ## A pays to reduce the worker's cost
 
 Take $p=.25$, $\alpha=.5025$, $e=.345$,
@@ -135,9 +142,11 @@ since $e<.3458922$. With the installation
 it passes strictly since $e>.3443923$.
 A can induce the rate $\alpha$ on **every**
 site by selecting
+
 $$
                  k=.018,\qquad n=\psi(.02)-.0005.
 $$
+
 This is a real initial change from $(0,0)$
 as well as a purchase of physical equipment.
 At the low filing price and these weights
@@ -154,9 +163,11 @@ to the improved frontier $B_{a_L}$ at
 $\alpha$. The excess of this line over
 the old frontier $B_{a_H}(z)$ has its
 minimum at the solution of
+
 $$
               B'(z)=B'(\alpha)+a_H-a_L .
 $$
+
 This follows by strict concavity. The
 solution lies strictly between .40 and
 $\alpha$, since $q(.025)>.40$ and

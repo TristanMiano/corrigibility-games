@@ -180,6 +180,7 @@ can retain the worker. The source of the restraint is
 the worker's profit **net of its chosen effort**. Paying
 the worker the value of the expected job before deducting
 effort would give a different answer.
+
 ## Three regions of peace and one of combat
 
 At $p=.72$, the same kinematic advantage can make the

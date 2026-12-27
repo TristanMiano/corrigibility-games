@@ -48,6 +48,7 @@ Write $W(z)$ as in 676. At these values it is
 zero up to $.10$, $(z-.10)^2/.80$ up
 to $.50$, and $z-.30$ above $.50$.
 Equations (180), (187) and (188) give
+
 $$
     d_-=.10,\quad d_+=.35,\qquad
     k_-=.078125,\quad k_+=.09765625.                            \tag{190}
@@ -85,6 +86,7 @@ at least $.001$ extra yields at most
 $1.05525$ by (176). The gap for a change
 of information about signed releases is
 now large enough to price an actual purchase.
+
 ## A selected actual change
 
 Choose the first interest of 671, with the

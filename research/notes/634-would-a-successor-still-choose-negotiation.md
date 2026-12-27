@@ -116,6 +116,7 @@ including a purchase every season satisfies
 (68). This proves equilibrium selection given
 the enlarged menu, not just the possibility of
 refusing the manager.
+
 ## A cheaper option can reduce founder product
 
 Take the uniform family of 633 with $d=1$,
@@ -172,6 +173,7 @@ better negotiation leaves the same supremum
 as $t$ approaches $t_m$ from below. On a
 finite grid of target choices one must solve
 for the best available strict response instead.
+
 ## A reason to pay for a safeguard
 
 At the same $m=.0896$, allow $\bar g=.05$.

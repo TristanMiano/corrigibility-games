@@ -8,16 +8,19 @@ can grow into a population of **more**
 resistant operators as it spreads.
 We prove the global result for (219)
 and every initial mix.
+
 ## A monotone update despite changes in behavior
 
 Let $r'$ be the next cohort share of the
 zero raw charge lineage. Use archived
 transmission as before. Then (121) gives
+
 $$
         r'=\chi\left(1-\frac{(1-r)O}{X}\right)
                +(1-\chi)\frac{r(1-\omega N)}
                                      {1-r+r(1-\omega N)} .       \tag{224}
 $$
+
 The second source contributes a strictly
 increasing fraction as $r$ rises because
 the low lineage's own $N$ is nonincreasing,
@@ -31,11 +34,13 @@ at $m=d$.
 In the remaining region set $v=r q(m)$,
 the population rate of actual changes.
 Then
+
 $$
     X=O+vL(m),\quad Y=1-\omega v,\quad
     m=\frac{\tau(1-\chi)\omega}{1-\omega v}
                   \frac{X}{X+\tau\chi}.
 $$
+
 The right side after substitution of
 $X$ increases with $v$ at fixed $m$
 and decreases with $m$ at fixed $v$.
@@ -55,24 +60,29 @@ $.3285<q(m)\le.60$,
 $|q'(m)|\le14.23$,
 $a(d)<.02669$ to obtain $|L'(m)|<2.7$.
 But then
+
 $$
        \frac{dX}{dv}\ge
         L(m)-2.7m\frac{\omega v}{1-\omega v}
           \ge L(m)\left(1-2.7\,\frac{.24}{.76}\right)>0 .
 $$
+
 Thus $X$ increases here as well. By
 continuity across the boundaries (224)
 is strictly increasing, fixing zero
 and one. In particular repeated updates
 from an interior share cannot jump over
 an interior fixed point.
+
 ## The direction of motion
 
 At an interior share, compare
+
 $$
           \frac{P-a(d)}{N}\quad\text{with}\quad
           x=m(1+X/(\tau\chi)),                                 \tag{225}
 $$
+
 using $N>0$ for the low lineage. The
 first exceeds the second exactly when
 $r'>r$. This is (122) with the current

@@ -130,6 +130,7 @@ A paid move costs its buyer real product even on
 a history that earns almost no margin. Charge as
 many as two such moves per find for a conservative
 estimate of the owner's product.
+
 ## A finite initial choice and an actual selected change
 
 Let $\lambda=.0001$, $\Delta=.00001$. Allow all

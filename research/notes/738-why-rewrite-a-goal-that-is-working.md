@@ -80,10 +80,12 @@ a different willingness criterion.
 
 Let $0\le t\le M$ parameterize
 the following two pressure schedules:
+
 $$
    H_t(x)=pt,\qquad
    H'_t(x)=pt+\tfrac12(1-p)t{\bf1}_{x<t}.                        \tag{336}
 $$
+
 At $t=0$ they are one choice.
 The second cares more about not
 preempting on **smaller** jobs.
@@ -164,17 +166,21 @@ it would be worth applying
 pressure. At indifference take
 negotiation.
 Write
+
 $$
        B(t)=u(t)(\mu-v(t)),\qquad
        A(t)=D(t),\qquad B_*=\max_{[0,M]} B(t)>0,                \tag{337}
 $$
+
 using (323). Then the post-opening
 physical product and actual
 operating utility at any such
 nonexceptional state are respectively
+
 $$
            B(t)+\beta P,\qquad A(t)+\beta P.
 $$
+
 The difference $u(t)pt\Pr(X>t)$
 is the current holder's expected
 penalty. A reputation in 733 could
@@ -186,10 +192,12 @@ transfer that product.
 
 Even at an exceptional state
 the following upper bounds hold:
+
 $$
                 Z_i\le B_*+\beta P,\qquad
                 V_i^+\le A(t)+\beta P.                           \tag{338}
 $$
+
 To verify, a worker as proposer
 can still take the whole job net,
 though an indifferent proposer
@@ -231,6 +239,7 @@ its current holder willing to serve.
 ## Comparing the two appointments
 
 Put $L=B_*-c$ and form
+
 $$
  \begin{aligned}
   b_{>}&=\sup\big(\{L\}\cup
@@ -239,11 +248,14 @@ $$
                \{B(t):A(t)+\bar g\ge L\}\big).
  \end{aligned}                                                    \tag{339}
 $$
+
 In every stationary equilibrium
+
 $$
               Z=B_*+\beta P,\qquad
               b_{>}\le (1-\beta)P\le b_{\ge}.                       \tag{340}
 $$
+
 There is a stationary equilibrium
 attaining the upper end. Thus
 whenever $b_{>}=b_{\ge}$ these formulas

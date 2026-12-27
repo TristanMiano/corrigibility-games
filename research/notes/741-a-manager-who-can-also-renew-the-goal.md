@@ -66,13 +66,16 @@ No new bid
 right to change the manager's
 terms is provided. The commitment
 must hold through settlement.
+
 ## A change that is available but never selected
 
 Under the hypotheses of 740,
 if
+
 $$
                           \epsilon<m-A_* ,                      \tag{344}
 $$
+
 **all** stationary equilibria
 have delegation on every site.
 For $\epsilon>0$ the additional

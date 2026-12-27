@@ -62,18 +62,23 @@ than any new charge. The other writing routes, opening
 decisions and independent procurement of a single mandate
 are as before. No expense or transfer is due for this
 additional function when it is not selected.
+
 ## A sharp test that includes all worker responses
 
 Write
+
 $$
           D_*=\beta\min(c,z),\qquad
           J(d)=E[\min(K,d)] .
 $$
+
 An equilibrium with actual unmanaged negotiation from some
 starting standard exists exactly when
+
 $$
          m-A_*\ \le\ \min\{D_*,\ \epsilon+J(D_*)\}.             \tag{405}
 $$
+
 Continual ordinary delegation is also an equilibrium.
 In particular, with no extra worker cost and authority
 to offer arbitrarily small bonuses, the sharp test in
@@ -91,9 +96,11 @@ There is no first-change charge on this route. Write
 $I_i$ for the indicator of approval on a find, zero if
 the change is not used, and $u$ for effort. Expected
 current owner product is at most
+
 $$
                m-\epsilon-u E[K I_i].                           \tag{406}
 $$
+
 Indeed the worker assesses its receipts net of the actual
 expense $K$. For positive effort it needs expected net
 revenue per find at least $C'(u)$ under (7), including at
@@ -103,9 +110,11 @@ adding the two accounts. The first term is bounded by
 $B_*$ by (18). At zero effort the same bound suffices.
 Only a find can be used to earn $D_i$. Thus the **acting**
 return including continuation is bounded by
+
 $$
        m-\epsilon+\beta R_i+E[(D_i-K)_+] .                     \tag{407}
 $$
+
 This allows job-dependent bonuses, changes in search and
 a refusal by either side. In particular even a combined
 order cannot give physical product above $m+\beta P$.
@@ -140,10 +149,12 @@ The same $g=0$ deviation to $i$ as in 740 gives
 $P_{-i}\ge P-c$, so $D_i\le D_*$ by $(1-\beta)P\le B_*$.
 Comparing its negotiation value to ordinary management
 and then to (407) gives
+
 $$
             m-A_*\le D_i,\qquad
             m-A_*\le\epsilon+D_i-E[(D_i-K)_+].
 $$
+
 The last two terms combine to $J(D_i)$. Monotonicity of
 $J$ proves necessity of (405).
 
@@ -160,6 +171,7 @@ after purchase as well as those for making the purchase.
 One can again implement continual ordinary delegation
 everywhere with no isolated state. The combined route
 has no gain there, since $D_i=0$ at every controller.
+
 ## Why the average bill can mislead
 
 Use $p=.72$, $z=.10$, $c=.12$, $\beta=.8$. Then $D_*=.08$,

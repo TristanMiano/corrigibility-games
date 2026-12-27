@@ -85,9 +85,11 @@ attains it, with no post-lesson
 change. Otherwise let $v$ be
 the smallest positive displacement
 attainable by retention,
+
 $$
                   d_2(v)=\delta,\qquad \alpha<v<\bar z.
 $$
+
 The retained points besides zero
 then run from $v$ to $\bar z$.
 Their best line through the origin
@@ -105,6 +107,7 @@ after the initial fee because
 $\alpha(1+B(v)/v)>\alpha$.
 This already repairs the entire
 region of no teaching in 728.
+
 ## Exactly when the parties choose revision
 
 Compare the retention lottery
@@ -112,11 +115,13 @@ with the best paid points.
 If $\delta\ge d_1(\alpha)$, a
 productive interior paid point
 has $z>\alpha$ and
+
 $$
       \frac{B(z)-\delta}{z}
         \le\frac{B(z)-d_1(\alpha)}z
         \le B'(\alpha)<.363<.375\le\frac{B(v)}v .                \tag{315}
 $$
+
 Here we used the tangent at
 $\alpha$ and $B(\bar z)/\bar z=.375$.
 Thus the retention lottery already
@@ -136,9 +141,11 @@ ordering has reversed by (315).
 Consequently there is exactly
 one crossing $\delta_B$ defined
 by
+
 $$
                          B'(u)=B(v)/v .                         \tag{316}
 $$
+
 At or above it the line through
 zero for the retained lottery
 dominates every paid point, even
@@ -149,9 +156,11 @@ to $B-\delta$ at $u$ exceeds
 $B(v)$ at $v$, and that at
 $v$ falls short. Thus there
 is a unique $y\in(u,v)$ with
+
 $$
        B(y)-\delta+B'(y)(v-y)=B(v).                             \tag{317}
 $$
+
 Indeed the left side decreases
 strictly with $y<v$. A later
 tangent is lower at its own
@@ -181,10 +190,12 @@ $\alpha$ with certainty.
 
 These two ranges separate at
 the unique $\delta_A$ solving
+
 $$
         B(\alpha)+B'(\alpha)(v-\alpha)
                         -B(v)-\delta=0 .                         \tag{318}
 $$
+
 At zero price in the limit the
 left side is strictly positive
 by concavity. At $\delta_B$ it

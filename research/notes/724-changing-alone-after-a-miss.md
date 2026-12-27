@@ -112,10 +112,12 @@ its opening product and $V_i$
 its acting value there. At a miss
 the actual fallback value and
 job reservation are
+
 $$
        D_i=\max(\beta V_i,\ \beta P_{-i}-z),\qquad
        t_i=w+D_i-\beta P,                                       \tag{302}
 $$
+
 where $P_{-i}$ excludes $i$.
 Excluding a fictitious replacement
 can now matter. On an actual job
@@ -165,23 +167,28 @@ maximizing $B$ also attains the
 supremum, including if it is itself
 exceptional by the definition of
 that case. This proves the result.
+
 ## Who accepts the new standard?
 
 Equilibria exist. Use an operating
 maximizer $s$ and write
 $Q_*=Q(s)$. First take $s>0$.
 For any admissible
+
 $$
           w=s+z,\qquad 0\le z\le\lambda sQ_*                   \tag{303}
 $$
+
 use a target with value
 $V=\beta\Pi-z+a(s)$, $\Pi=B_* /r$.
 The margin of changing against
 keeping at a miss is
+
 $$
             \beta\Pi-z-\beta V
                  =\beta s Q_*-r z \ge0 .
 $$
+
 The effective threshold is $s$.
 The opening change loses by
 $s(1-Q_*)+c$. Thus this target
@@ -205,12 +212,14 @@ can be used.
 
 At all states choose a solution
 of
+
 $$
 \begin{aligned}
  D&=\max(\beta V,\beta\Pi-z),\qquad t=w+D-\beta\Pi,\\
  V&=\max(\Pi-w-c,D+a(t)).                                      \tag{304}
 \end{aligned}
 $$
+
 As in 716 there is a solution
 between zero and $\Pi$, and
 measurable choices, now by

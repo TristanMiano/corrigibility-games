@@ -172,6 +172,8 @@ class TransfersAtReset(unittest.TestCase):
         self.assertGreater(lower-BEST, (1-BETA)*F(".01"))
         self.assertGreater(lower-(1-BETA)*F(".10"), PRODUCT-F(".20"))
         self.assertLess(upper, PRODUCT-F(".10"))
+
+
 class ExtraAssent(unittest.TestCase):
     def test_conditional_compensation(self):
         z = F(".10")

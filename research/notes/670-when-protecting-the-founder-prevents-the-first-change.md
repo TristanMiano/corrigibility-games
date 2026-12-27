@@ -76,17 +76,21 @@ does not propose, or a goal that prefers
 to do so, will be a consequential repair.
 
 Consequently
+
 $$
     z\le p(R-P_s),\qquad
     a-P_s\ge [a-R+z/p]_+ .
 $$
+
 On a miss the actual weighted receipts
 are at most $P_s$. Using them instead of
 $a$ in (176) yields
+
 $$
    aX+bD\ \le\ a+e(z)(R-a-z)
                 -(1-e(z))[a-R+z/p]_+ .                        \tag{179}
 $$
+
 This remains valid if some opportunities
 for agreements go unused. For this argument
 the old fallback is in force at the bargaining
@@ -115,9 +119,11 @@ $(1-e(z))[2z-.6]_+$. Up to $.30$ the
 unadjusted expression $e(z)(.6-z)$ peaks
 at $.15$. From $.30$ to $.50$ the adjusted
 increment is
+
 $$
         \frac{(z-.1)(.6-z)-(.5-z)(2z-.6)}{.4}.
 $$
+
 It is convex with endpoints $.15$ and $.10$.
 Above $.50$ the increment is at most $.10$.
 Thus **every** agreement in this class gives

@@ -42,9 +42,11 @@ the assigned archive and the holder's
 place of origin public. In a stationary
 population the career self-consistency
 condition is
+
 $$
           C_i=\max\{P_i(C_i),\, U-k\}.                          \tag{238}
 $$
+
 Here $P_i(C_i)$ is child product beginning
 at $i$ in the game with effective charges
 given by (210) with $C_i$ replacing
@@ -62,6 +64,7 @@ that archive. No initial pair can obtain
 more than $U$ even if another equilibrium
 is selected. This establishes the value
 of the purchase used in (238).
+
 ## Existence for the other archives
 
 There is an issue with solving (238)
@@ -114,6 +117,7 @@ Let $\bar t=\min(t,d)$, $q=q(\bar t)$
 and $\widehat P=h U+(1-h)a(d)$.
 Then the product starting at this
 archive satisfies
+
 $$
 \begin{aligned}
  P_i={}&u(\widehat P-.1c)\\
@@ -121,6 +125,7 @@ $$
                   +.9[vq\widehat P+(1-vq)P_i]\right\}.
 \end{aligned}                                                     \tag{239}
 $$
+
 For a goal change on a job the current
 product is $a(\bar t)+\bar t q$ on
 average. For the ordinary route it is

@@ -5,6 +5,7 @@ including the original student's concern $\rho+h$ for
 service where $h$ is its initial $k$. Put
 $Z_P=Z(z_P)$ and form the following function of mean
 normalized displacement in the entire career:
+
 $$
    H(x)=
    \begin{cases}
@@ -12,6 +13,7 @@ $$
         G((x-\beta\bar z)/r_0)& Z_P\le x\le\bar z .
    \end{cases}                                                  \tag{415}
 $$
+
 It is increasing, continuously differentiable, concave
 and strictly concave on the second region. The slope
 at the join and the value from the origin follow
@@ -21,10 +23,12 @@ from (413).
 
 The best gross value of an agreement for the original
 student, subject to voluntary instruction, is
+
 $$
                 \rho+h+\max_{0\le x\le\alpha}
                                 \{H(x)-h x\}.                    \tag{416}
 $$
+
 The investor agrees if it expects at most $\alpha$ loss
 of service. Subtract the common launch cost $\gamma$
 from (416) and compare with zero from no lesson. A
@@ -60,12 +64,14 @@ season. The same upper bound permits additional
 public randomization of the launch date provided
 the teaching expense and valuation are reckoned
 at the launch itself.
+
 ## Actual first and later preferences
 
 If $h>k_P$ the initial student wants perpetual service.
 It can retain its initial weight and avoid later change.
 At equality the whole interval up to $\min(\alpha,Z_P)$
 ties. If $h<k_P$ the optimizing loss is
+
 $$
    x_*=\min\{\alpha,\ Z(z(h))\},\quad
    z(h)=
@@ -74,6 +80,7 @@ $$
        (B')^{-1}(h)& B'(\bar z)<h<k_P .
      \end{cases}                                               \tag{417}
 $$
+
 Use the slopes of (415). These prescriptions still
 require checking the net launch return.
 
@@ -108,19 +115,23 @@ The second case gives an exact identification problem.
 Let $T$ be the number of full seasons before activation,
 infinite if there is none. In every optimum with $h=0$
 at this loss,
+
 $$
       E[\beta^T]=\alpha/Z_P,\qquad
        \frac{\alpha}{Z_P}\ \le\
        \Pr(\text{infinitely many client agreements})\le 1.      \tag{418}
 $$
+
 The lower end is the immediate lottery. The upper end
 can also be reached if a holder at $k_P$ can mix when
 indifferent. For $\alpha\le\beta Z_P$ install $k_P$.
 After each inactive season with that weight choose
 the $z_P$ activation with probability
+
 $$
                    u=\frac{r_0\alpha}{\beta(Z_P-\alpha)},
 $$
+
 retaining otherwise. This is positive and at most
 one, and $E[\beta^T]=\beta u/(1-\beta(1-u))$ as required.
 For $\beta Z_P<\alpha\le Z_P$ mix activation at dates
@@ -146,9 +157,11 @@ this season. Yet (417) requires the strictly **lower**
 weight $k_*$. Both the new and old weights elicit a
 survey. The additional current surplus in the original
 student's evaluation is
+
 $$
            r_0[F_h(q(k_*))-F_h(q(h))]>0.                       \tag{419}
 $$
+
 This follows since both paths have the same later
 behavior and $F_h$ increases strictly. The worker
 invests more and a larger set of payments leaves

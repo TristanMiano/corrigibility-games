@@ -46,14 +46,17 @@ of every charge pair. Finite grids in
 704 require no such mark. We will give
 a finite-grid comparison for (255)
 as well.
+
 ## Compact limit of the witnessed choices
 
 Use finite sets of pairs with mesh tending
 to zero. At a fixed point in 704 take
 the finite set of tuples
+
 $$
                    (w_i,l_i,A_i,E_i).
 $$
+
 It lies in one compact box. Pass to a
 subsequence of these sets converging in
 Hausdorff distance to a nonempty compact

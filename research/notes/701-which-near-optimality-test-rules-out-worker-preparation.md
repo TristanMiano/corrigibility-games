@@ -17,23 +17,29 @@ Let the owner choose $h=.90$. Write
 $z=(x-k(x))_+$. On $x>.90$ set $k$ at
 the constant $.95-1/9$. This is below
 $h$ and gives
+
 $$
              \int_{.90}^1 z\,dx=1/90 .
 $$
+
 On the remaining interval put $z=c_0 x$
 with
+
 $$
                    .405c_0=.1296-1/900 .
 $$
+
 Thus $0\le k(x)\le h$ throughout. Every
 job of positive value can operate.
 By (28) without payment, the worker
 earns $.1296$ per find. Thus it searches
 with probability one and nets $.0098$
 after search. By (37)–(40)
+
 $$
       Z=.1396,\qquad A_0=Z-G(.90)=.1346 .
 $$
+
 Here $z-\min(g,z)=(x-h)_+$ on all
 the jobs. The worker can obtain all
 of $Z$ and ensure full effort by paying
@@ -53,6 +59,7 @@ with that mixed response an exact best
 reply for the owner, which could still
 attain $.3704$ before the preliminary
 cost in 626.
+
 ## The sharp correction
 
 Fix a deterministic public schedule
@@ -73,9 +80,11 @@ most $u(.5)-C(u)$, increasing to $.3802$
 on the feasible interval. On payment
 the worker must also cover its $.01$
 and obtain at least $P_0$. Thus
+
 $$
           \Delta_1\ge .01+P_0-.0098\ge .0002 .
 $$
+
 With mean loss at most $.0001$ this
 gives $\pi\le .5$. The best response
 then includes waiting. In particular
@@ -86,17 +95,21 @@ has too large a loss.
 Also $P_0\ge.0098 u_0^2$ by (10),
 including at zero and full effort.
 Using (23) for the waiting response,
+
 $$
  .0098-P_0\le.0196(1-u_0)
        \le\frac{.0196}{.3508}\Delta_0 .
 $$
+
 Consequently
+
 $$
    (1-\pi)\Delta_0+\pi\Delta_1
        \ge .01\pi+
             [1-\pi(1+.0196/.3508)]\Delta_0
        \ge .01\pi .                                             \tag{250}
 $$
+
 The sharp bound is $\pi\le .01$.
 At an exact optimum it is zero.
 The other conclusions of 626 hold for

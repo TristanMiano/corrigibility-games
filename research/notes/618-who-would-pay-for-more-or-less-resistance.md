@@ -138,6 +138,7 @@ $$
 This divide is for the specified search technology.
 The worker's marginal cost of even starting a search
 can alter the comparison.
+
 ## Identical equipment and the same inherited reluctance
 
 Let $X$ be uniform on $[0,1]$. Consider

@@ -35,10 +35,12 @@ at the outset.
 Take a candidate positive threshold $t$
 between $.105$ and $.110$. Write $v=v(t)$
 and put
+
 $$
      w(v)=H+v-\frac1{\rho(v)},\qquad
      \pi(v)=\frac{v_K-w(v)}{v_K-v}.                             \tag{163}
 $$
+
 Here $v\in(.165,.169)$ and $w(v)\in(.213,.223)$,
 using monotonicity of $w(v)$ and substitution.
 Thus $0<\pi<1$. Suppose the opponent hardens
@@ -56,10 +58,12 @@ deviations that would serve only part of the
 remaining region.
 
 Its advantage over waiting is
+
 $$
      \frac{B_v-a_K}{2H\rho(v)}
          -a_K\frac{v_K-v}{2H}-K-c.                             \tag{164}
 $$
+
 It is below $-.00046$ at $t=.105$ and above
 $.00059$ at $t=.110$. At an intermediate
 root both players can use the stated

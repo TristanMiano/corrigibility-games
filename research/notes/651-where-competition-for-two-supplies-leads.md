@@ -25,6 +25,7 @@ compact product of three copies of $S$ and
 the simplex of weights is compact.
 
 Define
+
 $$
    \phi(Z)=\chi\log Z_1+(1-\chi)\log Z_2,\qquad
    Z^*=\arg\max_{Z\in K} \phi(Z).                                \tag{123}

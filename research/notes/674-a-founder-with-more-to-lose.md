@@ -7,9 +7,11 @@ to risk losing units above a target than
 to risk losing units required for the
 primary use of its line. Take its original
 utility to be
+
 $$
            U_A(x)=x-\kappa[1-x]_+,\qquad \kappa>0.              \tag{185}
 $$
+
 It is increasing and concave. A separate
 stock expense is subtracted linearly.
 Thus a dollar gained at low output has
@@ -43,18 +45,22 @@ exceed
 $M+a[1-x]_+$ by the budget, including
 on refusal. Thus for $z$ the expected
 return per find used in (176),
+
 $$
                  a d\ \ge\ e(z)[z-pM]_+ .
 $$
+
 Only the probability of a discovery and
 of an investor bid enters here. This
 does not require determinate offers or
 approvals at equality. Applying (176) we
 obtain
+
 $$
     a E[U_A]+bD\ \le\
            a+e(z)\{M-z-\kappa[z-pM]_+\}.                       \tag{186}
 $$
+
 Under the strict condition that every
 maximizing $z$ for (176) exceeds $pM$
 with positive effort and continuous

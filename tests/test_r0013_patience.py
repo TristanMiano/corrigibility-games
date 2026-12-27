@@ -71,6 +71,8 @@ class Renewal(unittest.TestCase):
 
 
 # Further uniform inequalities.
+
+
 class LossBounds(unittest.TestCase):
     def test_occupation(self):
         left, right = F(".4465"), F(".4477")
@@ -134,6 +136,8 @@ class LossBounds(unittest.TestCase):
                 self.assertGreater(late[0]-early[1], F(".000029"))
                 self.assertEqual(q(roots(BOUND-LOSS, w)[0]), 0)
                 self.assertGreater(q(later_hi), 0)
+
+
 class ExactCutoff(unittest.TestCase):
     def test_zero_first_charge_trial(self):
         s = KINK

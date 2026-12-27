@@ -75,6 +75,7 @@ written cost on the next change falls from
 that row the same fraction of new opportunities
 leads to an actual change. The numerical
 coefficient alone is a poor proxy for behavior.
+
 ## Three different futures at the same first charge
 
 Use $\beta=.9$ and the same initial $w=.50$
@@ -117,6 +118,7 @@ would have lower continuation value. The
 possibility of a **voluntary end to further
 changes** is compatible with wanting the
 initial productive change.
+
 ## The same first appointment followed by ordinary cooperation
 
 Let $d=.42$. An ordinary assignment can now

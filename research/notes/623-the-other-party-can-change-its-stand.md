@@ -102,6 +102,7 @@ with a lower penalty is available. When the assignment
 is strictly cheaper and the demand binds the owner
 can have zero product, even if its initial resistance
 is very high.
+
 ## Which commitment comes first?
 
 Give **both** principals a public appointment after
@@ -224,6 +225,7 @@ above .11. A cheaper mandate with sufficient
 control over withdrawal and delivery can do better
 for the unchanged founder if it can still elicit
 the same search.
+
 ## When both moves cost real work
 
 Could all the apparent need for both greater protection and

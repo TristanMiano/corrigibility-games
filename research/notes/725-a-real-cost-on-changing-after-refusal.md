@@ -33,9 +33,11 @@ menu alone.
 Write $P,V_i,b=rP$ as in 724.
 The first-mode comparisons are
 unchanged. Equation (302) now uses
+
 $$
         D_i=\max(\beta V_i,\beta P_{-i}-z-f).
 $$
+
 Allow the **raw** $t_i=w+D_i-\beta P$
 to be negative, using $T_i=[t_i]_+$
 as the reservation for the worker.
@@ -48,10 +50,12 @@ acceptable. Operating value including
 continuation, and the physical
 product **before** extra end expenses,
 are therefore
+
 $$
    D_i+a(T_i)+\xi_i,\qquad B(T_i),\qquad
    0\le\xi_i\le(T_i-t_i)Q(T_i) .                                 \tag{305}
 $$
+
 At a negative threshold the owner as
 proposer secures the full extra gain
 on a sale. A proposing worker can be
@@ -68,6 +72,7 @@ in expectation. No assumption
 about granting an unavailable
 identical amendment has been
 used here.
+
 ## How close can the parties get?
 
 Take a menu including $z=0$ at
@@ -76,10 +81,12 @@ bounds also work for any positive
 ceiling $\bar W$, without the broad
 range assumed for existence in 716.
 For $0\le w\le\bar W$,
+
 $$
  b\ \ge\
  \min_{[w-f]_+\le T\le w} B(T)-f .                              \tag{306}
 $$
+
 Indeed except at a possible single
 state from 724 the actual fallback
 for $(w,0)$ is between $\beta P-f$
@@ -130,23 +137,29 @@ which suffices for the same proof.
 
 Take $s>0$ with $s+f\le\bar W$.
 Suppose
+
 $$
   \beta\min\left\{s+f+c,\
        a(0)-f-\max_{s\le T\le s+f}a(T)\right\}>f.              \tag{307}
 $$
+
 Then in every stationary equilibrium
+
 $$
                      b\ge B(s)-(1-Q(s))f .                      \tag{308}
 $$
+
 To prove this try $(w,0)$ near
 $w=s+f$, excluding the possible
 exceptional point as before.
 Here $t=T>0$. Since the opening
 value is at most the greater of
 $P-w-c$ and $\beta P+a(T)$,
+
 $$
         P-V_i\ge\min\{w+c,\ b-a(T)\}> f/\beta
 $$
+
 by (306), (307) and continuity.
 Thus the trial **strictly prefers
 to replace itself after a miss**.
@@ -158,6 +171,7 @@ Hence $b\ge B(w-f)-(1-Q(w-f))f$.
 Take the limit. If $s$ maximizes
 product with full sale probability
 the loss term vanishes.
+
 ## Existence checks
 
 With the full original range of
@@ -190,9 +204,11 @@ of 724 apply.
 For a **smaller** ceiling suppose
 $Q(s)=1$, $B(s)=B_*$, the full
 triangle is allowed, and
+
 $$
                  s+f<\bar W,\qquad f<\lambda s .
 $$
+
 Use at least two targets
 $w=s+z+f$ with $z$ distinct,
 nonnegative and small enough

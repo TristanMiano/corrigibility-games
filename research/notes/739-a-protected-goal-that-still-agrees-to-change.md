@@ -11,12 +11,14 @@ and with positive effort this is
 strictly increasing in $v$ since
 $.5+.11-2v>0$ throughout. Above
 saturation it decreases. We have
+
 $$
  \begin{aligned}
        B_*&=.3704,\qquad A_*=.6296-ps,\\
        \Delta&=B_*-A_*=ps(1-s)>0 .
  \end{aligned}                                                   \tag{341}
 $$
+
 This is the price of the highest
 productive willingness **in the
 acting goal's assessment**. Both
@@ -83,6 +85,7 @@ so any two different ones can
 supply $P=(B_*-c)/(1-\beta)$.
 This verifies the tie construction
 by the same comparisons as 738.
+
 ## Paying for opening protection
 
 Suppose $0<c<\Delta$, start
@@ -120,9 +123,11 @@ Prior to the equipment expense
 the opening edit gives
 $L+\beta P$. Hence the option's
 strict purchase boundary is
+
 $$
                          f<\lambda c .                          \tag{342}
 $$
+
 The price equals the discounted
 savings from ending the charges
 for repeated physical writing,

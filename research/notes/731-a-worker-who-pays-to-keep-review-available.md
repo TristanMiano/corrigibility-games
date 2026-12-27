@@ -44,9 +44,11 @@ value with review in 730.
 
 The student buys closure exactly
 on the strict side
+
 $$
                      s< V_*-V(\delta).                          \tag{319}
 $$
+
 In particular, for a small fixed
 price, making revisions more
 expensive can **first induce and
@@ -67,10 +69,12 @@ Differentiating the value of
 the two arms at constant mean
 and applying the tangency (317)
 yields
+
 $$
  V'(\delta)=-m+(1-m)
               [B'(v)-B'(y)]v'(\delta) <0 .                      \tag{320}
 $$
+
 Indeed the terms from changing the
 weights and $y$ cancel after
 subtracting the common tangent
@@ -91,16 +95,19 @@ value is continuous at both joins
 by the mixtures and their limiting
 tangents in 730. The **action**
 need not be continuous there.
+
 ## Who gains from the extra decision?
 
 For any of the selected service
 weights, if effort is $u$, the
 fraction of jobs which end in
 a negotiated change is
+
 $$
           z(u)=u\sqrt{8(I+Au)},\qquad
           I=.11,\quad A=.0196 .
 $$
+
 Here $u$ is conditional on the
 given arm, and $z$ includes all
 misses. Use $z(0)=0$. The worker's
@@ -115,9 +122,11 @@ strictly convex. Indeed its second
 derivative has the sign of
 $z'-uz''$, which after multiplication
 by $(I+Au)^{3/2}/\sqrt{8}$ becomes
+
 $$
                      I^2+1.5IAu+.75A^2u^2>0 .
 $$
+
 Thus relative to removing the
 review appointment and using a
 single target at $\alpha$, the
@@ -165,9 +174,11 @@ the worker can prevent closure
 at cost $L-s$ when A accepts the
 transfer on an indifference.
 It will do so if
+
 $$
                          L-G<s<L .                              \tag{321}
 $$
+
 The payment does not change the
 later optimal schedule. For $s<L-G$
 the student buys closure even

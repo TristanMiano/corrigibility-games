@@ -53,6 +53,7 @@ Define $S(E)=\Pr(R>E)$ and
 $G(E)=E_R[(R-E)_+]$ for the conditional
 conversion. As in 617 let $e(z)$ maximize
 $u z-C(u)$, and set
+
 $$
   z=pG(E),\qquad n=e(z)S(E),\qquad
   L=e(z)\{S(E)+(1-p)G(E)/E\}.
@@ -77,10 +78,12 @@ can gain strictly in expectation. For
 $n>0$ and $i>0$, A benefits relative to
 sticking to the old line **after** the first
 agreement precisely when
+
 $$
                \frac{(1-p)G(E)}{E S(E)}
                             > \frac{s}{i}-1 .                  \tag{173}
 $$
+
 Whether it likes the first agreement still
 requires comparison to $A_0$, other designs
 and alternative arrangements. The quantity
@@ -93,11 +96,13 @@ under the new preference.
 ## How freely can an interest be sacrificed?
 
 For **every** objective in this class,
+
 $$
       b\le E\le P_s,\qquad
       i+j\ge1,\qquad
       i\le\frac{E-b}{a-b}\le s .                               \tag{174}
 $$
+
 The first two facts follow by the other's
 budget test at unit utility. The third
 follows from $E=b(i+j)+(a-b)i$. Moreover

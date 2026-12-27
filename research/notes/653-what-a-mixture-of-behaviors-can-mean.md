@@ -42,9 +42,11 @@ One no longer needs an intermediate operating
 standard to realize them.
 
 Put $k=(1-\chi)\omega/\chi$ and
+
 $$
                   x_o(Q)=k\,\frac{b+a_o+x_c Q}{1-\omega Q}.
 $$
+
 For $x_o(0)\ge x_c$ the limit is ordinary only.
 For $x_o(.60)\le x_c$ it is the repeated
 changes. In the remaining case the supporting

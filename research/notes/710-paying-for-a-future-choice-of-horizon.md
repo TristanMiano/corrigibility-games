@@ -47,6 +47,7 @@ The surveyors still inspect the actual
 criterion and equipment before search.
 A cheap statement of readiness cannot
 activate a different schedule.
+
 ## From the continuing gain to the first job
 
 Write $b=b_x=f_x(.41)\simeq .013472258$.
@@ -54,25 +55,31 @@ Let $B$ here denote the normalized
 continuation support at $x$ **before**
 an opening, in the original evaluation.
 When equipped, $B=b$ by 709. Otherwise
+
 $$
                     0\le B\le b-.00037                          \tag{270}
 $$
+
 by the abstaining state of 708 and the
 loss (263). With or without equipment,
 the after-opening support is at most
 $.02 b+.98B$. For either original
 first charge $w$ below, solve
+
 $$
             T+49[B-a(T)]=w,\qquad V=a(T)/.02 .                  \tag{271}
 $$
+
 The root is above .40 because
 $.40+49[b-a(.40)]<0$. Allow $T>1$
 with zero search. At this value keeping
 after a miss is strict. The gain from
 a preliminary **goal** change is at most
+
 $$
            b+49B-w-c-V=b-T-a(T)-c<0.
 $$
+
 Thus (271) solves (256) and gives
 the actual initial utility, before
 the equipment charge. As $B$ increases,
@@ -98,9 +105,11 @@ old support were zero. At $w=1.09$
 it buys for any $f$ below its full
 value of about .017318. This time
 nothing is earned without it. Indeed
+
 $$
        t_0+49(b-.00037)<1.09<t_0+49b,
 $$
+
 so only with the new option is a
 positive survey worth undertaking.
 The survey probability is then

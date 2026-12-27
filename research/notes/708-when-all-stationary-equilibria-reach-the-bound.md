@@ -17,9 +17,11 @@ with a maximizer $s_0>0$. Require that on
 each compact subinterval of the region
 $\{l\in[0,\bar L]: b_l>0\}$ one can choose
 maximizers in (264) with
+
 $$
                         \inf_l w_l>0 .                          \tag{265}
 $$
+
 The upper bound $w_l\le\bar W$ is still
 required. Thus (265) is a slack condition
 at the **lower** end. The interval is
@@ -45,9 +47,11 @@ $S$ and $H$ are convex and 2-Lipschitz in
 the evaluating $l$, being suprema of
 affine functions with slopes in $[-2,0]$.
 By (57) and the one-step bound,
+
 $$
          S(l)\le b_l,\qquad H(l)\le r b_l+\delta S(l).          \tag{266}
 $$
+
 At a state actually using $\delta$ we
 can apply (256), with these suprema at
 the holder's own $l$. Indeed, even if
@@ -128,18 +132,22 @@ does not require the corresponding
 suprema to be attained in advance.
 Take $b_l>0$ and $s=s_l$ as in (265).
 In particular $s>0$. If
+
 $$
           w'=s+\lambda[S(l)-a(s)]\ \ge0,                         \tag{267}
 $$
+
 we can try $(w',l,\delta)$ since
 $w'\le w_l$. At $V'=a(s)/r$ the
 fallback is $\delta V'$, the sale
 threshold exactly $s$, and
+
 $$
     H(l)/r-w'-c-V'
        \le b_l-s-a(s)-c
        =-s(1-q(s))-lq(s)-c<0.
 $$
+
 Hence $V'$ is the actual value by (256).
 Take $P'$ to be the **continuing**
 normalized score there at $l$. It need
@@ -151,9 +159,11 @@ a miss. A sale has positive probability
 and must secure the supremum on the
 continuation by the proposal argument
 of 628. Consequently
+
 $$
        P'=r b_l+\delta[(1-q(s))P'+q(s)S(l)].
 $$
+
 Since $P'\le S(l)\le b_l$, this requires
 $P'=S(l)=b_l$. The strict decision to
 keep at the opening gives the same
@@ -208,6 +218,7 @@ best continuation. The acting charges
 or the identities of the goals that
 implement this behavior need not be
 unique.
+
 ## Ordinary work at the boundary
 
 The same result holds for $0<d<M$ if

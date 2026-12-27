@@ -147,6 +147,7 @@ an incentive bound within the appointment game.
 A different game allowing arbitrary earlier
 orders to investors need not have the same
 one-season menu.
+
 ## Reaching the bound and keeping the next holder's consent
 
 Suppose the menu has $\bar W>d$ and, for every

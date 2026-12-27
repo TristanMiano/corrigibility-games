@@ -48,6 +48,7 @@ charge, including zero. A fee
 of .10 in these units leaves the
 depot withdrawal and attack
 comparisons unchanged.
+
 ## On the original menu every equilibrium gives $b=.39$
 
 Even with only diagonal charges,
@@ -75,9 +76,11 @@ diagonal is strictly to keep since
 $t>0$ implies $\beta V>\beta P-w$
 and changing costs even more.
 Thus $B(T)=b$, $V=a(T)/.1$ and
+
 $$
                       w=T(1+9Q(T)).
 $$
+
 By (299) and the transition,
 $B(T)>.39$ is possible only on
 the near branch with $T>.08$,
@@ -127,6 +130,7 @@ since all operating thresholds
 stay at most .08 with $B\le.39$.
 This verifies the selected
 continuations as in 716.
+
 ## With the purchase every equilibrium gives $b=.649$
 
 Use $s=.598$ in (307). On
@@ -192,6 +196,7 @@ every season. The new choice
 changes the terms of those
 agreements and adds an actual
 preliminary change.
+
 ## The same physical option without the tight charge limit
 
 Restore $\bar W=8$. With the added

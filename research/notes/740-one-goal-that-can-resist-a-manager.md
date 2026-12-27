@@ -57,6 +57,7 @@ is worth **more to a current
 holder this season** than any
 negotiating standard at the same
 continuation value.
+
 ## The sharp condition for coexistence
 
 There is always a stationary
@@ -67,11 +68,13 @@ stationary equilibrium with any
 **on-path negotiation instead of
 this purchase** at some starting
 standard exists exactly when
+
 $$
           m-A_*\le\beta\min(c,B_*-m)
        \quad\Longleftrightarrow\quad
           \Delta-z\le\beta\min(c,z).                            \tag{343}
 $$
+
 When this holds the parties can
 also achieve the full $B_*$ per
 season at a single controller
@@ -127,10 +130,12 @@ is a $g=0$ holder among the other
 states. It can buy the opening
 change to $i$ itself. This gives
 $P_{-i}\ge P-c$. Combining,
+
 $$
   m+\beta P_{-i}\le A_*+\beta P,\qquad
   P-P_{-i}\le\min(c,b-m).
 $$
+
 Also $b\le B_*$ by the one-season
 physical maximum. These inequalities
 prove necessity in (343).
@@ -151,6 +156,7 @@ its controller. Such a rewrite
 does not release it from its
 own assessment of the next
 genuine change.
+
 ## A self-sustaining exception
 
 Select one of the criteria at
@@ -161,10 +167,12 @@ agreement specifies that very
 controller with its new client
 interest. Effort is one and
 all jobs succeed, so
+
 $$
     P=\frac{B_*}{1-\beta},\qquad
     V_i=A_*+\beta P .
 $$
+
 At every **other** controller
 use the manager after opening,
 then switch to $i$ at the end.
@@ -172,9 +180,11 @@ At those openings allow paying
 to install $i$ immediately when
 $B_*-c-g>m$, otherwise retain.
 This yields
+
 $$
         P_{-i}=\beta P+\max(m,B_*-c)>V_i .
 $$
+
 It is attained, including by
 other controllers with $g=0$.
 Consequently the best end action

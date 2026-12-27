@@ -37,6 +37,7 @@ For a number $0\le l\le1$, score mean initial
 excess over $\rho$ **less** $l$ times the lost
 service. The best negotiated and gross managed
 scores are
+
 $$
  \begin{aligned}
   N(l)&=\max_{\mathcal T_p}
@@ -45,6 +46,7 @@ $$
             u[(1-l)^2/2-I-Au].
  \end{aligned}                                                  \tag{448}
 $$
+
 These are (444) at $k(x)=n=l$, subtracting $l$
 and omitting the manager expense. For management
 choose $t=l$ on a productive job. Thus every
@@ -63,10 +65,12 @@ Here is a sufficient purchase test at any $l>0$.
 Suppose an optimum of $N(l)$ has displacement
 $u(1-t)=\alpha$ and can be given a self-sustaining
 service comparison by (445)–(447). Suppose
+
 $$
        D(l)-N(l)+f < m < D(0)-N(0),\qquad
              \gamma+f<\rho .                                   \tag{449}
 $$
+
 Then a paid initial goal change implementing this
 operation indefinitely is optimal. **Every**
 optimal launch pays for an initial change with
@@ -106,38 +110,47 @@ a new goal for every season in which the same
 service standard is used. A teacher with no
 reason to condition release on later use would
 not induce this particular choice.
+
 ## The same student and the same lesson at two prices
 
 Take
+
 $$
        \alpha=\frac{495}{784},\qquad f=.001,\qquad
                   l=\frac{33}{116}.
 $$
+
 At the negotiation optimum the cutoff is $.10$
 and $u=275/392$. To verify, at given positive
 $u\le75/98$ the largest permitted $t$ is
+
 $$
                T(u)=\sqrt{.12-.1568u}.
 $$
+
 The maximizing choice for (448) is $\min(l,T(u))$.
 On $T\ge l$ value increases strictly in $u$ since
 $(1-l)^2/2>I+2A$. On $T<l$ the value and
 its derivative are
+
 $$
  \begin{aligned}
  P_l(u)&=u[3(I+Au)-l(1-T)],\\
  P_l'(u)&=3(I+2Au)-l[1-T+Au/(pT)].                              \tag{450}
  \end{aligned}
 $$
+
 It is strictly concave here since
 $P_l''\le 6A-2Al/(pT)<0$ at $0<T\le l$.
 The derivative vanishes at the stated $u$
 and the formulas agree at the join. Thus
 this optimum is unique. Direct substitution gives
+
 $$
    .04555<D(l)-N(l)<.04556,\qquad
    D(0)-N(0)=.3704-.375(75/98)>.0834 .
 $$
+
 At zero use the maximum $T(u)$ and increasing
 $3u(I+Au)$. Both manager maxima use full effort.
 

@@ -56,6 +56,7 @@ Use the continuous public menus of
 710. We will establish the comparison
 for any stationary equilibrium, and
 verify existence separately below.
+
 ## The price on each offer
 
 Let $\beta=.98$, $r=.02$, and measure
@@ -66,16 +67,20 @@ supports before and after opening.
 In the latter a holder still needs to
 wait until the end to fit. By (57)
 and nonnegative hardware charges,
+
 $$
        S(l)\le b_l,\qquad H(l)\le r b_l+\beta b_l=b_l .
 $$
+
 The equipped supports are exactly
 $b_l$ by 708–709. At closing the
 unequipped holder effectively chooses
 the higher of
+
 $$
         C(l)=\max\{S(l),b_l-k\},\qquad k=rf/\beta .              \tag{275}
 $$
+
 The factor $1/\beta$ accounts for
 paying **now** to equip next season's
 successor. This is the entire proposed
@@ -87,6 +92,7 @@ Write $V_e(w,l)$ for the equipped
 acting value from (59) at discount
 $\beta$. For the unequipped opening
 use
+
 $$
 \begin{aligned}
    D&=\max\{\beta U,\ \beta C(l)/r-w\},\quad
@@ -94,6 +100,7 @@ $$
    U&=\max\{V_e(w,l)-f,\ H(l)/r-w-c,\ D+a(t)\}.                 \tag{276}
 \end{aligned}
 $$
+
 Indeed install and keep through the
 opening, or install and change at
 once, together give the equipped
@@ -107,6 +114,7 @@ and added equipment at closing use
 $\beta V_e(w,l)-f$ as an upper bound
 by (258). At an opening that target
 is no better than fitting alone.
+
 ## A freely available continuation
 
 Assume $0<f<49(.00037)$. Even with
@@ -119,23 +127,29 @@ This is in range by (275) and $k<.00037$.
 At $U'=a(.40)/r$ the threshold in (276)
 is .40 and the second opening alternative
 has advantage at most
+
 $$
         b_0-.40-a(.40)-c+49[b_0-C(0)]<0
 $$
+
 because the last term is at most $f$.
 When equipped, the same holder has a
 threshold $t_e$ solving
+
 $$
   t_e+49[b_0-a(t_e)]=w',\qquad
   .40-f\le t_e\le.40 .
 $$
+
 In that interval $t_e>b_0$ so the
 equipped holder keeps at opening by
 (62). Moreover
+
 $$
  V_e(w',0)-U'
    =49[b_0-C(0)]+[a(t_e)-a(.40)]-(.40-t_e)< f
 $$
+
 since the decline rate of $a(t)$
 to the left of .40 is $.28(1-t)<1$.
 If $t_e=.40$ the whole difference is
@@ -143,9 +157,11 @@ zero. Thus this trial strictly avoids
 fitting. It also keeps at failure.
 On a sale it must secure $C(0)$,
 so its normalized product $P'$ satisfies
+
 $$
        S(0)\ge P'=r b_0+\beta[.40 P'+.60 C(0)] .
 $$
+
 Since $C(0)\ge S(0)$ this forces
 $P'=S(0)=C(0)=b_0$. Attainment needs
 the full product every season,
@@ -157,13 +173,16 @@ opportunity still available, gives
 the earlier holder at least $f_l(.40)$
 at every $l$. Here $f_l$ is the
 seasonal score of 703.
+
 ## Who actually needs to pay?
 
 Return to $x=\psi(.41)$, $b=b_x$ in
 710. In every stationary equilibrium
+
 $$
                           S(x)< b-k .                            \tag{277}
 $$
+
 Hence a holder with this concern
 cannot optimally leave the opportunity
 to pay to another generation when

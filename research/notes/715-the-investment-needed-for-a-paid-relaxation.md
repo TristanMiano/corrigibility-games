@@ -26,6 +26,7 @@ assignment even on a plan where
 a change is never made. For a
 selected optimal response at $t$,
 write
+
 $$
 \begin{aligned}
     a(t)&=(1-p)\mathbb E[\max(O,X-t)],\\
@@ -33,6 +34,7 @@ $$
     L(t)&=t+a(t).
 \end{aligned}
 $$
+
 The owner with actual charge $t$
 earns $a(t)$ in current flow utility.
 With the same physical bargain an
@@ -47,25 +49,30 @@ deal need the corresponding extra
 term.
 
 For $t_1<t_2$, put
+
 $$
  \bar q=\frac{W(t_1)-W(t_2)}{p(t_2-t_1)},\quad
  H=L(t_1)-L(t_2),\quad \rho=(1-p)/p .
 $$
+
 By (281), $Q_2\le\bar q\le Q_1$.
 Let $C_i$ be the cost of that
 preparer response in (280), averaged
 over any mixing, including experiments
 that failed. Then
+
 $$
        H=\rho(C_1-C_2)
                -(t_2-t_1)[1-(1-p)\bar q].                      \tag{284}
 $$
+
 Indeed $a=\rho(W+C)$ on both choices.
 The bracket lies in $[p,1]$. This
 identity expresses $H$ through
 optimized **net** worker values and
 the difference in costs that the
 worker chooses to pay.
+
 ## Three exercises of willingness
 
 Use the same responses if the

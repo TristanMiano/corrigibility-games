@@ -25,6 +25,7 @@ range as large as needed for **any**
 product-maximizing design in 628.
 The lower endpoint of the available
 first charges is still zero.
+
 ## A benchmark a successor can choose
 
 Let $s_0$ be a unique maximizer of
@@ -58,19 +59,23 @@ One may approach the best new state
 after a miss, or keep if that is even
 better. Hence $(1-\beta)P\ge a(0)$.
 Try
+
 $$
                w'=s_0+\beta[P-a(s_0)/(1-\beta)],
                   \qquad l'=0 .
 $$
+
 This is within range. At
 $V'=a(s_0)/(1-\beta)$ the fallback is
 $\beta V'$ and the acceptance threshold
 is $s_0$. The gain from an early change
 is bounded by
+
 $$
          Z-w'-c-V'
             \le B_*-s_0-a(s_0)-c<0 .                           \tag{253}
 $$
+
 Thus the decreasing-crossing argument
 of 628 gives exactly this $V'$. The
 holder keeps at the opening and after
@@ -101,11 +106,13 @@ there is a unique maximizing **operating**
 threshold $s\in(0,M)$ with $b_x>0$.
 Use $q=a=0$ for larger thresholds.
 Test for a charge $L\in[0,\bar L]$ with
+
 $$
    s+\lambda[b_L-a(s)]<0,\qquad
    f_L(s_0)>f_L(s),\qquad q(s_0)>q(s),\qquad
               \lambda=\beta/(1-\beta).                          \tag{254}
 $$
+
 Then the value $b_x$ per normalized
 career is **unattainable by a positive
 margin**. This holds even allowing the
@@ -134,9 +141,11 @@ Whenever a holder operates in $I$,
 its **own** continuing charge $l$
 must be below $L$. Indeed, its
 post-opening threshold satisfies
+
 $$
           w\le t+\lambda[b_l-a(t)]
 $$
+
 by 688, with the global support bound
 (57). For $l\ge L$ this contradicts
 $w\ge0$. The conclusion applies even
@@ -167,10 +176,12 @@ a sale with the subsequent loss has
 probability at least $q_-$. Average
 over any first choices. The guaranteed
 gap below $b_x$ is
+
 $$
        \epsilon\min\left\{1-\beta,\
                 \frac{\beta q_- \delta}{M+L+\delta}\right\}>0.  \tag{255}
 $$
+
 The argument is about the best possible
 continuation for a predecessor who has
 already decided to change, distinct from

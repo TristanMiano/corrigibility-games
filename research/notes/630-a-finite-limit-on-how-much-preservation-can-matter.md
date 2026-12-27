@@ -117,6 +117,7 @@ earn a higher expected physical continuation.
 The same verification of willingness, proposals
 and continued action as in 628 now applies.
 This proves (54).
+
 ## Patient owners with a finite range
 
 Suppose $B$ increases strictly to an interior

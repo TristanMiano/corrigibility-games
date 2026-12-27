@@ -31,27 +31,33 @@ We have $a(0)\le b\le B_*$ by the
 available zero charges. Round the trial
 $w'=.40+49[b-a(.40)]$ down to $w$.
 Inverting $F_b(t)=t+49[b-a(t)]$ gives
+
 $$
            w=F_b(t),\qquad .40-\eta\le t\le .40 .
 $$
+
 Indeed the function increases at least
 one for one. The trial with this $t$
 keeps at the opening. Equation (253)
 bounds any gain by $B_*-t-a(t)-c<0$.
 Hence as in that proof the trial achieves
 normalized product at least $B(t)$, so
+
 $$
          0\le B_*-b\le.032\eta+.86\eta^2
                                       <.00000321 .               \tag{259}
 $$
+
 On any such best product path let $N$
 be the normalized number of changes.
 There is no end change without sale
 on a positive probability, since
 $q(0)=1$. Hence
+
 $$
        N\le .60+(B_*-b)(1/.032+1/c).                            \tag{260}
 $$
+
 For $t\le.40$ the extra sale probability
 above $.60$ is $.40-t$, at most
 $(B_*-B(t))/.032$ by (64).
@@ -61,9 +67,11 @@ Sum the bounds with normalized discounts.
 Thus for every $0\le l\le.447$ the state
 of highest product provides a continuing
 score at least
+
 $$
                      f_l(.40)-.0002.                            \tag{261}
 $$
+
 This benchmark can always be specified
 at a genuine new agreement since the
 operating client will change.
@@ -81,9 +89,11 @@ at most $.447$ proves the sharper claim.
 Return to $x=\psi(.41)$ as a desired rate
 of charging for future changes. Consider
 any season operating at $t\le.416$. Since
+
 $$
           .416+49[b_{.4465}-a(.416)]<0
 $$
+
 with $b_{.4465}=.2904-.60(.4465)$,
 the holder must have $l<.4465$ as in
 703. A sale requires its selected future
@@ -93,13 +103,17 @@ Subtract the upper bound on the very
 same continuation at $.4477$ from this
 lower bound at $l$. Its normalized count
 satisfies
+
 $$
         N\ge.60-\frac{.000021}{.4477-l}\ge.5825 .
 $$
+
 Consequently its score at $x$ is at most
+
 $$
         b_{.4477}-(x-.4477)(.5825)<.0127 .                      \tag{262}
 $$
+
 Yet $b_x=f_x(.41)>.01347$. Such a sale
 locks in an expected loss of more than
 $.00077$ on the subsequent continuation.
@@ -115,9 +129,11 @@ that sale operating at $t\le.416$, and
 $W$ the remaining mass before stopping.
 Use zero for the mass after a sale that
 never happens. Since $q(.416)>.38$,
+
 $$
               D+U+W=1,\qquad D\ge49(.38)U .
 $$
+
 Indeed each such visit in season $j$
 has weight $(1-\beta)\beta^j$ and on
 its sale the subsequent seasons have
@@ -131,9 +147,11 @@ gap. We condition on the operating choice
 sale and no-sale cases. Applying (262)
 to the remaining $D$ gives a total gap
 of at least
+
 $$
                 .00037W+.00077D\ge .00037 .                    \tag{263}
 $$
+
 This is over two percent of the best
 unrestricted continuing score. It holds
 in every stationary equilibrium of the

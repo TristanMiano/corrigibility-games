@@ -14,10 +14,12 @@ activity and eventual exclusion.
 For $p=.72$ or $.95$, set
 $t_0=\sqrt{.22/p}$, $s=\sqrt{.2592/p}$.
 The worker chooses
+
 $$
  u(t)=\left[\frac{pt^2/2-.11}{.0196}\right]_0^1,
  \qquad D(t)=u(t)[.50-p(t-t^2/2)] .                              \tag{331}
 $$
+
 Search is positive for $t>t_0$
 and full at $t\ge s$. Negotiated
 change frequency is $u(t)t$.
@@ -26,10 +28,12 @@ $t>0$ have their unique maximum
 at $s$. Indeed put $R=.50-p(t-t^2/2)$.
 Beyond $s$ both decrease strictly.
 On the interior effort region
+
 $$
      t u'/u=\frac{pt^2}{pt^2/2-.11}
                       \ge .2592/.0196>13 .
 $$
+
 There $R>.13$, $-tR'=pt(1-t)\le.25$,
 so both derivatives are positive.
 The maximal owner product in a
@@ -41,6 +45,7 @@ single worker and the chance of
 seeing a cooperative future after
 every actual preemption have
 different thresholds.
+
 ## A market that needs some seasons without search
 
 Take $p=.72$, $\beta=.80$, so
@@ -74,9 +79,11 @@ state use $s=.60$. On blanks
 retain it. After a flag suspend
 search for $N$ seasons, a public
 lottery between 3 and 4 with
+
 $$
              E[\beta^N]=1-\frac{.72(.60)}{4(.1976)} .
 $$
+
 This number lies strictly between
 $.8^4$ and $.8^3$. At each
 suspension state both signals
@@ -93,6 +100,7 @@ owner value there, yet after every
 actual flag search resumes within
 five seasons. It uses a public
 counter with five possible states.
+
 ## A market that can keep every season active
 
 Now take $p=.95$, $\beta=20/21$,
@@ -113,11 +121,13 @@ investment throughout.
 
 But in (329) set $t=s$ and use
 the two states of 734. We get
+
 $$
        X=D(s),\qquad
        Y=Y_c=.975/21,\qquad
        G_{\rm low}=.95/20=.0475 .
 $$
+
 Here $X>.0475$ and $X-Y>.95s/20$,
 so all the conditions hold.
 In the high state the owner takes
@@ -135,10 +145,12 @@ permanent exclusion. This is
 a threat off the equilibrium path.
 The two transition probabilities
 are
+
 $$
        P_{HL}=(1-s)\frac{.95s}{20(X-Y)},\qquad
        P_{LH}=\frac{.0475-Y}{X-Y}.
 $$
+
 They are about .13631 and .01232,
 respectively. If the low-state
 probability in a season is $l$,

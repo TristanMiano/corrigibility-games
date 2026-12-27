@@ -22,9 +22,11 @@ An intensity $u$ determines the
 probability of reaching it. Both
 $u$ and $h$ lie in $[0,1]$. Expense
 in worker product is
+
 $$
    u[.01+.05h-Dh(1-h)]+D(u^2/2-u),\qquad D=.0005 .             \tag{288}
 $$
+
 The two efforts can be measured by
 $u(1-h)$ and $uh$, so all $u=0$
 are the same withdrawal. The cost
@@ -50,9 +52,11 @@ the two old processes would not give
 this saving.
 Write $W_N,W_R$ for the net worker
 returns of 717. For $u>0$ maximize
+
 $$
            L=(1-h)W_N+h W_R+Dh(1-h)
 $$
+
 first, and then choose
 $u=[1+L/D]_0^1$ where brackets clip
 to the unit interval. This follows
@@ -63,10 +67,12 @@ and continuous even at withdrawal.
 
 Until $t=.48$ one has $W_R-W_N=.25(t-.2)$,
 giving
+
 $$
       h=\left[\frac12+\frac{t-.2}{8D}\right]_0^1 ,
                                     \qquad u=1 .                 \tag{289}
 $$
+
 In particular the intermediate
 choices occur on $(.198,.202)$.
 From .48 to .762 only the remote
@@ -110,10 +116,12 @@ $h=1/2$ as a strict choice. To see
 there are no other equilibria of
 (286), outside the small interval
 use 717. Inside it
+
 $$
       a(t)=.25-.5t+.25 t h,\qquad
       a'(t)=-.5+.25h+.25t/(8D)>11 .
 $$
+
 This is too steep for more than
 one solution of $a(t)=V/2=t-.025$
 there. Project indifference has
@@ -127,9 +135,11 @@ of expectations is to update a
 common forecast $v$ of the next
 unchanged opening value by one
 best-response calculation
+
 $$
         g(v)=\max\{.34,\ .5v+a(.025+.5v)\},\quad 0\le v\le.88 .
 $$
+
 It is continuous and weakly
 increasing on this range by the
 derivatives of $a$ on each piece.

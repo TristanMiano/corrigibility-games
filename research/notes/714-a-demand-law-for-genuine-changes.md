@@ -71,9 +71,11 @@ independent of $t$. An outside worker
 value can enter a plan's cost with a
 negative sign. The preparer's optimized
 value is
+
 $$
      W(t)=\max_j\{\mathbb E_j[P\max(O,X-t)]-C_j\}.              \tag{280}
 $$
+
 One may always include the empty
 withdrawal plan. A different preferred
 partner can be represented by $O$ and
@@ -129,10 +131,12 @@ preparer proposal.
 For $t_2>t_1$ and **any** optimal
 plan and tie choices, with
 $\Delta=t_2-t_1$,
+
 $$
           Z_1\ \ge\ \frac{W(t_1)-W(t_2)}{\Delta}
                    \ \ge\ Z_2 .                               \tag{281}
 $$
+
 In particular if $P=p>0$ on all
 potential joint changes, the more
 receptive owner induces at least as
@@ -140,9 +144,11 @@ many actual joint changes, even after
 arbitrary preparation responses. If
 $p_-\le P\le p_+$ on these opportunities
 and $p_->0$, then
+
 $$
                        p_- Q_2\le p_+ Q_1 .                     \tag{282}
 $$
+
 More tightly, compare the average of
 $P$ over actual changes at the two
 thresholds when both are positive.
@@ -154,10 +160,12 @@ amendments to **fall**.
 
 **Proof.** Hold the selected plan at
 $t_i$ fixed. Pointwise at any $s$
+
 $$
        \max(O,X-s)\ge
          \max(O,X-t_i)-J_i(s-t_i).
 $$
+
 This uses the slope of the winning
 line or any mixture of the slopes
 at an intersection. Multiply by $P$,
@@ -175,12 +183,15 @@ particular plan. If the plans are
 only within $\epsilon_i$ of optimal
 at the indicated thresholds the
 same proof gives
+
 $$
                   Z_2-Z_1\le
                      (\epsilon_1+\epsilon_2)/\Delta .            \tag{283}
 $$
+
 The proof also works for mixtures of
 selected plans.
+
 ## Sharpness and an owner who buys the reversal
 
 Take $0<p_-<p_+$. Give the preparer
@@ -192,9 +203,11 @@ Use a small positive $\eta$ such that
 both probabilities fit. No positive
 ordinary surplus. Charge the second
 technique $h>0$ and the first
+
 $$
            h+\eta p_+(x-\bar t),\quad t_1<\bar t<t_2 .
 $$
+
 Choose $h<p_-(x-t_2)$. The first
 strictly wins at $t_1$ and the second
 at $t_2$, by subtracting their
@@ -234,9 +247,11 @@ waits is $.3(.2)(.8-.1)=.042$.
 After a preliminary edit the
 physical product to that owner in
 the two techniques is respectively
+
 $$
             .3(.16+.8t),\qquad .64+.2t .
 $$
+
 The second technique wins strictly
 above .2 throughout the available
 range and remains better than outside

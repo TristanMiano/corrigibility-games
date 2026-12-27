@@ -156,6 +156,7 @@ $\beta$ and can only lower $a(t_k)$ through the
 weak increase in $t_k$. Continuity and the signs
 at the extremes give a unique solution. A small
 Lipschitz constant for entry response is unnecessary.
+
 ## Why the best product is pinned down
 
 For every operating standard,

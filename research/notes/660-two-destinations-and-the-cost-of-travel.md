@@ -30,11 +30,13 @@ before travel. The worker at $x$ visits the
 first owner if $v-Hx$ beats zero and
 $w-H(1-x)$. Ties concern at most two locations.
 Thus the first line's share of opportunities is
+
 $$
    D_H(v,w)=
        \max\left\{0,\min\left(1,\frac vH,
                               \frac{H+v-w}{2H}\right)\right\}.   \tag{159}
 $$
+
 On its positive range this function is concave
 in $v$. It is **not** generally favorable to
 an owner to have the other destination become
@@ -46,11 +48,13 @@ it has an even better alternative.
 
 Define three unique maximizers on $[L,U]$
 using 659,
+
 $$
  v_M=\arg\max v B_v,\qquad
  v_C=\arg\max\sqrt{v} B_v,\qquad
  v_H=\arg\max e^{v/H}B_v.                                      \tag{160}
 $$
+
 Here $e^{v/H}$ is the exponential function.
 By comparisons of ratios $v_C\le v_M$,
 and $v_H$ increases weakly as $H$ decreases.

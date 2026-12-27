@@ -51,12 +51,15 @@ when the worker proposes. The
 product split constraint will not
 bind at a negative required receipt
 in the cases below.
+
 ## A choice each time the surveyor is about to invest
 
 The unequipped opening value is
+
 $$
              U=\max\{V(w)-f,\ V(w+f)\}.                         \tag{272}
 $$
+
 The first action is to fit and
 then keep the goal for now, the
 second to wait. To see this, fitting
@@ -68,6 +71,7 @@ miss would cost $f$ now and give
 $.98V(w)$, weakly worse than the
 option of fitting next opening.
 Thus the crossing for $U$ is
+
 $$
 \begin{aligned}
  D&=\max\{.98U,\ 49b-w-f\},\\
@@ -75,6 +79,7 @@ $$
  U&=\max\{V(w)-f,\ b/.02-w-f-c,\ D+a(t)\}.
 \end{aligned}
 $$
+
 The last two options together have
 the equation of an already equipped
 holder with first charge $w+f$.
@@ -95,6 +100,7 @@ do better on a miss. Thus merely
 fixing the future policy to perpetual
 delay when assessing a deviation
 would be inappropriate.
+
 ## A finite-difference test
 
 Write $t_1=T(w)$, $t_2=T(w+f)$.
@@ -102,10 +108,12 @@ Subtract the two reservation equations.
 The surplus from paying early rather
 than making the worker and owner
 arrange the expense on the first job is
+
 $$
              V(w)-f-V(w+f)
                =a(t_1)-a(t_2)-(t_2-t_1).                        \tag{273}
 $$
+
 It is exactly a comparison of the
 change in the owner's **proposal rent**
 against the change in the receipt it
@@ -134,10 +142,12 @@ attainable continuation itself, first
 recompute those equations.
 
 Where differentiable,
+
 $$
        -a'(t)=(1-p)S(t)\{e(v)+v e'(v)\},
                           \qquad v=pG(t).                        \tag{274}
 $$
+
 Thus $-a'>1$ throughout the interval
 favors early preparation and $-a'<1$
 favors delay. If survey probabilities
@@ -162,9 +172,11 @@ in (272).
 
 Indeed writing $y=1-t$ on these
 intervals,
+
 $$
           -a'(t)=.14y(1.44y^2-.22)/.0196 .
 $$
+
 This increases in $y$. It exceeds
 1.05 on the first interval and
 is below .88 on the second. These

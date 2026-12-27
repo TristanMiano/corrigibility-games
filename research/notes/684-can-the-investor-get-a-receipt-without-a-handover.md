@@ -65,6 +65,7 @@ the unchanged incumbent to select $\ell$,
 so a claim that actual changes are needed
 on both kinds of offers there also requires
 the transfer condition.
+
 ## If registration is still possible after refusal
 
 Give C the further option to obtain the
@@ -95,9 +96,11 @@ response includes the new demand
 $h=2/15$ without the deadline. Effort
 is $1/3$. The expected award to B on the
 displayed scaled terms is then
+
 $$
               (1/3)(.50)(1.28)(.60-2/15)/.50 <.20.
 $$
+
 In fact on the incumbent proposal the
 mean under optimizing lotteries must
 use that same scale, since equality in

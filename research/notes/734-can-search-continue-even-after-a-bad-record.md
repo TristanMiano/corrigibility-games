@@ -37,10 +37,12 @@ guarantee can work.
 2. If the first condition fails,
    a guarantee is possible
    when some $t\in[a,H]$ satisfies
+
 $$
            D(t)\ \ge\ D(a)+\frac{pa}\eta+
                                   \frac{pt}{\lambda\eta}.       \tag{328}
 $$
+
    Now even adverse records lead
    to positive investment. This
    can be implemented with two
@@ -48,6 +50,7 @@ $$
 3. Also when the first condition
    fails, a guarantee is possible
    if for some $a\le t<H$,
+
 $$
  \begin{aligned}
    D(t)&\ge \max\left\{\frac{pH}{\lambda\eta},\
@@ -55,6 +58,7 @@ $$
    Y_c&=(1-\beta)\left[D(H)+pH/\eta\right].
  \end{aligned}                                                   \tag{329}
 $$
+
    In this case the low-value
    state can use the **highest**
    threshold, just for one
@@ -74,6 +78,7 @@ condition fails, if both signals
 must remain possible in every
 reached period, the second test
 alone is necessary and sufficient.
+
 ## Necessity
 
 Suppose first that the maximal
@@ -100,10 +105,12 @@ unconcealed and occurs with
 positive probability. We have
 $G-F=pt/(\lambda\eta)$ by
 (322), so
+
 $$
               pt\le\lambda\eta(X-Y),\qquad
         rV\ge r[D(t)+pt/\eta]+\beta Y .                         \tag{330}
 $$
+
 Also $D(t)+pt/\eta$ is increasing
 weakly in $t$. Indeed, at fixed
 effort $u$ its decline from the
@@ -148,6 +155,7 @@ use states satisfying all the
 almost sure inequalities above,
 which is possible by the definitions
 of the two extrema.
+
 ## Implementations
 
 If the first condition holds
@@ -162,9 +170,11 @@ continuation in $[Y,X]$.
 
 At the high state use the witness
 threshold and continuations
+
 $$
            G=X,\qquad F=X-pt/(\lambda\eta) .
 $$
+
 These fit the interval, and (324)
 gives value $X$ as desired. The
 witness for (328) is strictly
@@ -173,9 +183,11 @@ under our working assumption.
 
 At the low state for (328) use
 threshold $a$ with
+
 $$
            F=Y,\qquad G=Y+pa/(\lambda\eta) .
 $$
+
 These fit too, since $a\le t$.
 Then $rD(a)+\beta G=Y$. In
 particular both states actually
@@ -184,9 +196,11 @@ keep work valuable.
 
 At the low state for (329) use
 threshold $H$ and
+
 $$
                 F=0,\qquad G=pH/(\lambda\eta).
 $$
+
 Here $Y<G\le X$ since the first
 condition fails. Public selection
 on a blank yields $Y$ in current

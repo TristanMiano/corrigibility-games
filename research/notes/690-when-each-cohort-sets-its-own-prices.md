@@ -28,10 +28,12 @@ an optimal operator for the selection
 price. Do not transmit acquisitions here.
 For the concrete parameter checks take
 $b=.25$, $\omega=.40$ and any of
+
 $$
       (\chi,\theta)=(.205,500),\quad
                       (.300,500),\quad (.320,1000).             \tag{219}
 $$
+
 This idealization tests convergence within
 two initial families. As in 689 we can
 also check the resulting prices against
@@ -44,6 +46,7 @@ the two prices separately. As functions
 of its normalized career outcome $P,N$
 and share $r$, the aggregate data and
 required $m$ are
+
 $$
  \begin{aligned}
     X&=O+r(P-a(d)),\qquad Y=1-\omega rN,\\
@@ -51,11 +54,13 @@ $$
                        {Y(1+\tau\chi/X)}.                      \tag{220}
  \end{aligned}
 $$
+
 Consistency in each cohort is $M_r=m$.
 As long as $P>a(d)$ and $N>0$ the right
 side increases strictly with $r$. Also
 it increases in each of $P,N$ for fixed
 $r>0$.
+
 ## Before the constrained solution applies
 
 For $0\le m\le.40$ the low type wants to
@@ -70,15 +75,19 @@ $t\le.40$ gives at least $.14$. Any solitary
 change on a miss carries no extra net expense.
 Thus in (219) **all** consistent prices
 have
+
 $$
            m\ge M_0=\frac{\tau(1-\chi)\omega}
                             {1+\tau\chi/O}>.23 .
 $$
+
 For $.23<m\le.40$, the waiting reservation
 $T$ in (62) satisfies
+
 $$
        3.52T-1.26T^2=6.4m-1.3536,\qquad .033<T\le.40 .          \tag{221}
 $$
+
 To check, $a(T)=.14(1-T)^2$,
 $b_m=.2904-.60m$ and $T+9(b_m-a(T))=m$.
 The left side of (221) is increasing
@@ -89,6 +98,7 @@ After the first job it moves to $T_s$.
 There is no solitary adjustment.
 Thus for these prices use the continuous
 response
+
 $$
  \begin{aligned}
     j&=1-T,\qquad \alpha=\frac{.1}{.1+.9 j},\\
@@ -96,6 +106,7 @@ $$
     N&=Q=\alpha j+(1-\alpha)(.60),                              \tag{222}
  \end{aligned}
 $$
+
 by (118). At $.40$ these are just the
 recurrent values. An operator with no
 direct raw aversion passes through an
@@ -123,14 +134,17 @@ goal. The competing order use has no
 effect on the worker's receipt. Both
 give the incumbent $a(d)$ on average
 after the charge. Consequently
+
 $$
           Q=N=\zeta q(d),\qquad P=a(d)+d Q .                   \tag{223}
 $$
+
 This is a permitted implementation tie
 in 688, here resolved by the prices.
 For $m>d$ every owner uses the mandate,
 which would give $M_0<d$ in each row
 of (219), impossible at such a price.
+
 ## A single response at every starting share
 
 On $[M_0,.40]$ if nonempty, $N$ decreases
@@ -139,21 +153,27 @@ increases with $j$, reaching $.04$ at
 one. And $P$ increases with $T$. Differentiate
 (222). The positive term $\alpha B'(T)$
 dominates
+
 $$
        \frac{.9\alpha}{1-.9T}(.2904-B(T))
         \ \le\ \alpha B'(T)\frac{.9(.40-T)}{1-.9T}
 $$
+
 by concavity of $B$ up to $.40$. In particular,
+
 $$
  0\le\frac{dP}{dm}\le\frac{.1}{.64}\,
           (.72)\frac{6.4}{3.52-2.52(.40)}<.287 .
 $$
+
 The positive contribution to the derivative
 of $M_r$ is then at most
+
 $$
         .287\,\frac{(1-\chi)\omega}{\chi(1-.64\omega)}
                   < .60
 $$
+
 throughout (219), differentiating the
 factor $X/(X+\tau\chi)$ and using $r\le1$.
 So $M_r-m$ decreases strictly.

@@ -18,9 +18,11 @@ extra review.
 
 Write $s_i$ for the effort if a given pair $i=(k,n)$
 operates and $v_i$ for the maximizer of (437). Set
+
 $$
             \delta_i=G_{k,n}(v_i)-G_{k,n}(s_i)\ge0 .
 $$
+
 Then in every stationary equilibrium the holder at
 an extra review strictly changes when $\delta<\delta_i$,
 strictly keeps when $\delta>\delta_i$ and can choose
@@ -70,12 +72,14 @@ For the launch in 775 with $n_0\ne n_*$, define
 $g=L(a)+L'(a)(x_0-a)-L(x_0)>0$. If A does
 nothing at launch the gap below the tangent at
 $a$ is now
+
 $$
        \begin{cases}
           \beta g&\text{if it keeps at first review},\\
           g+r_0\delta&\text{if it changes at first review}.
        \end{cases}                                             \tag{442}
 $$
+
 Indeed in the first case it operates at $a$ first
 and $x_0$ thereafter. In the second it operates
 at $x_0$ from the start and pays for the extra

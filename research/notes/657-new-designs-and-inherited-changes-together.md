@@ -24,34 +24,42 @@ produce important episodes on changing paths.
 
 For a trial price $x>0$ combine realized records
 by
+
 $$
  r(v)=X_v+xY_v/\omega,\qquad
  k(v)=\tau(X_v^++xY_v^+/\omega),\qquad
  R=\sup_v r(v).
 $$
+
 The dependence on $x$ is implicit. Thus $0\le k\le r$.
 The two terms of the linear transmission operation
 $L_x$ on point masses are
+
 $$
         L_x\delta_v=(r(v)-k(v))\delta_v+k(v)\delta_{T(v)} .
 $$
+
 Integrate over types to act on a distribution.
 This uses the map $T(v)=C_l$ of 654. On its
 image it is the identity. For $0<u<1/R$
 the measure
+
 $$
       \mu=m\sum_{n\ge0}u^n L_x^n\rho                             \tag{148}
 $$
+
 is finite and solves $\mu=uL_x\mu+m\rho$.
 It is the unique finite solution, by contraction
 on signed measures since $uR<1$.
 
 Its mass is
+
 $$
        m\int\frac{1}{1-u(r(v)-k(v))}
             \left(1+\frac{u k(v)}{1-u r(T(v))}\right)d\rho(v).
                                                                     \tag{149}
 $$
+
 Sum separately over the time to transmission
 and all later copying of the target. When
 $v=T(v)$ this expression correctly sums to
@@ -104,6 +112,7 @@ one. Thus (149) and the price test describe
 a strict ordering of the normalized measures
 as the trial price changes. We do not assume
 uniqueness.
+
 ## Consequences for the kinds of owner that enter
 
 At each such population $(1-m)\sup g_\mu<1$

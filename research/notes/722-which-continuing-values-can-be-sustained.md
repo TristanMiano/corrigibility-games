@@ -13,12 +13,15 @@ visited by the focal owner.
 
 For each candidate $a(0)\le b\le B_*$
 let
+
 $$
   s_w=[(1-\beta)w-\beta c]_+,\qquad
   F_b(t)=t+\lambda[b-a(t)],\qquad L(t)=t+a(t).
 $$
+
 Form three sets of charges within
 $[0,\bar W]$.
+
 $$
 \begin{aligned}
  \mathcal E_b&=\{w:L(s_w)\le b-c\},\\
@@ -27,16 +30,19 @@ $$
                                       \cap[0,\bar W].
 \end{aligned}                                                     \tag{297}
 $$
+
 Here $F_b$ need not be increasing.
 
 **Coverage test.** Exactly the
 following values $b$ occur as the
 normalized best continuing product
 of some stationary equilibrium:
+
 $$
           [0,\bar W]=\mathcal E_b\cup\mathcal Z_b\cup\mathcal K_b.
                                                                     \tag{298}
 $$
+
 For each such $b$ any operating
 $t_*$ with $B(t_*)=b$ can supply
 the continuing standard. In
@@ -68,9 +74,11 @@ on a miss. A sale brings the best
 continuation. The opening product
 $P$ at this charge in normalized
 units thus satisfies
+
 $$
        P=rB(t)+\beta[(1-Q(t))P+Q(t)b].
 $$
+
 Since $P\le b$, $B(t)\le b$.
 The utility equation gives
 $V=a(t)/r$, $w=F_b(t)$ and a

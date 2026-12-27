@@ -18,9 +18,11 @@ Keep the physical and investment assumptions
 of 669. Use one $R>a$ on a successful find.
 Write $M=R-a$. Suppose the best worker
 return in (176) satisfies
+
 $$
                  pM<z_*<M,\qquad F_*>bD>0 .
 $$
+
 Thus the worker must earn more on average
 than by taking **all** the excess over the
 old A budget on every investor proposal.
@@ -34,6 +36,7 @@ until later. It has no argument describing
 a preference change.
 
 Define
+
 $$
  \begin{aligned}
  \ell&=(z_*-pM)/(1-p),\\
@@ -41,6 +44,7 @@ $$
  g&=(M-\ell-bY_f)/a>0 .
  \end{aligned}                                                   \tag{180}
 $$
+
 Here $e_*=e(z_*)>0$. Positivity of $g$ is
 equivalent to $e_*(M-z_*)>bD$. The intended
 delivery on the incumbent's own proposal
@@ -53,6 +57,7 @@ entire excess.
 Choose $\ell<\theta<\ell+r$ and
 $K>\max\{a,(M-\ell+\theta)/g\}$. Use
 the first negotiated objective
+
 $$
  \begin{aligned}
    T(x,y,w)&=\min\left\{\frac{x-1}{g},\
@@ -61,6 +66,7 @@ $$
                                                                   \tag{181}
  \end{aligned}
 $$
+
 This is a preference for complementary
 increases above the old A output and the
 release expense. It gives no credit for
@@ -83,6 +89,7 @@ $E[x]\ge1$. Thus it is a safeguard against
 all **approved** lotteries on this menu.
 Even this strong protection of one founder
 need not obstruct C's incentive to search.
+
 ## Would the future selves actually do this?
 
 First keep the investor's last opportunity
@@ -97,6 +104,7 @@ offer increasing $z$ above that limit
 would sacrifice the earlier owner's floor.
 
 When the incumbent proposes, (170) gives
+
 $$
  \begin{aligned}
     T &\le \min\left(\frac{M-z}{M-\ell},
@@ -105,6 +113,7 @@ $$
                                   \frac{z}{\ell}\right).        \tag{182}
  \end{aligned}
 $$
+
 For the first fraction add
 $a(x-1)\ge a g T$ to $b y\ge b Y_f T$.
 On $0\le z\le\ell$ the upper bound for
@@ -158,10 +167,12 @@ the optimum where feasible. A strict
 premium over it would require an additional
 reason to prefer protection.
 For (178) the numbers are
+
 $$
  \ell=.10,\quad Y_f=1.28,\quad g=.18,\qquad
                    \theta=.20,\quad K=4 .
 $$
+
 The incumbent's own maximum on a secured
 offer is $1.70$, its value after an
 unprotected release can be $2.10$, and

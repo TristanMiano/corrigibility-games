@@ -55,14 +55,17 @@ lotteries and choosing protection
 from the extra appointment.
 No early permanent authority over
 the worker belongs to these goals.
+
 ## The student's actual choice
 
 Put $t_0=1-\sqrt{.88}$. At a
 weight $1+j$, $j\ge0$, define
+
 $$
  q(j)=\frac{(1-j)(.125(1-j)^2-.11)_+}{.0196},
  \qquad R(j)=.375+.625j .
 $$
+
 Here $R$ is physical rent above
 the base unit on a sale, in
 expectation conditional on a
@@ -74,9 +77,11 @@ as in 635. For the current holder
 $1+k$, $k\ge0$, the value of
 selecting $1+j$ before any new
 fitting expense is
+
 $$
           1+k+q(j)(R(j)-k).                                     \tag{309}
 $$
+
 Keeping earns $1+k+a(k)$ with
 $a(k)=.375(1-k)q(k)$. For $j=0$
 the proposal tie on residual
@@ -100,12 +105,14 @@ the choice of no survey. On the
 active range the derivative of
 the increment is $(-q')(k-\psi(j))$
 where
+
 $$
  \psi(j)=R(j)-.625\frac{q(j)}{-q'(j)},\qquad
  \frac{q(j)}{-q'(j)}
    =\frac{(1-j)(.125(1-j)^2-.11)}
            {.375(1-j)^2-.11}.                                   \tag{310}
 $$
+
 The ratio is strictly decreasing
 since its reciprocal
 $1/y+.25y/(.125y^2-.11)$,
@@ -115,6 +122,7 @@ about .33962 to $R(t_0)$, about
 .41370. Both exceed $t_0<.062$.
 The maximizing response to an
 inherited $k$ is
+
 $$
  j(k)=
  \begin{cases}
@@ -123,6 +131,7 @@ $$
   \text{no survey} & k\ge R(t_0).
  \end{cases}                                                    \tag{311}
 $$
+
 In either active row the maximum
 is strictly positive above $1+k$,
 since $R(j(k))>k$. Treat the
@@ -134,9 +143,11 @@ the maximum expense at which a
 revision could be worthwhile to
 the **current** student. On
 $[0,t_0]$ it is
+
 $$
        D(k)=q(0)(.375-k)-a(k),                                  \tag{312}
 $$
+
 strictly increasing since
 $-a'(k)=.375 y(.50y^2-.22)/.0196>q(0)$
 for $\sqrt{.88}<y\le1$. It

@@ -11,6 +11,7 @@ during careers.
 Use [697](697-a-free-copy-of-the-parents-own-starting-goal.md)
 with the earlier price $L_0$ of (66)
 and $U=.2904$. Take
+
 $$
  \begin{aligned}
    \frac{(1-\chi)\omega O}{\chi}&>L_0,\\
@@ -18,6 +19,7 @@ $$
        Q_k&=.60-\frac{k}{L_0}.
  \end{aligned}                                                   \tag{240}
 $$
+
 For example $\chi=.18$ satisfies the
 first line. Without parental intervention
 and with the corresponding ordinary
@@ -26,6 +28,7 @@ would win the growth comparison against
 every positive change rate. The first
 line gives $x>L_0$ even with just
 ordinary operators present.
+
 ## A necessary usage rate without any invasion test
 
 Consider any stationary population with
@@ -41,14 +44,18 @@ The same lower bound on resident product
 applies even with purchase at a tie.
 
 By (119), at all archives
+
 $$
        P_i\le a(d)+L_0 Q_i-c E_i,\qquad N_i\ge Q_i .
 $$
+
 Consequently **every** occupied lineage
 up to null sets has
+
 $$
                   N_i\ge Q_i\ge Q_k .                           \tag{241}
 $$
+
 The last bound counts actual agreements
 per operating season. It excludes merely
 keeping a productive pair of charges
@@ -65,9 +72,11 @@ By (240) the point $Q_k$ lies on the
 interval from $.09375$ to $.60$.
 In the archive whose effective pair
 at $C$ is
+
 $$
           w=.40+9[a(d)-a(.40)],\qquad l=L_0,                    \tag{242}
 $$
+
 the holder is indifferent on its
 choice of the **future** standard.
 These charges fit since $w>.18$ and
@@ -77,9 +86,11 @@ opening, by (62) with $b_l=a(d)$.
 On that change take $T_s$ with
 probability $h$, $T_o$ otherwise.
 The original career sees $N=Q$ with
+
 $$
                Q=.09375+(.60-.09375)h.                         \tag{243}
 $$
+
 This is (118) or (132) with the stated
 mixture since $T_s$ and this first
 choice have the same rate. Every
@@ -98,6 +109,7 @@ the composition. The product maximum
 used for any purchase can be installed
 at the same market prices on a different
 raw pair by 697.
+
 ## Which stationary populations resist entry?
 
 Use a growth test over **copied**
@@ -119,10 +131,12 @@ Now $\bar X\ge O,\ \bar Y\le1$, so
 $x>L_0$. All entrants that can reproduce
 themselves satisfy the same bound as
 the residents:
+
 $$
        P_i-xN_i\le a(d)+(L_0-x)Q_i
                        \le a(d)+(L_0-x)Q_k .                  \tag{244}
 $$
+
 Archive (242) can attain the last
 expression. Thus the constructed
 population resists entry, and in any
@@ -132,9 +146,11 @@ this bound. Otherwise the available
 rare archive would have growth factor
 above one. Strict price inequality
 and (241) require, almost surely,
+
 $$
              N_i=Q_i=Q_k,\qquad P_i=U-k .
 $$
+
 The selection test for continued
 reproduction matters. An ordinary
 entrant might leave **more children**

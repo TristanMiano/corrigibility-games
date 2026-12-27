@@ -67,10 +67,12 @@ interest in the children throughout
 the available menu. Per placement its
 expected value before any expense to
 the parent is
+
 $$
              V_{\rm child}=\theta+\gamma(P'-\ell N'),
              \qquad \gamma>0,\quad \ell\ge0 .                   \tag{226}
 $$
+
 Primes are normalized career totals of
 the child at the next population prices,
 averaged over all shocks and its own
@@ -110,6 +112,7 @@ relevant alternative. Fitting is complete
 before the child takes control. A further
 private change cannot improve on choosing
 any goal in the menu at the existing price.
+
 ## Which goals will the parent pay for?
 
 Use $d=.42$ and the response in 688.
@@ -117,9 +120,11 @@ Let $m$ be the current floor and $s$ as
 in 689. When $m<d$ the maximum of the
 child score $P'-\ell N'$ over **all**
 initial pairs is
+
 $$
                    \max\{B(s)-\ell q(s),a(d)\}.               \tag{227}
 $$
+
 For $\ell\ge m$ this is (214) and (119)
 at the relevant thresholds. If $\ell<m$,
 apply the same upper bound argument
@@ -136,6 +141,7 @@ the selected ordinary outcome of 688.
 Consequently the best **net** value $C$
 per placement and the threshold for
 purchasing the goal, for $m<d$, are
+
 $$
  \begin{aligned}
      C_o&=\theta+\gamma a(d),\\
@@ -143,6 +149,7 @@ $$
      C&=C_o+[K(m)-k]_+ .                                       \tag{228}
  \end{aligned}
 $$
+
 At $K>k$ the retiring parent strictly
 pays and selects the first outcome in
 (227). At $K<k$ it uses the default.

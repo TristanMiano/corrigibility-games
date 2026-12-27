@@ -115,6 +115,7 @@ stated. First allow public lotteries over terms
 with the opportunity to refuse release on each
 realization. Later move the release before
 the draw.
+
 ## Resources and ordinary controls
 
 Use [635](635-the-teacher-and-the-next-client.md#site-accounting-and-interruptibility)

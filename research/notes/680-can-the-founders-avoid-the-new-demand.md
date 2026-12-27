@@ -25,9 +25,11 @@ times the conditional probability of
 release. The survey decision gives
 $u=e(v)$, with zero effort if $v\le0$.
 Since $z\ge v$,
+
 $$
        aX+bY\le a+e(v)(M-z)\le a+F_* .                         \tag{194}
 $$
+
 This includes the more expensive matched
 instruments. It uses that a voluntary
 choice of a release cost cannot raise the
@@ -57,9 +59,11 @@ still has the same maximizing offer of $h$.
 
 Applying the shortfall bound of 674 to
 perceived receipts gives
+
 $$
            a E[(1-x)_+]\ge e(v)[v-pM]_+ .
 $$
+
 Indeed on any investor bid the perceived
 receipt is no greater than the physical one
 and the latter is at most $M+a[1-x]_+$.
@@ -91,6 +95,7 @@ obtains the best effort value for the very
 same receipts. This second case reduces
 to 676, but now the worker has another
 potentially profitable deviation.
+
 ## A deviation that works against every candidate near the bound
 
 Take $k=.05$ or $.09$. For $d>h$ and no
@@ -98,9 +103,11 @@ purchase, the deviation in 678 still rules
 out $z\in[.30,.38]$, even more strongly
 at $.05$. For purchase, suppose
 $|z-.35|\le.018$. By (188) and $J\ge.60$,
+
 $$
                        d\le 2(.368)-.60=.136.
 $$
+
 Now let C decline to buy the deadline
 and install the same preference $h=.16$
 against **all** these goals.
@@ -124,9 +131,11 @@ $v=.5(.60-.16)=.22$ per find and its
 physical return exceeds that evaluation
 by $.16$. Its original gain after expense
 is at least
+
 $$
                W(.22)+.16e(.22)-.01=.056 .
 $$
+
 Both $W$ and $e$ are nondecreasing. But
 $W(.368)-.05<.040$. A deadline with the
 supposed return cannot be optimal at

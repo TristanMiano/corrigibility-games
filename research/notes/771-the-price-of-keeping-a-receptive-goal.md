@@ -30,23 +30,28 @@ is already available without the housing.
 ## The whole menu
 
 Use $H$ from (415). Define
+
 $$
  \begin{aligned}
     K_{\max}&=B(z_P)-z_P B'(z_P),\\
     C(v)&=\beta[B(v)+(\bar z-v)B'(v)-B(\bar z)] .
  \end{aligned}                                                  \tag{426}
 $$
+
 When $K\ge K_{\max}$ the teacher and student can
 use the unprotected frontier alone. At strict
 inequality no protected arm is optimal. At equality
 a protected $z_P$ can tie on the line from zero.
 When $0<K<K_{\max}$ find the unique
 $0<u<z_P<v<\bar z$ solving
+
 $$
         B(u)-uB'(u)=K=C(v).
 $$
+
 Then the best initial student return is
 $\rho-\gamma+H_K(\alpha)$, where
+
 $$
  H_K(x)=
  \begin{cases}
@@ -56,6 +61,7 @@ $$
      H(x) &Z(v)\le x\le\bar z .
  \end{cases}                                                  \tag{427}
 $$
+
 The breakpoints give the choices of **what to protect**.
 
 | Service loss allowed | Optimal proposal |
@@ -110,6 +116,7 @@ pieces and strict inequality off the contact
 sets. The high-service inactive arm may involve
 indifference about which lasting inactive goal
 to keep.
+
 ## More open at first, more resistant later
 
 Take again $\beta=.5$ and $\alpha=Z(q(.02))$ as in
@@ -117,10 +124,12 @@ Take again $\beta=.5$ and $\alpha=Z(q(.02))$ as in
 At the unprotected optimum A would use $k=.02$ for
 the first season only. The price boundaries for
 choosing protection are
+
 $$
   K_{\rm all}=C(\alpha)\simeq.000377,\qquad
   K_{\rm none}=C(q(.02))\simeq.001550.                          \tag{428}
 $$
+
 These follow by comparing $\alpha$ with $v$ and
 $Z(v)$ in (427), noting that $u<z_P<\alpha$.
 

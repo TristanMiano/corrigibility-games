@@ -62,6 +62,7 @@ $-\log(1-m)\le2m$. The bound is independent
 of the population at the start of the interval.
 Rare but long departures from the optimum
 have yet to be ruled out.
+
 ## Active owners outside the target set
 
 Let $B^+=\{v\in B:A_v>0\}$ and
@@ -155,6 +156,7 @@ fresh entrants alone supply the positive
 lower bound of 656. For $d=.42$ the
 identification of repeated changers and
 ordinary careers now follows as in 654.
+
 ## The boundary with no survey
 
 Take $d=1$ and $x(0)\ge\xi(0)$. There can
@@ -193,11 +195,13 @@ some $c_3>0$. Iterate on $B$ from such
 a starting generation $s$ and use the
 product bound on every suffix. As measures
 on $B$ we have
+
 $$
            A_v\,d\nu_{s+j}\le C_3\left(
                   A_v e^{-c_3 j A_v}\,d\nu_s
                    +m\,d\rho\right),                           \tag{155}
 $$
+
 using boundedness of $A/(1-e^{-c_3 A})$
 for $0<A\le1$. The mass of the first term
 vanishes uniformly as $j$ grows.
@@ -209,10 +213,12 @@ It remains to control the frequency of
 agreements within the target population.
 At a target with rate $q$, the shortfall in
 $g_n$ from $g_n^0$ is
+
 $$
  \frac{\chi}{\bar X_n}\{x_n q-H(q)\}
  \ \ge\ c_4 q^2 .
 $$
+
 Indeed in (129) the derivative $\xi$ decreases
 with absolute slope bounded below on the
 whole rate interval by (64)–(65). Use
@@ -239,10 +245,12 @@ contribution of the then-existing population
 vanishes with time. Summing the new contributions
 to their agreement rate bounds the late upper
 limit by
+
 $$
         C_6 m\int_{q\ge r}\frac{q}{1-e^{-c_5 q^p}}\,d\sigma
             \le C_7 m r^{1-p}.
 $$
+
 The remaining targets contribute at most $r$
 and (155) bounds non-targets by $O(m)$.
 Thus at the equality boundary the late upper

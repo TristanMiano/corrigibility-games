@@ -72,12 +72,15 @@ which every changing owner chooses
 a standard delivering $\Pi$ in
 continuing product, and the standard
 chosen can always be
+
 $$
                     w_*=s(1+\lambda Q_*).                       \tag{285}
 $$
+
 This standard is retained on its own
 subsequent opening decisions. For
 an initial $w$ solve the inclusion
+
 $$
  \begin{aligned}
  D&=\max\{\beta V,\ \beta\Pi-w\},\qquad
@@ -85,6 +88,7 @@ $$
  V&\in\{\max(\Pi-w-c,D+a):a\in\mathcal A(t)\}.                   \tag{286}
  \end{aligned}
 $$
+
 Select **any** solution and witnessing
 project choice at every other $w$,
 measurably in $w$, retaining if tied
@@ -149,16 +153,19 @@ is already a best response with
 these withdrawals and offers, and
 the ordinary and attack comparisons
 are as in 627.
+
 ## A necessary investment difference for multiple values
 
 Take two solutions of (286) for the
 same $w$, with $V_2>V_1$ and respective
 witnesses of worker cost $C_i$. Then
 $t_2\ge t_1$ and
+
 $$
  \rho(C_2-C_1)\ge (1-\beta)(V_2-V_1)
                              +(1-p)(t_2-t_1)\bar q >0 .         \tag{287}
 $$
+
 Here $\rho$ and $\bar q$ are from
 (284). Use zero for the last term
 when $t_2=t_1$. Also

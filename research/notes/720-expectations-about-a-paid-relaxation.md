@@ -32,9 +32,11 @@ but can nearly guarantee success.
 The worker can test it to intensity
 $y\in[0,1]$ and find a design with
 probability $y$ at cost
+
 $$
              .01375 y+.1275 y^3/3 .
 $$
+
 Give the worker an otherwise
 uniform job on $[.4275,.4375]$
 with mean .4325. Such a cost could
@@ -53,11 +55,13 @@ by the actual net gain from each.
 
 Until .405 the best local intensity
 and worker gain are given by
+
 $$
  z=(.4325-t)/2-.01375,\qquad
  y=\min(1,\sqrt{z/.1275}),\qquad
  W_L=yz-.1275 y^3/3 .                                           \tag{293}
 $$
+
 At and above .405 no effort pays,
 by monotonicity of the expected
 positive surplus. Below .15 this
@@ -120,6 +124,7 @@ solution has $V=.2825$, $t=.15$.
 It sells and must secure $P$,
 whence $P\ge.29125+.5P$ and
 $P=.5825$.
+
 ## An owner who can start the market earlier
 
 At $w=.40$ the preliminary edit
@@ -141,9 +146,11 @@ is .5725.
 
 If waiting is expected the
 equation for a remote project is
+
 $$
               .4=t+.29125-(.125-.125t).
 $$
+
 It has $t=187/900$, above .202
 where the worker strictly prefers
 the pure remote route with full

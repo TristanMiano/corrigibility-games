@@ -17,6 +17,7 @@ the threshold in 689. Write $z$ for
 the fraction of placements obtaining
 the paid direction when it attains the
 changing optimum of (227), and put
+
 $$
  \begin{aligned}
      X&=O+z[B(s)-a(d)],\quad Y=1-\omega z q(s),\\
@@ -24,6 +25,7 @@ $$
                {Y[1+(1-\beta)C\chi/X]} .                      \tag{229}
  \end{aligned}
 $$
+
 The same aggregate formulas apply if
 different raw pairs realize the optimum.
 Indeed if $K(m)>0$ the parent strictly
@@ -40,9 +42,11 @@ the target must occur on an actual sale.
 Thus its normalized counts are $N'=Q'=q(s)$.
 For $z=0$ or one, write $m_z$ for
 the solution
+
 $$
                    m_z=F(C_o,z,m_z).
 $$
+
 In forming $m_1$ use the candidate
 changing outcome even if it will not be
 selected. Each solution is unique and
@@ -53,10 +57,12 @@ increasing in $z$ and $C$. Its maximum
 as $m$ approaches $d$ from below,
 even taking $C$ to infinity and $z=1$,
 is the limiting price
+
 $$
           \frac{(1-\chi)\omega(b+B(d))}
                          {\chi(1-\omega q(d))}<.406<d.
 $$
+
 Nor can $m\ge d$ hold at a solution with
 ordinary operation or a tie there, by
 the same bound. In particular $m_0<m_1$.
@@ -108,6 +114,7 @@ choices give the same output frequencies
 to the next cohort. The full raw law can
 be stationary too by choosing the same
 targets on every such placement.
+
 ## A productive child even with a reproductive disadvantage
 
 Set $\theta=250$, $\gamma=1$ and $\ell=0$.
@@ -116,6 +123,7 @@ highly compared with an extra unit of
 product its child receives. The following
 checks use a large raw range and client
 priority as in 687.
+
 $$
  \begin{aligned}
     &m_0<.23,\qquad .41619<m_1<.41620,\\

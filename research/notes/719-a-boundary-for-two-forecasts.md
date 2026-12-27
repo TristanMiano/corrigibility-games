@@ -18,10 +18,12 @@ future on a change.
 
 Take $\beta w$ and all costs finite,
 $0<\beta<1$, $c>0$. Suppose
+
 $$
    s=(1-\beta)w-\beta c>0,\qquad
    g=B_*-c-L(s)>0,\qquad L(t)=t+a(t).                            \tag{290}
 $$
+
 Here $g$ is a gain from the edit, with
 ordinary implementation still at
 $M$. In this comparison $s$ is the
@@ -36,10 +38,12 @@ standard.** There is a strict
 preliminary edit. There is also a
 strict decision to wait for a deal
 if and only if for some $t>s$,
+
 $$
                  a(t)-a(s)\ \ge\
                    g+\frac{1-\beta}{\beta}(t-s) .                \tag{291}
 $$
+
 In particular a sufficiently high
 rise in the returns from operating
 at a **harder effective reservation**
@@ -78,11 +82,13 @@ a test of a change in **experiment
 expense**. Substitute $a=\rho(W+C)$.
 The right side of the following
 inequality must be met somewhere:
+
 $$
     \rho(C(t)-C(s))
        \ge g+(t-s)
                \left(\frac{1-\beta}{\beta}+(1-p)\bar q\right). \tag{292}
 $$
+
 With constant or falling cost in
 resistance it cannot be met. Even
 when preparation **rises** in cost,
@@ -107,10 +113,12 @@ charge to
 $w=(s+\beta c)/(1-\beta)$
 also gives a comparative result.
 Let
+
 $$
          A=\sup_{t>s}
            \frac{a(t)-a(s)-g}{t-s}.
 $$
+
 If $A\le0$ there is only the
 opening change under (290).
 For $A>0$ the supremum is attained

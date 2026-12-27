@@ -40,6 +40,7 @@ $$
            v(t)=\max_{0\le u\le1}\{u pG(t)-C(u)\},
                  \qquad v'(t)=-p q(t),                         \tag{156}
 $$
+
 where $q(t)=e(pG(t))S(t)$ and $C(0)=0$.
 Take continuous optimal effort as in 618.
 The derivative follows by bounding increments
@@ -134,10 +135,12 @@ own choice.
 At an inherited threshold $K$ put
 $v_K=v(\min(K,d))$, $a_K=a(\min(K,d))$.
 A preliminary change is chosen strictly iff
+
 $$
               \max_{L\le v\le U}D(v)B_v
                           > D(v_K)a_K+K+c.                     \tag{158}
 $$
+
 The waiting holder remains able to agree
 at the job. If the maximizing argument
 requires installing $K$ itself, the apparent

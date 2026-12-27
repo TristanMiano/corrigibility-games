@@ -146,6 +146,7 @@ persistent identification of the old task, public
 inspection and absence of a cheap long-term order
 are substantive assumptions, not consequences of
 intelligence or self-knowledge.
+
 ## An operating frontier independent of the successor forecast
 
 Use stationary equilibria at the public service weight,
@@ -178,6 +179,7 @@ Thus $(.125(1-k)^2-.11)/.0196$ clipped to the unit
 interval is its unique effort choice. Let $z$ be the
 probability of a genuine agreement in this season.
 As in (309)–(310), writing $t_0=1-\sqrt{.88}$,
+
 $$
  \begin{aligned}
   z=q(k)&=(1-k)(.125(1-k)^2-.11)_+/.0196,\qquad
@@ -186,13 +188,16 @@ $$
   E b&=1-z,\qquad E a=\rho z+B(z).
  \end{aligned}                                                  \tag{408}
 $$
+
 The last two expectations describe the **goods** delivered.
 On any operating choice with resulting probability $z$
 an earlier or current holder using $\rho+k$ therefore
 gets $\rho+k+F_k(z)$, where
+
 $$
                          F_k(z)=B(z)-kz .                       \tag{409}
 $$
+
 At its own operation the incumbent's incremental return
 is $a(k)=F_k(q(k))$, using the rent notation of 727.
 The symbol $B(z)$ is the output function in 729,
@@ -206,6 +211,7 @@ The next result needs only (409), the correspondence
 of agreement probability and displaced service in (408),
 equal continuation choices on a job or refusal, and
 the following frontier conditions of 729:
+
 $$
  \begin{gathered}
  q:[0,t_0]\longrightarrow[0,\bar z]\ \text{continuous,
@@ -215,6 +221,7 @@ $$
        t_0<B'(\bar z)<B'(0)\le\bar k .                          \tag{410}
  \end{gathered}
 $$
+
 They hold by (310). In particular the last inequality
 chain is a comparison of incentives at **different**
 times. Even the most protective weight still able

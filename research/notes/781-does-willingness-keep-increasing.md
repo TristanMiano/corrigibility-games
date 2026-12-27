@@ -10,11 +10,13 @@ an entire career**.
 
 For (408) write $y=1-t$. On the active interval,
 including one-sided limits at both ends,
+
 $$
  E(t)=\frac{y(.0625 y^2+.0275)}{.375 y^2-.11},\qquad
       E(0)=\frac{18}{53},\quad
       E(t_0)=.375\sqrt{.88}.                                    \tag{460}
 $$
+
 Indeed substitute (310). The derivative with
 respect to $y$ has the sign of
 $.0234375 y^4-.0309375 y^2-.003025<0$.
@@ -25,12 +27,14 @@ strictly with resistance, from about .33962 to
 current site, independent of the discount.
 
 For $e<E(t_0)$ define
+
 $$
      T_e=\begin{cases}
        0 & e\le E(0),\\
        E^{-1}(e)& E(0)<e<E(t_0).
      \end{cases}                                               \tag{461}
 $$
+
 Under 779–780 and starting at any **active** site:
 
 1. For $e<E(0)$ every stationary equilibrium
@@ -66,9 +70,11 @@ whether the teacher will release the lesson.
 For a successor state with effective threshold $t'$
 to maximize the old concern $n$, it is necessary
 that
+
 $$
                        F_n(q(t'))\ge S(n).                      \tag{462}
 $$
+
 The continuation after that state's own first
 season can give at most $S(n)$ in the **old**
 evaluation. For the average to reach $S(n)$,
@@ -90,9 +96,11 @@ by still later agents.
 
 In fact for every $\varepsilon>0$ the minimum
 of $S(n)-F_n(q(t))$ on
+
 $$
           T_e+\varepsilon\le t\le t_0,\qquad 0\le n\le t+e
 $$
+
 is strictly positive whenever the set is
 nonempty, by continuity and compactness.
 Uniform continuity of $F_n(q(t))$ on the

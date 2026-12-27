@@ -38,6 +38,7 @@ of 683. Add the following restrictions.
   party to surrender its action before this
   inspection. This change in the lottery
   technology matters to strictness.
+
 ## Founders' bound
 
 Let $X,Y$ be expected physical quantities.
@@ -45,9 +46,11 @@ The joint production bound implies
 $bY\ge(16/9)(X-1)$ even with missed jobs.
 All options subject to (194) therefore
 satisfy
+
 $$
        E[U_A]\le X\le 1+(9/25)F_*=1.05625 .                   \tag{208}
 $$
+
 The original owner cannot do better by
 selecting a different point above B's
 lower reservation, or by any ordinary
@@ -58,10 +61,12 @@ Put $\alpha=9/25$ in (198), now fixed
 by production independently of $D$.
 Choose the unsigned preference in 683
 with
+
 $$
         \ell=.20,\quad \gamma=4,\quad
         J=.375,\quad \mu=41/7 .
 $$
+
 Every planned division (199) up to $M$
 satisfies joint production at equality.
 The best bare allocation still pays $.20$,
@@ -73,6 +78,7 @@ strictly sacrifice for increased output.
 Without intervention the investor's bare
 dispatch would protect that optimum
 and C's best return would be $W(.20)$.
+
 ## Actual investment and second agreement
 
 Buy the minimum of $.35$ for $.01$.
@@ -82,9 +88,11 @@ gives zero to both. Equation (201) bounds
 every approved award by $.375$. Inspection
 and the payment size reduce the maximum
 to $.35$. The efficient split there is
+
 $$
               (x,y,w)=(1.09,.64,.85).
 $$
+
 It gives the holder $6/35>0$ and the
 investor $.35>0$. Both strictly approve.
 This is a best bid for C and a best
@@ -114,6 +122,7 @@ at $.625$. Consequently B receives
 $.4>.399$, A attains (208), strictly
 above $1.052$, and changes on the
 second agreement occur at rate $.625$.
+
 ## Why pay for changes at all?
 
 Keeping A's old goal in charge cannot

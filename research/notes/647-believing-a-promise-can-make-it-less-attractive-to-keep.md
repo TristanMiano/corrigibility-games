@@ -134,6 +134,7 @@ makes imitating protected behavior before
 survey and then hardening more attractive.
 
 Put
+
 $$
         r_1=.11/B_0,\qquad
         r_2=\frac{.11+.03u_0}{.405u_0}.                         \tag{107}

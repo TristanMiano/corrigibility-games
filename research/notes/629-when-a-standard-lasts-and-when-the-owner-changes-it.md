@@ -123,6 +123,7 @@ one has $P_K=\Pi-c$ and $V_K=\Pi-c-K$.
 These welfare comparisons distinguish continuing
 action by the new holder from a former holder's
 assessment of it.
+
 ## The role of a long future
 
 An overly high inherited aversion can suppress

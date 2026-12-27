@@ -62,10 +62,12 @@ For $h>\ell$ the holder offers $z=h$.
 To check lotteries, extend the first term
 of the minimum in (182) to all $z\ge-r$.
 It uses only the two earlier outputs, so
+
 $$
              V_{\rm signed}\le
                R-z+\theta(M-z)/(M-\ell)                        \tag{191}
 $$
+
 still holds. The line is strictly decreasing.
 A release must give C mean at least $h$
 to be approved. Attain the bound by
@@ -84,15 +86,18 @@ Whenever $u>0$ here it is interior, and
 substituting $v=.1+.4u$ as in (38) gives
 C's original return before installation
 expense as
+
 $$
                 .40u-.60u^2\le 1/15 .                          \tag{192}
 $$
+
 The upper bound is attained for $u=1/3$
 and $h=2/15$. The unmodified C can earn
 $.078125>1/15$. Thus even a free change
 of this kind cannot improve the signed
 response. The earlier deadline would also
 waste its price.
+
 ## An alternative to the deadline
 
 Take instead the positive standing payment
@@ -106,9 +111,11 @@ now without a signature still apply.
 The bidding investor can again obtain
 $M$. Thus $h=2/15$ is feasible and gives
 the original C
+
 $$
                          1/15-.01=17/300
 $$
+
 after expense. With $h<d_-$ the final
 dispatch gives the holder its maximum.
 Without a deadline C gets just $d_-$ per
@@ -128,10 +135,12 @@ perceived and the actual payment.
 Consequently the earlier deadline with
 unchanged preferences can be chosen against
 this standing goal precisely for
+
 $$
                    k\le .078125-17/300
                         \quad(\text{about } .02146).           \tag{193}
 $$
+
 Above this the worker chooses to modify
 its utility. In particular it actually buys
 the change at $k=.05$, if offered that same

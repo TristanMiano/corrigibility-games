@@ -203,6 +203,7 @@ The cost of the signal here is real because
 the tested low range has positive measure
 and includes opportunities the original
 holder would have taken.
+
 ## Buying the public comparison
 
 At $\epsilon=0$ suppose disclosure of the

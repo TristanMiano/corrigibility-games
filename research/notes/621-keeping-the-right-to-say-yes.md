@@ -174,6 +174,7 @@ actual negotiated second change, subject still to
 comparison with **unchanged** routes that need not
 pay $K$. A negotiated agreement at the later job
 and the early unilateral choice have different content.
+
 ## An owner who buys more openness before any offer
 
 Use (7), with $p=.27$ and a free public review at

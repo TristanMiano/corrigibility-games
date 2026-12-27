@@ -161,6 +161,7 @@ cost any $p>0$ loses search, even when the best
 mutually beneficial project is very large. This is
 a failure under a unilateral public move, not a
 claim that no agreement can protect the investor.
+
 ## The best early choice even with review
 
 For (7) with $p>2I,\ j>j_0(p)$, take $d\ge1$, or

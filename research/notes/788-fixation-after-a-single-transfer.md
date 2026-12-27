@@ -20,6 +20,7 @@ stars for the values at $i_*$. Then
 $g_j(i)=w_j\cdot v_i$. Write $D_i=1-w_*\cdot v_i$,
 $H_j=\Phi_*-\Phi_j$. There are positive constants
 $c,C$, allowed to change below, such that
+
 $$
  \begin{aligned}
    D_i&\ge c\left(\|v_i-v_*\|^2+N_i-x_i\right),\\
@@ -27,12 +28,15 @@ $$
             \|w_j-w_*\|\le C\sqrt{H_j}.                         \tag{480}
  \end{aligned}
 $$
+
 Indeed, putting $l=F'(\alpha)$ and using (471),
 $D_i$ divided by $\chi/X_*$ equals
+
 $$
  F(\alpha)+l(x_i-\alpha)-F(x_i)
           +F(x_i)-P_i+l(N_i-x_i).
 $$
+
 The first gap bounds a positive multiple of
 $(x_i-\alpha)^2$. On the active interval
 $B''(q(t))=\psi'(t)/q'(t)$ is bounded above by
@@ -49,11 +53,13 @@ averaging the first gives the last since the
 two means are bounded away from zero.
 
 The relative log growth of any fixed type satisfies
+
 $$
  \log\frac{g_j(i)}{g_j(i_*)}
  \le\frac{-D_i+(w_j-w_*)\cdot(v_i-v_*)}{g_j(i_*)}
  \le -c D_i+C H_j .                                             \tag{481}
 $$
+
 Use (480) to bound the cross term by
 $D_i/2+C H_j$. The denominator is uniformly
 bounded above and is at least one by (473).
@@ -64,15 +70,18 @@ and the sum of $H_j$ is bounded by $-\log a_1$.
 Consequently $\prod_{h\le j<m}g_j(i)$ is bounded
 uniformly in $i,h,m$, and for each fixed start $h$
 it tends to zero at every $i\ne i_*$.
+
 ## What about arrivals from other types?
 
 Let $\nu_j$ be the positive measure of recruits
 whose service fields differ from their parent's
 **birth** fields. Then
+
 $$
  \mu_{j+1}\le g_j\mu_j+\nu_j,\qquad
  \|\nu_j\|\le C\int(N_i-x_i)\,d\mu_j(i)\le C H_j .              \tag{482}
 $$
+
 To see the middle bound, condition first on
 a launch arm before sampling any job. An
 initial change costs $r_0$ in extra normalized
@@ -107,9 +116,11 @@ using (481). The tail after any fixed cutoff
 is bounded uniformly by a constant times the
 tail of $\sum H_j$, which vanishes by (478).
 Hence
+
 $$
                      \mu_m(\{i_*\})\longrightarrow1.           \tag{483}
 $$
+
 There need be no finite date with mass one.
 Exact copying matters twice. It gives an
 absorbing optimum and limits later introductions
@@ -119,6 +130,7 @@ could violate both conditions. This conclusion
 also relies on the operating convention at the
 ends of the effort interval. The earlier proof
 of weak convergence did not need (482).
+
 ## Quantities controlling the limit
 
 For example a valid coefficient on the squared
@@ -131,10 +143,12 @@ one may bound the realized growth weight by
 $\max\{(.25+1.1)/.25,1/.2\}=5.4$. This gives
 an explicit bound on **all** introductions
 of different service fields after the pulse:
+
 $$
  \sum_{j\ge1}\|\nu_j\|
  \le \frac{5.4 X_*}{r_0(1-\bar z)\chi l}(-\log a_1).
 $$
+
 Also the number of generations with at least
 mass $\eta>0$ at $D_i\ge\delta>0$ is at most
 $(-\log a_1)/(\eta\delta)$ directly by (480).
@@ -152,8 +166,10 @@ growth one. In every later generation only
 the exact type itself can supply an exact copy.
 Consequently for $\tau_0<1/2$ even reaching
 half the population requires
+
 $$
               m\ge 1+\frac{\log(1/(2\tau_0))}{\log(5.4)} .
 $$
+
 This lower bound diverges as the initial supply
 vanishes, despite fixation for every positive pulse.

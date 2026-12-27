@@ -117,6 +117,8 @@ class BothSides(unittest.TestCase):
         self.assertGreater((K*u-F(".085"))**2, F(".0002"))
         self.assertGreater((F(".335")*u-F(".032")/RHO)**2, F(".0002"))
         self.assertEqual((1-F(".7408"))/2, I+A)
+
+
 class PublicDraws(unittest.TestCase):
     def test_tied_preparation(self):
         h = F(".90")

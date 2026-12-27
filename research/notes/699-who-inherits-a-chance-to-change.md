@@ -65,10 +65,12 @@ stop would be best.
 
 Let $g=L_0-\ell$. The bound on child
 score $S=P-\ell N$ in career averages is
+
 $$
                   S\le a(d)+g Q,\qquad
                   S_*=a(d)+\max(0,.60g).                       \tag{245}
 $$
+
 The first inequality follows from
 (119) and (66). The second expression
 is the **maximum possible** score by
@@ -112,6 +114,7 @@ it are directed elsewhere and no one
 directs to it. A rare lineage that
 can replicate itself must pass the
 same test. Define
+
 $$
 \begin{array}{c|cc}
        & l & u\\ \hline
@@ -120,6 +123,7 @@ $$
    g<0 &0&\min(.60,k/(-g)).
 \end{array}                                                       \tag{246}
 $$
+
 The letters $l,u$ here denote rate
 endpoints. The parental test implies
 $Q\ge l$ when $g>0$, and $Q\le k/(-g)$
@@ -149,6 +153,7 @@ including the endpoints, without
 forcing indifference at a later choice
 between two different successors as
 in (243).
+
 ## Joint selection by parents and competition
 
 Use the stationary rare lineage test of
@@ -156,20 +161,24 @@ Use the stationary rare lineage test of
 and tied responses. The unique **mean**
 negotiated rate satisfying these conditions
 is
+
 $$
         Q^*=\operatorname{clip}_{[l,u]}
            \left(\frac{\chi}{\omega}-
                        \frac{(1-\chi)O}{L_0}\right).            \tag{247}
 $$
+
 Moreover $N=Q^*$ and $P=a(d)+L_0 Q^*$
 in the means. A single archive with the
 two initial pairs just described realizes
 these values.
 
 **Proof.** At a competitive price $x>0$,
+
 $$
         P-xN\le a(d)+(L_0-x)Q .
 $$
+
 For $x>L_0$ this is maximized over
 self-reproducing lines at $l$, using the
 lower bound in (246). For $x<L_0$ and
@@ -195,10 +204,12 @@ attaining the maximum would grow. Thus
 the population mean $Q$ is in $[l,u]$
 and satisfies the supporting relation
 with
+
 $$
             x=\frac{(1-\chi)\omega(O+L_0 Q)}
                             {\chi(1-\omega Q)} .
 $$
+
 This is strictly increasing in $Q$.
 Testing for the price $L_0$ and clipping
 to the interval gives (247). At this

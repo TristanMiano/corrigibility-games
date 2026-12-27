@@ -88,11 +88,13 @@ to restart, and $U_i$ for its
 value from operating that label
 with the reset decision spent
 and any prior fee sunk. Then
+
 $$
         V_+=\sup_i V_i=\sup_i U_i,\qquad
         V_-=\inf_i V_i\ge0,\qquad
                          V_+-V_-\le f .                         \tag{333}
 $$
+
 This does **not** assume that
 the next worker will let a
 previous offender pay for the
@@ -134,10 +136,12 @@ The maximal normalized product
 across public equilibrium designs
 when at least two labels and
 public selection are available is
+
 $$
    D_f=\max\{D(t):0\le t\le M,\
        pt\le\min(h,\beta\eta f,\lambda\eta D(t))\}.              \tag{334}
 $$
+
 The proof of the upper bound in
 733 uses a sequence of operating
 states approaching $V_+$ here.
@@ -150,9 +154,11 @@ Use an active and an inactive
 label. The active one keeps on
 a blank, and after a flag switches
 to the inactive one with probability
+
 $$
               \rho=\frac{pt}{\beta\eta\min(f,V)}\le1 .           \tag{335}
 $$
+
 Both signals at the inactive
 operating label return to that
 same inherited label next season.
@@ -163,9 +169,11 @@ But at an inactive **inherited**
 label a restart to the active
 one is allowed. The worker would
 strictly accept. Its owner value is
+
 $$
         V_L=\max(\beta V_L,V-f)=(V-f)_+ .
 $$
+
 The owner restarts when $V>f$,
 and can stay inactive otherwise.
 At the active label it wants no
@@ -178,6 +186,7 @@ the effect of restart expenses on
 expected product. Inactive play
 everywhere with no purchases
 provides the zero outcome.
+
 ## Resets, concealment and loss of entry
 
 In 735 with $p=.72$, $\beta=.80$,

@@ -54,10 +54,12 @@ will then do. See [684](684-can-the-investor-get-a-receipt-without-a-handover.md
 
 Add to the first negotiated interest (181)
 the term
+
 $$
                 -\lambda\,{\bf1}_{\text{signed release}}
                                        [r-w]_+ .                \tag{184}
 $$
+
 The holder now cares about a shortfall
 **even when C consented to the risk**.
 It is concerned with honoring an input,
@@ -73,9 +75,11 @@ utility it actually received. There is no
 external rule against underpayment.
 
 With the constants in (180)–(181), set
+
 $$
                   \lambda_c=1-(\theta-\ell)/r\in(0,1).
 $$
+
 On any signed outcome with $z<0$ the
 value is at most $R+(1-\lambda)(-z)$.
 For $z\ge0$ (182) is unchanged. The
@@ -115,6 +119,7 @@ It is a priority that would matter on
 deviations. If the signature could be
 omitted on precisely the underpayment
 branches, (183) would still win.
+
 ## Buy the investor's ability to withhold
 
 A different repair is to reserve enough

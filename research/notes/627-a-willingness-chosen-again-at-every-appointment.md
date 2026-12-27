@@ -145,6 +145,7 @@ require a slot. A clandestine local computation cannot
 itself change the installed table at some price below
 an opening appointment. A protected controller with
 such a bypass would be a different mechanism.
+
 ## Supply, settlement and contest
 
 One implementation takes $M=1$ and uses the work

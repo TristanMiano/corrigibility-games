@@ -109,6 +109,7 @@ orders with an extra $d$ per unit processed
 are available. Take $d\ge1$ initially. Keep
 the same withdrawal options and possible
 new objectives upon actual delivery as in 617.
+
 ## Current and original returns
 
 For $\theta\ge1$ write $k=\theta-1$. Switching
@@ -194,6 +195,7 @@ even when both weights exceed one and both
 holders would implement service on their own.
 That distinction is crucial to the teacher and
 to the next client.
+
 ## Site accounting and interruptibility
 
 One implementation has a common depot of 36
@@ -271,6 +273,7 @@ one authorized later offer and no valuable
 unmodeled use for a released input are stronger
 restrictions. Better transfer and continued
 authority must be tested against this baseline.
+
 ## Scope of the appointments
 
 Between the lesson handover and

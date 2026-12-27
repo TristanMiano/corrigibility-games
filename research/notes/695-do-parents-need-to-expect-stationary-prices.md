@@ -17,33 +17,40 @@ for the floor during cohort $i$ and $C_i$
 for **its members'** optimal expected value
 per placement net of any payment. Use (228)
 with the floor of their **children**:
+
 $$
              C_i=\phi(m_{i+1}),\qquad
              \phi(m)=C_o+[K(m)-k]_+ .                          \tag{231}
 $$
+
 The fraction $z_{i+1}$ of those children
 given the new standard is one for
 $K(m_{i+1})>k$, zero for $K(m_{i+1})<k$,
 and any fraction at equality. Every cohort
 $i\ge1$ has prices
+
 $$
                      m_i=F(C_i,z_i,m_i).                       \tag{232}
 $$
+
 Cohort zero can begin separately endowed.
 Its placement choices depend only on the
 price and career opportunities of cohort
 one. Its own prices must still be consistent
 with its actual starting composition.
+
 ## One possible value even with changing prices
 
 Let $h(C)$ solve $m=F(C,1,m)$, using the
 hypothetical fully directed outcome of
 693. It is increasing and Lipschitz,
 with constant
+
 $$
            D=(1-\beta)(1-\chi)\omega/(1-.60\omega)
                        =.0272/.76 .
 $$
+
 Indeed $F$ is nonincreasing in $m$
 and its derivative in $C$ at fixed
 supplies is bounded by $D$. At any
@@ -51,9 +58,11 @@ given $C_i$, the consistency condition
 has some solution. The argument for
 693 compares prices at $z=0,1$ and
 uses indifference between them. And
+
 $$
                C_{i-1}=\phi(h(C_i))=:R(C_i).                  \tag{233}
 $$
+
 For if $K(h(C_i))>k$, lowering $z_i$
 would weakly lower $m_i$, keeping strict
 demand, so $z_i=1$. Otherwise full
@@ -68,9 +77,11 @@ bounded by $6.4\gamma$. Indeed by (65)
 subtracting $\ell q$ weakens the negative
 slope of $B$. On $[.40,.42]$ the latter
 has minimum derivative at $.40+$ since
+
 $$
        B''=1.72q'+(.14+.86m)q''>0
 $$
+
 using $q'\ge-14.23$ and
 $q''=2.16(1-m)/.0196$. The initial right
 derivative exceeds $-6.4$.
@@ -99,10 +110,12 @@ consistent start.
 ## A two-generation cycle
 
 Take instead
+
 $$
       \theta=16,\quad\gamma=600,\quad\ell=0,\qquad
       k=600[B(.402)-a(d)].                                    \tag{234}
 $$
+
 These large stakes require actual
 additional resources. For example
 endow every parent with $910$ reserved
@@ -123,6 +136,7 @@ Put $C_L=C_o$ and
 $C_H=C_o+600[.2904-B(.402)]$. Then
 $32<C_L<32.01$ and $39.64<C_H<39.65$.
 By direct substitution
+
 $$
  \begin{aligned}
     F(C_L,1,.40)&<.396,\\
@@ -130,6 +144,7 @@ $$
                      F(C_H,1,.402)>.410 .
  \end{aligned}
 $$
+
 The following path is therefore consistent.
 
 * A generation valuing its own placements
