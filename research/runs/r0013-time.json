@@ -6,11 +6,11 @@
   "theory_share_min": 0.75,
   "accounting": "UTC observations at the boundaries of active work. Gaps excluded. Deduct overhead and boundary uncertainty in each segment. No credit for waits, preparation, publication, self-review of framing or handoff.",
   "credited_by_category": {
-    "theory": 1078,
-    "computation": 56,
+    "theory": 1576,
+    "computation": 93,
     "literature": 0
   },
-  "credited_seconds": 1134,
+  "credited_seconds": 1669,
   "segments": [
     {
       "start_utc": "2026-12-27T13:41:06Z",
@@ -261,6 +261,126 @@
       "category": "computation",
       "artifact": "tests/test_r0013_discovery.py",
       "work": "Build exact independent piecewise integration for ordinary and goal-specific review, search comparisons, correct and uncorrected lotteries and conservative changes lower bounds."
+    },
+    {
+      "start_utc": "2026-12-27T14:10:31Z",
+      "end_utc": "2026-12-27T14:11:45Z",
+      "wall_seconds": 74,
+      "excluded_seconds": 4,
+      "credited_seconds": 70,
+      "category": "theory",
+      "artifact": "623",
+      "work": "Model a worker's strategic change in willingness to surrender its input. Derive the reachable demand, best-response return (27), the role of final refusal and the ordinary-assignment bound."
+    },
+    {
+      "start_utc": "2026-12-27T14:11:49Z",
+      "end_utc": "2026-12-27T14:12:51Z",
+      "wall_seconds": 62,
+      "excluded_seconds": 4,
+      "credited_seconds": 58,
+      "category": "theory",
+      "artifact": "623",
+      "work": "Derive the endogenous first-public-move division, waiting and amended payoffs (28), and necessary protection to attract search (29). Construct two different optimum designs for the same founder, compare later holder welfare."
+    },
+    {
+      "start_utc": "2026-12-27T14:12:55Z",
+      "end_utc": "2026-12-27T14:14:05Z",
+      "wall_seconds": 70,
+      "excluded_seconds": 5,
+      "credited_seconds": 65,
+      "category": "theory",
+      "artifact": "623",
+      "work": "Re-solve both move orders with two positive review costs. Use the bound and continuity to force simultaneous higher unilateral resistance and strictly wider negotiated consent in every competitive threshold design, without requiring existence of a maximizer."
+    },
+    {
+      "start_utc": "2026-12-27T14:14:10Z",
+      "end_utc": "2026-12-27T14:15:03Z",
+      "wall_seconds": 53,
+      "excluded_seconds": 5,
+      "credited_seconds": 48,
+      "category": "theory",
+      "artifact": "624 (derivation)",
+      "work": "Construct strict discrete-offer solution. Bound first and second movers' rents using one-unit slack in both commitments, derive positive effort selection and robust joint conditions for λ=.0001 and grid .00001."
+    },
+    {
+      "start_utc": "2026-12-27T14:15:05Z",
+      "end_utc": "2026-12-27T14:15:47Z",
+      "wall_seconds": 42,
+      "excluded_seconds": 4,
+      "credited_seconds": 38,
+      "category": "theory",
+      "artifact": "624",
+      "work": "Prove strict commitment after either revelation order, including grid ties, the preemption region and effort bounds (33)–(34). Verify owner and worker vetoes including the case with a prior demand."
+    },
+    {
+      "start_utc": "2026-12-27T14:15:52Z",
+      "end_utc": "2026-12-27T14:16:21Z",
+      "wall_seconds": 29,
+      "excluded_seconds": 4,
+      "credited_seconds": 25,
+      "category": "theory",
+      "artifact": "624",
+      "work": "Complete strict numerical selection, bound unnecessary lost jobs, exhibit displacement by a finite protected order that works with endogenous worker demands, and check slack for a neighborhood."
+    },
+    {
+      "start_utc": "2026-12-27T14:16:26Z",
+      "end_utc": "2026-12-27T14:17:11Z",
+      "wall_seconds": 45,
+      "excluded_seconds": 4,
+      "credited_seconds": 41,
+      "category": "theory",
+      "artifact": "625 (derivation)",
+      "work": "Solve early worker commitment with identical write costs. Derive worker current vs founder receipts, the interior effort optimum for k=h, the protected alternative and the pointwise loss-to-effort frontier. Compute first examples."
+    },
+    {
+      "start_utc": "2026-12-27T14:17:16Z",
+      "end_utc": "2026-12-27T14:18:00Z",
+      "wall_seconds": 44,
+      "excluded_seconds": 4,
+      "credited_seconds": 40,
+      "category": "theory",
+      "artifact": "625",
+      "work": "Prove (37)–(38) including release objections after a second change, endogenize the actual searcher under a worker's early alteration, prove the amended hidden-action bound, and give numerical best responses with and without paying."
+    },
+    {
+      "start_utc": "2026-12-27T14:18:03Z",
+      "end_utc": "2026-12-27T14:18:45Z",
+      "wall_seconds": 42,
+      "excluded_seconds": 5,
+      "credited_seconds": 37,
+      "category": "theory",
+      "artifact": "625, 626 (derivation)",
+      "work": "Derive the minimal physical loss needed to support each survey under general g and prove the sorting argument. Find a worker deviation using full surplus and a lower-quantile argument forcing harder joint terms on over .335 at the founder optimum."
+    },
+    {
+      "start_utc": "2026-12-27T14:18:50Z",
+      "end_utc": "2026-12-27T14:19:16Z",
+      "wall_seconds": 26,
+      "excluded_seconds": 4,
+      "credited_seconds": 22,
+      "category": "theory",
+      "artifact": "625",
+      "work": "Prove the sorted loss formula (39), including nonatomic price ties, continuity and uniqueness of chosen effort in (40), and construct a strict worker commitment restoring an absent survey."
+    },
+    {
+      "start_utc": "2026-12-27T14:19:19Z",
+      "end_utc": "2026-12-27T14:20:18Z",
+      "wall_seconds": 59,
+      "excluded_seconds": 5,
+      "credited_seconds": 54,
+      "category": "theory",
+      "artifact": "626",
+      "work": "Prove a founder optimum and robust necessary selective hardening and relaxation across all nearly optimal measurable schedules. Use a cheap early-worker deviation against too much openness, bound realized uses of each changed test (41)–(43)."
+    },
+    {
+      "start_utc": "2026-12-27T14:20:29Z",
+      "end_utc": "2026-12-27T14:21:10Z",
+      "wall_seconds": 41,
+      "excluded_seconds": 4,
+      "credited_seconds": 37,
+      "category": "computation",
+      "artifact": "tests/test_r0013_both.py",
+      "work": "Construct exact sequential best-response enumeration without using the strict-sales formula, and compute numerical witnesses and margins at the early worker and selective owner boundaries."
     }
   ]
 }
