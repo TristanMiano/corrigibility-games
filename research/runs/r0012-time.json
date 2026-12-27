@@ -1225,12 +1225,192 @@
       "category": "computation",
       "artifact": "tests/test_r0012_release.py",
       "work": "Compute wholesale charges under alternative budgets, counteroffer and restoration prices and all docking hardware choices with exact fractions."
+    },
+    {
+      "start_utc": "2026-12-27T00:31:33Z",
+      "end_utc": "2026-12-27T00:32:06Z",
+      "wall_seconds": 33,
+      "excluded_seconds": 2,
+      "credited_seconds": 31,
+      "category": "theory",
+      "artifact": "579\u2013580",
+      "work": "Construct a veto before docking and derive the joint conversion threshold. Examine integrable concern for transfers and an ex post income floor with moral hazard."
+    },
+    {
+      "start_utc": "2026-12-27T00:32:18Z",
+      "end_utc": "2026-12-27T00:33:02Z",
+      "wall_seconds": 44,
+      "excluded_seconds": 2,
+      "credited_seconds": 42,
+      "category": "theory",
+      "artifact": "579",
+      "work": "Derive transferable continuation and budget tests for conversion. Compute the value of a salable veto against reversion and the adapter."
+    },
+    {
+      "start_utc": "2026-12-27T00:33:15Z",
+      "end_utc": "2026-12-27T00:33:56Z",
+      "wall_seconds": 41,
+      "excluded_seconds": 2,
+      "credited_seconds": 39,
+      "category": "theory",
+      "artifact": "579",
+      "work": "Check both proposers under conversion, solve direct claim size and adapter combinations, and bound remaining liabilities with prior secured stock."
+    },
+    {
+      "start_utc": "2026-12-27T00:34:18Z",
+      "end_utc": "2026-12-27T00:34:55Z",
+      "wall_seconds": 37,
+      "excluded_seconds": 3,
+      "credited_seconds": 34,
+      "category": "theory",
+      "artifact": "580",
+      "work": "Derive the income floor transformation and its state-dependent retail incentive. Test selective pricing and the timing of later release and adoption."
+    },
+    {
+      "start_utc": "2026-12-27T00:35:19Z",
+      "end_utc": "2026-12-27T00:36:08Z",
+      "wall_seconds": 49,
+      "excluded_seconds": 4,
+      "credited_seconds": 45,
+      "category": "theory",
+      "artifact": "580",
+      "work": "Compare perfect and incomplete top ups, review incentives and founder participation. Construct separate assent dates for the crew income and local use changes."
+    },
+    {
+      "start_utc": "2026-12-27T00:36:28Z",
+      "end_utc": "2026-12-27T00:36:53Z",
+      "wall_seconds": 25,
+      "excluded_seconds": 2,
+      "credited_seconds": 23,
+      "category": "theory",
+      "artifact": "580",
+      "work": "Obtain a non-optimistic tie rule, maximum joint return implementation and rule out a single new commercial concern using a profitable selective quote."
+    },
+    {
+      "start_utc": "2026-12-27T00:37:20Z",
+      "end_utc": "2026-12-27T00:38:11Z",
+      "wall_seconds": 51,
+      "excluded_seconds": 3,
+      "credited_seconds": 48,
+      "category": "theory",
+      "artifact": "580",
+      "work": "Specify the two sincere utility changes, terminal transfer and account technology, and derive the sellers\u2019 exact operating objectives and tie rule."
+    },
+    {
+      "start_utc": "2026-12-27T00:38:19Z",
+      "end_utc": "2026-12-27T00:38:56Z",
+      "wall_seconds": 37,
+      "excluded_seconds": 2,
+      "credited_seconds": 35,
+      "category": "theory",
+      "artifact": "580",
+      "work": "Solve pricing with either operative interest, both, or neither. Obtain the reduced selective ceiling and threshold 1.98 in the joint case."
+    },
+    {
+      "start_utc": "2026-12-27T00:39:17Z",
+      "end_utc": "2026-12-27T00:39:58Z",
+      "wall_seconds": 41,
+      "excluded_seconds": 3,
+      "credited_seconds": 38,
+      "category": "theory",
+      "artifact": "580",
+      "work": "Derive and test the before-quote public reversal deviation including the operative license and retail tie issue after a withdrawal."
+    },
+    {
+      "start_utc": "2026-12-27T00:40:03Z",
+      "end_utc": "2026-12-27T00:40:25Z",
+      "wall_seconds": 22,
+      "excluded_seconds": 1,
+      "credited_seconds": 21,
+      "category": "theory",
+      "artifact": "580",
+      "work": "Compute the exact withdrawal value on the selective license. Derive the two retention conditions with current-goal incentives and no-gift responses."
+    },
+    {
+      "start_utc": "2026-12-27T00:40:32Z",
+      "end_utc": "2026-12-27T00:41:19Z",
+      "wall_seconds": 47,
+      "excluded_seconds": 3,
+      "credited_seconds": 44,
+      "category": "theory",
+      "artifact": "580",
+      "work": "Construct an opportunistic public change by R following a withdrawn income target. Check O\u2019s choice over use interests and price responses, including review expense in crew income."
+    },
+    {
+      "start_utc": "2026-12-27T00:41:29Z",
+      "end_utc": "2026-12-27T00:41:56Z",
+      "wall_seconds": 27,
+      "excluded_seconds": 2,
+      "credited_seconds": 25,
+      "category": "theory",
+      "artifact": "580",
+      "work": "Finalize the endogenous reversal threshold, stress the discontinuity numerically and bound contest gains under an installed account preference."
+    },
+    {
+      "start_utc": "2026-12-27T00:42:11Z",
+      "end_utc": "2026-12-27T00:42:35Z",
+      "wall_seconds": 24,
+      "excluded_seconds": 2,
+      "credited_seconds": 22,
+      "category": "theory",
+      "artifact": "581\u2013582",
+      "work": "Derive the upper bound on post-docking seller value. Find the least binding gift to support service against pricing deviations and identify the recall comparison."
+    },
+    {
+      "start_utc": "2026-12-27T00:42:47Z",
+      "end_utc": "2026-12-27T00:43:36Z",
+      "wall_seconds": 49,
+      "excluded_seconds": 3,
+      "credited_seconds": 46,
+      "category": "theory",
+      "artifact": "581",
+      "work": "Prove optimality of the second pair of installations under an active concern using the current-utility bound. Check the earlier meter, public visits and a matched portable order."
+    },
+    {
+      "start_utc": "2026-12-27T00:43:44Z",
+      "end_utc": "2026-12-27T00:44:33Z",
+      "wall_seconds": 49,
+      "excluded_seconds": 3,
+      "credited_seconds": 46,
+      "category": "theory",
+      "artifact": "581",
+      "work": "Price the early installation and advance at the monetary objective. Test whether delay to a cheaper activation, such as a very low target after docking, would displace it."
+    },
+    {
+      "start_utc": "2026-12-27T00:44:54Z",
+      "end_utc": "2026-12-27T00:45:35Z",
+      "wall_seconds": 41,
+      "excluded_seconds": 2,
+      "credited_seconds": 39,
+      "category": "theory",
+      "artifact": "581",
+      "work": "Recompute delayed offers at every port, sale of the release veto and direct financing price cutoff. Account for all four original payoffs."
+    },
+    {
+      "start_utc": "2026-12-27T00:45:45Z",
+      "end_utc": "2026-12-27T00:46:11Z",
+      "wall_seconds": 26,
+      "excluded_seconds": 4,
+      "credited_seconds": 22,
+      "category": "theory",
+      "artifact": "581",
+      "work": "Solve the constrained-target cases with both financing channels at 49 and 50 units, including a newly feasible peaceful range and renewed contest."
+    },
+    {
+      "start_utc": "2026-12-27T00:46:27Z",
+      "end_utc": "2026-12-27T00:46:52Z",
+      "wall_seconds": 25,
+      "excluded_seconds": 2,
+      "credited_seconds": 23,
+      "category": "computation",
+      "artifact": "tests/test_r0012_release.py",
+      "work": "Construct exact tests of consent and renewed choices and enumerate cent charges with actual crew income transfers."
     }
   ],
   "credited_by_category": {
-    "theory": 6395,
-    "computation": 300,
+    "theory": 6995,
+    "computation": 323,
     "literature": 144
   },
-  "credited_seconds": 6839
+  "credited_seconds": 7462
 }

@@ -120,3 +120,79 @@ class OrderAndDocking(unittest.TestCase):
                     if transfer <= (F(reach) if adapter else F(".80")):
                         choices[piece, adapter] = gain-transfer-F(".03")*piece-F(".04")*adapter
             self.assertEqual(max(choices, key=choices.get, default=None), winning)
+
+
+class CrewIncome(unittest.TestCase):
+    def test_conversion_purchase(self):
+        choices = []
+        for cost, reach in [(".01", "1.2"), (".05", "1.2"), (".05", ".95")]:
+            options = {}
+            for veto in [False, True]:
+                price = F(".14") if veto else 0
+                conversion = F(cost) if veto else 0
+                reopen = F(".92")-conversion-price > F(".74")
+                owner = F(".92")-conversion-price if reopen else F(".74")
+                crew = price if reopen else F(".14")
+                needed = 1-crew
+                if needed > F(reach):
+                    continue
+                adapter = needed > F(".86")
+                options[veto, reopen, adapter] = owner-needed-F(".04")*adapter-F(".02")*veto
+            choices.append(max(options, key=options.get))
+        self.assertEqual(choices, [(True, True, False),
+                                   (False, True, True), (True, False, False)])
+
+    def test_usage_under_insurance(self):
+        # Enumerate possible total charges, with nonnegative fee and royalty.
+        # Within price ties compare pre-gift income as in 580.
+        k = F(".14")
+        for b in (F(0), F("1.02")):
+            by_coverage = {}
+            for i in range(1603):
+                total = F(i, 100)
+                w = min(total, F("10.02"))
+                fee = total-w
+                if fee > 6:
+                    continue
+                cash = [5-w-fee, 9-w-fee, -fee]
+                paid = [m+max(0, k-m) for m in cash]
+                low = (paid[0]+b, cash[0], 1)
+                high = (q*(paid[1]+b)+(1-q)*paid[2],
+                        q*cash[1]-(1-q)*fee, q)
+                ret = max(low, high, (paid[2], cash[2], 0))
+                if ret[2] == 0:
+                    continue
+                gross = 3 if ret[2] == 1 else q*7
+                value = gross-(ret[0]-k-b*ret[2])
+                by_coverage[ret[2]] = max(by_coverage.get(ret[2], 0), value)
+            if b:
+                self.assertEqual(by_coverage, {1: 3, q: F("3.792")})
+                self.assertEqual((by_coverage[q]-3)/(1-q), F("1.98"))
+            else:
+                self.assertEqual(by_coverage, {q: F("4.2")})
+
+    def test_public_reviews(self):
+        alpha = F("1.25")
+        k = F(".14")
+        for cost, lost in [(".04", ".205"), (".20", ".405"), (".612", ".308")]:
+            monetary = F(cost) < q*F("1.02")
+            owner = q*7 if monetary else q*F("8.02")
+            income = -F(cost) if monetary else -q*F("1.02")
+            old_value = owner+alpha*income-F(".12")
+            self.assertEqual(q*7+(alpha-1)*k-old_value, F(lost))
+
+    def test_initial_income_choice(self):
+        paid = F(".12")
+        qnet = F("1.2")-F(".16")
+        for e in map(F, [".01", ".02", ".035"]):
+            pre = qnet-paid-1
+            later = qnet-paid-F(".01")
+            ordinary = F(".94")-1-min(e, F(".04"))
+            self.assertGreater(later, F(".84"))
+            self.assertLess(later, F(".94"))
+            self.assertEqual(pre >= ordinary, e >= F(".02"))
+            self.assertEqual(pre <= ordinary, e <= F(".02"))
+        for work, feasible in [(49, True), (50, False)]:
+            premium = F(".9")*(16+F(work, 2))-35
+            self.assertGreater(premium, F("1.20") + F(".14") + F(".01"))
+            self.assertEqual(premium <= F("1.20") + F(".14") + F(".30"), feasible)

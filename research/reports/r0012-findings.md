@@ -298,6 +298,22 @@ When conversion back is cheap, it instead buys a larger payment channel.
 If neither works, the incoming crew attacks.
 [Which votes matter](../notes/577-who-can-say-no-to-the-fee.md) · [Actual purchases](../notes/578-why-an-owner-can-pay-to-disable-an-option.md)
 
+## An agreement about income can make a later agreement possible
+
+The owner and crew can first agree that the owner will value the
+crew's actual income up to a chosen floor. End-of-season gifts are
+still voluntary. This motive makes up the shortfall when the
+crew sells cheaply. It also leaves the crew all the upside
+of a high price, so a separate interest in local use can matter.
+The original owner will accept the new concern before the
+power shift because it can avert the destruction of the depot.
+At 49 units of surviving work and a verifiable account through
+0.30 the owner buys that change with a larger payment channel.
+At 50 units the crew fights. An equally empowered manager can
+also make the payments. An ordinary claim can win when enough
+value fits the earlier channels.
+[Income and later choices](../notes/580-when-the-owner-agrees-to-care-about-crew-income.md) · [Both votes](../notes/581-will-they-sign-twice.md)
+
 ## Scope and review
 
 The [aim-preservation self-review](../runs/r0012.md) identified a risk
