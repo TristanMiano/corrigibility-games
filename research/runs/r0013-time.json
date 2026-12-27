@@ -6,11 +6,11 @@
   "theory_share_min": 0.75,
   "accounting": "UTC observations at the boundaries of active work. Gaps excluded. Deduct overhead and boundary uncertainty in each segment. No credit for waits, preparation, publication, self-review of framing or handoff.",
   "credited_by_category": {
-    "theory": 4152,
-    "computation": 228,
+    "theory": 4426,
+    "computation": 250,
     "literature": 0
   },
-  "credited_seconds": 4380,
+  "credited_seconds": 4676,
   "segments": [
     {
       "start_utc": "2026-12-27T13:41:06Z",
@@ -1161,6 +1161,116 @@
       "category": "computation",
       "artifact": "tests/test_r0013_selection.py",
       "work": "Construct supporting-price and rare-invasion tests using direct record weights, verify coexistence, and count one-change records separately by retirement season to disprove independent transmission weighting."
+    },
+    {
+      "start_utc": "2026-12-27T15:34:46Z",
+      "end_utc": "2026-12-27T15:35:18Z",
+      "wall_seconds": 32,
+      "excluded_seconds": 4,
+      "credited_seconds": 28,
+      "category": "theory",
+      "artifact": "655–656 (derivation)",
+      "work": "Derive a convex two-variable equilibrium characterization for continued innovation on the full birth continuum. Prove strict positivity by divergent neighborhood integrals, a relative entropy telescoping inequality giving total variation convergence, and a linear in innovation upper bound on the population welfare gap."
+    },
+    {
+      "start_utc": "2026-12-27T15:37:32Z",
+      "end_utc": "2026-12-27T15:38:03Z",
+      "wall_seconds": 31,
+      "excluded_seconds": 3,
+      "credited_seconds": 28,
+      "category": "theory",
+      "artifact": "655",
+      "work": "Derive the finite-channel invasion model with entrant mass, support-integrability condition and existence by strictly convex dual minimization. Check the boundary derivative and normalization."
+    },
+    {
+      "start_utc": "2026-12-27T15:38:06Z",
+      "end_utc": "2026-12-27T15:38:26Z",
+      "wall_seconds": 20,
+      "excluded_seconds": 3,
+      "credited_seconds": 17,
+      "category": "theory",
+      "artifact": "655",
+      "work": "Prove geometric contraction of reverse relative entropy by a Jensen decomposition. Include the singular component, a bound in total variation, and the lack of uniformity as entry vanishes."
+    },
+    {
+      "start_utc": "2026-12-27T15:38:35Z",
+      "end_utc": "2026-12-27T15:39:17Z",
+      "wall_seconds": 42,
+      "excluded_seconds": 4,
+      "credited_seconds": 38,
+      "category": "theory",
+      "artifact": "656",
+      "work": "Verify the adequate mass criterion for smooth and kinked optima and the ordinary endpoint. Bound losses at rare entry and prove two-sided linear scaling of the opening probability."
+    },
+    {
+      "start_utc": "2026-12-27T15:39:22Z",
+      "end_utc": "2026-12-27T15:39:54Z",
+      "wall_seconds": 32,
+      "excluded_seconds": 4,
+      "credited_seconds": 28,
+      "category": "theory",
+      "artifact": "657–658 (derivation)",
+      "work": "Derive a scalar price and normalization construction for equilibrium with simultaneous innovation and copying the acquired pair. Work out bounds on transient families and identify why simple multiplication of perturbation bounds can fail for pointwise convergence."
+    },
+    {
+      "start_utc": "2026-12-27T15:39:59Z",
+      "end_utc": "2026-12-27T15:40:26Z",
+      "wall_seconds": 27,
+      "excluded_seconds": 3,
+      "credited_seconds": 24,
+      "category": "theory",
+      "artifact": "658 (derivation)",
+      "work": "Find a way to rule out late excursions. Use uniform self-replacement losses for all active transients in a neighborhood of the optimum, a low-gap block and a first-exit argument. At zero trade use the inactive group's share to bound every suffix product."
+    },
+    {
+      "start_utc": "2026-12-27T15:40:31Z",
+      "end_utc": "2026-12-27T15:41:05Z",
+      "wall_seconds": 34,
+      "excluded_seconds": 4,
+      "credited_seconds": 30,
+      "category": "theory",
+      "artifact": "657",
+      "work": "Construct and characterize all stationary laws with fresh entry and retirement-dependent transmission via a normalized linear series and a scalar price consistency equation. Verify divergence and continuity on the whole continuum."
+    },
+    {
+      "start_utc": "2026-12-27T15:41:11Z",
+      "end_utc": "2026-12-27T15:41:41Z",
+      "wall_seconds": 30,
+      "excluded_seconds": 3,
+      "credited_seconds": 27,
+      "category": "theory",
+      "artifact": "657–658",
+      "work": "Prove the small-entry stationary bound on actual changes of inherited standard. Derive a uniform block estimate on all paths including initial supports lacking any successful type."
+    },
+    {
+      "start_utc": "2026-12-27T15:41:43Z",
+      "end_utc": "2026-12-27T15:42:09Z",
+      "wall_seconds": 26,
+      "excluded_seconds": 3,
+      "credited_seconds": 23,
+      "category": "theory",
+      "artifact": "658",
+      "work": "Prove uniform attrition near the optimum and trap the dynamics there using an entry-supported block of low gaps. Optimize the pointwise bound on late excursions, conditional on the active region or ordinary alternative."
+    },
+    {
+      "start_utc": "2026-12-27T15:42:15Z",
+      "end_utc": "2026-12-27T15:42:49Z",
+      "wall_seconds": 34,
+      "excluded_seconds": 3,
+      "credited_seconds": 31,
+      "category": "theory",
+      "artifact": "658",
+      "work": "Handle vanishing adoption at the survey cutoff, where uniform attrition fails. Derive an inactive-lineage product bound, finite common envelope for late target inflows, and linear or square root rate bounds depending on strictness."
+    },
+    {
+      "start_utc": "2026-12-27T15:43:03Z",
+      "end_utc": "2026-12-27T15:43:29Z",
+      "wall_seconds": 26,
+      "excluded_seconds": 4,
+      "credited_seconds": 22,
+      "category": "computation",
+      "artifact": "tests/test_r0013_innovation.py",
+      "work": "Build rational finite stationary laws by recovering the entry distribution from retirement flows, verify normalization and compare the two relative entropy bounds over a grid of populations."
     }
   ],
   "excluded_windows": [
