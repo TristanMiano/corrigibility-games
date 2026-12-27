@@ -325,3 +325,68 @@ class JointReservations(unittest.TestCase):
             self.assertEqual(w-F(".79")*gamma, max(values))
             self.assertEqual(values[0] == values[1], g == G0)
             self.assertEqual(values[1] == values[2], g == G1)
+
+
+class LateAuthorization(unittest.TestCase):
+    def test_public_scores(self):
+        theta = (F(".79")-X)/(PRIOR-X)
+        self.assertEqual(theta, F(433, 1040))
+        for e, g_star, nu_max, gap in [
+            (0, F(28331, 237600), F(1893, 4160), F(".043")),
+            (F(".05"), F(3119, 26400), F(2101, 4160), F(".043")),
+        ]:
+            a, c = A-e, C-e*X
+            for g in [0, g_star, F(".12003125"), F(".1225"), F(".4")]:
+                b = max(F("1.57")-g, F("1.4475"))-e*PRIOR
+                nu = (a-b)/PRIOR if g <= g_star else (c-b)/(PRIOR-X)
+                score = b+nu*PRIOR
+                self.assertLessEqual(nu, nu_max)
+                self.assertGreaterEqual(score, max(a, c+nu*X))
+                self.assertEqual(score == a == c+nu*X, g == g_star)
+                self.assertGreater(score-(a+nu-F(".35")), gap)
+                self.assertLess(OPTIONS-e+nu, F(383, 320))
+                value = ((a+79*b)/80 if g <= g_star else theta*b+(1-theta)*c)
+                self.assertEqual(value, score-F(".79")*nu)
+                if not e:
+                    benefit = value-max(F("1.57")-g, F("1.44996875"))
+                    self.assertTrue(F(".00115625") <= benefit < F(".004"))
+
+    def test_right_of_refusal(self):
+        t = F(".90")
+        e = Q[0]*F("9.95")
+        self.assertGreater(e, max(t*F("6.45"), 9*Q[0]+(Q[0]+(1-Q[0])*t)*F(".45")))
+        self.assertEqual(t*F("6.45")+(1-t)*(F("5.67")-F(".576")*F("6.4625"))-e,
+                         F(".02976"))
+        g = F(".11875")
+        d = (A+79*(F("1.57")-g))/80
+        j = (433*(F("1.53")-g)+607*(C-X*F(".05")))/1040
+        self.assertEqual(d-j, F(4137, 104000))
+        self.assertEqual(d-j-F(".79")*F(".05"), F(29, 104000))
+        self.assertGreater(min(d-F("1.45125"), j-F("1.41125")), F(".001"))
+
+    def test_hidden_price_draw(self):
+        m, n, tau = F(6, 13), F(62, 69), F(".79")
+        for e, g_star, end, benefit in [
+            (0, F(137, 2800), F(2487, 2720), F(111, 32000)),
+            (F(".05"), F(11, 200), F(2623, 2720), F(159, 70400)),
+        ]:
+            a, r = A-e, F("1.8")-e
+            b = F("1.57")-PRIOR*e
+            nu0, nu1 = F(".65")*r/F("2.8"), F("3.45")-r
+            self.assertEqual(b+(PRIOR-m)*nu0-a, g_star)
+            self.assertEqual((b-a+r*(1-n))/(n-PRIOR), end)
+            self.assertTrue(end < nu1)
+            self.assertGreater(a-C, (PRIOR-m)*nu0)
+            for z in [m, tau, n]:
+                h = (F(".65")*z-F(".30"))/F("2.8")
+                self.assertTrue(0 <= h <= 1-z)
+                self.assertEqual(h == 1-z, z == n)
+                self.assertTrue(F(".75") <= (F(".55")+e*(1-h))/F(".65") <= 1)
+                self.assertEqual(a-r*h+z*nu0, a+m*nu0)
+            for nu in [0, nu0/2, nu0, end, nu1, 2]:
+                delta = min(nu/F(".65"), (nu+r)/F("3.45"), F(1))
+                upper = max(F(".3")*delta, nu-F(".35")*delta, -r+F("3.1")*delta)
+                self.assertEqual(upper, max(m*nu, n*nu-r*(1-n), nu-F(".35")))
+            net = b-F(".05")
+            late = max(a-(tau-m)*nu0, (13*a+427*net)/440)
+            self.assertEqual(late-(a+79*net)/80, benefit)

@@ -2775,12 +2775,182 @@
       "category": "computation",
       "artifact": "600\u2013601",
       "work": "Construct exact tests for the four booking choices, the report endpoints, date of assignment, two full approval schedules, price breakpoints and uniform inequalities against unreserved and revocable alternatives."
+    },
+    {
+      "start_utc": "2026-12-27T02:47:44Z",
+      "end_utc": "2026-12-27T02:48:39Z",
+      "wall_seconds": 55,
+      "excluded_seconds": 6,
+      "credited_seconds": 49,
+      "category": "theory",
+      "artifact": "602",
+      "work": "Design a post-report double veto with secured local activation and separate product alternatives. Derive the first grant frontier for public dispatch and compare its shadow value with the untested reserved and filtered unreserved procedures."
+    },
+    {
+      "start_utc": "2026-12-27T02:48:46Z",
+      "end_utc": "2026-12-27T02:49:21Z",
+      "wall_seconds": 35,
+      "excluded_seconds": 3,
+      "credited_seconds": 32,
+      "category": "theory",
+      "artifact": "602",
+      "work": "Solve the resulting piecewise frontier with one binding grant, the threshold for paying a separate draw cost and the changed probabilities of commission. Bound combined ordinary and unbound offers and public high arms under later vetoes."
+    },
+    {
+      "start_utc": "2026-12-27T02:49:32Z",
+      "end_utc": "2026-12-27T02:50:12Z",
+      "wall_seconds": 40,
+      "excluded_seconds": 4,
+      "credited_seconds": 36,
+      "category": "theory",
+      "artifact": "602",
+      "work": "Formalize two late keys at the actual information boundary and implement both optima (171) using cell-by-cell participation, the original crew compensation and activation frequencies at each instrument."
+    },
+    {
+      "start_utc": "2026-12-27T02:50:25Z",
+      "end_utc": "2026-12-27T02:51:07Z",
+      "wall_seconds": 42,
+      "excluded_seconds": 3,
+      "credited_seconds": 39,
+      "category": "theory",
+      "artifact": "602",
+      "work": "Prove the grant-support envelope (172) for arbitrary public order lotteries, booking choices and filtered tests after the late veto. Bound the master right value at each price kink and inspect the offices\u2019 own incentives."
+    },
+    {
+      "start_utc": "2026-12-27T02:51:12Z",
+      "end_utc": "2026-12-27T02:51:48Z",
+      "wall_seconds": 36,
+      "excluded_seconds": 3,
+      "credited_seconds": 33,
+      "category": "theory",
+      "artifact": "603",
+      "work": "Separate council vetoes and calculate second-office free access to the first option after refusal. Identify the strategic one-slot exception through license expiry, and bound its gain by the lost sales needed to change the refusal offer."
+    },
+    {
+      "start_utc": "2026-12-27T02:51:52Z",
+      "end_utc": "2026-12-27T02:52:27Z",
+      "wall_seconds": 35,
+      "excluded_seconds": 3,
+      "credited_seconds": 32,
+      "category": "theory",
+      "artifact": "603",
+      "work": "Reprice dispatch and both changed arms net of office 2's benefit from refusal. Derive the modified first-constraint multipliers and confirm the reverse order has a credible decline by the paired claimant after the second office leaves."
+    },
+    {
+      "start_utc": "2026-12-27T02:52:45Z",
+      "end_utc": "2026-12-27T02:53:38Z",
+      "wall_seconds": 53,
+      "excluded_seconds": 6,
+      "credited_seconds": 47,
+      "category": "theory",
+      "artifact": "603",
+      "work": "Define individual late release, prove the different incentives in reverse order, and exhibit an implemented exception to automatic provision after the second refusal at a feasible posterior of .90."
+    },
+    {
+      "start_utc": "2026-12-27T02:53:44Z",
+      "end_utc": "2026-12-27T02:54:23Z",
+      "wall_seconds": 39,
+      "excluded_seconds": 4,
+      "credited_seconds": 35,
+      "category": "theory",
+      "artifact": "603",
+      "work": "Solve for optimal draws under independent opt-out, derive the survival of the other job at t at least .95, and bound any profitable use of expiry to remove that residual, including random choices of the jobs submitted."
+    },
+    {
+      "start_utc": "2026-12-27T02:54:31Z",
+      "end_utc": "2026-12-27T02:55:10Z",
+      "wall_seconds": 39,
+      "excluded_seconds": 3,
+      "credited_seconds": 36,
+      "category": "theory",
+      "artifact": "603",
+      "work": "Complete the revised unbooked and common booking score bound, compute the transition and opposite preferences over sequencing. Calculate actual buyout and prior settlement room and check priority payments against the threshold of the second trustee."
+    },
+    {
+      "start_utc": "2026-12-27T02:55:24Z",
+      "end_utc": "2026-12-27T02:55:59Z",
+      "wall_seconds": 35,
+      "excluded_seconds": 4,
+      "credited_seconds": 31,
+      "category": "theory",
+      "artifact": "603",
+      "work": "Solve purchase, sale and early waiver at a booking price between the thresholds. Verify commercial commissions still beat fixed terms, party-by-party award accounting remains valid after transfers, and price the commitment to close the booking window."
+    },
+    {
+      "start_utc": "2026-12-27T02:56:03Z",
+      "end_utc": "2026-12-27T02:56:45Z",
+      "wall_seconds": 42,
+      "excluded_seconds": 3,
+      "credited_seconds": 39,
+      "category": "theory",
+      "artifact": "604",
+      "work": "Test a permitted ordinary retail draw held until after both invoices. A first estimate charged only physical loss, but losing a high quote also destroys willingness to pay, permitting more low-price discounts. Derive the corrected marginal grant cost of 1.8 times .65 divided by 2.8 and a new standby threshold."
+    },
+    {
+      "start_utc": "2026-12-27T02:56:49Z",
+      "end_utc": "2026-12-27T02:57:19Z",
+      "wall_seconds": 30,
+      "excluded_seconds": 4,
+      "credited_seconds": 26,
+      "category": "theory",
+      "artifact": "604",
+      "work": "Calculate the incentive effects of a late ordinary price lottery in both approval orders, an explicit extra-user-price arm and charges and support constraints for arbitrary public bills. Identify the award-rate interval above the fit limit."
+    },
+    {
+      "start_utc": "2026-12-27T02:57:31Z",
+      "end_utc": "2026-12-27T02:58:12Z",
+      "wall_seconds": 41,
+      "excluded_seconds": 4,
+      "credited_seconds": 37,
+      "category": "theory",
+      "artifact": "604",
+      "work": "Construct the complete ordinary score support for trustee pressure through one. Debit a fraction of real first surplus to cover adequate high prices and omitted first orders. Derive the two kinks and the upper hull with successful-fallback grants even beyond .8."
+    },
+    {
+      "start_utc": "2026-12-27T02:58:19Z",
+      "end_utc": "2026-12-27T02:59:02Z",
+      "wall_seconds": 43,
+      "excluded_seconds": 3,
+      "credited_seconds": 40,
+      "category": "theory",
+      "artifact": "604",
+      "work": "Specify the new information date, joint and ordered authorization rules, physical price draw and active method frequencies. Solve the coverage interpolation including a 0.85 example exceeding fit probability."
+    },
+    {
+      "start_utc": "2026-12-27T02:59:09Z",
+      "end_utc": "2026-12-27T02:59:48Z",
+      "wall_seconds": 39,
+      "excluded_seconds": 3,
+      "credited_seconds": 36,
+      "category": "theory",
+      "artifact": "604",
+      "work": "Implement the full ordinary boundary, derive commands, new awards and total holdings, and prove (177) for both authorization orders using only actual interim votes. Test both inadequate and adequate high first prices."
+    },
+    {
+      "start_utc": "2026-12-27T03:00:00Z",
+      "end_utc": "2026-12-27T03:00:39Z",
+      "wall_seconds": 39,
+      "excluded_seconds": 5,
+      "credited_seconds": 34,
+      "category": "theory",
+      "artifact": "604",
+      "work": "Finish the coverage proof across unreserved, reserved and hybrid arms. Solve the implementation purchase versus the respective public lotteries, and the exact region where approval order changes willingness to buy the authority."
+    },
+    {
+      "start_utc": "2026-12-27T03:02:20Z",
+      "end_utc": "2026-12-27T03:02:49Z",
+      "wall_seconds": 29,
+      "excluded_seconds": 4,
+      "credited_seconds": 25,
+      "category": "computation",
+      "artifact": "602\u2013604",
+      "work": "Check the endpoint multipliers for the two public procedures, the commercial exception, release prices and the whole delayed-price supporting envelope by exact rational tests."
     }
   ],
   "credited_by_category": {
-    "theory": 11028,
-    "computation": 597,
+    "theory": 11610,
+    "computation": 622,
     "literature": 161
   },
-  "credited_seconds": 11786
+  "credited_seconds": 12393
 }

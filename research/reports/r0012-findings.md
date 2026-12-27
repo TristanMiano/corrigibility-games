@@ -380,6 +380,8 @@ At an earlier power shift, even a limit on both prices needs a credible decision
 
 With two different grant votes and a shared licensing menu, either institution can be the only one receiving a reserved fallback. When a common booking covers both sites, the optimal agreement changes at booking prices near 0.09759 and 0.11799. Below the first threshold, the parties sometimes pay for the raw test solely to choose an invoice that the first trustee will approve often enough. The same jobs would be offered to the same users on both readings. [Separate windows](../notes/600-which-second-window-generates-a-real-award.md) · [One common reservation](../notes/601-when-both-slots-are-available-at-one-price.md)
 
+When each site can refuse its bill after the report, a second vote changes the mixture. At a booking price of 0.05, allowing a retail price draw after that vote can let ordinary dispatch serve the entire agreement. If the second office can decline last and keep the first option, the owner still wants to commission the two operating interests on about 97% of jobs. [Joint key](notes/602-when-users-can-refuse-a-bill-after-the-report.md) · [Separate keys](notes/603-which-office-wants-to-approve-last.md) · [Delayed price](notes/604-when-users-vote-before-the-retail-price-is-drawn.md)
+
 ## Scope and review
 
 The [aim-preservation self-review](../runs/r0012.md) identified a risk
