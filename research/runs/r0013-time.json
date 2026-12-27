@@ -6,11 +6,11 @@
   "theory_share_min": 0.75,
   "accounting": "UTC observations at the boundaries of active work. Gaps excluded. Deduct overhead and boundary uncertainty in each segment. No credit for waits, preparation, publication, self-review of framing or handoff.",
   "credited_by_category": {
-    "theory": 9488,
-    "computation": 537,
+    "theory": 9735,
+    "computation": 580,
     "literature": 102
   },
-  "credited_seconds": 10127,
+  "credited_seconds": 10417,
   "segments": [
     {
       "start_utc": "2026-12-27T13:41:06Z",
@@ -3861,6 +3861,286 @@
       "category": "computation",
       "artifact": "test_r0013_projects.py",
       "work": "Check operating and failed-change values at conditional targets and the entire limited diagonal grid, including the optional expense and changed job threshold."
+    },
+    {
+      "start_utc": "2026-12-27T18:14:48Z",
+      "end_utc": "2026-12-27T18:15:08Z",
+      "wall_seconds": 20,
+      "excluded_seconds": 5,
+      "credited_seconds": 15,
+      "category": "theory",
+      "artifact": "635–643",
+      "work": "Audit capacity diversion, optimality of role-dependent schedules, and timing of interruption and preemption. Verify which executive commitment the two-party teaching and worker veto bounds require."
+    },
+    {
+      "start_utc": "2026-12-27T18:15:34Z",
+      "end_utc": "2026-12-27T18:15:44Z",
+      "wall_seconds": 10,
+      "excluded_seconds": 3,
+      "credited_seconds": 7,
+      "category": "theory",
+      "artifact": "635",
+      "work": "Make precise which post-lesson deviations are excluded by the appointment mechanism, distinguishing control of the next vote from the earlier party's right to interrupt."
+    },
+    {
+      "start_utc": "2026-12-27T18:15:50Z",
+      "end_utc": "2026-12-27T18:16:04Z",
+      "wall_seconds": 14,
+      "excluded_seconds": 3,
+      "credited_seconds": 11,
+      "category": "theory",
+      "artifact": "727",
+      "work": "Specify a real post-instruction amendment opportunity over the same production and preferences. Identify the decision maker, observable timing, review technology, and costs feasible within the physical margins."
+    },
+    {
+      "start_utc": "2026-12-27T18:16:10Z",
+      "end_utc": "2026-12-27T18:16:20Z",
+      "wall_seconds": 10,
+      "excluded_seconds": 3,
+      "credited_seconds": 7,
+      "category": "theory",
+      "artifact": "727",
+      "work": "Derive the actual review payoff using the first operative service weight. Check whether a below-unit choice, which would withhold all service, can dominate or regain consent through adjustment."
+    },
+    {
+      "start_utc": "2026-12-27T18:16:23Z",
+      "end_utc": "2026-12-27T18:16:38Z",
+      "wall_seconds": 15,
+      "excluded_seconds": 3,
+      "credited_seconds": 12,
+      "category": "theory",
+      "artifact": "727",
+      "work": "Solve the revision problem globally by differentiating the project-rent function. Establish a single interior maximum of paid-review incentives and distinguish the high-weight region of permanent retention."
+    },
+    {
+      "start_utc": "2026-12-27T18:16:43Z",
+      "end_utc": "2026-12-27T18:16:49Z",
+      "wall_seconds": 6,
+      "excluded_seconds": 3,
+      "credited_seconds": 3,
+      "category": "theory",
+      "artifact": "727",
+      "work": "Compute the two review-price thresholds at the teacher's consent level. Check potential incentive reversals and the cost comparison with the standing ordinary order."
+    },
+    {
+      "start_utc": "2026-12-27T18:16:52Z",
+      "end_utc": "2026-12-27T18:17:04Z",
+      "wall_seconds": 12,
+      "excluded_seconds": 3,
+      "credited_seconds": 9,
+      "category": "theory",
+      "artifact": "728",
+      "work": "State and calculate the deterministic three-region result for negotiated teaching, subsequent unilateral relaxation and worker-serving changes, with explicit boundary conventions."
+    },
+    {
+      "start_utc": "2026-12-27T18:17:08Z",
+      "end_utc": "2026-12-27T18:17:24Z",
+      "wall_seconds": 16,
+      "excluded_seconds": 3,
+      "credited_seconds": 13,
+      "category": "theory",
+      "artifact": "728",
+      "work": "Prove necessity of retention or an interior prior-optimum preimage for every feasible deterministic launch. Calculate all distinct actual changes under the current objective and the gain from the intermediate revision."
+    },
+    {
+      "start_utc": "2026-12-27T18:17:35Z",
+      "end_utc": "2026-12-27T18:17:42Z",
+      "wall_seconds": 7,
+      "excluded_seconds": 3,
+      "credited_seconds": 4,
+      "category": "theory",
+      "artifact": "728",
+      "work": "Make the teacher vote strict by an explicit discrete menu retaining the exact preferred revisions. Check the three price regions by backward induction over all admissible initial weights."
+    },
+    {
+      "start_utc": "2026-12-27T18:17:45Z",
+      "end_utc": "2026-12-27T18:18:04Z",
+      "wall_seconds": 19,
+      "excluded_seconds": 3,
+      "credited_seconds": 16,
+      "category": "theory",
+      "artifact": "729",
+      "work": "Abstract the price split as a theorem on an endogenous production frontier. Verify the derivative, monotone operating increments and fixed-price requirements against the worker response in 727."
+    },
+    {
+      "start_utc": "2026-12-27T18:18:07Z",
+      "end_utc": "2026-12-27T18:18:20Z",
+      "wall_seconds": 13,
+      "excluded_seconds": 3,
+      "credited_seconds": 10,
+      "category": "theory",
+      "artifact": "729",
+      "work": "Prove the unique prior weight implementing a desired positive displacement through revision. Derive the first price as a supporting-line intercept and show strict growth without a second derivative."
+    },
+    {
+      "start_utc": "2026-12-27T18:18:22Z",
+      "end_utc": "2026-12-27T18:18:44Z",
+      "wall_seconds": 22,
+      "excluded_seconds": 3,
+      "credited_seconds": 19,
+      "category": "theory",
+      "artifact": "729",
+      "work": "Prove the counterpart retention-price test and unique crossing. Derive the initial student's selection and cases with valuable full service even when no later bargains are feasible. Test lottery repairs via the two tangent prices."
+    },
+    {
+      "start_utc": "2026-12-27T18:18:46Z",
+      "end_utc": "2026-12-27T18:19:00Z",
+      "wall_seconds": 14,
+      "excluded_seconds": 3,
+      "credited_seconds": 11,
+      "category": "theory",
+      "artifact": "729",
+      "work": "Derive the prospective concave envelope of the two available review branches under ex ante teacher consent, including the nonattainment problem at review indifference."
+    },
+    {
+      "start_utc": "2026-12-27T18:19:04Z",
+      "end_utc": "2026-12-27T18:19:17Z",
+      "wall_seconds": 13,
+      "excluded_seconds": 3,
+      "credited_seconds": 10,
+      "category": "computation",
+      "artifact": "729",
+      "work": "Numerically solve the two tangency equations, bracketing the regions with all, partial and no changes at the post-lesson appointment under ex ante proposals."
+    },
+    {
+      "start_utc": "2026-12-27T18:19:24Z",
+      "end_utc": "2026-12-27T18:19:41Z",
+      "wall_seconds": 17,
+      "excluded_seconds": 3,
+      "credited_seconds": 14,
+      "category": "theory",
+      "artifact": "730",
+      "work": "Describe the exhaustive launch opportunity set with voluntary post-draw review, teacher participation in expectation and unchanged-goal realizations receiving the fee saving."
+    },
+    {
+      "start_utc": "2026-12-27T18:19:43Z",
+      "end_utc": "2026-12-27T18:19:54Z",
+      "wall_seconds": 11,
+      "excluded_seconds": 3,
+      "credited_seconds": 8,
+      "category": "theory",
+      "artifact": "730",
+      "work": "Construct the optimal retention-only lottery, prove participation, and uniformly exclude the unchanged initial holder using slope and intercept comparisons at the actual fee."
+    },
+    {
+      "start_utc": "2026-12-27T18:19:56Z",
+      "end_utc": "2026-12-27T18:20:07Z",
+      "wall_seconds": 11,
+      "excluded_seconds": 3,
+      "credited_seconds": 8,
+      "category": "theory",
+      "artifact": "730",
+      "work": "Bound every paid-review point by a tangent and derive the unique threshold at which the retained lottery defeats all revising proposals. Resolve the unavailable tangent point on review ties."
+    },
+    {
+      "start_utc": "2026-12-27T18:20:11Z",
+      "end_utc": "2026-12-27T18:20:24Z",
+      "wall_seconds": 13,
+      "excluded_seconds": 3,
+      "credited_seconds": 10,
+      "category": "theory",
+      "artifact": "730",
+      "work": "Derive the two-point optimal agreement with endogenous later review. Prove uniqueness and ordering of the two critical prices and check the active criterion in each arm."
+    },
+    {
+      "start_utc": "2026-12-27T18:20:35Z",
+      "end_utc": "2026-12-27T18:20:45Z",
+      "wall_seconds": 10,
+      "excluded_seconds": 3,
+      "credited_seconds": 7,
+      "category": "theory",
+      "artifact": "730",
+      "work": "Prove monotone decline and a discontinuous loss of voluntary review in the intermediate range, determine its positive left limit and compare realized opening and later changes across prices."
+    },
+    {
+      "start_utc": "2026-12-27T18:20:54Z",
+      "end_utc": "2026-12-27T18:21:06Z",
+      "wall_seconds": 12,
+      "excluded_seconds": 3,
+      "credited_seconds": 9,
+      "category": "theory",
+      "artifact": "730",
+      "work": "Compute worker profit and student gain differences to locate strict cases for buying a safeguard and for a worker to pay to keep revision available."
+    },
+    {
+      "start_utc": "2026-12-27T18:21:11Z",
+      "end_utc": "2026-12-27T18:21:30Z",
+      "wall_seconds": 19,
+      "excluded_seconds": 3,
+      "credited_seconds": 16,
+      "category": "theory",
+      "artifact": "731",
+      "work": "Price voluntary suppression of an additional appointment while keeping client agreements available. Compare the unreviewed optimum over all lotteries and identify the required derivative correction for the partial-review range."
+    },
+    {
+      "start_utc": "2026-12-27T18:21:37Z",
+      "end_utc": "2026-12-27T18:21:49Z",
+      "wall_seconds": 12,
+      "excluded_seconds": 3,
+      "credited_seconds": 9,
+      "category": "theory",
+      "artifact": "731",
+      "work": "Differentiate the two-arm optimal value while allowing the retention boundary to move. Bound the positive value of loosening that boundary and prove the single peak in demand for protection."
+    },
+    {
+      "start_utc": "2026-12-27T18:21:51Z",
+      "end_utc": "2026-12-27T18:22:02Z",
+      "wall_seconds": 11,
+      "excluded_seconds": 3,
+      "credited_seconds": 8,
+      "category": "theory",
+      "artifact": "731",
+      "work": "Derive the curvature of effort and worker profit at fixed mean productive diversion. Establish the strict gains and lower mean search from a nonconstant review lottery."
+    },
+    {
+      "start_utc": "2026-12-27T18:22:05Z",
+      "end_utc": "2026-12-27T18:22:19Z",
+      "wall_seconds": 14,
+      "excluded_seconds": 3,
+      "credited_seconds": 11,
+      "category": "theory",
+      "artifact": "731",
+      "work": "Derive the exact interval for a prospective worker to cover the student's incentive to disable review. Verify that payment conditional on access leaves the later agreement problem unchanged."
+    },
+    {
+      "start_utc": "2026-12-27T18:22:33Z",
+      "end_utc": "2026-12-27T18:22:46Z",
+      "wall_seconds": 13,
+      "excluded_seconds": 3,
+      "credited_seconds": 10,
+      "category": "theory",
+      "artifact": "731",
+      "work": "Verify two strict worker-financed review comparisons at small but different gains, then test against a fully effective ordinary mandate charging one nonrefundable activation expense."
+    },
+    {
+      "start_utc": "2026-12-27T18:22:48Z",
+      "end_utc": "2026-12-27T18:23:07Z",
+      "wall_seconds": 19,
+      "excluded_seconds": 3,
+      "credited_seconds": 16,
+      "category": "computation",
+      "artifact": "test_r0013_review.py",
+      "work": "Set up exact bounds for effort, support slopes and both deterministic implementation prices. Verify the worker and teacher base probabilities and cost ordering."
+    },
+    {
+      "start_utc": "2026-12-27T18:23:10Z",
+      "end_utc": "2026-12-27T18:23:24Z",
+      "wall_seconds": 14,
+      "excluded_seconds": 3,
+      "credited_seconds": 11,
+      "category": "computation",
+      "artifact": "test_r0013_review.py",
+      "work": "Certify the two mixed-review critical prices and bound the selected weight, product and worker gain at the partial choice via monotone rational root comparisons."
+    },
+    {
+      "start_utc": "2026-12-27T18:23:28Z",
+      "end_utc": "2026-12-27T18:23:37Z",
+      "wall_seconds": 9,
+      "excluded_seconds": 3,
+      "credited_seconds": 6,
+      "category": "computation",
+      "artifact": "test_r0013_review.py",
+      "work": "Enclose the retained lottery and the full-order solution with rational bounds. Check both price reversals against the worker-financed and protected strategies."
     }
   ],
   "excluded_windows": [

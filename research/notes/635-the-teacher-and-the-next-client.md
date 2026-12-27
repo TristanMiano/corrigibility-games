@@ -271,3 +271,30 @@ one authorized later offer and no valuable
 unmodeled use for a released input are stronger
 restrictions. Better transfer and continued
 authority must be tested against this baseline.
+## Scope of the appointments
+
+Between the lesson handover and
+the last proposal there is no
+other public goal-setting appointment
+in 635–643. This includes the
+period just **before** the survey.
+The weight is inspected by the
+worker. A private intention to
+abandon service does not give
+the worker a different share.
+There is no hidden operative
+write before the vote, since
+the allocation controller can
+be set only at those handovers.
+A can still refuse a proposed
+second change and all parties
+retain their combat actions. B has withdrawal
+from the lesson and later physical
+interruption, but no veto on A's
+later vote unless the control
+it purchased actually entails it.
+The next comparison in 727 opens
+an extra decision **after** the
+teacher has spent its effort and
+solves again for what service
+weight either would initially want.
