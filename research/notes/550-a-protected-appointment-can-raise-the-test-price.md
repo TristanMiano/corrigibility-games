@@ -187,7 +187,7 @@ posterior calculation by an exclusive **selective** offer of royalty
 10 and fee zero. Conditional on keeping, it extracts $4.8$ instead
 of 4, and restored R declines. It dominates every other targeted
 offer. The common selective quote yields $4.2$ or $4.5$ with E.
-The inclusive low-price quote earns only $3.4$ and the best legacy
+The inclusive low-price quote earns only $3.4$ on the fixed feed of 547 and the best legacy
 choice is worse. Thus replace $A,S$ by $4.8$ and the relevant common
 return. No test can increase physical surplus over the old assignment
 in this branch. To specify continuations even for these offers, set

@@ -26,10 +26,10 @@ One paid order can assign either or both jobs. No
 other test can be obtained later by the same holder
 on the remaining hardware in this book.
 
-Set $v=a+d$, $x=10584/13465$. At the first solution
+Set $v=a+d$, $x=2376/3035$. At the first solution
 in (119), $x$ is the joint probability of an actual
 fit and a favorable announcement. This is smaller
-than $p$ by $188/13465$. Conditional on fit all
+than $p$ by $52/3035$. Conditional on fit all
 attempted changes remain. Conditional on a favorable
 report without fit, the processor still pays the
 inclusive license and posts the high price. A low
@@ -84,16 +84,16 @@ test when its net gain ties the untested proposal.
 For $v<383/320$ the upper test price against the
 untested changes alone simplifies to
 $$
- \kappa_*(v)=\frac{188}{13465}\left(\frac{383}{320}-v\right).
+ \kappa_*(v)=\frac{52}{3035}\left(\frac{383}{320}-v\right).
  \tag{122}
 $$
 The owner cannot justify a $.07$ direct H charge
 as in 558 even **with** the reporting device.
 At $a=.40,d=.05$ the threshold is approximately
-$.01043$. Let $\kappa=.005$ and $z=1.90$.
+$.01280$. Let $\kappa=.005$ and $z=1.90$.
 This is a proposed cost improvement for the precise
 reader, not the low-quality test at that price
-in 558. The filtered gain is $1.452928$ to six
+in 558. The filtered gain is $1.455297$ to six
 decimal places, the untested pair $1.4475$, the
 ordinary order $1.2625$. At $\kappa=.02$ O skips
 the reading. At $z=1.70$ and the same preferences
@@ -129,7 +129,7 @@ as follows. Decimals rounded at five places.
 | Proposal | Probability both command | Office 1 | Office 2 | Probability both adequate |
 | --- | ---: | ---: | ---: | ---: |
 | No reading | .87500 | 5.76000 | 5.96000 | .80000 |
-| Filtered | .86627 | 5.79909 | 5.99560 | .78604 |
+| Filtered | .86429 | 5.80797 | 6.00369 | .78287 |
 | Ordinary low order | 1 | 5.20000 | 5.45000 | 0 |
 
 The order could raise both awards by lowering the

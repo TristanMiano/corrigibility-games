@@ -106,19 +106,18 @@ uses $u_i$. In particular if the inclusive quote
 that attracts both R configurations is chosen, (39)
 and the local posterior thresholds before it require
 $$
- u_1\le r_1=29/32,\qquad u_2\le r_2=147/172 .
+ u_1\le r_1=11/12,\qquad u_2\le r_2=33/38 .
 $$
 These upper bounds use even the largest allowed O
-weight. If $t<11/16$, **neither** site can have a
+weight. If $t<3/8$, **neither** site can have a
 general option. For the inclusive quote the first
 bound on the O interest in 557 requires at least
-this probability at site 1 and $17/24$ at site 2.
+this probability at site 1 and $5/12$ at site 2.
 For the dedicated offer accepting K only, the best
 comparison with E throughout $\lambda\le4$ is at
-4 for $u_i\ge q_i$, and still loses there even at
-$u_i=11/16$. Below $q_i$ it loses already at
-$\lambda=0$ and then falls further relative to E.
-Legacy would select too.
+4 for $u_i\ge q_i$. In the relevant low range $u_i<3/8<q_i$,
+it loses already at $\lambda=0$ and then falls further relative
+to E. Legacy would select too.
 
 Write $m_i=7.5q_i,\ \ell_i=.5q_i,\ D_i=3-3.5q_i$
 for the selective E benchmark, the loss from using
@@ -164,7 +163,7 @@ the second region entirely.
 
 **Proof of the upper bound.** At $v=0$ a supporting
 line through $(l,0)$ and $(r,B_0(r))$ has slope
-$217511/107720$. It dominates $B$ on $[l,r]$ by
+$24587/12140$. It dominates $B$ on $[l,r]$ by
 convexity there: (118) sums maxima of affine functions
 on each interval between adjacent caps, and $B(l)=0$.
 On $[r,r_1]$ and $[r_1,h]$ the same reasoning requires
@@ -173,11 +172,11 @@ values with strict rational bounds displayed as decimals.
 
 | Posterior | $B(t)$ | Supporting line |
 | --- | ---: | ---: |
-| $r_1$ | $.7875+I_2(r)<1.437$ | $5097323/3447040>1.478$ |
-| $h$ | $J_1(h)+J_2(h)<1.572$ | $48636/29623>1.64$ |
+| $r_1$ | $1113/760<1.465$ | $43829/29136>1.504$ |
+| $h$ | $J_1(h)+J_2(h)<1.572$ | $76968/46739>1.64$ |
 At $v_*=383/320=.6125/l-2.325$ the corresponding
 line is $B_0(t)+v_* t$. This is nonnegative on
-$[l,h]$. Below $11/16$ both the realized product
+$[l,h]$. Below $3/8$ both the realized product
 increment and possible option increment are at
 most zero. Above that point $I_i(t)\ge0$ and it
 dominates both $I_i(\min(t,r_i))$ and $J_i(t)$.
@@ -187,17 +186,17 @@ term $vt$. For intermediate $v$ use the convex
 combination of the two upper lines. This interpolation
 is valid for **every** pair $(a,d)$ of given sum,
 because each option probability is bounded by
-$t$ and the upper bound is zero below $11/16$.
+$t$ and the upper bound is zero below $3/8$.
 Now average at the fixed mean $p$. This gives (119).
 
 **Attainment.** In the first region always report
 a positive raw result favorably. Send a favorable
 message also on exactly the fraction
 $$
- \frac{1753}{2693}
+ \frac{347}{607}
 $$
 of negative results, using an independent draw.
-Then the favorable mass is $12384/13465$. Its
+Then the favorable mass is $2736/3035$. Its
 posterior is $r$, and the posterior on the
 remaining messages is $l$. Both controllers at O
 use 4. At $l$ O sends each job to E. At $r$
@@ -225,7 +224,7 @@ which is already allowed in the upper bound. At the
 attaining informative design the firm can recover by
 recall at least
 $$
- (13230/13465)(.4+.625)>.12
+ (594/607)(.4+.625)>.12
 $$
 conditional on working, by accepting the same tariffs
 and selling selectively. The first factor is the

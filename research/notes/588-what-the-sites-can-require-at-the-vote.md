@@ -67,7 +67,7 @@ the retail sale, and a public relay from the common
 diagnostic as before. Let
 $$
  \tau=\max(\tau_1,\tau_2),\qquad
- \chi=383/320,\qquad x=10584/13465 .
+ \chi=383/320,\qquad x=2376/3035 .
 $$
 For $0<\tau\le p=.8$, the original proposer can
 obtain at most the following gain with negotiated
@@ -115,7 +115,7 @@ $$
 $$
 Indeed conditional on each posterior, $U$'s
 conditional probability is at most $t$ or zero
-below $11/16$, precisely the two bounds used
+below $3/8$, precisely the two bounds used
 there. The two extra option receipts are at
 most $vU$. Hence a test can improve on the
 untested value by at most $(p-\tau)(\chi-v)$

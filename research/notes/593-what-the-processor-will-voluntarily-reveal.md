@@ -67,9 +67,9 @@ protected controller here, with no new monetary
 principal able to dismiss it during disclosure.
 ## Which type sends a positive result?
 
-Let $M=12384/13465$ be the probability of a
-favorable message, $r=147/172$ the associated
-posterior and $\pi=207361/247680$ the conditional
+Let $M=2736/3035$ be the probability of a
+favorable message, $r=33/38$ the associated
+posterior and $\pi=46739/54720$ the conditional
 probability of a raw positive. Suppose only a
 positive is admissible. Conditional on a raw
 positive, let $x$ be the fraction of K that send.
@@ -82,8 +82,8 @@ $$
  \tag{135}
 $$
 The first increases and the second decreases.
-They meet at $r$ at $x_2=147/1900$. The first
-reaches $r_1=29/32$ at $x_1=29/228$.
+They meet at $r$ at $x_2=33/380$. The first
+reaches $r_1=11/12$ at $x_1=11/76$.
 An informed working sender trades $u$ against
 the decline in its operating value at the two
 posteriors. At any belief below $r$ the inclusive
@@ -112,25 +112,26 @@ ask the higher fee at the switching site.
   from sending and larger ones lose. On receipt
   O uses the dedicated price at 2 and chooses
   it with probability $(u-v_2)/v_1$ at 1.
-  Silence gives probability about $.847882$ of
+  Silence gives probability about $.861013$ of
   success, with both inclusive tariffs optimal.
   The report does convey information. But O's
   improvement over just using both I fees
   equals the chance of a report times
   $D_2(r_1)-I_2(r_1)$ in the **commercial**
-  notation of (38). This is less than $.38$
+  notation of (38). This is $55/144<.39$
   per report and cannot cover even $v_2$.
 * At $u>V$ both types strictly send all eligible
   results. The posterior pair is the raw $l,h$.
   The smallest such price is $1.65$.
   Neither of the two exact breakpoints is on
   the net price grid.
-Hence O buys full positive disclosure at the
-least strict price precisely at
+Even the lowest price of full positive disclosure
+leaves **negative** value before connection work:
 $$
- k_b<Q_*-\pi(1.65)\simeq .109777
+ Q_*-\pi(1.65)=-1638803/13132800\simeq-.12479 .
 $$
-with no purchase on equality. Permitting mixing
+Thus at this report O never buys the positive
+line for nonnegative cost. Permitting mixing
 on commercial ties ensured complete behavior at
 all price offers, including low prices the owner
 strictly prefers to skip. It is the changed fee
@@ -151,7 +152,7 @@ a failed installation. The cheapest cent covers
 the submission cost. Silence identifies a
 positive and full disclosure occurs at
 $$
- k_b<Q_*-(1-\pi)(.01)\simeq 1.48955 . \tag{136}
+ k_b<Q_*-(1-\pi)(.01)\simeq 1.28310 . \tag{136}
 $$
 If O may choose either channel at the same price,
 it prefers the negative channel whenever it
@@ -162,16 +163,16 @@ than a direct purchase of success credentials.
 If the negative is obtainable at no separate
 condition on any reported posterior $t$ that
 would induce both inclusive offers, the same
-incentive is bounded below by the right side of
-(136). In (131) the smallest gain less expected
-proof payments uses both weights at 4.
-Subtracting $.01(1-\pi(t))$ adds only
-$.01/(h-l)$ to the earlier negative slope,
-leaving it negative. For weights permitting
+incentive is bounded below by
+$Q_N(t)=Q_4(t)-.01(1-\pi(t))$. In (131) the
+smallest gain less expected proof payments
+uses both weights at 4. The slope of $Q_N$
+is $s+.01/(h-l)>0$, so the uniform lower
+bound is $Q_N(5/12)$, below (136). For weights permitting
 inclusivity at $t$, E still wins at $l$.
 Thus even changing the distribution of messages
 does not preserve simultaneous inclusion in a
-mixed cell below this cost. In a pure low or
+mixed cell when $k_b<Q_N(5/12)$. In a pure low or
 high cell the two I responses were never
 available together.
 ## Original settlement and choice of evidence line
@@ -189,8 +190,7 @@ $.76(2.4+a),.76(2.5+d)$. The R advance is
 $$
  .76(1+5/3)-q_b(b-.005)
 $$
-where $q_b=.77$ on a positive-proof line and
-$q_b=M-.77$ on the negative line. The latter
+where $q_b=M-.77$ on the chosen negative line. The latter
 counts only negative readings in the favorable
 public group. All these quantities are within
 the old participation reserves and positive.
@@ -215,9 +215,10 @@ probabilities could cause refusal at yet another
 stage. In the single-proposal book O therefore
 drops the exposed relay against the no-test
 option, unless it can remove the copy.
-For the negative token alone, this last conclusion
-holds over the full public reporting book whenever
-$k_b$ is below (136). Every mixed cell allowing
+For a positive-only line the original filtered offer remains
+available because O does not buy. For a negative token alone,
+the conclusion about dropping the test holds over the full
+public reporting book whenever $k_b<Q_N(5/12)$. Every mixed cell allowing
 simultaneous I pricing would instead be opened,
 and the posterior after opening is $l$ or $h$.
 The argument of 591 applies to every final law,
@@ -237,7 +238,7 @@ This does not assert the same optimization
 for all intermediate **positive-only** price
 schedules away from the favorable cell.
 
-With a negative token, the same reasoning applies
+Under that same low price for a negative token the argument applies
 to the $W$ bound of 592, even with the trustees.
 If an extra reading or a transmission occurs,
 its price to suppliers cancels, with work counted

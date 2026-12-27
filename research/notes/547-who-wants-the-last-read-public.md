@@ -40,6 +40,35 @@ In that comparison retain the current evaluating weight $\beta=1$
 for the deciding holder. An originally monetary principal controlling
 a manager's recall has a different test as in 541.
 
+## Which licenses reserve the input?
+
+Use the following extra timing restriction **in 547–556**.
+A zero-royalty port delivers a prepaid continuous input.
+On acceptance O must already supply the 2 packs before demand
+is known. An accepted port without a sale consumes those 2
+just as a sale does. A refused license consumes none. Positive
+royalties use a different port with the call from the retail meter,
+so a delivery costs 2 only on a sale, as in 532. Retail settlement
+and the chosen consumer project are unchanged. For example
+a processor buying a fixed feed can run on its own clock, whereas
+a pay-per-use valve waits for a metered order. Here the installed
+valve cannot issue a free pulse. This last restriction matters
+because at weight 1 **every** strictly positive royalty causes
+selective pricing. It is an assumption about available equipment,
+and it would be fragile if arbitrary small changes in the processor's
+goal could be purchased. No lost input comes out of R's funds.
+
+**Cost audit.** In the first calculation of this branch I charged
+the owner the full 2 even on an accepted zero-royalty port with
+no final purchase, without specifying that extra restriction.
+The table below and the test market built on it require the
+prepaid feed. They would not apply unchanged to the per-delivery
+baseline of 532. With on-demand input even at zero royalty, add
+$.8(1-t)$ to the middle entry. The resulting common offer can
+displace paid evidence. See [557](557-which-objective-makes-a-common-offer-optimal.md)
+for the general on-demand tariff and [595](595-who-would-buy-a-meter-for-the-free-port.md)
+for the original votes with a choice of both machines.
+
 ## What will O offer after an erasure?
 
 Write $t$ for O's posterior probability the weight is 1 after erasure.

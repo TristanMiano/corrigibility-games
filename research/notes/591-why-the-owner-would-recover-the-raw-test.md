@@ -61,7 +61,7 @@ posterior $h$ occurs with probability $\pi$.
 This expression is nonnegative by the possibility
 of ignoring the result.
 Suppose both inclusive offers are made without
-looking. This requires $17/24\le t\le147/172=r$.
+looking. This requires $5/12\le t\le33/38=r$.
 At $t$ both returns are given by I. Use E at $l$
 and dedicated pricing at $h$ as lower bounds
 on the first two returns. Thus a lower bound
@@ -69,7 +69,7 @@ on $Q(t)$ is the sum over $i$ of
 $$
  (1-\pi)q_i(7.5+\lambda_i)
  +\pi h(T_i-2+\lambda_i)
- -\{9q_i-2+[q_i+(1-q_i)t]\lambda_i\}.
+ -\{9q_i+[q_i+(1-q_i)t](\lambda_i-2)\}.
 $$
 The derivative in $\lambda_i$ is
 $-(1-\pi)(1-q_i)l-\pi q_i(1-h)<0$.
@@ -79,18 +79,23 @@ possible bound at this $t$ uses $\lambda_i=4$
 for both. It is exact on the entire stated
 interval by (38).
 At those weights the two slopes in $t$ are
-$-5399/14400$ and $12493/69120$. Their sum
-is negative. Therefore simultaneous inclusivity
-at *any* message of this experiment requires
+$6121/14400$ and $64333/69120$. Their sum $s$ is
+positive. The following **increasing** line gives the
+least price of recovery consistent with making both
+inclusive offers at $t$, for $5/12\le t\le r$:
 $$
- c\ \ge\ Q_*=
- \frac{1403131}{2476800}
- +\frac{10993063}{11888640}
- =\frac{88640459}{59443200}
- \simeq 1.49118. \tag{132}
+ Q_4(t)=\frac{28603}{24000}+s(t-.8),\qquad
+ Q_-=Q_4(5/12)=\frac{2787181}{4147200},\quad
+ Q_*=Q_4(r)=\frac{16869841}{13132800}.
+ \tag{132}
 $$
-At equality the filtered relay of 586 just works,
-since $t=r$ at a favorable message and $Q(l)=0$.
+At $c=Q_*\simeq1.28456$ the filtered relay of 586
+just works, since $t=r$ at a favorable message and
+$Q(l)=0$. At $c<Q_-\simeq.67206$ no simultaneous I
+cell can survive. At intermediate prices it matters
+which posterior the signers try to sustain. See
+[596](596-which-agreement-survives-another-look.md)
+for the full choice.
 The physical gain from still serving high types
 after an unsuccessful fitting is one reason why
 the original signers can prefer inclusive pricing. The later fee setter has both
@@ -101,10 +106,10 @@ more than pays for itself at the favorable
 message. This does not show that the original O
 would pay one pack to prevent recovery.
 
-## The best standalone test below this price
+## The best standalone test below the lower price
 
 Give the signers any one public relay in 586.
-Suppose $c<Q_*$. In every tested message,
+Suppose $c<Q_-$. In every tested message,
 either the log is reopened and the posterior
 becomes $l$ or $h$, or the two inclusive offers
 are unavailable together. In either case the
@@ -130,8 +135,8 @@ line $Z_0(t)=(285499/115200)(t-l)$.
 | $t$ | Maximum | $Z_0(t)$ |
 | --- | ---: | ---: |
 | $l$ | 0 | 0 |
-| $r$ | $7903/6880$ | $33428209/19814400$ |
-| $29/32$ | $191/128$ | $6690607/3686400$ |
+| $r$ | $473/380$ | $7534691/4377600$ |
+| $11/12$ | $47/30$ | $508933/276480$ |
 | $h$ | $12413/6160$ | $12413/6160$ |
 
 These are substitutions in eight affine bounds,

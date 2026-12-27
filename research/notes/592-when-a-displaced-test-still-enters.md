@@ -12,7 +12,7 @@ information and then recover it.
 
 ## Three arms suffice below the recovery price
 
-Take $c<Q_*$, with all other costs as in (126).
+Take $c<Q_-$, with all other costs as in (126).
 Keep the same activation and billing powers, in
 particular no billing on unreported fit or on
 private post-invoice recovery. Consider a draw
@@ -114,8 +114,8 @@ since there was no test.
 | Report posterior | Best combination in the bound | Maximum (130) | $Z$ |
 | --- | --- | ---: | ---: |
 | $l$ | 0,0 | 0 | 0 |
-| $r$ | 0,I | $4759/6880$ | $.72477$ to $.72478$ |
-| $29/32$ | I,D | $1429779/3399040$ | $.77970$ to $.77971$ |
+| $r$ | 0,I | $269/380$ | $.73943$ to $.73944$ |
+| $11/12$ | I,D | $102567/212440$ | $.79079$ to $.79080$ |
 | $h$ | D,D | $1416091/1635788$ | $1416091/1635788$ |
 | $.8$, untested | I,I | $Z(.8)-.005$ | $1416091/2124400$ |
 
@@ -145,26 +145,26 @@ and no recovery is required at the attaining
 charges. Consequently suppose a physical shutter
 over the archive can be bought **before the master
 offer is drawn** for price $j$, changing a smaller
-$c$ to $Q_*$ or greater. If both master solutions
+$c<Q_-$ to $Q_*$ or greater. If both master solutions
 beat other available procedures even after the
 smaller gain is used, O buys the shutter exactly
 when
 $$
  j<
- \frac{61149034289}{38680534000}
+ \frac{6466587883}{4082228000}
  -\frac{66997329}{42488000}
- \simeq .004021 . \tag{134}
+ \simeq .007230 . \tag{134}
 $$
 This holds at $r_0=.04$ and ordinary lottery
 fee $.04$ in the example. O purchases the
-shutter for $.003$, declines at $.005$ and
+shutter for $.003$, declines at $.008$ and
 on a tie. The protected arm gives office 1
 and its trustee the same expected reservation
 values and office 2 the same option-adjusted
 indifference. The chance of both options falls
-from about $.92333$ to $.91666$. The chance
+from about $.92333$ to $.91782$. The chance
 of actually attempting both changes rises from
-about $.34723$ to $.38949$. The protected
+about $.34723$ to $.37845$. The protected
 procedure can earn more and deliver **less**
 of a particular opportunity. A purchase only
 after learning which arm has been drawn would

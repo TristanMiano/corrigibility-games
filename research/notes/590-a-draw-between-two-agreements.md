@@ -67,11 +67,11 @@ product and option benefits less local implementation
 costs, excluding the master fee. Thus
 $$
  A=1.6625,\qquad
- C=\frac{85113}{67325}+.45x-.165
-   =\frac{782547}{538600},\qquad x=\frac{10584}{13465}.
+ C=\frac{19242}{15175}+.45x-.165
+   =\frac{176673}{121400},\qquad x=\frac{2376}{3035}.
 $$
 The probability of affordable service in C conditional
-on the favorable message is $r=147/172$. Reserve the
+on the favorable message is $r=33/38$. Reserve the
 letter $r_0$ for procedure expense.
 Let $w$ be the probability of A. To protect the
 first office on $.79$ of jobs, give it a $2.45$
@@ -85,9 +85,9 @@ $$
     =2.8[w+(1-w)x].
  \tag{126}
 $$
-The solution is $w=59037037/96701335$, about
-$.610509$. Thus the marked fraction of favorable C
-reports is exactly $337357/575424\in(0,1)$.
+The solution is $w=6343229/10205570$, about
+$.621546$. Thus the marked fraction of favorable C
+reports is exactly $74423/130896\in(0,1)$.
 No actual fit information beyond the public message
 is needed to choose the invoice. Office 2 can pay
 $2.55[w+(1-w)x]$ on every arm, strictly less
@@ -101,14 +101,14 @@ There is no R operating income under A. Other
 parties get their normal ties. The proposer gains
 $$
  w A+(1-w)C-r_0
- =\frac{61149034289}{38680534000}-r_0 .
+ =\frac{6466587883}{4082228000}-r_0 .
  \tag{127}
 $$
 This amount already accounts for the timing of
 the activation. For example a test is paid for
 only with probability $1-w$. The operating rights
 are available together with probability
-$w+(1-w)x\simeq.916664$. The probability of
+$w+(1-w)x\simeq.917825$. The probability of
 both adequate awards is $.79$. An attempted
 genuine pair occurs with probability $1-w$ in
 that implementation selection. Both changes
@@ -126,9 +126,9 @@ $$
  W=A-.35\delta+\gamma
    =C+\delta(3.10-2.8x). \tag{128}
 $$
-These are positive with $\delta=33185397/77361068$,
-$\gamma=126194809/386805340$ and
-$W=355592121/193402670$. For any plan let
+These are positive with $\delta=1660197/4082228$,
+$\gamma=12426323/40822280$ and
+$W=37241337/20411140$. For any plan let
 $J$ denote total seller and site gains under
 their original objectives, less all charges
 except $r_0$, and let $H_1$ be the first
@@ -225,7 +225,7 @@ for the last two categories can be smaller
 under hidden return to money. Increasing them
 up to the caps only raises the bound. Even
 the smallest slope for site 1 is $1.2$
-against the deduction $2.4\delta<1.03$.
+against the deduction $2.4\delta<.98$.
 Both other option and award terms increase
 weakly. Conditioning on any random choice
 among maximizing license quotes gives the
@@ -240,7 +240,7 @@ Within each interval the corresponding expression
 is affine plus a convex positive part. Thus $\Psi$
 is convex there. For the line
 $$
- Z(t)=\frac{832579139}{773610680}(t-l)
+ Z(t)=\frac{5940118}{5102785}(t-l)
 $$
 the endpoint checks are as follows. The table also
 includes the no-diagnostic point $p$.
@@ -248,17 +248,17 @@ includes the no-diagnostic point $p$.
 | Posterior | Maximizing choice | $\Psi$ | $Z-\Psi$ |
 | --- | --- | ---: | ---: |
 | $4/23$ | Neither low | 0 | 0 |
-| $147/172$ | I,I | .732627 | 0 |
-| $29/32$ | I,I | .760838 | $.02732$ to $.02733$ |
-| $76/77$ | D,D | .872770 | $.00230$ to $.00231$ |
-| $.8$ | I,I | .646612 | $.02719$ to $.02720$ |
+| $33/38$ | I,I | .808472 | 0 |
+| $11/12$ | I,I | .836375 | $.02825$ to $.02826$ |
+| $76/77$ | I,D | .927940 | $.01858$ to $.01859$ |
+| $.8$ | I,I | .696517 | $.03230$ to $.03231$ |
 
 Here D denotes the dedicated price giving $J_i$.
 The two equalities are exact. All entries follow
 by substituting the three local pairs into (130).
-For example at $h$ the dedicated comparison
-has both $y_i=h$ and the last positive part is
-$\gamma(h-r)$, while at $r$ it is zero.
+For example at $h$ the largest relaxed score uses
+$y_1=r_1,y_2=h$ and the last positive part is
+$\gamma(r_1-r)$, while at $r$ it is zero.
 The [fraction tests](../../tests/test_r0012_reports.py)
 check all nine at each point. The interpolation
 therefore establishes $\Psi(t)\le Z(t)$ everywhere
@@ -277,13 +277,13 @@ not treat a private posterior known only to R
 as pledgeable collateral.
 
 For example if the master procedure costs $.04$
-its net value is about $1.540874$, above the full
+its net value is about $1.544083$, above the full
 ordinary lottery at the same charge and above the
 single filtered offer. If an ordinary lottery remains
 available at $.04$, charging $.10$ for the master
 procedure instead leaves the ordinary one ahead.
 If the ordinary price rises to $.08$ as well, a
-master price above $1.58087358-1.44996875$
+master price above $1.58408298-1.44996875$
 favors the single filtered offering (compare the
 exact fraction for close calls). The right to sign
 a lottery before the actual fitting can therefore

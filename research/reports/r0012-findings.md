@@ -139,6 +139,13 @@ too expensive. [Visibility](../notes/547-who-wants-the-last-read-public.md)
 
 ## When a lab gets to set the price
 
+The following one-site testing examples assume a zero-royalty feed
+that ships on acceptance, even if the user walks away. That matters.
+With on-demand delivery even at zero royalty, the owner can skip
+the test and the original signers can gain 0.908. The owner pays
+up to 0.178 to switch that equipment in the worked spot market.
+[A meter for a free pulse](../notes/595-who-would-buy-a-meter-for-the-free-port.md)
+
 Suppose a new criterion reaches the controller only 89% of the time.
 Without a read the owner plays safe and only 60% of jobs are served.
 An accurate lab can enter, the owner pays for a favorable report and
@@ -353,7 +360,11 @@ A negative token can be obtained for a cent. This second
 chance to learn can make the owner drop the diagnostic from
 a fixed agreement and keep it in a lottery. The maximum
 price for removing the copy from the lottery in advance is
-about 0.00402. [Pricing the copy](../notes/592-when-a-displaced-test-still-enters.md) · [Voluntary evidence](../notes/593-what-the-processor-will-voluntarily-reveal.md)
+about 0.00723. [Pricing the copy](../notes/592-when-a-displaced-test-still-enters.md) · [Voluntary evidence](../notes/593-what-the-processor-will-voluntarily-reveal.md)
+
+At intermediate recovery prices a raw and a filtered test can
+both be used on different draws of the same agreement.
+[Three price ranges](../notes/596-which-agreement-survives-another-look.md)
 
 One subtlety matters for every source of replacement supply.
 An interest in the actual local measurement counts independent

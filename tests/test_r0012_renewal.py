@@ -579,19 +579,19 @@ class PrivateTestChoice(unittest.TestCase):
 class TwoReadings(unittest.TestCase):
     def test_common_weight_cap(self):
         for efficiency in (0, F(".5")):
-            for p in (F(".5"), F(".8"), F(".89"), F(".97"), F(17, 24), F(147, 172)):
+            for p in (F(".5"), F(".8"), F(".89"), F(".97"), F(5, 12), F(33, 38)):
                 possible = []
                 for q in Q:
                     ceiling = 4*q/(1-q)
                     price = {
-                        "both": 9*q-2+(q+(1-q)*p)*4,
+                        "both": 9*q+(q+(1-q)*p)*(4-2),
                         "active": p*(ceiling-2+4),
                         "other": q*(7+efficiency+4),
                         "legacy": F("4.5"),
                     }
                     possible.append(max(price.values()) == price["both"])
-                lower = F(17, 24) if efficiency else F(".5")
-                self.assertEqual(all(possible), lower <= p <= F(147, 172))
+                lower = F(5, 12) if efficiency else 0
+                self.assertEqual(all(possible), lower <= p <= F(33, 38))
 
     def test_information_bound(self):
         p = F(".8")

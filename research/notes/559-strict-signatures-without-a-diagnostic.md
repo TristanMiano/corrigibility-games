@@ -66,10 +66,10 @@ survives as long as it exceeds $(1+q_i)\delta$.
 
 | Market | Gap to selective | Gap to targeting only K |
 | --- | ---: | ---: |
-| 1 without E | .1600 | .544 |
-| 2 without E | .1500 | .256 |
-| 1 with E | .0520 | .616 |
-| 2 with E | .0175 | .331 |
+| 1 without E | .3200 | .704 |
+| 2 without E | .3000 | .406 |
+| 1 with E | .2120 | .776 |
+| 2 with E | .1675 | .481 |
 
 Thus the **maximizing** commercial quote on each site is inclusive.
 The best royalty may be positive. At every such optimum K pools

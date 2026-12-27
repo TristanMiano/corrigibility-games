@@ -12,7 +12,10 @@ separate jobs, conditional on adequate inputs.
 ## The price of a successful installation
 
 Consider one of the sites of [532](532-who-can-lower-the-renewal-price.md).
-Suppress its index and write
+Use **on-demand** transmission as in 532 for all tariffs, including
+zero royalties. This releases the prepaid-feed constraint of
+547–556. The owner spends $k$ only on an actual delivery.
+Suppress the site index and write
 $$
  M=L-c,\quad C=H-c,\quad T=q(H-L)/(1-q),\quad
  \beta=T-M>0 .
@@ -41,7 +44,7 @@ $$
  \begin{aligned}
  S&=q(C+\sigma-k+\lambda),\\
  D(t)&=t(T-k+\lambda),\\
- I(t)&=qC-k+[q+(1-q)t]\lambda,\\
+ I(t)&=qC+[q+(1-q)t](\lambda-k),\\
  P&=L-d+\lambda .
  \end{aligned}
 $$
@@ -55,7 +58,10 @@ can be omitted.
 **Proof.** At royalty zero, K values the completed pool at $T$
 and chooses it on the price tie. Z selects and values its sale
 at $qC$. The highest fee retaining both is $qC$, giving I, and
-the highest fee retaining just K is $T$, giving D. Positive royalties
+the highest fee retaining just K is $T$, giving D.
+For I the fee applies to both, but production and the bonus
+both apply with probability $q+(1-q)t$. In particular Z pays
+$qC$ and costs $qk$ in expectation, even at zero royalty. Positive royalties
 that lead to service cause selective pricing by each accepting type.
 An offer serving both can extract at most $qC$ before input and use,
 attained by the tariff with royalty $C$ and no fee. E's selective
@@ -73,24 +79,27 @@ revenue-maximizing price candidates. Inactivity is dominated by S.
 
 For $\lambda>k$, I beats S and D weakly exactly when, respectively,
 $$
- \lambda\ \ge\ \frac{k+q\sigma/(1-q)}{t},\qquad
- \lambda\ \ge\ \frac{t(T-k)-qC+k}{q(1-t)} .
+ \lambda\ \ge\ k+\frac{q\sigma}{(1-q)t},\qquad
+ \lambda\ \ge\ k-C+\frac{t\beta}{1-t} .
 $$
 The first compares the additional sales to lost selective rents,
 including the value of E's savings. The second compares the shared
 fee to collecting the full amount from K and losing the Z job.
 Meanwhile I beats P just when
 $$
- \lambda\ \le\ \frac{qC-k-L+d}{(1-q)(1-t)} .
+ \lambda\ \le\ k+\frac{qC-k-L+d}{(1-q)(1-t)} .
 $$
 These three inequalities are necessary and sufficient. Call the
 larger lower bound $\ell(t)$ and the upper bound $u(t)$.
-The first lower bound already exceeds $k$. At an interior weight
+The first lower bound exceeds $k$ when E has a strict saving.
+With no such saving it is exactly $k$, and at $\lambda=k$
+the same comparisons work with all the selective ties retained. At an interior weight
 the inclusive offer is strictly best. Its actual fee is **the same**
 irrespective of the private controller, and local commands occur
 with probability $t+(1-t)q$.
 
-The first lower bound decreases with confidence in K. The derivative
+The first lower bound is constant without E and decreases with
+confidence in K when E has a strict saving. The derivative
 of the second is $\beta/(1-t)^2>0$. They intersect just once
 inside $(0,1)$, by continuity and the limits at the endpoints.
 So for a cap $\Lambda$ on purchased concern there is either no
@@ -101,7 +110,8 @@ return can change **away from a common offer as reliability rises**.
 With $qC-k-L+d>0$, the legacy bound is increasing in $t$.
 Comparing it to the first lower bound cuts away only low $t$.
 Comparing it to the second cuts away high $t$ since the latter's
-numerator increases at rate $T-k>0$ and the denominators have
+numerator after subtracting $k$ and using the denominator
+$1-t$ increases at rate $C+\beta>0$ and the denominators have
 the same $1-t$ factor. Thus including the legacy technology
 still gives an interval for continuous weights. On a grid apply
 all three comparisons at an actually writable weight. A positive
@@ -117,18 +127,18 @@ inferior even to S for every allowed $\lambda$. With continuous
 weights through 4, inclusivity for **both** at a common prior $p$
 is equivalent to
 $$
- \max_i\frac{2+q_i\sigma/(1-q_i)}{4}
+ \max_i\frac{q_i\sigma}{2(1-q_i)}
  \ \le p\le\
- \min\{29/32,147/172\}=147/172 . \tag{39}
+ \min\{11/12,33/38\}=33/38 . \tag{39}
 $$
 Both lower bounds on $\lambda$ work more easily at a higher
 weight, with no legacy conflict here. Thus the same feasible
 interval for $p$ holds with only the cap setting available.
-Without E the lower endpoint is $.50$, with E at $\sigma=.5$
-it is $17/24$. At $.80$ use a weight of 3 without E or 3.6 with E.
+Without E the lower endpoint is 0 (restrict to positive priors), with E at $\sigma=.5$
+it is $5/12$. At $.80$ use a weight of 3 without E or 3.6 with E.
 Both markets strictly prefer the inclusive offer. At $.89$ without
 E the first still accepts it at 3, while the second would require
-$\lambda_2\ge1268/165$, more than the cap. There D is strictly
+$\lambda_2\ge214/33$, more than the cap. There D is strictly
 optimal at 3. At $.97$ neither market can implement inclusivity
 under this cap. Both would pay to serve K exclusively at the high
 use setting. These are objective ranges. The [original vote](558-when-the-sellers-can-skip-the-test.md)

@@ -2105,12 +2105,202 @@
       "category": "theory",
       "artifact": "554\u2013556",
       "work": "Check both opponents under hidden provider choice, price deviations and equality conditions in the tied signing bound. Reconcile 555 with the mixed response required after undercutting in 556."
+    },
+    {
+      "start_utc": "2026-12-27T01:52:14Z",
+      "end_utc": "2026-12-27T01:53:04Z",
+      "wall_seconds": 50,
+      "excluded_seconds": 5,
+      "credited_seconds": 45,
+      "category": "theory",
+      "artifact": "547, 557\u2013559, 586",
+      "work": "Detect inconsistent billing of an undelivered input in the inclusive tariff. Recompute the posterior envelope and identify every dependent comparison, including feasible advance dispatch as a separate technology."
+    },
+    {
+      "start_utc": "2026-12-27T01:53:20Z",
+      "end_utc": "2026-12-27T01:53:57Z",
+      "wall_seconds": 37,
+      "excluded_seconds": 3,
+      "credited_seconds": 34,
+      "category": "theory",
+      "artifact": "547, 557, 559",
+      "work": "Derive the correction to both lower and the upper weight bounds, strict pricing margins and the on-demand posterior caps. Isolate the prepaid port restriction in 547\u2013556."
+    },
+    {
+      "start_utc": "2026-12-27T01:54:04Z",
+      "end_utc": "2026-12-27T01:54:29Z",
+      "wall_seconds": 25,
+      "excluded_seconds": 4,
+      "credited_seconds": 21,
+      "category": "theory",
+      "artifact": "557\u2013559",
+      "work": "Replace the per-delivery envelope, verify the active intersections and mixed-signal assumptions, and recompute all eight strict gaps at the actual tariffs."
+    },
+    {
+      "start_utc": "2026-12-27T01:54:41Z",
+      "end_utc": "2026-12-27T01:55:00Z",
+      "wall_seconds": 19,
+      "excluded_seconds": 3,
+      "credited_seconds": 16,
+      "category": "theory",
+      "artifact": "586\u2013593",
+      "work": "Reconstruct the support and master bounds with corrected caps. Detect that the recovery slope now increases, so the price for one inclusive cell cannot be used throughout."
+    },
+    {
+      "start_utc": "2026-12-27T01:55:07Z",
+      "end_utc": "2026-12-27T01:55:30Z",
+      "wall_seconds": 23,
+      "excluded_seconds": 2,
+      "credited_seconds": 21,
+      "category": "computation",
+      "artifact": "586\u2013593",
+      "work": "Evaluate exact conditional masses, operating margins, original votes, endpoint optima, both master support inequalities and disclosure incentives after the per-delivery correction."
+    },
+    {
+      "start_utc": "2026-12-27T01:56:12Z",
+      "end_utc": "2026-12-27T01:56:31Z",
+      "wall_seconds": 19,
+      "excluded_seconds": 2,
+      "credited_seconds": 17,
+      "category": "theory",
+      "artifact": "591\u2013592",
+      "work": "Reduce intermediate recovery prices to an increasing feasible cap and a three-point report law. Identify how the grant dual can switch when the shared tariff touches the exposed slope."
+    },
+    {
+      "start_utc": "2026-12-27T01:56:38Z",
+      "end_utc": "2026-12-27T01:57:03Z",
+      "wall_seconds": 25,
+      "excluded_seconds": 3,
+      "credited_seconds": 22,
+      "category": "theory",
+      "artifact": "591\u2013592",
+      "work": "Derive interior master programs, feasibility equations, two switching conditions and a three-arm alternative using the raw test and an invoice left above the grant limit."
+    },
+    {
+      "start_utc": "2026-12-27T01:57:22Z",
+      "end_utc": "2026-12-27T01:57:49Z",
+      "wall_seconds": 27,
+      "excluded_seconds": 4,
+      "credited_seconds": 23,
+      "category": "theory",
+      "artifact": "591\u2013592",
+      "work": "Solve the middle multiplier equations as functions of the cap, bracket the second transition and derive a universal lower support slope from the raw-test arm."
+    },
+    {
+      "start_utc": "2026-12-27T01:57:57Z",
+      "end_utc": "2026-12-27T01:58:13Z",
+      "wall_seconds": 16,
+      "excluded_seconds": 6,
+      "credited_seconds": 10,
+      "category": "theory",
+      "artifact": "591\u2013592",
+      "work": "Prove separate no-recovery and full-exposure bounds and check both end solutions including changed rates, grants and the original price of a shutter."
+    },
+    {
+      "start_utc": "2026-12-27T01:58:27Z",
+      "end_utc": "2026-12-27T01:58:41Z",
+      "wall_seconds": 14,
+      "excluded_seconds": 3,
+      "credited_seconds": 11,
+      "category": "theory",
+      "artifact": "593",
+      "work": "Recompute positive submission posteriors and all price comparisons, distinguish the uniform lower price from the price at the favorable report and check nonpurchase of positive-only evidence."
+    },
+    {
+      "start_utc": "2026-12-27T01:58:50Z",
+      "end_utc": "2026-12-27T01:59:02Z",
+      "wall_seconds": 12,
+      "excluded_seconds": 4,
+      "credited_seconds": 8,
+      "category": "computation",
+      "artifact": "tests/test_r0012_reports.py",
+      "work": "Use the actual fee setter and marginal cost to test the increasing value of recovery, the supporting inequalities and the changed sign of the purchase decision."
+    },
+    {
+      "start_utc": "2026-12-27T01:59:07Z",
+      "end_utc": "2026-12-27T01:59:45Z",
+      "wall_seconds": 38,
+      "excluded_seconds": 3,
+      "credited_seconds": 35,
+      "category": "theory",
+      "artifact": "595",
+      "work": "Solve the one-site on-demand market, including D versus I posteriors, monetary recall at zero posterior, baseline authority and no new test on the privately retained path."
+    },
+    {
+      "start_utc": "2026-12-27T01:59:53Z",
+      "end_utc": "2026-12-27T02:00:28Z",
+      "wall_seconds": 35,
+      "excluded_seconds": 2,
+      "credited_seconds": 33,
+      "category": "theory",
+      "artifact": "595",
+      "work": "Price endogenous information at the new cutoff, prove the upper bound and attainment at the vote, solve the voluntary meter installation price and test the E comparison."
+    },
+    {
+      "start_utc": "2026-12-27T02:00:33Z",
+      "end_utc": "2026-12-27T02:00:45Z",
+      "wall_seconds": 12,
+      "excluded_seconds": 2,
+      "credited_seconds": 10,
+      "category": "computation",
+      "artifact": "596",
+      "work": "Calculate binding recovery prices and finite endpoint checks for the parametric master dual and solve the separate fixed-agreement cutoff."
+    },
+    {
+      "start_utc": "2026-12-27T02:00:54Z",
+      "end_utc": "2026-12-27T02:01:16Z",
+      "wall_seconds": 22,
+      "excluded_seconds": 2,
+      "credited_seconds": 20,
+      "category": "theory",
+      "artifact": "596",
+      "work": "Prove a common cap on both inclusive licenses for restoration and negative-token disclosure. Verify off-path transmission and the effect of hidden revision and unilateral fees."
+    },
+    {
+      "start_utc": "2026-12-27T02:01:23Z",
+      "end_utc": "2026-12-27T02:02:02Z",
+      "wall_seconds": 39,
+      "excluded_seconds": 2,
+      "credited_seconds": 37,
+      "category": "theory",
+      "artifact": "596",
+      "work": "Prove the fixed-license threshold and derive feasible lotteries and bills through both intermediate switches. Check each person's command and grant approvals across the interval."
+    },
+    {
+      "start_utc": "2026-12-27T02:02:09Z",
+      "end_utc": "2026-12-27T02:02:31Z",
+      "wall_seconds": 22,
+      "excluded_seconds": 5,
+      "credited_seconds": 17,
+      "category": "theory",
+      "artifact": "596",
+      "work": "Prove the raw, tested and untested score comparisons and endpoint monotonicity for the two dual multiplier schedules."
+    },
+    {
+      "start_utc": "2026-12-27T02:03:37Z",
+      "end_utc": "2026-12-27T02:04:12Z",
+      "wall_seconds": 35,
+      "excluded_seconds": 3,
+      "credited_seconds": 32,
+      "category": "theory",
+      "artifact": "596",
+      "work": "Complete a multiplier proof at all recovery prices, checking single-site, revocable, untested and mixed-mode deviations and attainment after voluntary disclosure."
+    },
+    {
+      "start_utc": "2026-12-27T02:04:18Z",
+      "end_utc": "2026-12-27T02:04:43Z",
+      "wall_seconds": 25,
+      "excluded_seconds": 2,
+      "credited_seconds": 23,
+      "category": "computation",
+      "artifact": "tests/test_r0012_reports.py",
+      "work": "Independently calculate intermediate arm shares, meter price thresholds, opposing multipliers, both grant votes and all offered tariff combinations around each switch."
     }
   ],
   "credited_by_category": {
-    "theory": 9094,
-    "computation": 447,
+    "theory": 9467,
+    "computation": 509,
     "literature": 161
   },
-  "credited_seconds": 9702
+  "credited_seconds": 10137
 }
