@@ -6,11 +6,11 @@
   "theory_share_min": 0.75,
   "accounting": "UTC observations at the boundaries of active work. Gaps excluded. Deduct overhead and boundary uncertainty in each segment. No credit for waits, preparation, publication, self-review of framing or handoff.",
   "credited_by_category": {
-    "theory": 3712,
-    "computation": 201,
+    "theory": 4152,
+    "computation": 228,
     "literature": 0
   },
-  "credited_seconds": 3913,
+  "credited_seconds": 4380,
   "segments": [
     {
       "start_utc": "2026-12-27T13:41:06Z",
@@ -1031,6 +1031,136 @@
       "category": "computation",
       "artifact": "tests/test_r0013_observation.py",
       "work": "Implement exact posterior and display indifference tests, belief and effort responses, and direct piecewise integration of both public bands with potential early pressure."
+    },
+    {
+      "start_utc": "2026-12-27T15:23:53Z",
+      "end_utc": "2026-12-27T15:24:35Z",
+      "wall_seconds": 42,
+      "excluded_seconds": 4,
+      "credited_seconds": 38,
+      "category": "theory",
+      "artifact": "650–652 (derivation)",
+      "work": "Construct equal-hardware population of the two-rate renewable holders. Derive copy counts from actual output byproducts and displaced controller time, a comparative price support result and two competing reproduction channels with an endogenous relative scarcity."
+    },
+    {
+      "start_utc": "2026-12-27T15:24:39Z",
+      "end_utc": "2026-12-27T15:25:22Z",
+      "wall_seconds": 43,
+      "excluded_seconds": 4,
+      "credited_seconds": 39,
+      "category": "theory",
+      "artifact": "650–653 (support proof)",
+      "work": "Generalize to full inherited (w,l) populations via geometric careers and a career-wide support inequality. Derive why selection can eliminate first preparation while preserving recurrent change. Identify the smooth frontier, the line segment with ordinary assignments and the scarcity fixed point."
+    },
+    {
+      "start_utc": "2026-12-27T15:25:27Z",
+      "end_utc": "2026-12-27T15:26:04Z",
+      "wall_seconds": 37,
+      "excluded_seconds": 4,
+      "credited_seconds": 33,
+      "category": "theory",
+      "artifact": "652–654 (convergence derivation)",
+      "work": "Prove aggregate convergence for arbitrary initial support via the log potential, an optimal supporting distribution and the growth of neighborhoods under positive reproduction. Derive concentration of actual joint vs other counts and check full-support reachability."
+    },
+    {
+      "start_utc": "2026-12-27T15:26:08Z",
+      "end_utc": "2026-12-27T15:26:37Z",
+      "wall_seconds": 29,
+      "excluded_seconds": 4,
+      "credited_seconds": 25,
+      "category": "theory",
+      "artifact": "654–655 (transmission derivation)",
+      "work": "Develop a convergence proof with inheritance of the actually acquired standard. Bound total suboptimality by logarithmic neighborhood growth, suppress high-transition inherited types exponentially, and use bounded flow to upgrade average convergence to pointwise convergence."
+    },
+    {
+      "start_utc": "2026-12-27T15:26:42Z",
+      "end_utc": "2026-12-27T15:27:29Z",
+      "wall_seconds": 47,
+      "excluded_seconds": 4,
+      "credited_seconds": 43,
+      "category": "theory",
+      "artifact": "650",
+      "work": "Define expected career quantities using survival and active holders, prove the exact initial transient recursions (117)–(118), and establish an exposed bound (119) on every hereditary ranking including nonstationary sequences of changes."
+    },
+    {
+      "start_utc": "2026-12-27T15:27:48Z",
+      "end_utc": "2026-12-27T15:28:24Z",
+      "wall_seconds": 36,
+      "excluded_seconds": 4,
+      "credited_seconds": 32,
+      "category": "theory",
+      "artifact": "650",
+      "work": "Implement two positive reproduction channels at independent retirement, derive exact means and fitness score (120)–(122) by sampling with actual output and available copying time, and check genealogical versus calendar-time scope."
+    },
+    {
+      "start_utc": "2026-12-27T15:28:30Z",
+      "end_utc": "2026-12-27T15:29:11Z",
+      "wall_seconds": 41,
+      "excluded_seconds": 5,
+      "credited_seconds": 36,
+      "category": "theory",
+      "artifact": "651",
+      "work": "Prove convergence from arbitrary initial support for the two-channel law, including a support-neighborhood argument with no atom at the optimum. Bound actual solo versus negotiated changes by the limiting growth comparison (123)–(128)."
+    },
+    {
+      "start_utc": "2026-12-27T15:29:33Z",
+      "end_utc": "2026-12-27T15:29:56Z",
+      "wall_seconds": 23,
+      "excluded_seconds": 4,
+      "credited_seconds": 19,
+      "category": "theory",
+      "artifact": "652–653 (derivation)",
+      "work": "Solve smooth and mixed selection from the ratio equation. Derive the interior concentration of both inherited charges, identify a single lineage with the same rates as an exposed mixture after ordinary delegation, and distinguish the two by career probabilities."
+    },
+    {
+      "start_utc": "2026-12-27T15:30:00Z",
+      "end_utc": "2026-12-27T15:30:47Z",
+      "wall_seconds": 47,
+      "excluded_seconds": 4,
+      "credited_seconds": 43,
+      "category": "theory",
+      "artifact": "652",
+      "work": "Prove support reachability for the full continuous birth range, the exact three-way limit for d=1 and the stronger inheritance concentration in the interior. Compute career-change and rare-invasion comparisons at the endogenous price."
+    },
+    {
+      "start_utc": "2026-12-27T15:30:50Z",
+      "end_utc": "2026-12-27T15:31:33Z",
+      "wall_seconds": 43,
+      "excluded_seconds": 4,
+      "credited_seconds": 39,
+      "category": "theory",
+      "artifact": "653",
+      "work": "Derive the coexistence segment and actual ordinary trade rate (131), prove concentration on the two operating outcomes, and construct indistinguishable stationary supply laws with very different lifetime adoption histories (132)."
+    },
+    {
+      "start_utc": "2026-12-27T15:31:38Z",
+      "end_utc": "2026-12-27T15:32:36Z",
+      "wall_seconds": 58,
+      "excluded_seconds": 4,
+      "credited_seconds": 54,
+      "category": "theory",
+      "artifact": "654",
+      "work": "Set up precise transfer of acquired standards including the joint count of retirement records after change (133)–(134). Prove positive seeding from continuous initial preferences and a cumulative potential-gap bound (135) despite loss of monotonicity."
+    },
+    {
+      "start_utc": "2026-12-27T15:32:39Z",
+      "end_utc": "2026-12-27T15:33:22Z",
+      "wall_seconds": 43,
+      "excluded_seconds": 4,
+      "credited_seconds": 39,
+      "category": "theory",
+      "artifact": "654",
+      "work": "Prove uniform transient loss (136), vanishing reassignment and pointwise convergence (137)–(138), then derive the actual two-group lifetime mixture and verify the failure of the availability premise for one transient ancestor alone."
+    },
+    {
+      "start_utc": "2026-12-27T15:33:32Z",
+      "end_utc": "2026-12-27T15:34:03Z",
+      "wall_seconds": 31,
+      "excluded_seconds": 4,
+      "credited_seconds": 27,
+      "category": "computation",
+      "artifact": "tests/test_r0013_selection.py",
+      "work": "Construct supporting-price and rare-invasion tests using direct record weights, verify coexistence, and count one-change records separately by retirement season to disprove independent transmission weighting."
     }
   ],
   "excluded_windows": [
