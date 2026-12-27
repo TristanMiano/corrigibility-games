@@ -6,11 +6,11 @@
   "theory_share_min": 0.75,
   "accounting": "UTC observations at the boundaries of active work. Gaps excluded. Deduct overhead and boundary uncertainty in each segment. No credit for waits, preparation, publication, self-review of framing or handoff.",
   "credited_by_category": {
-    "theory": 4936,
-    "computation": 299,
-    "literature": 0
+    "theory": 6081,
+    "computation": 334,
+    "literature": 91
   },
-  "credited_seconds": 5235,
+  "credited_seconds": 6506,
   "segments": [
     {
       "start_utc": "2026-12-27T13:41:06Z",
@@ -1471,6 +1471,496 @@
       "category": "computation",
       "artifact": "tests/test_r0013_destinations.py",
       "work": "Bound the threshold giving full coverage by rational endpoints, check coalition instrument selection and confirm the investor's transfer, participation and owner's gain at both product endpoints."
+    },
+    {
+      "start_utc": "2026-12-27T15:58:36Z",
+      "end_utc": "2026-12-27T15:59:02Z",
+      "wall_seconds": 26,
+      "excluded_seconds": 3,
+      "credited_seconds": 23,
+      "category": "literature",
+      "artifact": "666, L187",
+      "work": "Compare the primary paper's two-role evolutionary process, definitions of optimal response and commitment, and information-price equalities to the distinct mechanisms of E14. Identify the absent-type and dynamic qualifications."
+    },
+    {
+      "start_utc": "2026-12-27T15:59:24Z",
+      "end_utc": "2026-12-27T15:59:41Z",
+      "wall_seconds": 17,
+      "excluded_seconds": 3,
+      "credited_seconds": 14,
+      "category": "literature",
+      "artifact": "666, L188",
+      "work": "Compare the working paper's endpoint market with the new choice of willingness. Reproduce the three symmetric price branches by substituting a linear product curve and isolate the additional endogenous adoption test."
+    },
+    {
+      "start_utc": "2026-12-27T16:00:07Z",
+      "end_utc": "2026-12-27T16:00:25Z",
+      "wall_seconds": 18,
+      "excluded_seconds": 3,
+      "credited_seconds": 15,
+      "category": "literature",
+      "artifact": "666, L189",
+      "work": "Match the finite population update and entropy bounds to Cover's formulae, including initial positivity and the condition on full dimension. Check the finite independent-entry representation and its limit under acquired inheritance."
+    },
+    {
+      "start_utc": "2026-12-27T16:00:49Z",
+      "end_utc": "2026-12-27T16:00:59Z",
+      "wall_seconds": 10,
+      "excluded_seconds": 2,
+      "credited_seconds": 8,
+      "category": "literature",
+      "artifact": "666, L190",
+      "work": "Check the precise relationship between the two-channel update and the multiplicative two-alternative specialization of the soft selection recursion, including the factor in the log objective."
+    },
+    {
+      "start_utc": "2026-12-27T16:01:26Z",
+      "end_utc": "2026-12-27T16:01:47Z",
+      "wall_seconds": 21,
+      "excluded_seconds": 3,
+      "credited_seconds": 18,
+      "category": "literature",
+      "artifact": "666, L02 and L03",
+      "work": "Recheck modification-independence qualifiers, reputation, further constraints now chosen by successors and the hypercompetition example. Distinguish the paper's qualitative suggestions from paid adoption, event pricing and an actual earlier-interest safeguard."
+    },
+    {
+      "start_utc": "2026-12-27T16:02:11Z",
+      "end_utc": "2026-12-27T16:02:27Z",
+      "wall_seconds": 16,
+      "excluded_seconds": 3,
+      "credited_seconds": 13,
+      "category": "literature",
+      "artifact": "666, L191",
+      "work": "Reconstruct the divided-investor option contract proof and check the equality case for a false report. Compare its authority, investment and transfer conditions to the earlier product bound and the additional worker agreement."
+    },
+    {
+      "start_utc": "2026-12-27T16:03:14Z",
+      "end_utc": "2026-12-27T16:03:45Z",
+      "wall_seconds": 31,
+      "excluded_seconds": 4,
+      "credited_seconds": 27,
+      "category": "theory",
+      "artifact": "667 (model construction)",
+      "work": "Revisit the ancestral protection problem in 012. Work through why homothetic priorities with unchanged exchange rates can restore all the old shares. Identify a relative technology shift that makes voluntary agreement valuable to a current holder while sacrificing one old interest."
+    },
+    {
+      "start_utc": "2026-12-27T16:03:49Z",
+      "end_utc": "2026-12-27T16:04:18Z",
+      "wall_seconds": 29,
+      "excluded_seconds": 3,
+      "credited_seconds": 26,
+      "category": "theory",
+      "artifact": "667–668 (derivation)",
+      "work": "Develop a continuous family of compromises with the same original split but varying substitution across prior interests. Derive dual costs, terms of a new bargain and the earlier owner's gain conditional on changed effort. Separate willingness under a fixed offer from savings on a new technology."
+    },
+    {
+      "start_utc": "2026-12-27T16:04:25Z",
+      "end_utc": "2026-12-27T16:05:07Z",
+      "wall_seconds": 42,
+      "excluded_seconds": 4,
+      "credited_seconds": 38,
+      "category": "theory",
+      "artifact": "668–669 (derivation)",
+      "work": "Enlarge beyond a one-parameter substitution family to all homogeneous productive goals. Derive the expenditures and feasible demand inequalities and a sharp founding participation bound when old shares can move. Locate the bias toward compensating the second founder in the cheaper state."
+    },
+    {
+      "start_utc": "2026-12-27T16:05:11Z",
+      "end_utc": "2026-12-27T16:05:38Z",
+      "wall_seconds": 27,
+      "excluded_seconds": 3,
+      "credited_seconds": 24,
+      "category": "theory",
+      "artifact": "667–669 (derivation)",
+      "work": "Construct a strictly increasing concave homogeneous goal supporting specified demands at two distinct budgets with strict cross inequalities, including a corner for one founder. Consider implementation with original parties remaining separate rather than forced merger."
+    },
+    {
+      "start_utc": "2026-12-27T16:05:41Z",
+      "end_utc": "2026-12-27T16:06:08Z",
+      "wall_seconds": 27,
+      "excluded_seconds": 3,
+      "credited_seconds": 24,
+      "category": "theory",
+      "artifact": "669–670 (derivation)",
+      "work": "Transform anticipated payoffs at fixed innovation size into the search-rent optimum. Find parameters with strict demand separation and positive founder payoff where actual future bargains can harm it and still elicit a productive contribution."
+    },
+    {
+      "start_utc": "2026-12-27T16:06:17Z",
+      "end_utc": "2026-12-27T16:06:39Z",
+      "wall_seconds": 22,
+      "excluded_seconds": 4,
+      "credited_seconds": 18,
+      "category": "theory",
+      "artifact": "669–670 (derivation)",
+      "work": "Show that forbidding harm to the earlier owner on every realized proposal collapses the broad homogeneous family to constant proportions. Bound its maximum individually acceptable return using the no-find probability and explicit quadratic slack."
+    },
+    {
+      "start_utc": "2026-12-27T16:06:56Z",
+      "end_utc": "2026-12-27T16:07:18Z",
+      "wall_seconds": 22,
+      "excluded_seconds": 3,
+      "credited_seconds": 19,
+      "category": "theory",
+      "artifact": "670–671 (derivation)",
+      "work": "Strengthen the protection upper bound to constraints on conditional expected allocations, with the founder as proposer unrestricted after a discovery. Optimize the resulting piecewise expression and derive an earmarked receipt schedule that might restore the same effort."
+    },
+    {
+      "start_utc": "2026-12-27T16:07:21Z",
+      "end_utc": "2026-12-27T16:08:06Z",
+      "wall_seconds": 45,
+      "excluded_seconds": 4,
+      "credited_seconds": 41,
+      "category": "theory",
+      "artifact": "671 (derivation)",
+      "work": "Test a repair through an actual successor interest in the investor, accounting for unconditional release bypasses, current incentives at production, and the investor's counteroffer under a strict floor. Identify why unconditional extra concern or a soft linear sacrifice penalty alone does not implement the target."
+    },
+    {
+      "start_utc": "2026-12-27T16:08:36Z",
+      "end_utc": "2026-12-27T16:09:25Z",
+      "wall_seconds": 49,
+      "excluded_seconds": 3,
+      "credited_seconds": 46,
+      "category": "theory",
+      "artifact": "671–673 (derivation)",
+      "work": "Stress-test a proposed ancestor-protecting goal with lotteries including underpayment. Derive the generic profitable mixture if a naked release would be exploited. Develop an explicit current interest in secured performance under signed terms, and the distinct alternative of an already credible standing gift."
+    },
+    {
+      "start_utc": "2026-12-27T16:09:41Z",
+      "end_utc": "2026-12-27T16:10:21Z",
+      "wall_seconds": 40,
+      "excluded_seconds": 4,
+      "credited_seconds": 36,
+      "category": "theory",
+      "artifact": "667",
+      "work": "Define a two-bargain, three-party operating game with a relative production cost shift. Specify actual second preference installation, unprotected alternatives and when each party can choose again."
+    },
+    {
+      "start_utc": "2026-12-27T16:10:24Z",
+      "end_utc": "2026-12-27T16:11:08Z",
+      "wall_seconds": 44,
+      "excluded_seconds": 3,
+      "credited_seconds": 41,
+      "category": "theory",
+      "artifact": "667",
+      "work": "Implement the price shift with explicit work, throughput and release budgets. Incorporate two matched controls and check the three independent parties' unilateral attack options at each operating stage."
+    },
+    {
+      "start_utc": "2026-12-27T16:11:14Z",
+      "end_utc": "2026-12-27T16:11:52Z",
+      "wall_seconds": 38,
+      "excluded_seconds": 4,
+      "credited_seconds": 34,
+      "category": "theory",
+      "artifact": "668",
+      "work": "Derive the joint amendment threshold, worker effort and old output returns using unit costs across two production budgets. Prove the uniform restriction on dilution and the test for expected benefit."
+    },
+    {
+      "start_utc": "2026-12-27T16:11:54Z",
+      "end_utc": "2026-12-27T16:12:12Z",
+      "wall_seconds": 18,
+      "excluded_seconds": 3,
+      "credited_seconds": 15,
+      "category": "theory",
+      "artifact": "668",
+      "work": "Prove exact attainability under strict budget separation by four supporting forms and address corner and coincident demands. Show that constant proportions can coexist with actual future consent to change."
+    },
+    {
+      "start_utc": "2026-12-27T16:12:18Z",
+      "end_utc": "2026-12-27T16:12:59Z",
+      "wall_seconds": 41,
+      "excluded_seconds": 3,
+      "credited_seconds": 38,
+      "category": "theory",
+      "artifact": "669",
+      "work": "Prove a production bound over all hidden-effort mechanisms with two founding reservation interests. Derive and implement sufficient conditions for equality by a voluntary change under the actual later bargaining game and the loss event required in the homogeneous class."
+    },
+    {
+      "start_utc": "2026-12-27T16:13:01Z",
+      "end_utc": "2026-12-27T16:13:15Z",
+      "wall_seconds": 14,
+      "excluded_seconds": 2,
+      "credited_seconds": 12,
+      "category": "theory",
+      "artifact": "669",
+      "work": "Verify the exact effort, founder participation and contingent welfare calculations. Check the conditions preserved by joint parameter variation and distinguish the tie selection."
+    },
+    {
+      "start_utc": "2026-12-27T16:13:35Z",
+      "end_utc": "2026-12-27T16:14:08Z",
+      "wall_seconds": 33,
+      "excluded_seconds": 3,
+      "credited_seconds": 30,
+      "category": "theory",
+      "artifact": "670",
+      "work": "Prove a joint protection and investment bound allowing lotteries, binding vetoes and nonhomogeneous preferences over prior outputs. Characterize a strict gap in attainable utility and the assumption needed on proposer compensation."
+    },
+    {
+      "start_utc": "2026-12-27T16:14:11Z",
+      "end_utc": "2026-12-27T16:14:42Z",
+      "wall_seconds": 31,
+      "excluded_seconds": 3,
+      "credited_seconds": 28,
+      "category": "theory",
+      "artifact": "670",
+      "work": "Verify the numerical bound throughout the clipped effort regions. Construct a second setting where preserving both founders in every new proposal attains the global product upper bound, and check perturbations for participation."
+    },
+    {
+      "start_utc": "2026-12-27T16:14:47Z",
+      "end_utc": "2026-12-27T16:15:30Z",
+      "wall_seconds": 43,
+      "excluded_seconds": 4,
+      "credited_seconds": 39,
+      "category": "theory",
+      "artifact": "671",
+      "work": "Derive target prices and three output levels for an earlier-interest safeguard throughout a family of technologies. Construct a continuous terminal preference protecting expected A welfare across all approved lotteries while valuing extra returns to the investor."
+    },
+    {
+      "start_utc": "2026-12-27T16:15:36Z",
+      "end_utc": "2026-12-27T16:16:00Z",
+      "wall_seconds": 24,
+      "excluded_seconds": 3,
+      "credited_seconds": 21,
+      "category": "theory",
+      "artifact": "671",
+      "work": "Prove both proposer optima, conditional acceptance, the conflict between signed and free release and genuine ranking reversals. Show that incentive, participation and founder product upper bounds bind together."
+    },
+    {
+      "start_utc": "2026-12-27T16:16:07Z",
+      "end_utc": "2026-12-27T16:16:36Z",
+      "wall_seconds": 29,
+      "excluded_seconds": 3,
+      "credited_seconds": 26,
+      "category": "theory",
+      "artifact": "672 (derivation)",
+      "work": "Derive the exact optimal underpayment lottery via an affine majorant and test both proposers for equality. Identify an output-only obstruction for every strictly insecure naked release with a complete commitment to release before the draw."
+    },
+    {
+      "start_utc": "2026-12-27T16:16:38Z",
+      "end_utc": "2026-12-27T16:17:07Z",
+      "wall_seconds": 29,
+      "excluded_seconds": 3,
+      "credited_seconds": 26,
+      "category": "theory",
+      "artifact": "671–672",
+      "work": "Compare exact protective payments to the productive alternative, and prove the lottery obstruction for arbitrary output preferences meeting the naked-release and prior-interest assumptions with the participation bound."
+    },
+    {
+      "start_utc": "2026-12-27T16:17:11Z",
+      "end_utc": "2026-12-27T16:17:30Z",
+      "wall_seconds": 19,
+      "excluded_seconds": 2,
+      "credited_seconds": 17,
+      "category": "theory",
+      "artifact": "672",
+      "work": "Derive the sharp envelope for the underpayment lottery, including strictness and the changed survey rate, and distinguish allocation-specific B losses from the general joint participation obstruction."
+    },
+    {
+      "start_utc": "2026-12-27T16:17:40Z",
+      "end_utc": "2026-12-27T16:18:08Z",
+      "wall_seconds": 28,
+      "excluded_seconds": 3,
+      "credited_seconds": 25,
+      "category": "theory",
+      "artifact": "673–674 (derivation)",
+      "work": "Derive exact breach-interest price threshold. Introduce declining marginal value above an old output target, convert extra investor rents on its own bids to a founder downside bound, and isolate the standing-delivery counterexample where an additional change is displaced."
+    },
+    {
+      "start_utc": "2026-12-27T16:18:13Z",
+      "end_utc": "2026-12-27T16:18:42Z",
+      "wall_seconds": 29,
+      "excluded_seconds": 3,
+      "credited_seconds": 26,
+      "category": "theory",
+      "artifact": "673",
+      "work": "Prove an exact threshold on the first holder's concern about a signed underpayment. Derive all three regimes including the indifferent mixtures and identify the role of record bypasses."
+    },
+    {
+      "start_utc": "2026-12-27T16:18:45Z",
+      "end_utc": "2026-12-27T16:19:16Z",
+      "wall_seconds": 31,
+      "excluded_seconds": 3,
+      "credited_seconds": 28,
+      "category": "theory",
+      "artifact": "673–674",
+      "work": "Model paid branchwise withdrawal alongside the preference safeguard, and prove a downside-sensitive founder welfare bound over all agreements relying on investor offers for the search reward."
+    },
+    {
+      "start_utc": "2026-12-27T16:19:27Z",
+      "end_utc": "2026-12-27T16:20:07Z",
+      "wall_seconds": 40,
+      "excluded_seconds": 3,
+      "credited_seconds": 37,
+      "category": "theory",
+      "artifact": "674",
+      "work": "Identify the strict price interval for buying either safeguard and the original-agent downside loss. Derive a competing standing interest that dominates paid protection with half as many required later changes in the numerical case."
+    },
+    {
+      "start_utc": "2026-12-27T16:20:21Z",
+      "end_utc": "2026-12-27T16:20:44Z",
+      "wall_seconds": 23,
+      "excluded_seconds": 3,
+      "credited_seconds": 20,
+      "category": "theory",
+      "artifact": "675–676 (derivation)",
+      "work": "Develop a last-release dichotomy under arbitrary early output objectives with unique naked maxima. Construct a standing design recovering full survey incentives without another change, and identify the counterparty's profitable deviation by buying a right to make refusal final."
+    },
+    {
+      "start_utc": "2026-12-27T16:20:50Z",
+      "end_utc": "2026-12-27T16:21:28Z",
+      "wall_seconds": 38,
+      "excluded_seconds": 4,
+      "credited_seconds": 34,
+      "category": "theory",
+      "artifact": "676–677 (derivation)",
+      "work": "Derive investor willingness to pay for a final refusal as a difference in optimized survey values. Obtain two different supporting prices for the efficient return, identify a range where neither target is incentive compatible and calculate the response quadratics."
+    },
+    {
+      "start_utc": "2026-12-27T16:21:37Z",
+      "end_utc": "2026-12-27T16:22:10Z",
+      "wall_seconds": 33,
+      "excluded_seconds": 3,
+      "credited_seconds": 30,
+      "category": "theory",
+      "artifact": "676–678 (derivation)",
+      "work": "Solve the middle range by using the participation cost as a lower bound on investor rent when buying refusal and a profitable gate deviation without it. Bound the unprotected class uniformly and construct a paid signed successor that restores full effort and both later changes."
+    },
+    {
+      "start_utc": "2026-12-27T16:22:19Z",
+      "end_utc": "2026-12-27T16:22:56Z",
+      "wall_seconds": 37,
+      "excluded_seconds": 3,
+      "credited_seconds": 34,
+      "category": "theory",
+      "artifact": "675",
+      "work": "Derive the public retry dichotomy for all output-only goals with unique receipts, including mixed offers, the zero case and last investment. Solve for a standing first change that attains the optimum with no need for later changes."
+    },
+    {
+      "start_utc": "2026-12-27T16:22:58Z",
+      "end_utc": "2026-12-27T16:23:34Z",
+      "wall_seconds": 36,
+      "excluded_seconds": 3,
+      "credited_seconds": 33,
+      "category": "theory",
+      "artifact": "676",
+      "work": "Derive the customer's endogenous refusal purchase with the final-release control. Establish its achievable bid and the two distinct initial interests implementing the best effort with and without a later credible demand."
+    },
+    {
+      "start_utc": "2026-12-27T16:23:52Z",
+      "end_utc": "2026-12-27T16:24:27Z",
+      "wall_seconds": 35,
+      "excluded_seconds": 3,
+      "credited_seconds": 32,
+      "category": "theory",
+      "artifact": "677",
+      "work": "Prove the intermediate-cost gap uniformly over public designs by an optimizing-sequence argument. Check mixtures, the role of the earlier downside interest and the necessity of actually changing delivery on investor proposals at a low-cost optimum."
+    },
+    {
+      "start_utc": "2026-12-27T16:24:30Z",
+      "end_utc": "2026-12-27T16:25:02Z",
+      "wall_seconds": 32,
+      "excluded_seconds": 3,
+      "credited_seconds": 29,
+      "category": "theory",
+      "artifact": "678",
+      "work": "Establish explicit uniform numerical upper bounds on unprotected and more expensive designs at a middle purchase cost. Include the outside option of declining discovery and both ends of the unpurchased interval."
+    },
+    {
+      "start_utc": "2026-12-27T16:25:06Z",
+      "end_utc": "2026-12-27T16:25:37Z",
+      "wall_seconds": 31,
+      "excluded_seconds": 3,
+      "credited_seconds": 28,
+      "category": "theory",
+      "artifact": "678",
+      "work": "Prove selection of an advance paid interest against earlier alternatives and compare three strategic equilibria. Price an equally empowered manager and track implementation, preserved openness and prior welfare separately."
+    },
+    {
+      "start_utc": "2026-12-27T16:25:46Z",
+      "end_utc": "2026-12-27T16:25:58Z",
+      "wall_seconds": 12,
+      "excluded_seconds": 3,
+      "credited_seconds": 9,
+      "category": "theory",
+      "artifact": "679 (derivation)",
+      "work": "Distinguish a worker's sold reservation from a future preference cost that also distorts search. Specify bargaining deviations raising resistance on either proposer role and derive the two distinct effort responses."
+    },
+    {
+      "start_utc": "2026-12-27T16:26:00Z",
+      "end_utc": "2026-12-27T16:26:29Z",
+      "wall_seconds": 29,
+      "excluded_seconds": 3,
+      "credited_seconds": 26,
+      "category": "theory",
+      "artifact": "679–680 (derivation)",
+      "work": "Solve the investor's early revision of release demand against signed and standing interests. Verify later lottery best replies by a descending affine bound and show the self-imposed demand can undercut paid control at low fees but leaves the signed incentive intact."
+    },
+    {
+      "start_utc": "2026-12-27T16:26:33Z",
+      "end_utc": "2026-12-27T16:27:08Z",
+      "wall_seconds": 35,
+      "excluded_seconds": 3,
+      "credited_seconds": 32,
+      "category": "theory",
+      "artifact": "680 (derivation)",
+      "work": "Prove a global bound for any early release cost that makes unconditional delivery unattractive, using the perceived survey incentive and the physical rent separately. Find a universal feasible self-demand deviation undermining every near-optimal purchased deadline at .05 and the new low threshold."
+    },
+    {
+      "start_utc": "2026-12-27T16:27:16Z",
+      "end_utc": "2026-12-27T16:27:49Z",
+      "wall_seconds": 33,
+      "excluded_seconds": 3,
+      "credited_seconds": 30,
+      "category": "theory",
+      "artifact": "679",
+      "work": "Prove that a worker's voluntary cost of release cannot profit against the protected signed agreement. Derive incumbent offers over the full set of funding lotteries, effort distortion and its exact maximum."
+    },
+    {
+      "start_utc": "2026-12-27T16:27:54Z",
+      "end_utc": "2026-12-27T16:28:16Z",
+      "wall_seconds": 22,
+      "excluded_seconds": 3,
+      "credited_seconds": 19,
+      "category": "theory",
+      "artifact": "679",
+      "work": "Find the exact switching price from paying for earlier refusal to paying for a genuine new release preference. Verify the lower-cost regime and the unaffected high standing reward, allowing purchase of both powers."
+    },
+    {
+      "start_utc": "2026-12-27T16:28:25Z",
+      "end_utc": "2026-12-27T16:28:50Z",
+      "wall_seconds": 25,
+      "excluded_seconds": 3,
+      "credited_seconds": 22,
+      "category": "theory",
+      "artifact": "680",
+      "work": "Verify an upper bound over all output-only responses to simultaneous demand and dispatch choices. Handle indifferent release, conditioning on failed jobs, and the distinction between perceived and physical earnings."
+    },
+    {
+      "start_utc": "2026-12-27T16:28:54Z",
+      "end_utc": "2026-12-27T16:29:22Z",
+      "wall_seconds": 28,
+      "excluded_seconds": 3,
+      "credited_seconds": 25,
+      "category": "theory",
+      "artifact": "680",
+      "work": "Prove a uniform costly-deviation inequality separating deadline operation at two prices. Show why a worker's unused ability to harden selects an equilibrium with twice the earlier rate of later genuine changes."
+    },
+    {
+      "start_utc": "2026-12-27T16:29:26Z",
+      "end_utc": "2026-12-27T16:29:47Z",
+      "wall_seconds": 21,
+      "excluded_seconds": 3,
+      "credited_seconds": 18,
+      "category": "computation",
+      "artifact": "tests/test_r0013_protection.py",
+      "work": "Construct rational supporting forms and verify budget separation, paired original outcomes and clipped bounds for the protected and downside cases."
+    },
+    {
+      "start_utc": "2026-12-27T16:29:50Z",
+      "end_utc": "2026-12-27T16:30:10Z",
+      "wall_seconds": 20,
+      "excluded_seconds": 3,
+      "credited_seconds": 17,
+      "category": "computation",
+      "artifact": "tests/test_r0013_protection.py",
+      "work": "Validate the affine majorant, signed and naked maxima, broken-release mixture, outward deadline deviation and exact incentive for the investor to alter its willingness."
     }
   ],
   "excluded_windows": [
