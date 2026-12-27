@@ -6,11 +6,11 @@
   "theory_share_min": 0.75,
   "accounting": "UTC observations at the boundaries of active work. Gaps excluded. Deduct overhead and boundary uncertainty in each segment. No credit for waits, preparation, publication, self-review of framing or handoff.",
   "credited_by_category": {
-    "theory": 10592,
-    "computation": 626,
-    "literature": 120
+    "theory": 10926,
+    "computation": 650,
+    "literature": 133
   },
-  "credited_seconds": 11338,
+  "credited_seconds": 11709,
   "segments": [
     {
       "start_utc": "2026-12-27T13:41:06Z",
@@ -4801,6 +4801,206 @@
       "category": "computation",
       "artifact": "test_r0013_reputation.py",
       "work": "Check signed charges and bargaining power boundaries. Verify every row, transfer, continuation and maximizing power bracket in (354)–(355)."
+    },
+    {
+      "start_utc": "2026-12-27T18:53:38Z",
+      "end_utc": "2026-12-27T18:54:17Z",
+      "wall_seconds": 39,
+      "excluded_seconds": 3,
+      "credited_seconds": 36,
+      "category": "theory",
+      "artifact": "747",
+      "work": "Audit (117)–(132) and derive an identification test for a smooth birth distribution. Bound cumulative growth at the one-change point by Jensen losses, endpoint coverage and tangent curvature."
+    },
+    {
+      "start_utc": "2026-12-27T18:54:20Z",
+      "end_utc": "2026-12-27T18:54:47Z",
+      "wall_seconds": 27,
+      "excluded_seconds": 3,
+      "credited_seconds": 24,
+      "category": "theory",
+      "artifact": "747",
+      "work": "Distinguish limiting career classes at the mixed price. Derive opposite full-support predictions by comparing a smooth distribution to adding an exact one-agreement type via log concavity."
+    },
+    {
+      "start_utc": "2026-12-27T18:54:51Z",
+      "end_utc": "2026-12-27T18:55:16Z",
+      "wall_seconds": 25,
+      "excluded_seconds": 3,
+      "credited_seconds": 22,
+      "category": "theory",
+      "artifact": "747",
+      "work": "Reduce asymptotically relevant careers to O, J and R. Prove the uniform transverse gap, width of the birth strips and the lifetime decomposition under continued selection."
+    },
+    {
+      "start_utc": "2026-12-27T18:55:19Z",
+      "end_utc": "2026-12-27T18:55:38Z",
+      "wall_seconds": 19,
+      "excluded_seconds": 3,
+      "credited_seconds": 16,
+      "category": "theory",
+      "artifact": "747",
+      "work": "Derive integrated growth and density bounds for the two thin career classes, and bound cumulative Jensen loss by aggregate potential curvature with nonnegative supporting first-order term."
+    },
+    {
+      "start_utc": "2026-12-27T18:55:40Z",
+      "end_utc": "2026-12-27T18:55:55Z",
+      "wall_seconds": 15,
+      "excluded_seconds": 3,
+      "credited_seconds": 12,
+      "category": "theory",
+      "artifact": "747",
+      "work": "Prove a uniform strict growth exponent from equality at the exposed endpoints. Resolve the two limiting career compositions and the effect of an arbitrarily small exact group."
+    },
+    {
+      "start_utc": "2026-12-27T18:55:59Z",
+      "end_utc": "2026-12-27T18:56:30Z",
+      "wall_seconds": 31,
+      "excluded_seconds": 3,
+      "credited_seconds": 28,
+      "category": "theory",
+      "artifact": "748",
+      "work": "Audit the stationarity and transmission arguments (133)–(150), derive the relative-rate limit with simultaneous rare entry and copying, and identify which face may carry an extra source."
+    },
+    {
+      "start_utc": "2026-12-27T18:56:32Z",
+      "end_utc": "2026-12-27T18:56:48Z",
+      "wall_seconds": 16,
+      "excluded_seconds": 3,
+      "credited_seconds": 13,
+      "category": "theory",
+      "artifact": "748",
+      "work": "Show that the one-agreement strip loses its diffuse component. Track the exact group under stationarity and compute the correction from correlation of retirement and copying."
+    },
+    {
+      "start_utc": "2026-12-27T18:56:50Z",
+      "end_utc": "2026-12-27T18:57:07Z",
+      "wall_seconds": 17,
+      "excluded_seconds": 3,
+      "credited_seconds": 14,
+      "category": "theory",
+      "artifact": "748",
+      "work": "Prove the boundary for survival of both recurrent and once-changing lines, account for transmission from non-target parents and derive conditional first-goal retention and second-adoption rates."
+    },
+    {
+      "start_utc": "2026-12-27T18:57:13Z",
+      "end_utc": "2026-12-27T18:57:48Z",
+      "wall_seconds": 35,
+      "excluded_seconds": 3,
+      "credited_seconds": 32,
+      "category": "theory",
+      "artifact": "749",
+      "work": "Investigate global dynamics by changing the entropy comparison to marked parental sources. Derive a potential contraction with off-diagonal inheritance under a stationary total-reproduction bound."
+    },
+    {
+      "start_utc": "2026-12-27T18:57:50Z",
+      "end_utc": "2026-12-27T18:58:02Z",
+      "wall_seconds": 12,
+      "excluded_seconds": 3,
+      "credited_seconds": 9,
+      "category": "theory",
+      "artifact": "749",
+      "work": "Prove entropy contraction by comparing marked source laws and then projecting. Verify the singular-mass correction including parents with positive current mass outside the stationary law."
+    },
+    {
+      "start_utc": "2026-12-27T18:58:10Z",
+      "end_utc": "2026-12-27T18:58:26Z",
+      "wall_seconds": 16,
+      "excluded_seconds": 3,
+      "credited_seconds": 13,
+      "category": "theory",
+      "artifact": "749",
+      "work": "Remove the starting coverage restriction using a uniform bound on entropy at a comparison mixture, control errors at small densities, and obtain geometric convergence even from arbitrary singular populations."
+    },
+    {
+      "start_utc": "2026-12-27T18:58:30Z",
+      "end_utc": "2026-12-27T18:58:48Z",
+      "wall_seconds": 18,
+      "excluded_seconds": 3,
+      "credited_seconds": 15,
+      "category": "theory",
+      "artifact": "749",
+      "work": "Verify kernel positivity, total weight, coverage and uniform deficit for E14. Prove that both direct domination and generalized comparison give the path interpretation of (364)."
+    },
+    {
+      "start_utc": "2026-12-27T18:59:13Z",
+      "end_utc": "2026-12-27T18:59:29Z",
+      "wall_seconds": 16,
+      "excluded_seconds": 3,
+      "credited_seconds": 13,
+      "category": "literature",
+      "artifact": "750",
+      "work": "Compare the scalar independent-entry update and the thin-tail condition in Dereich and Mörters §1 (1.1)–(1.3) to the endogenous supporting slope and multiple source supplies."
+    },
+    {
+      "start_utc": "2026-12-27T18:59:34Z",
+      "end_utc": "2026-12-27T19:00:07Z",
+      "wall_seconds": 33,
+      "excluded_seconds": 3,
+      "credited_seconds": 30,
+      "category": "theory",
+      "artifact": "750",
+      "work": "Design a full-support entering population with uniformly finite inverse losses at a self-consistent range of prices. Identify the whole optimal set and compare endpoint shortfalls by affine interpolation."
+    },
+    {
+      "start_utc": "2026-12-27T19:00:09Z",
+      "end_utc": "2026-12-27T19:00:27Z",
+      "wall_seconds": 18,
+      "excluded_seconds": 3,
+      "credited_seconds": 15,
+      "category": "theory",
+      "artifact": "750",
+      "work": "Construct arbitrary persistent preference mixtures with a common stationary price despite broad birth support. Exclude total variation limits from densities and verify that positive transmission restores convergence."
+    },
+    {
+      "start_utc": "2026-12-27T19:00:31Z",
+      "end_utc": "2026-12-27T19:01:06Z",
+      "wall_seconds": 35,
+      "excluded_seconds": 3,
+      "credited_seconds": 32,
+      "category": "theory",
+      "artifact": "751",
+      "work": "Analyze the rare-entry double limit with vanishing acquired transmission. Derive the candidate exact-goal distribution from target inflow weighted by realized production and the source deficit."
+    },
+    {
+      "start_utc": "2026-12-27T19:01:09Z",
+      "end_utc": "2026-12-27T19:01:27Z",
+      "wall_seconds": 18,
+      "excluded_seconds": 3,
+      "credited_seconds": 15,
+      "category": "theory",
+      "artifact": "751",
+      "work": "Prove exact graph law via common retention denominator, derive the mixed-limit rate of decay of the deficit, and solve first and successor votes after a publicly observed shortening of careers."
+    },
+    {
+      "start_utc": "2026-12-27T19:01:32Z",
+      "end_utc": "2026-12-27T19:01:43Z",
+      "wall_seconds": 11,
+      "excluded_seconds": 3,
+      "credited_seconds": 8,
+      "category": "theory",
+      "artifact": "751",
+      "work": "Verify the post-shock cutoff, support width, and extreme first-vote decisions at both endpoint archival mixtures, distinguishing population response at birth from permanent prevalence."
+    },
+    {
+      "start_utc": "2026-12-27T19:01:48Z",
+      "end_utc": "2026-12-27T19:02:04Z",
+      "wall_seconds": 16,
+      "excluded_seconds": 3,
+      "credited_seconds": 13,
+      "category": "computation",
+      "artifact": "test_r0013_innovation.py",
+      "work": "Independently check marked relative entropy under nontrivial reassignment on a rational simplex grid, and verify identical limiting means and exclusion of a class."
+    },
+    {
+      "start_utc": "2026-12-27T19:02:07Z",
+      "end_utc": "2026-12-27T19:02:21Z",
+      "wall_seconds": 14,
+      "excluded_seconds": 3,
+      "credited_seconds": 11,
+      "category": "computation",
+      "artifact": "test_r0013_innovation.py",
+      "work": "Verify both cases of complementarity and the correction for retirement by exact probabilities, then calculate the short-horizon threshold and confirm actual votes."
     }
   ],
   "excluded_windows": [
