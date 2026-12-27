@@ -6,11 +6,11 @@
   "theory_share_min": 0.75,
   "accounting": "UTC observations at the boundaries of active work. Gaps excluded. Deduct overhead and boundary uncertainty in each segment. No credit for waits, preparation, publication, self-review of framing or handoff.",
   "credited_by_category": {
-    "theory": 8642,
-    "computation": 485,
+    "theory": 9488,
+    "computation": 537,
     "literature": 102
   },
-  "credited_seconds": 9229,
+  "credited_seconds": 10127,
   "segments": [
     {
       "start_utc": "2026-12-27T13:41:06Z",
@@ -3161,6 +3161,706 @@
       "category": "computation",
       "artifact": "test_r0013_patience.py",
       "work": "Correct the zero-search extension above the support and certify strict gains both ways from optional earlier fitting using outer rational bounds on values and slopes."
+    },
+    {
+      "start_utc": "2026-12-27T17:48:00Z",
+      "end_utc": "2026-12-27T17:48:23Z",
+      "wall_seconds": 23,
+      "excluded_seconds": 3,
+      "credited_seconds": 20,
+      "category": "theory",
+      "artifact": "712",
+      "work": "Model voluntary installation at every appointment over arbitrary successor horizons. Distinguish a hardware-only payment from an operative change and specify persistent and depletable access."
+    },
+    {
+      "start_utc": "2026-12-27T17:48:25Z",
+      "end_utc": "2026-12-27T17:48:41Z",
+      "wall_seconds": 16,
+      "excluded_seconds": 3,
+      "credited_seconds": 13,
+      "category": "theory",
+      "artifact": "712",
+      "work": "Derive the unequal timing of equipment costs across supports. Check the raw threshold and fictitious same-goal choices at both appointment types in the enlarged Bellman comparison."
+    },
+    {
+      "start_utc": "2026-12-27T17:48:44Z",
+      "end_utc": "2026-12-27T17:48:59Z",
+      "wall_seconds": 15,
+      "excluded_seconds": 3,
+      "credited_seconds": 12,
+      "category": "theory",
+      "artifact": "712",
+      "work": "Establish an all-equilibrium product benchmark without any installation. Quantify the early deviation against the equipped solution using the slope on the correct side of the survey kink."
+    },
+    {
+      "start_utc": "2026-12-27T17:49:03Z",
+      "end_utc": "2026-12-27T17:49:21Z",
+      "wall_seconds": 18,
+      "excluded_seconds": 3,
+      "credited_seconds": 15,
+      "category": "theory",
+      "artifact": "712",
+      "work": "Separate preliminary changes and low thresholds under inherited upgrade rights. Force optimal successors to choose the product benchmark after each low-threshold sale and price its loss for the original evaluator."
+    },
+    {
+      "start_utc": "2026-12-27T17:49:24Z",
+      "end_utc": "2026-12-27T17:49:36Z",
+      "wall_seconds": 12,
+      "excluded_seconds": 3,
+      "credited_seconds": 9,
+      "category": "theory",
+      "artifact": "712",
+      "work": "Close the strict gap by a one-step comparison of continuing deficits when the upgrade can be postponed indefinitely. Preserve the earlier investment signs even with the option inherited."
+    },
+    {
+      "start_utc": "2026-12-27T17:49:47Z",
+      "end_utc": "2026-12-27T17:50:04Z",
+      "wall_seconds": 17,
+      "excluded_seconds": 3,
+      "credited_seconds": 14,
+      "category": "theory",
+      "artifact": "712",
+      "work": "Inspect the delicate case of a tie in the opening value after a hardware-only action. Derive what the retained public record has to represent to make limits of equilibrium pairs implementable."
+    },
+    {
+      "start_utc": "2026-12-27T17:50:08Z",
+      "end_utc": "2026-12-27T17:50:29Z",
+      "wall_seconds": 21,
+      "excluded_seconds": 3,
+      "credited_seconds": 18,
+      "category": "theory",
+      "artifact": "713",
+      "work": "Construct continuous equipped continuation pairs from the threshold solutions and characterize all needed opening tie conventions by one probability on a compact graph."
+    },
+    {
+      "start_utc": "2026-12-27T17:50:35Z",
+      "end_utc": "2026-12-27T17:50:53Z",
+      "wall_seconds": 18,
+      "excluded_seconds": 3,
+      "credited_seconds": 15,
+      "category": "theory",
+      "artifact": "713",
+      "work": "Derive the finite fixed-point update with at most one equipment expense, bound its invariant boxes, and check agreement with actual first-change valuations under a fit alone."
+    },
+    {
+      "start_utc": "2026-12-27T17:50:58Z",
+      "end_utc": "2026-12-27T17:51:09Z",
+      "wall_seconds": 11,
+      "excluded_seconds": 3,
+      "credited_seconds": 8,
+      "category": "theory",
+      "artifact": "713",
+      "work": "Complete the compact-limit equilibrium argument for inherited hardware access using a bounded number of witnesses and reuse of the original public record on fitting."
+    },
+    {
+      "start_utc": "2026-12-27T17:51:14Z",
+      "end_utc": "2026-12-27T17:51:41Z",
+      "wall_seconds": 27,
+      "excluded_seconds": 4,
+      "credited_seconds": 23,
+      "category": "theory",
+      "artifact": "714",
+      "work": "Generalize the timing identity to investment that changes the entire job distribution. Identify first-order dominance and higher-tail crossing as separate cases for the operating value and potential equilibrium multiplicity."
+    },
+    {
+      "start_utc": "2026-12-27T17:51:51Z",
+      "end_utc": "2026-12-27T17:52:17Z",
+      "wall_seconds": 26,
+      "excluded_seconds": 4,
+      "credited_seconds": 22,
+      "category": "theory",
+      "artifact": "714",
+      "work": "Define a common preparation plan space covering hidden experimental design, productivity risk and varying partner choice with ordinary alternatives. Derive the form of a proposer-weighted change measure."
+    },
+    {
+      "start_utc": "2026-12-27T17:52:21Z",
+      "end_utc": "2026-12-27T17:52:39Z",
+      "wall_seconds": 18,
+      "excluded_seconds": 3,
+      "credited_seconds": 15,
+      "category": "theory",
+      "artifact": "714",
+      "work": "Ground the plan optimization in the production and withdrawal game, and handle implementation ties conditional on distinct proposer roles without confusing weighted and joint frequencies."
+    },
+    {
+      "start_utc": "2026-12-27T17:52:41Z",
+      "end_utc": "2026-12-27T17:52:54Z",
+      "wall_seconds": 13,
+      "excluded_seconds": 3,
+      "credited_seconds": 10,
+      "category": "theory",
+      "artifact": "714",
+      "work": "Prove a finite-difference monotonicity theorem and approximate incentive bound for weighted joint changes across the full plan family. Identify the role of average proposer power."
+    },
+    {
+      "start_utc": "2026-12-27T17:53:06Z",
+      "end_utc": "2026-12-27T17:53:19Z",
+      "wall_seconds": 13,
+      "excluded_seconds": 3,
+      "credited_seconds": 10,
+      "category": "theory",
+      "artifact": "714",
+      "work": "Construct a family attaining the proposer-power bound arbitrarily closely with strict technique choice and a common uncertain design. Check the physical and timing basis of the technique tradeoff."
+    },
+    {
+      "start_utc": "2026-12-27T17:53:22Z",
+      "end_utc": "2026-12-27T17:53:37Z",
+      "wall_seconds": 15,
+      "excluded_seconds": 3,
+      "credited_seconds": 12,
+      "category": "theory",
+      "artifact": "714",
+      "work": "Solve the owner's preliminary adoption against both technologies. Verify the rising joint change frequency at higher resistance, the decline of the worker's net return and the actual utility gains."
+    },
+    {
+      "start_utc": "2026-12-27T17:53:47Z",
+      "end_utc": "2026-12-27T17:54:05Z",
+      "wall_seconds": 18,
+      "excluded_seconds": 3,
+      "credited_seconds": 15,
+      "category": "theory",
+      "artifact": "715",
+      "work": "Express the current and prior returns of the same bargain through the preparer's optimized value and its chosen real cost. Establish the bounded secant in a multi-technique environment."
+    },
+    {
+      "start_utc": "2026-12-27T17:54:08Z",
+      "end_utc": "2026-12-27T17:54:24Z",
+      "wall_seconds": 16,
+      "excluded_seconds": 3,
+      "credited_seconds": 13,
+      "category": "theory",
+      "artifact": "715",
+      "work": "Prove exact paid-relaxation and hardening tests, sufficient cost differences each way and their relation to the upgrade prepayment test. Keep the first-change charge distinct from an earlier fee."
+    },
+    {
+      "start_utc": "2026-12-27T17:54:48Z",
+      "end_utc": "2026-12-27T17:55:02Z",
+      "wall_seconds": 14,
+      "excluded_seconds": 3,
+      "credited_seconds": 11,
+      "category": "theory",
+      "artifact": "715",
+      "work": "Check the cost identity against two polar cases with the same proposer power and a complete loss of joint opportunities. Construct a strict investment response under a finite threshold menu."
+    },
+    {
+      "start_utc": "2026-12-27T17:55:06Z",
+      "end_utc": "2026-12-27T17:55:30Z",
+      "wall_seconds": 24,
+      "excluded_seconds": 3,
+      "credited_seconds": 21,
+      "category": "theory",
+      "artifact": "716",
+      "work": "Formulate renewal with arbitrary finite hidden projects and no continuous effort restriction. Check the mixing graph at zero and the tied controls necessary for equilibrium existence."
+    },
+    {
+      "start_utc": "2026-12-27T17:55:32Z",
+      "end_utc": "2026-12-27T17:55:43Z",
+      "wall_seconds": 11,
+      "excluded_seconds": 3,
+      "credited_seconds": 8,
+      "category": "theory",
+      "artifact": "716",
+      "work": "Construct a product-attaining continuation in the nonmonotone effort environment and write the incumbent's set-valued Bellman equation. Verify target retention under the original charge."
+    },
+    {
+      "start_utc": "2026-12-27T17:55:45Z",
+      "end_utc": "2026-12-27T17:55:57Z",
+      "wall_seconds": 12,
+      "excluded_seconds": 3,
+      "credited_seconds": 9,
+      "category": "theory",
+      "artifact": "716",
+      "work": "Prove existence by a compact-graph scalar crossing, verify incentives for all operating holders and project choices, and bound multi-appointment deviations."
+    },
+    {
+      "start_utc": "2026-12-27T17:56:05Z",
+      "end_utc": "2026-12-27T17:56:16Z",
+      "wall_seconds": 11,
+      "excluded_seconds": 3,
+      "credited_seconds": 8,
+      "category": "theory",
+      "artifact": "716",
+      "work": "Derive the necessary cost increase and weakly lower joint incidence for a second equilibrium value at fixed continuing product. Check the exceptional zero-threshold branch."
+    },
+    {
+      "start_utc": "2026-12-27T17:56:20Z",
+      "end_utc": "2026-12-27T17:56:45Z",
+      "wall_seconds": 25,
+      "excluded_seconds": 3,
+      "credited_seconds": 22,
+      "category": "theory",
+      "artifact": "717",
+      "work": "Construct two uncertain production technologies with identical bargaining power and an upward cost jump. Verify the physical scaling, every participation region and the common product target."
+    },
+    {
+      "start_utc": "2026-12-27T17:56:48Z",
+      "end_utc": "2026-12-27T17:57:03Z",
+      "wall_seconds": 15,
+      "excluded_seconds": 3,
+      "credited_seconds": 12,
+      "category": "theory",
+      "artifact": "717",
+      "work": "Prove the continuing payoff is forced in every stationary equilibrium by trial states confined to the upper project region and taking the one-sided limit at the participation tie."
+    },
+    {
+      "start_utc": "2026-12-27T17:57:05Z",
+      "end_utc": "2026-12-27T17:57:20Z",
+      "wall_seconds": 15,
+      "excluded_seconds": 3,
+      "credited_seconds": 12,
+      "category": "theory",
+      "artifact": "717",
+      "work": "Solve and exhaust the stationary early-edit, mixed-experiment and delayed-agreement solutions at the same inheritance. Reconcile differing founder product and utility with equal initial joint frequencies."
+    },
+    {
+      "start_utc": "2026-12-27T17:57:39Z",
+      "end_utc": "2026-12-27T17:58:02Z",
+      "wall_seconds": 23,
+      "excluded_seconds": 3,
+      "credited_seconds": 20,
+      "category": "theory",
+      "artifact": "718",
+      "work": "Develop the continuous two-dimensional experimental technology and its cost rationale. Derive a coexistence comparison for a general strictly preferred project response using the end threshold on an early-pay deviation."
+    },
+    {
+      "start_utc": "2026-12-27T17:58:05Z",
+      "end_utc": "2026-12-27T17:58:20Z",
+      "wall_seconds": 15,
+      "excluded_seconds": 3,
+      "credited_seconds": 12,
+      "category": "theory",
+      "artifact": "718",
+      "work": "Solve and verify all strict worker effort choices through both transition regions, the unique optimal delivered standard and full continuing support with vanishing entry."
+    },
+    {
+      "start_utc": "2026-12-27T17:58:22Z",
+      "end_utc": "2026-12-27T17:58:43Z",
+      "wall_seconds": 21,
+      "excluded_seconds": 3,
+      "credited_seconds": 18,
+      "category": "theory",
+      "artifact": "718",
+      "work": "Check uniqueness of the middle crossing after removing project ties. Derive two basins for the one-step forecast update and distinguish such dynamics from a strategic selection rule."
+    },
+    {
+      "start_utc": "2026-12-27T17:58:47Z",
+      "end_utc": "2026-12-27T17:59:05Z",
+      "wall_seconds": 18,
+      "excluded_seconds": 3,
+      "credited_seconds": 15,
+      "category": "theory",
+      "artifact": "719",
+      "work": "State a necessary and sufficient coexistence test for an early edit and waiting at the same initial preference. Separate the held-fixed attaining continuation from the variable operating state."
+    },
+    {
+      "start_utc": "2026-12-27T17:59:09Z",
+      "end_utc": "2026-12-27T17:59:22Z",
+      "wall_seconds": 13,
+      "excluded_seconds": 3,
+      "credited_seconds": 10,
+      "category": "theory",
+      "artifact": "719",
+      "work": "Prove the exact criterion by a common crossing and translate the global gain requirement into an experiment expense bound using the worker's incentive inequalities."
+    },
+    {
+      "start_utc": "2026-12-27T17:59:35Z",
+      "end_utc": "2026-12-27T17:59:56Z",
+      "wall_seconds": 21,
+      "excluded_seconds": 4,
+      "credited_seconds": 17,
+      "category": "theory",
+      "artifact": "719",
+      "work": "Construct an opposite-direction example with a productive low-reservation third technique and increasing marginal cost. Check saturation, derivative, switching and continuing target against both incumbent responses."
+    },
+    {
+      "start_utc": "2026-12-27T17:59:59Z",
+      "end_utc": "2026-12-27T18:00:16Z",
+      "wall_seconds": 17,
+      "excluded_seconds": 3,
+      "credited_seconds": 14,
+      "category": "theory",
+      "artifact": "719",
+      "work": "Compute the strict investment rise supporting coexistence, derive a horizon boundary at matched opening reservation and check its dependence on changing the inherited charge."
+    },
+    {
+      "start_utc": "2026-12-27T18:00:19Z",
+      "end_utc": "2026-12-27T18:00:35Z",
+      "wall_seconds": 16,
+      "excluded_seconds": 3,
+      "credited_seconds": 13,
+      "category": "theory",
+      "artifact": "720",
+      "work": "Specify a feasible competing technology which rewards a low threshold and derive its worker effort function. Compare actual net profits at the desired point and lower thresholds."
+    },
+    {
+      "start_utc": "2026-12-27T18:00:39Z",
+      "end_utc": "2026-12-27T18:00:53Z",
+      "wall_seconds": 14,
+      "excluded_seconds": 3,
+      "credited_seconds": 11,
+      "category": "theory",
+      "artifact": "720",
+      "work": "Use convexity to exclude the local project on the waiting path. Differentiate its physical product and prove that the whole optimal continuation is forced by a trial with lower maximum receipt in every higher region."
+    },
+    {
+      "start_utc": "2026-12-27T18:00:56Z",
+      "end_utc": "2026-12-27T18:01:11Z",
+      "wall_seconds": 15,
+      "excluded_seconds": 3,
+      "credited_seconds": 12,
+      "category": "theory",
+      "artifact": "720",
+      "work": "Calculate a strict paid relaxation and a strict waiting equilibrium with different first-job chances. Compare the original physical output and discounted first amendment assessments in each."
+    },
+    {
+      "start_utc": "2026-12-27T18:01:16Z",
+      "end_utc": "2026-12-27T18:01:31Z",
+      "wall_seconds": 15,
+      "excluded_seconds": 3,
+      "credited_seconds": 12,
+      "category": "theory",
+      "artifact": "719",
+      "work": "Test the scope of continuation invariance when reservation values are nonmonotone. Identify the unique-trial secant condition and the possibility of lower product through coordinated avoidance of some threshold branches."
+    },
+    {
+      "start_utc": "2026-12-27T18:01:55Z",
+      "end_utc": "2026-12-27T18:02:08Z",
+      "wall_seconds": 13,
+      "excluded_seconds": 3,
+      "credited_seconds": 10,
+      "category": "theory",
+      "artifact": "721",
+      "work": "Define the unknown endogenous continuing value under arbitrary optimal project substitution. Bound it directly in all stationary equilibria and identify the first no-trade point without monotonicity of owner rents."
+    },
+    {
+      "start_utc": "2026-12-27T18:02:17Z",
+      "end_utc": "2026-12-27T18:02:28Z",
+      "wall_seconds": 11,
+      "excluded_seconds": 3,
+      "credited_seconds": 8,
+      "category": "theory",
+      "artifact": "721",
+      "work": "Prove necessary and sufficient long-run initial retention thresholds in every stationary solution at its own continuation support, including the exact equality case."
+    },
+    {
+      "start_utc": "2026-12-27T18:02:32Z",
+      "end_utc": "2026-12-27T18:02:45Z",
+      "wall_seconds": 13,
+      "excluded_seconds": 3,
+      "credited_seconds": 10,
+      "category": "theory",
+      "artifact": "721",
+      "work": "Establish attainment after every voluntary change, strict retention at subsequent openings and an equilibrium-independent positive lower bound on the conditional career change rate. Derive almost-sure recurrence."
+    },
+    {
+      "start_utc": "2026-12-27T18:02:47Z",
+      "end_utc": "2026-12-27T18:03:06Z",
+      "wall_seconds": 19,
+      "excluded_seconds": 3,
+      "credited_seconds": 16,
+      "category": "theory",
+      "artifact": "722",
+      "work": "Reduce the equilibrium set to scalar images of charge regions for immediate adoption, zero reservation and positive reservation, treating the product constraint on unexpected states."
+    },
+    {
+      "start_utc": "2026-12-27T18:03:10Z",
+      "end_utc": "2026-12-27T18:03:23Z",
+      "wall_seconds": 13,
+      "excluded_seconds": 3,
+      "credited_seconds": 10,
+      "category": "theory",
+      "artifact": "722",
+      "work": "Show that every available positive reservation must pass a physical product test and verify both zero and positive implementing targets, including indifferent refusal at zero."
+    },
+    {
+      "start_utc": "2026-12-27T18:03:25Z",
+      "end_utc": "2026-12-27T18:03:35Z",
+      "wall_seconds": 10,
+      "excluded_seconds": 3,
+      "credited_seconds": 7,
+      "category": "theory",
+      "artifact": "722",
+      "work": "Verify every unselected and selected operating state using the post-opening bound, and close the compactness and measurable-selection proof of the equilibrium coverage test."
+    },
+    {
+      "start_utc": "2026-12-27T18:04:08Z",
+      "end_utc": "2026-12-27T18:04:21Z",
+      "wall_seconds": 13,
+      "excluded_seconds": 3,
+      "credited_seconds": 10,
+      "category": "theory",
+      "artifact": "723",
+      "work": "Set the project substitution and saturation costs for a case with overlapping images and strictly different physical agreement rates. Check discount, capacity and charge ranges."
+    },
+    {
+      "start_utc": "2026-12-27T18:04:23Z",
+      "end_utc": "2026-12-27T18:04:37Z",
+      "wall_seconds": 14,
+      "excluded_seconds": 3,
+      "credited_seconds": 11,
+      "category": "theory",
+      "artifact": "723",
+      "work": "Derive worker effort on every region, verify the signs of both folds in the owner reservation and product curves, and calculate the exact lower overlap endpoint."
+    },
+    {
+      "start_utc": "2026-12-27T18:04:40Z",
+      "end_utc": "2026-12-27T18:04:52Z",
+      "wall_seconds": 12,
+      "excluded_seconds": 3,
+      "credited_seconds": 9,
+      "category": "theory",
+      "artifact": "723",
+      "work": "Prove sufficiency for every normalized product in the overlap range by explicitly covering all initial charges with low-threshold retention, high-threshold operation and an early update."
+    },
+    {
+      "start_utc": "2026-12-27T18:04:55Z",
+      "end_utc": "2026-12-27T18:05:07Z",
+      "wall_seconds": 12,
+      "excluded_seconds": 3,
+      "credited_seconds": 9,
+      "category": "theory",
+      "artifact": "723",
+      "work": "Prove sharp necessity by exhibiting a missing charge for every lower proposed support. Calculate high-product entry, reservation and original welfare at an initial state inside the refusal split."
+    },
+    {
+      "start_utc": "2026-12-27T18:05:12Z",
+      "end_utc": "2026-12-27T18:05:28Z",
+      "wall_seconds": 16,
+      "excluded_seconds": 3,
+      "credited_seconds": 13,
+      "category": "theory",
+      "artifact": "723",
+      "work": "Derive the complete refusal and recurrent-change intervals, solve the positive survey equilibrium inside the overlap, and reconcile current utility with physical product and the discounted first penalty."
+    },
+    {
+      "start_utc": "2026-12-27T18:05:37Z",
+      "end_utc": "2026-12-27T18:06:02Z",
+      "wall_seconds": 25,
+      "excluded_seconds": 4,
+      "credited_seconds": 21,
+      "category": "theory",
+      "artifact": "724",
+      "work": "Construct a conditional protection rule charging less for a change on a missed appointment than on an actual bargain. Test its incentive effect and the identical-criterion obstacle to gratuitous amendment."
+    },
+    {
+      "start_utc": "2026-12-27T18:06:27Z",
+      "end_utc": "2026-12-27T18:06:45Z",
+      "wall_seconds": 18,
+      "excluded_seconds": 3,
+      "credited_seconds": 15,
+      "category": "theory",
+      "artifact": "724",
+      "work": "Define a genuine failed-job change preference over the existing appointment record and its admissible triangle. Verify public interpretability and preference separation on histories."
+    },
+    {
+      "start_utc": "2026-12-27T18:06:49Z",
+      "end_utc": "2026-12-27T18:07:04Z",
+      "wall_seconds": 15,
+      "excluded_seconds": 3,
+      "credited_seconds": 12,
+      "category": "theory",
+      "artifact": "724",
+      "work": "Test the possible misclassification of an actual deal and rederive the end fallback without treating an identical solitary replacement as a change."
+    },
+    {
+      "start_utc": "2026-12-27T18:07:09Z",
+      "end_utc": "2026-12-27T18:07:20Z",
+      "wall_seconds": 11,
+      "excluded_seconds": 3,
+      "credited_seconds": 8,
+      "category": "theory",
+      "artifact": "724",
+      "work": "Prove all-equilibrium attainment by bounding the possible unique exceptional state and using a dense set of costless-failure trials. Verify attainment of both suprema on actual changes."
+    },
+    {
+      "start_utc": "2026-12-27T18:07:23Z",
+      "end_utc": "2026-12-27T18:07:36Z",
+      "wall_seconds": 13,
+      "excluded_seconds": 3,
+      "credited_seconds": 10,
+      "category": "theory",
+      "artifact": "724",
+      "work": "Construct operating targets along an entire conditional-charge segment. Verify both endpoint goals, the exceptional zero-maximum case and optimal interventions at arbitrary states."
+    },
+    {
+      "start_utc": "2026-12-27T18:07:39Z",
+      "end_utc": "2026-12-27T18:07:52Z",
+      "wall_seconds": 13,
+      "excluded_seconds": 3,
+      "credited_seconds": 10,
+      "category": "theory",
+      "artifact": "724",
+      "work": "Separate joint and total changes by constructing voluntary switching on every failed job at the same maximal productive path and unchanged worker investment probability."
+    },
+    {
+      "start_utc": "2026-12-27T18:07:57Z",
+      "end_utc": "2026-12-27T18:08:15Z",
+      "wall_seconds": 18,
+      "excluded_seconds": 3,
+      "credited_seconds": 15,
+      "category": "theory",
+      "artifact": "725",
+      "work": "Analyze the positive cost of a solitary end change, including the possibility of negative raw job reservations. Derive a uniform product-loss bound and a condition for an exact proposed reservation."
+    },
+    {
+      "start_utc": "2026-12-27T18:08:31Z",
+      "end_utc": "2026-12-27T18:08:47Z",
+      "wall_seconds": 16,
+      "excluded_seconds": 3,
+      "credited_seconds": 13,
+      "category": "theory",
+      "artifact": "725",
+      "work": "Incorporate a separate physical expense and derive the capped-receipt case of negative raw reservation on both proposer roles. Check withdrawal and the relevant supplies."
+    },
+    {
+      "start_utc": "2026-12-27T18:09:04Z",
+      "end_utc": "2026-12-27T18:09:19Z",
+      "wall_seconds": 15,
+      "excluded_seconds": 3,
+      "credited_seconds": 12,
+      "category": "theory",
+      "artifact": "725",
+      "work": "Audit bid optimality under limited receipts. Account for the proposing worker's indifference among weaker renewals when its cap binds and derive correction bounds valid under any such response."
+    },
+    {
+      "start_utc": "2026-12-27T18:09:24Z",
+      "end_utc": "2026-12-27T18:09:36Z",
+      "wall_seconds": 12,
+      "excluded_seconds": 3,
+      "credited_seconds": 9,
+      "category": "theory",
+      "artifact": "708",
+      "work": "Repair the mark-independence proof with an acting-value supremum and a lower comparison at hypothetical negative reservations. Verify applicability to ordinary controls and transferable access."
+    },
+    {
+      "start_utc": "2026-12-27T18:09:39Z",
+      "end_utc": "2026-12-27T18:09:53Z",
+      "wall_seconds": 14,
+      "excluded_seconds": 3,
+      "credited_seconds": 11,
+      "category": "theory",
+      "artifact": "725",
+      "work": "Prove an unconditional continuity estimate on equilibrium product with a budgeted solitary rewrite. Cover nonunique proposer choices, the unique exceptional state and both ends of a bounded menu."
+    },
+    {
+      "start_utc": "2026-12-27T18:09:58Z",
+      "end_utc": "2026-12-27T18:10:09Z",
+      "wall_seconds": 11,
+      "excluded_seconds": 3,
+      "credited_seconds": 8,
+      "category": "theory",
+      "artifact": "725",
+      "work": "Give a strict replacement test using only precomputed one-season data. Derive the exact loss per failure, including a boundary charge where the dense-trial refinement needs a separate argument."
+    },
+    {
+      "start_utc": "2026-12-27T18:10:15Z",
+      "end_utc": "2026-12-27T18:10:30Z",
+      "wall_seconds": 15,
+      "excluded_seconds": 3,
+      "credited_seconds": 12,
+      "category": "theory",
+      "artifact": "725",
+      "work": "Verify stationary equilibria paying a real failure expense in both wide and truncated charge menus, including ties at a binding worker cap and distinct achievable targets off path."
+    },
+    {
+      "start_utc": "2026-12-27T18:10:34Z",
+      "end_utc": "2026-12-27T18:10:48Z",
+      "wall_seconds": 14,
+      "excluded_seconds": 3,
+      "credited_seconds": 11,
+      "category": "theory",
+      "artifact": "726",
+      "work": "Invert the small-ceiling menu under a priced failed change. Derive the unique highest attempted product and the initial worker and owner decisions on the diagonal, including the negative-reservation end."
+    },
+    {
+      "start_utc": "2026-12-27T18:10:51Z",
+      "end_utc": "2026-12-27T18:11:13Z",
+      "wall_seconds": 22,
+      "excluded_seconds": 3,
+      "credited_seconds": 19,
+      "category": "theory",
+      "artifact": "726",
+      "work": "Specify the optional condition sensor, installation and failure costs and a preference ceiling common to both technologies. Derive what any successful allocation requires of later fallback selection."
+    },
+    {
+      "start_utc": "2026-12-27T18:11:15Z",
+      "end_utc": "2026-12-27T18:11:27Z",
+      "wall_seconds": 12,
+      "excluded_seconds": 3,
+      "credited_seconds": 9,
+      "category": "theory",
+      "artifact": "726",
+      "work": "Prove a uniform product upper bound across diagonal equilibria without assuming the product supremum is attained. Check actual operating support and the tried goal at zero."
+    },
+    {
+      "start_utc": "2026-12-27T18:11:29Z",
+      "end_utc": "2026-12-27T18:11:43Z",
+      "wall_seconds": 14,
+      "excluded_seconds": 3,
+      "credited_seconds": 11,
+      "category": "theory",
+      "artifact": "726",
+      "work": "Exclude lower diagonal supports using the highest admissible charge, verify the exact acting value and construct consistent opening policies even under a binding worker receipt cap."
+    },
+    {
+      "start_utc": "2026-12-27T18:11:47Z",
+      "end_utc": "2026-12-27T18:12:05Z",
+      "wall_seconds": 18,
+      "excluded_seconds": 3,
+      "credited_seconds": 15,
+      "category": "theory",
+      "artifact": "726",
+      "work": "Verify price and adoption in every equipped equilibrium. Identify a required relaxation after refusal which increases the effective resistance on actual deals despite lowering the next charge."
+    },
+    {
+      "start_utc": "2026-12-27T18:12:08Z",
+      "end_utc": "2026-12-27T18:12:22Z",
+      "wall_seconds": 14,
+      "excluded_seconds": 3,
+      "credited_seconds": 11,
+      "category": "theory",
+      "artifact": "726",
+      "work": "Verify high and low continuation constructions after increasing the charge ceiling at the same physical cost, and compare actual purchase against equilibrium-dependent existing opportunities."
+    },
+    {
+      "start_utc": "2026-12-27T18:12:25Z",
+      "end_utc": "2026-12-27T18:12:42Z",
+      "wall_seconds": 17,
+      "excluded_seconds": 3,
+      "credited_seconds": 14,
+      "category": "computation",
+      "artifact": "test_r0013_projects.py",
+      "work": "Check the inherited-upgrade loss strictness and verify worker values and owner product in the proposer-power reversal with exact fractions."
+    },
+    {
+      "start_utc": "2026-12-27T18:12:46Z",
+      "end_utc": "2026-12-27T18:13:04Z",
+      "wall_seconds": 18,
+      "excluded_seconds": 3,
+      "credited_seconds": 15,
+      "category": "computation",
+      "artifact": "test_r0013_projects.py",
+      "work": "Verify all stationary first choices and the sharp crossing signs in both directions, including the alternate local effort technology and discounted predecessor accounting."
+    },
+    {
+      "start_utc": "2026-12-27T18:13:06Z",
+      "end_utc": "2026-12-27T18:13:23Z",
+      "wall_seconds": 17,
+      "excluded_seconds": 3,
+      "credited_seconds": 14,
+      "category": "computation",
+      "artifact": "test_r0013_projects.py",
+      "work": "Check the overlapping images, sample all coverage conditions and known holes on both sides of the derived boundary, and enclose the high-response remote root with rational bisection."
+    },
+    {
+      "start_utc": "2026-12-27T18:13:25Z",
+      "end_utc": "2026-12-27T18:13:37Z",
+      "wall_seconds": 12,
+      "excluded_seconds": 3,
+      "credited_seconds": 9,
+      "category": "computation",
+      "artifact": "test_r0013_projects.py",
+      "work": "Check operating and failed-change values at conditional targets and the entire limited diagonal grid, including the optional expense and changed job threshold."
     }
   ],
   "excluded_windows": [

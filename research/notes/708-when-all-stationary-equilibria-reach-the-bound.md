@@ -87,15 +87,38 @@ $t=w+D_i-\delta S(l)/r$, allowing for
 the moment a negative value. Below zero
 the worker can receive at most $x$ net,
 so uses the zero-threshold survey.
-The extra value to the operating owner
-above fallback is $a(0)-t q(0)$ there,
-since the receipt constraint binds
-for the worker as proposer. This joins
-$a(t)$ continuously and remains weakly
-decreasing. The same strict crossing
-therefore gives exactly the same $V$
-and post-opening value at all these
-marks. Now (258) at any mark justifies
+The operating gain above fallback is
+between $a(0)$ and $a(0)-t q(0)$ there.
+An indifferent worker with the entire
+job receipt might leave some surplus
+unclaimed by either party by proposing
+an inferior continuation.
+
+Write $V^*$ for the supremum of acting
+values at identical preferences. At
+that supremum the raw threshold is
+nonnegative. Indeed the common
+joint-change support is over either
+different goals, already allowed
+in the fallback, or identical ones,
+whose unnormalized continuing score
+is at most $V^*+w$ by (258). Also
+the fallback at $V^*$ is at least
+$\delta V^*$. Along a sequence
+approaching $V^*$ the extra gain from
+any negative threshold therefore tends
+to zero. So $V^*$ solves the scalar
+crossing with the operating gain
+$a(\max(0,t))$ (cap at $d$ too for
+ordinary sales below). At any strictly
+lower $V$ the right side of that
+crossing strictly exceeds $V$, since
+the fallback rises by at most $\delta$
+times the value increase and the gain
+is weakly decreasing. Actual gains are
+at least as high as that formula.
+Thus all marks must have $V=V^*$ and
+the same post-opening value. Now (258) at any mark justifies
 including identical goals in the
 solitary comparisons by the same first
 charge bound as before. The raw threshold
