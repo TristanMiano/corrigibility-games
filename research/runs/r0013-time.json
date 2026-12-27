@@ -6,11 +6,11 @@
   "theory_share_min": 0.75,
   "accounting": "UTC observations at the boundaries of active work. Gaps excluded. Deduct overhead and boundary uncertainty in each segment. No credit for waits, preparation, publication, self-review of framing or handoff.",
   "credited_by_category": {
-    "theory": 12502,
-    "computation": 742,
+    "theory": 12891,
+    "computation": 768,
     "literature": 133
   },
-  "credited_seconds": 13377,
+  "credited_seconds": 13792,
   "segments": [
     {
       "start_utc": "2026-12-27T13:41:06Z",
@@ -5711,6 +5711,146 @@
       "category": "computation",
       "artifact": "test_r0013_durable.py",
       "work": "Test the release incentive at two horizons, both housing price cutoffs, the partial-protection lottery and the price reversal. Compare all three tangent heights and effort against the exact mean service promise."
+    },
+    {
+      "start_utc": "2026-12-27T19:47:24Z",
+      "end_utc": "2026-12-27T19:48:06Z",
+      "wall_seconds": 42,
+      "excluded_seconds": 4,
+      "credited_seconds": 38,
+      "category": "theory",
+      "artifact": "773–776",
+      "work": "Derive a general way to preserve willingness using the value of service if discovery fails. Optimize the old holder's current objective over all later search and delivery choices. Find sufficient capacity to implement every search response and a single-crossing subclass with actual continuation attainment."
+    },
+    {
+      "start_utc": "2026-12-27T19:48:10Z",
+      "end_utc": "2026-12-27T19:48:48Z",
+      "wall_seconds": 38,
+      "excluded_seconds": 4,
+      "credited_seconds": 34,
+      "category": "theory",
+      "artifact": "773",
+      "work": "Prove the supporting-slope construction for a discovery-contingent service valuation. Derive (435) for arbitrary subsequent operating choices, check effort endpoints and prove equality in every season on an optimal renewal."
+    },
+    {
+      "start_utc": "2026-12-27T19:48:51Z",
+      "end_utc": "2026-12-27T19:49:34Z",
+      "wall_seconds": 43,
+      "excluded_seconds": 4,
+      "credited_seconds": 39,
+      "category": "theory",
+      "artifact": "774",
+      "work": "Prove a unique effort formula for a two-weight service utility. Derive the exact value of the no-discovery service weight needed for retention, show which departures induce hardening or relaxation, and verify implementability, existence and actual retention across equilibria."
+    },
+    {
+      "start_utc": "2026-12-27T19:50:08Z",
+      "end_utc": "2026-12-27T19:50:46Z",
+      "wall_seconds": 38,
+      "excluded_seconds": 4,
+      "credited_seconds": 34,
+      "category": "theory",
+      "artifact": "775",
+      "work": "Formulate the pure subsequent-willingness comparison on one plant with two alternative productive demands for a lesson. Derive strict concavity of original value in actual agreement probability including the dependence of failure value on worker effort."
+    },
+    {
+      "start_utc": "2026-12-27T19:50:49Z",
+      "end_utc": "2026-12-27T19:51:13Z",
+      "wall_seconds": 24,
+      "excluded_seconds": 3,
+      "credited_seconds": 21,
+      "category": "theory",
+      "artifact": "775",
+      "work": "Derive a sharp fee against all launch lotteries using the tangent to the pre-change evaluation on the allowed side of the teaching requirement. Establish the necessity of the exact new pair and invariance of all first-season worker terms."
+    },
+    {
+      "start_utc": "2026-12-27T19:51:18Z",
+      "end_utc": "2026-12-27T19:51:38Z",
+      "wall_seconds": 20,
+      "excluded_seconds": 3,
+      "credited_seconds": 17,
+      "category": "theory",
+      "artifact": "775",
+      "work": "Numerically separate first-change incentives, first client agreement, willingness reversal and retention in the two teaching cases with the identical initial set of acceptable amendments. Check the competing original valuations if instruction were unconditional."
+    },
+    {
+      "start_utc": "2026-12-27T19:51:48Z",
+      "end_utc": "2026-12-27T19:52:29Z",
+      "wall_seconds": 41,
+      "excluded_seconds": 5,
+      "credited_seconds": 36,
+      "category": "theory",
+      "artifact": "776",
+      "work": "Add an immediate solo opportunity to rewrite after teaching and after each renewal. Prove retention of the supporting goals in every stationary equilibrium, a sharp deviation cost for the others, and persistence of the founding choice even with a cheaper later installation."
+    },
+    {
+      "start_utc": "2026-12-27T19:52:34Z",
+      "end_utc": "2026-12-27T19:53:10Z",
+      "wall_seconds": 36,
+      "excluded_seconds": 4,
+      "credited_seconds": 32,
+      "category": "theory",
+      "artifact": "777–779",
+      "work": "Reduce competition with purchase of an ordinary manager on every visit to attainable effort and cutoff pairs. Derive the proof of continuation attainment by the best negotiation or the current holder's own mandate, including after unexpected replacement."
+    },
+    {
+      "start_utc": "2026-12-27T19:53:12Z",
+      "end_utc": "2026-12-27T19:53:46Z",
+      "wall_seconds": 34,
+      "excluded_seconds": 4,
+      "credited_seconds": 30,
+      "category": "theory",
+      "artifact": "777",
+      "work": "Derive the per-season feasible regions for negotiation and full ordinary authority, minimize lost service by rearranging productive capacity, check the exact investment payments, and construct measurable operating goals that can implement the negotiated region."
+    },
+    {
+      "start_utc": "2026-12-27T19:53:58Z",
+      "end_utc": "2026-12-27T19:54:31Z",
+      "wall_seconds": 33,
+      "excluded_seconds": 4,
+      "credited_seconds": 29,
+      "category": "theory",
+      "artifact": "777",
+      "work": "Prove continuing attainment under every future holder's own management option, including pure payment for discovery without conversion. Check the self-supporting state construction, strict management displacement, measurable tie selection and the extra review at each opening."
+    },
+    {
+      "start_utc": "2026-12-27T19:54:39Z",
+      "end_utc": "2026-12-27T19:55:05Z",
+      "wall_seconds": 26,
+      "excluded_seconds": 3,
+      "credited_seconds": 23,
+      "category": "theory",
+      "artifact": "778–779",
+      "work": "Solve the launch tradeoff using a common service shadow value for management and renewal. Identify a numerical interval where the founder would prefer a manager once trained but pays to install a goal that persistently chooses genuine negotiation."
+    },
+    {
+      "start_utc": "2026-12-27T19:55:11Z",
+      "end_utc": "2026-12-27T19:55:41Z",
+      "wall_seconds": 30,
+      "excluded_seconds": 3,
+      "credited_seconds": 27,
+      "category": "theory",
+      "artifact": "778",
+      "work": "Prove a shadow-value sufficient test for all optimal launches to pay for actual changes and then repeatedly decline management. Include the option of an equally priced standing mandate, mixtures and authority reconsidered on every later visit."
+    },
+    {
+      "start_utc": "2026-12-27T19:55:50Z",
+      "end_utc": "2026-12-27T19:56:22Z",
+      "wall_seconds": 32,
+      "excluded_seconds": 3,
+      "credited_seconds": 29,
+      "category": "theory",
+      "artifact": "778",
+      "work": "Compute the exact negotiating optimum at the service constraint, enclosing the cheaper management alternative by a separate tangent. Check investment, commission, launch value and future holder response at both prices on the same equipment."
+    },
+    {
+      "start_utc": "2026-12-27T19:56:24Z",
+      "end_utc": "2026-12-27T19:56:54Z",
+      "wall_seconds": 30,
+      "excluded_seconds": 4,
+      "credited_seconds": 26,
+      "category": "computation",
+      "artifact": "test_r0013_durable.py",
+      "work": "Verify the supporting no-find valuations over a grid of weights, both teaching and review tests with exact slopes, and the separate negotiation and delegation price bounds for (449)–(450)."
     }
   ],
   "excluded_windows": [

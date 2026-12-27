@@ -163,3 +163,94 @@ class Protection(unittest.TestCase):
         self.assertEqual(gross, flow(0)-slope(right)*(q(0)-ALPHA))
         self.assertTrue(F(".23774") < gross < F(".23775"))
         self.assertLess(gross, G-F(".001"))
+I, A = F(".11"), F(".0196")
+
+
+def utility(t, n, k):
+    u = q(t)/(1-t)
+    return n+(k-n)*u+(1-k)*q(t)-5*u*(I+A*u)
+
+
+def deriv(t, n, k):
+    y = 1-t
+    u = q(t)/y
+    return k-n+(1-k)*(y+4*A*u/y)-5*I-10*A*u
+
+
+class OperatingChoices(unittest.TestCase):
+    def test_standing_willingness(self):
+        for j in range(62):
+            k = F(j, 1000)
+            s = q(k)/(1-k)
+            n = k+3*I+2*A*s
+            self.assertEqual(n, k+(1-k)**2/2-I-2*A*s)
+            self.assertEqual(deriv(k, n, k), 0)
+            self.assertGreater(deriv(k, n-F(".01"), k), 0)
+            self.assertLess(deriv(k, n+F(".01"), k), 0)
+            self.assertGreater(10*A, 8*A/(1-k))
+            self.assertEqual(utility(k, n, k),
+                             n+s*(k+(1-k)**2/2-n)-s*(I+A*s))
+        self.assertEqual(LOW+3*I+2*A*q(LOW)/(1-LOW), F(".3701"))
+
+    def test_identical_current_offers(self):
+        k, beta = LOW, F(".5")
+        s = q(k)/(1-k)
+        zprime = (1-k)+4*A*s/(1-k)
+        for n0, next_rate, fee, launch, now in (
+            (".02", q(0), ".001550", ".293669", ".087015"),
+            (".45", 0, ".001754", ".503184", ".035816"),
+        ):
+            n = F(n0)
+            actual = utility(k, n, k)
+            if next_rate:
+                self.assertGreater(deriv(0, n, k), 0)
+                best = utility(F(0), n, k)
+            else:
+                self.assertGreater(n-k+5*I, 0)
+                self.assertLess(n-k, 5*I)
+                # Negative derivative at u=0, without taking a square root.
+                self.assertGreater((n-k+5*I)**2, (1-k)**2*8*I)
+                best = n
+            self.assertLess(abs(best-actual-F(now)), F(".0000005"))
+            tangent = actual+deriv(k, n, k)*(next_rate-q(k))/zprime
+            gap = tangent-best
+            self.assertLess(abs(beta*gap-F(fee)), F(".0000005"))
+            self.assertLess(abs(actual+RHO-LAUNCH-FEE-F(launch)), F(".0000005"))
+            for review in (F(".005"), F(".001")):
+                self.assertGreater(best-actual, review)
+                self.assertTrue(gap+(1-beta)*review > beta*gap > FEE)
+
+    def test_spot_and_standing_manager(self):
+        p = F(".25")
+        alpha = F(495, 784)
+        l = F(33, 116)
+
+        def scores(t, k):
+            cap = (1-t*t)/2
+            u = (p*cap-I)/A
+            flow = u*(cap-k*(1-t)-I-A*u)
+            derivative = 3*(I+2*A*u)-k*(1-t+A*u/(p*t))
+            return u, flow, derivative
+
+        def manager(k):
+            self.assertGreater((1-k)**2/2, I+2*A)
+            return (1-k)**2/2-I-A
+
+        t = F(".10")
+        u, gain, derivative = scores(t, l)
+        self.assertEqual(u, F(275, 392))
+        self.assertEqual(derivative, 0)
+        self.assertEqual(u*(1-t), alpha)
+        self.assertEqual(t+(1-t*t)/2-I-2*A*u, F(".4575"))
+        self.assertEqual(I+A*u, F(".12375"))
+        self.assertTrue(F(".04555") < manager(l)-gain < F(".04556"))
+        self.assertTrue(manager(l)-gain+FEE < F(".06")
+                        < manager(F(0))-flow(0))
+        self.assertLess(abs(RHO+gain+l*alpha-FEE-LAUNCH-F(".349443")), F(".0000005"))
+        k2 = 1-alpha
+        self.assertGreater(k2**2, F(".12"))
+        _, gain2, derivative = scores(F(".176"), k2)
+        self.assertLess(abs(derivative), F(".0003"))
+        self.assertTrue(gain2+abs(derivative) < F(".035") < manager(k2)-F(".02"))
+        control = RHO+manager(k2)+k2*alpha-LAUNCH-F(".02")
+        self.assertLess(abs(control-F(".372459")), F(".0000005"))
