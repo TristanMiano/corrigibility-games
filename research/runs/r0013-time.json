@@ -1,0 +1,116 @@
+{
+  "run_id": "r0013",
+  "status": "PARTIAL",
+  "input_commit": "8476829fc8bab82b2c5a16b84dd4354cbd86e2ed",
+  "floor_seconds": 14400,
+  "theory_share_min": 0.75,
+  "accounting": "UTC observations at the boundaries of active work. Gaps excluded. Deduct overhead and boundary uncertainty in each segment. No credit for waits, preparation, publication, self-review of framing or handoff.",
+  "credited_by_category": {
+    "theory": 478,
+    "computation": 27,
+    "literature": 0
+  },
+  "credited_seconds": 505,
+  "segments": [
+    {
+      "start_utc": "2026-12-27T13:41:06Z",
+      "end_utc": "2026-12-27T13:42:20Z",
+      "wall_seconds": 74,
+      "excluded_seconds": 4,
+      "credited_seconds": 70,
+      "category": "theory",
+      "artifact": "617",
+      "work": "Define common preference domain, endogenous preparation, waiting benchmark and scope for counteroffers. Derive surplus functions and investment elasticity condition, identify post-entry revision threat."
+    },
+    {
+      "start_utc": "2026-12-27T13:42:27Z",
+      "end_utc": "2026-12-27T13:44:15Z",
+      "wall_seconds": 108,
+      "excluded_seconds": 4,
+      "credited_seconds": 104,
+      "category": "theory",
+      "artifact": "617",
+      "work": "Prove full divisible output implementation, mark preference reversals, optimize over lotteries of splits and ordinary controls, derive the worker search return and both owner valuations (1)–(3)."
+    },
+    {
+      "start_utc": "2026-12-27T13:44:29Z",
+      "end_utc": "2026-12-27T13:45:23Z",
+      "wall_seconds": 54,
+      "excluded_seconds": 3,
+      "credited_seconds": 51,
+      "category": "theory",
+      "artifact": "618",
+      "work": "Differentiate willingness and incentive functions, prove increasing-hazard single peak and waiting regions. Construct common-cost uniform example with a positive marginal search cost and saturation at high proposer power."
+    },
+    {
+      "start_utc": "2026-12-27T13:45:26Z",
+      "end_utc": "2026-12-27T13:46:10Z",
+      "wall_seconds": 44,
+      "excluded_seconds": 3,
+      "credited_seconds": 41,
+      "category": "theory",
+      "artifact": "618",
+      "work": "Derive and prove (4)–(6), unique peak, initial adoption cutoffs and uniform formula. Distinguish supreme target under adverse ordinary ties from an attainable peak."
+    },
+    {
+      "start_utc": "2026-12-27T13:46:15Z",
+      "end_utc": "2026-12-27T13:47:05Z",
+      "wall_seconds": 50,
+      "excluded_seconds": 3,
+      "credited_seconds": 47,
+      "category": "theory",
+      "artifact": "618",
+      "work": "Solve the truncated linear search response, derive the exact optimal resistance curve (8), three roots and strict examples. Prove saturation and participation and separate unmade offers from rejections."
+    },
+    {
+      "start_utc": "2026-12-27T13:47:08Z",
+      "end_utc": "2026-12-27T13:47:53Z",
+      "wall_seconds": 45,
+      "excluded_seconds": 3,
+      "credited_seconds": 42,
+      "category": "theory",
+      "artifact": "619",
+      "work": "Design finite material and work implementation with interrupted consent and an early defensive advantage. Derive voluntary docking cap and owner threshold with and without an advance."
+    },
+    {
+      "start_utc": "2026-12-27T13:47:58Z",
+      "end_utc": "2026-12-27T13:49:08Z",
+      "wall_seconds": 70,
+      "excluded_seconds": 4,
+      "credited_seconds": 66,
+      "category": "theory",
+      "artifact": "619",
+      "work": "Account for production, transfer and defense resources, derive post-connection continuation at all decisions and early attack thresholds (10)–(11), including disconnected withdrawal."
+    },
+    {
+      "start_utc": "2026-12-27T13:49:27Z",
+      "end_utc": "2026-12-27T13:50:04Z",
+      "wall_seconds": 37,
+      "excluded_seconds": 3,
+      "credited_seconds": 34,
+      "category": "theory",
+      "artifact": "619",
+      "work": "Solve k and the net value of a compensating advance at p=.72 under all early advantages and capacities. Check paid port adoption and displacement of strategic softening."
+    },
+    {
+      "start_utc": "2026-12-27T13:50:16Z",
+      "end_utc": "2026-12-27T13:50:42Z",
+      "wall_seconds": 26,
+      "excluded_seconds": 3,
+      "credited_seconds": 23,
+      "category": "theory",
+      "artifact": "617",
+      "work": "Audit unilateral deviations at private visits and audit link, paid stamp, joint lotteries, endpoint selection and post-docking attack margins in 617–619. Flag lottery of uncommitted release and an extra public visit for enlargement."
+    },
+    {
+      "start_utc": "2026-12-27T13:50:46Z",
+      "end_utc": "2026-12-27T13:51:17Z",
+      "wall_seconds": 31,
+      "excluded_seconds": 4,
+      "credited_seconds": 27,
+      "category": "computation",
+      "artifact": "test_r0013_preparation",
+      "work": "Construct rational spot checks from role-specific conditional product, optimize against the grid, compare search profits, recoverable goods and early arms."
+    }
+  ]
+}
