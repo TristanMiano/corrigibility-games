@@ -6,11 +6,11 @@
   "theory_share_min": 0.75,
   "accounting": "UTC observations at the boundaries of active work. Gaps excluded. Deduct overhead and boundary uncertainty in each segment. No credit for waits, preparation, publication, self-review of framing or handoff.",
   "credited_by_category": {
-    "theory": 10926,
-    "computation": 650,
+    "theory": 11539,
+    "computation": 677,
     "literature": 133
   },
-  "credited_seconds": 11709,
+  "credited_seconds": 12349,
   "segments": [
     {
       "start_utc": "2026-12-27T13:41:06Z",
@@ -5001,6 +5001,266 @@
       "category": "computation",
       "artifact": "test_r0013_innovation.py",
       "work": "Verify both cases of complementarity and the correction for retirement by exact probabilities, then calculate the short-horizon threshold and confirm actual votes."
+    },
+    {
+      "start_utc": "2026-12-27T19:03:07Z",
+      "end_utc": "2026-12-27T19:03:37Z",
+      "wall_seconds": 30,
+      "excluded_seconds": 3,
+      "credited_seconds": 27,
+      "category": "theory",
+      "artifact": "659–665",
+      "work": "Recompute the changes of variables, support inequalities against mixtures, coalition envelope and hybrid demand, and check the gains to the three voters from restoring the opportunity to wait."
+    },
+    {
+      "start_utc": "2026-12-27T19:03:57Z",
+      "end_utc": "2026-12-27T19:04:40Z",
+      "wall_seconds": 43,
+      "excluded_seconds": 3,
+      "credited_seconds": 40,
+      "category": "theory",
+      "artifact": "752",
+      "work": "Frame random pairing with endogenous partner investment and archived birth selection. Derive a candidate reduction by testing a rare owner already endowed with the best operative standard."
+    },
+    {
+      "start_utc": "2026-12-27T19:04:44Z",
+      "end_utc": "2026-12-27T19:05:24Z",
+      "wall_seconds": 40,
+      "excluded_seconds": 3,
+      "credited_seconds": 37,
+      "category": "theory",
+      "artifact": "752",
+      "work": "Establish necessity and sufficiency via product-only entry, uniqueness for all travel costs using concavity or extremal support slopes, and compare private deviations at inherited preferences."
+    },
+    {
+      "start_utc": "2026-12-27T19:05:27Z",
+      "end_utc": "2026-12-27T19:06:12Z",
+      "wall_seconds": 45,
+      "excluded_seconds": 3,
+      "credited_seconds": 42,
+      "category": "theory",
+      "artifact": "753",
+      "work": "Derive the two-supply feasible waiting set and uninvadability test with individually rational initial changes. Examine whether its constraint can bind for cheap travel and costly inheritance."
+    },
+    {
+      "start_utc": "2026-12-27T19:06:22Z",
+      "end_utc": "2026-12-27T19:07:06Z",
+      "wall_seconds": 44,
+      "excluded_seconds": 3,
+      "credited_seconds": 41,
+      "category": "theory",
+      "artifact": "753",
+      "work": "Analyze mixed resistant supports under arbitrarily cheap travel. Identify a potential absence of stationary entry resistance from the maximal owner's feasible undercut and a low participation requirement."
+    },
+    {
+      "start_utc": "2026-12-27T19:07:22Z",
+      "end_utc": "2026-12-27T19:07:51Z",
+      "wall_seconds": 29,
+      "excluded_seconds": 3,
+      "credited_seconds": 26,
+      "category": "theory",
+      "artifact": "753",
+      "work": "Derive an explicit nonexistence range for the mixed population. Restrict resident supports using endogenous recorder prices and compute their total service and lowest viable charge."
+    },
+    {
+      "start_utc": "2026-12-27T19:07:55Z",
+      "end_utc": "2026-12-27T19:08:14Z",
+      "wall_seconds": 19,
+      "excluded_seconds": 3,
+      "credited_seconds": 16,
+      "category": "theory",
+      "artifact": "753",
+      "work": "Prove mixed-support impossibility by bounding growth through a two-sided check of the highest charge's downward deviation. Use a two-sample inequality for the mean and contradict the incumbent's opening willingness."
+    },
+    {
+      "start_utc": "2026-12-27T19:08:40Z",
+      "end_utc": "2026-12-27T19:09:11Z",
+      "wall_seconds": 31,
+      "excluded_seconds": 3,
+      "credited_seconds": 28,
+      "category": "theory",
+      "artifact": "754",
+      "work": "Analyze the effect of splitting first-change charges by initiator in a competitive market. Find self-consistent protection, recording price and operating threshold candidates."
+    },
+    {
+      "start_utc": "2026-12-27T19:09:15Z",
+      "end_utc": "2026-12-27T19:09:38Z",
+      "wall_seconds": 23,
+      "excluded_seconds": 3,
+      "credited_seconds": 20,
+      "category": "theory",
+      "artifact": "754",
+      "work": "Prove uniqueness over all mixed resident supports, derive the positive lower bound on unilateral protection and verify the assignment of operating terms against every entrant."
+    },
+    {
+      "start_utc": "2026-12-27T19:09:55Z",
+      "end_utc": "2026-12-27T19:10:23Z",
+      "wall_seconds": 28,
+      "excluded_seconds": 3,
+      "credited_seconds": 25,
+      "category": "theory",
+      "artifact": "755",
+      "work": "Derive the two orders of supply cost from joint optimality, concave margins and the crossing bound on visits to the highest protected and higher unprotected charges."
+    },
+    {
+      "start_utc": "2026-12-27T19:10:27Z",
+      "end_utc": "2026-12-27T19:10:59Z",
+      "wall_seconds": 32,
+      "excluded_seconds": 3,
+      "credited_seconds": 29,
+      "category": "theory",
+      "artifact": "755",
+      "work": "Prove a uniform upper bound for arbitrary mixtures using the competing local mass and total service between higher-resistance lines. Sharpen both derivative estimates to obtain 9H."
+    },
+    {
+      "start_utc": "2026-12-27T19:11:02Z",
+      "end_utc": "2026-12-27T19:11:17Z",
+      "wall_seconds": 15,
+      "excluded_seconds": 3,
+      "credited_seconds": 12,
+      "category": "theory",
+      "artifact": "755",
+      "work": "Prove the inexpensive conditional design can withstand every entrant by a concave tangent in worker value, a strict gap in personal willingness and the fixed-point check net of fitting."
+    },
+    {
+      "start_utc": "2026-12-27T19:11:38Z",
+      "end_utc": "2026-12-27T19:12:19Z",
+      "wall_seconds": 41,
+      "excluded_seconds": 3,
+      "credited_seconds": 38,
+      "category": "theory",
+      "artifact": "756",
+      "work": "Specify a commissioning decision for a placement-valuing incumbent with common physical capacities. Recover the operational and personal objective from competitive allocation, and distinguish costs at all three dates."
+    },
+    {
+      "start_utc": "2026-12-27T19:12:25Z",
+      "end_utc": "2026-12-27T19:12:42Z",
+      "wall_seconds": 17,
+      "excluded_seconds": 3,
+      "credited_seconds": 14,
+      "category": "theory",
+      "artifact": "756",
+      "work": "Prove a positive-cost symmetric commissioning equilibrium by exact deviations through both appointments, establish positive use on proposals the founder would have declined, and check the ability to attack."
+    },
+    {
+      "start_utc": "2026-12-27T19:12:47Z",
+      "end_utc": "2026-12-27T19:13:26Z",
+      "wall_seconds": 39,
+      "excluded_seconds": 3,
+      "credited_seconds": 36,
+      "category": "theory",
+      "artifact": "757",
+      "work": "Distinguish the powers of guarding an appointment and committing to full distribution. Optimize the worker's effort-adjusted manager revenue without assuming entry or full demand."
+    },
+    {
+      "start_utc": "2026-12-27T19:13:32Z",
+      "end_utc": "2026-12-27T19:13:47Z",
+      "wall_seconds": 15,
+      "excluded_seconds": 3,
+      "credited_seconds": 12,
+      "category": "theory",
+      "artifact": "757",
+      "work": "Optimize the ordinary commercial order against a holder fitted for genuine changes. Prove the precise displacement threshold and exhibit an equilibrium with only unchanged owners."
+    },
+    {
+      "start_utc": "2026-12-27T19:13:52Z",
+      "end_utc": "2026-12-27T19:14:49Z",
+      "wall_seconds": 57,
+      "excluded_seconds": 3,
+      "credited_seconds": 54,
+      "category": "theory",
+      "artifact": "758",
+      "work": "Derive a last private connection expense model to remove the reliance on indifferent job approval. Optimize proposals and calculate the probability and values of a strict change conditional on discovery."
+    },
+    {
+      "start_utc": "2026-12-27T19:14:54Z",
+      "end_utc": "2026-12-27T19:15:08Z",
+      "wall_seconds": 14,
+      "excluded_seconds": 3,
+      "credited_seconds": 11,
+      "category": "theory",
+      "artifact": "758",
+      "work": "Integrate the two proposer margins, strict private authorization probability, actual search return and physical owner product under either proposer and both delivery routes."
+    },
+    {
+      "start_utc": "2026-12-27T19:15:15Z",
+      "end_utc": "2026-12-27T19:15:35Z",
+      "wall_seconds": 20,
+      "excluded_seconds": 3,
+      "credited_seconds": 17,
+      "category": "theory",
+      "artifact": "758",
+      "work": "Derive a symmetric equilibrium root and sharp global score comparison when the cost of approval is private. Check derivative signs, clipping, optimal response and the full-effort values around the root."
+    },
+    {
+      "start_utc": "2026-12-27T19:15:37Z",
+      "end_utc": "2026-12-27T19:15:53Z",
+      "wall_seconds": 16,
+      "excluded_seconds": 3,
+      "credited_seconds": 13,
+      "category": "theory",
+      "artifact": "758",
+      "work": "Verify both strict initial purchases with the modified waiting test. Lower-bound the probability of strict joint changes on terms the prior owner would refuse, including selective approvals."
+    },
+    {
+      "start_utc": "2026-12-27T19:16:04Z",
+      "end_utc": "2026-12-27T19:16:35Z",
+      "wall_seconds": 31,
+      "excluded_seconds": 3,
+      "credited_seconds": 28,
+      "category": "theory",
+      "artifact": "759",
+      "work": "Explore the larger-travel private-expense instance and bracket the willingness and restatement decisions. Derive bounds for the unilateral edit that captures every customer and the closest viable unprotected choice."
+    },
+    {
+      "start_utc": "2026-12-27T19:16:42Z",
+      "end_utc": "2026-12-27T19:16:56Z",
+      "wall_seconds": 14,
+      "excluded_seconds": 3,
+      "credited_seconds": 11,
+      "category": "theory",
+      "artifact": "759",
+      "work": "Prove a feasible strict entry, sale and protection equilibrium at travel expenses comparable to fit expenses, and verify the performance bound across a positive range of setup prices."
+    },
+    {
+      "start_utc": "2026-12-27T19:17:00Z",
+      "end_utc": "2026-12-27T19:17:27Z",
+      "wall_seconds": 27,
+      "excluded_seconds": 3,
+      "credited_seconds": 24,
+      "category": "theory",
+      "artifact": "759",
+      "work": "Prove the unprotected alternative fails the voluntary waiting test throughout the profitable interval and specify identical factory rights when admitting already equipped entrants."
+    },
+    {
+      "start_utc": "2026-12-27T19:17:29Z",
+      "end_utc": "2026-12-27T19:17:44Z",
+      "wall_seconds": 15,
+      "excluded_seconds": 3,
+      "credited_seconds": 12,
+      "category": "theory",
+      "artifact": "759",
+      "work": "Compare full entry at commissioning and preinstalled stationary populations. Solve the rare placement holder's actual edit and approval choices, verify the copying disadvantage and exclude all higher-growth entrants."
+    },
+    {
+      "start_utc": "2026-12-27T19:17:46Z",
+      "end_utc": "2026-12-27T19:18:04Z",
+      "wall_seconds": 18,
+      "excluded_seconds": 3,
+      "credited_seconds": 15,
+      "category": "computation",
+      "artifact": "test_r0013_arrivals.py",
+      "work": "Verify the numerical inequality chain for impossibility across mixed populations, protection affordability, and the ordered manager equilibrium using exact fractions."
+    },
+    {
+      "start_utc": "2026-12-27T19:18:08Z",
+      "end_utc": "2026-12-27T19:18:23Z",
+      "wall_seconds": 15,
+      "excluded_seconds": 3,
+      "credited_seconds": 12,
+      "category": "computation",
+      "artifact": "test_r0013_arrivals.py",
+      "work": "Verify the integrated private proposer and responder formulas and the fixed-point brackets at two scales, with and without the commissioning charge. Recompute strict adoption and use of the alternative site."
     }
   ],
   "excluded_windows": [
