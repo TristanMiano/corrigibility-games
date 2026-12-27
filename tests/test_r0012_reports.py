@@ -106,3 +106,69 @@ class MixedAgreement(unittest.TestCase):
         self.assertEqual(value, W-F(".79")*GAMMA)
         self.assertEqual(value, F(61149034289, 38680534000))
         self.assertGreater(value, F("1.52525"))
+class EvidenceRetrieval(unittest.TestCase):
+    def test_recovery_after_relay(self):
+        rates = []
+        gains = []
+        for q in Q:
+            def alternatives(t):
+                return (q*F("11.5"), 9*q-2+(q+(1-q)*t)*4, t*(4*q/(1-q)+2))
+
+            lo = max(alternatives(LOW))
+            hi = max(alternatives(HIGH))
+            slope = (hi-lo)/(HIGH-LOW)
+            rates.append(slope-4*(1-q))
+            gains.append(lo+(CAP-LOW)*slope-max(alternatives(CAP)))
+        self.assertEqual(rates, [-F(5399, 14400), F(12493, 69120)])
+        self.assertEqual(sum(gains), F(88640459, 59443200))
+        self.assertLess(sum(rates)+F(".01")/(HIGH-LOW), 0)
+
+    def test_exposed_license_cells(self):
+        delta, gamma = F(8971, 21244), F(125749, 424880)
+        w = F(153863, 84976)
+        for t in [LOW, CAP, FIRST, HIGH, PRIOR]:
+            gross = []
+            scores = []
+            for pair in product("0ID", repeat=2):
+                if pair == ("I", "I") and t != PRIOR:
+                    continue
+                if (pair[0] == "I" and t > FIRST) or (pair[1] == "I" and t > CAP):
+                    continue
+                (b1, p1), (b2, p2) = [offer(i, t, key) for i, key in enumerate(pair)]
+                product_gain = b1+b2+F(".4")*min(p1, p2)+F(".05")*max(p1, p2)
+                gross.append(product_gain)
+                scores.append(product_gain-delta*(F("2.4")*p1+F(".4")*min(p1, p2))
+                              + max(0, gamma*p1-F(".65")*delta))
+            z = F(32570093, 30591360)*(t-LOW)
+            if t == PRIOR:
+                self.assertEqual(max(scores), z-F(".005"))
+                self.assertEqual(F("3.10")*delta+z-F(".165"), w)
+            else:
+                self.assertLessEqual(max(gross), F(285499, 115200)*(t-LOW))
+                self.assertLessEqual(max(scores), z)
+                self.assertEqual(max(scores) == z, t in [LOW, HIGH])
+
+    def test_exposed_mix(self):
+        a, u, h = [F(n, 106220) for n in (69337, 17703, 19180)]
+        self.assertEqual(a+u+h, 1)
+        self.assertEqual(a+F(".76")*h, F(".79"))
+        option = a+PRIOR*u+F(".76")*h
+        self.assertEqual(F("3.10")-F(".65")*(a+F(".77")*h), F("2.8")*option)
+        self.assertLess(F("2.55")*option, F("2.45"))
+        value = a*A+u*F("1.4475")+h*F("1.386625")
+        self.assertEqual(value, F(66997329, 42488000))
+        self.assertEqual(value, F(153863, 84976)-F(".79")*F(125749, 424880))
+        difference = F(61149034289, 38680534000)-value
+        self.assertTrue(F(".004020") < difference < F(".004022"))
+
+    def test_proof_market(self):
+        q = F(88640459, 59443200)
+        share = F(".77")/MASS
+        for x, posterior in [(F(147, 1900), CAP), (F(29, 228), FIRST)]:
+            self.assertEqual(F(".76")*x/(F(".76")*x+F(".01")), posterior)
+            silent = (X-F(".76")*x)/(MASS-F(".76")*x-F(".01"))
+            self.assertTrue(F(".8478") < silent <= CAP)
+        self.assertGreater(F("1.65")-F(".005"), F(".6")+F(25, 24))
+        self.assertLess(F("1.64")-F(".005"), F(".6")+F(25, 24))
+        self.assertTrue(F(".109") < q-share*F("1.65") < F(".110"))
+        self.assertTrue(F("1.489") < q-(1-share)*F(".01") < F("1.490"))

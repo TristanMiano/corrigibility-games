@@ -1785,12 +1785,182 @@
       "category": "computation",
       "artifact": "tests/test_r0012_reports.py",
       "work": "Enumerate nine local license combinations at each posterior boundary, compare supporting scores, compute the strict relay and verify both exact allocations and equality to the program bound."
+    },
+    {
+      "start_utc": "2026-12-27T01:24:42Z",
+      "end_utc": "2026-12-27T01:24:58Z",
+      "wall_seconds": 16,
+      "excluded_seconds": 1,
+      "credited_seconds": 15,
+      "category": "theory",
+      "artifact": "591",
+      "work": "Derive the private value of retrieving a suppressed test result, its dependence on the owner weights and the robustness of retention to a read independent of the holder\u2019s private choice."
+    },
+    {
+      "start_utc": "2026-12-27T01:25:10Z",
+      "end_utc": "2026-12-27T01:25:50Z",
+      "wall_seconds": 40,
+      "excluded_seconds": 3,
+      "credited_seconds": 37,
+      "category": "theory",
+      "artifact": "591\u2013592",
+      "work": "Bound the joint value of recovering suppressed information across all owner weights. Construct a domination line for policies without simultaneous inclusion and test the dual with one lost opportunity."
+    },
+    {
+      "start_utc": "2026-12-27T01:26:00Z",
+      "end_utc": "2026-12-27T01:26:12Z",
+      "wall_seconds": 12,
+      "excluded_seconds": 1,
+      "credited_seconds": 11,
+      "category": "theory",
+      "artifact": "592",
+      "work": "Find a failed exposure bound when only a single office is insured, and use that counterexample to generate candidate lottery arms."
+    },
+    {
+      "start_utc": "2026-12-27T01:26:19Z",
+      "end_utc": "2026-12-27T01:26:49Z",
+      "wall_seconds": 30,
+      "excluded_seconds": 3,
+      "credited_seconds": 27,
+      "category": "theory",
+      "artifact": "592",
+      "work": "Solve the corrected public mixture with raw disclosure. Identify why activation dilution can violate the preliminary envelope and prove a separate recall bound."
+    },
+    {
+      "start_utc": "2026-12-27T01:27:23Z",
+      "end_utc": "2026-12-27T01:27:59Z",
+      "wall_seconds": 36,
+      "excluded_seconds": 2,
+      "credited_seconds": 34,
+      "category": "theory",
+      "artifact": "591",
+      "work": "Minimize the recovery incentive under all admissible weights and price the best unprotected signal using the upper envelope of noninclusive quote pairs."
+    },
+    {
+      "start_utc": "2026-12-27T01:27:59Z",
+      "end_utc": "2026-12-27T01:28:18Z",
+      "wall_seconds": 19,
+      "excluded_seconds": 2,
+      "credited_seconds": 17,
+      "category": "theory",
+      "artifact": "591",
+      "work": "Prove domination by the raw signal chord under the restricted actions. Bound revocable managers by conditioning their expected gain from a private recall."
+    },
+    {
+      "start_utc": "2026-12-27T01:28:26Z",
+      "end_utc": "2026-12-27T01:29:00Z",
+      "wall_seconds": 34,
+      "excluded_seconds": 2,
+      "credited_seconds": 32,
+      "category": "theory",
+      "artifact": "591\u2013592",
+      "work": "Rule out improving the restricted test by privately thinning a managerial appointment. Construct the three-arm agreement for exposed test records and check all paid approvals."
+    },
+    {
+      "start_utc": "2026-12-27T01:29:00Z",
+      "end_utc": "2026-12-27T01:29:15Z",
+      "wall_seconds": 15,
+      "excluded_seconds": 1,
+      "credited_seconds": 14,
+      "category": "theory",
+      "artifact": "592",
+      "work": "Solve for the grant and participation equalities with joint obligation and calculate the processor advances conditional on each arm."
+    },
+    {
+      "start_utc": "2026-12-27T01:29:25Z",
+      "end_utc": "2026-12-27T01:29:49Z",
+      "wall_seconds": 24,
+      "excluded_seconds": 1,
+      "credited_seconds": 23,
+      "category": "theory",
+      "artifact": "592",
+      "work": "Establish the exact active-arm score prices and supporting inequalities after exposing the reading, including separated offers and monetary recall."
+    },
+    {
+      "start_utc": "2026-12-27T01:29:49Z",
+      "end_utc": "2026-12-27T01:30:05Z",
+      "wall_seconds": 16,
+      "excluded_seconds": 1,
+      "credited_seconds": 15,
+      "category": "theory",
+      "artifact": "592",
+      "work": "Price an archive shutter and compare actual rights, attempted changes and revenue at the two optima after buying or declining it."
+    },
+    {
+      "start_utc": "2026-12-27T01:30:13Z",
+      "end_utc": "2026-12-27T01:30:35Z",
+      "wall_seconds": 22,
+      "excluded_seconds": 2,
+      "credited_seconds": 20,
+      "category": "theory",
+      "artifact": "593",
+      "work": "Identify the distinct disclosure incentives of both operative types, the informative silence risk and how purchasing evidence from the processor differs from direct recovery."
+    },
+    {
+      "start_utc": "2026-12-27T01:30:41Z",
+      "end_utc": "2026-12-27T01:31:37Z",
+      "wall_seconds": 56,
+      "excluded_seconds": 3,
+      "credited_seconds": 53,
+      "category": "theory",
+      "artifact": "593",
+      "work": "Solve the one-sided copy disclosure subgame for both possible credentials. Analyze mixed proof at two posterior thresholds, willingness to buy partial reports and the minimum full price."
+    },
+    {
+      "start_utc": "2026-12-27T01:31:49Z",
+      "end_utc": "2026-12-27T01:32:15Z",
+      "wall_seconds": 26,
+      "excluded_seconds": 1,
+      "credited_seconds": 25,
+      "category": "theory",
+      "artifact": "593",
+      "work": "Specify the conditional copy market and receipt timing. Compute silence thresholds and strict prices with separate processing costs and two privately known types."
+    },
+    {
+      "start_utc": "2026-12-27T01:32:26Z",
+      "end_utc": "2026-12-27T01:32:51Z",
+      "wall_seconds": 25,
+      "excluded_seconds": 2,
+      "credited_seconds": 23,
+      "category": "theory",
+      "artifact": "593",
+      "work": "Prove sequential disclosure in all three price ranges, including the uninformative mixed receipt and the mixed informative receipt whose price exceeds its benefit."
+    },
+    {
+      "start_utc": "2026-12-27T01:32:58Z",
+      "end_utc": "2026-12-27T01:33:47Z",
+      "wall_seconds": 49,
+      "excluded_seconds": 3,
+      "credited_seconds": 46,
+      "category": "theory",
+      "artifact": "593",
+      "work": "Prove negative evidence transmission and compare opening costs. Recompute both user invoices, R\u2019s advance and the founder\u2019s combined terminal gain net of actual expenses after leakage."
+    },
+    {
+      "start_utc": "2026-12-27T01:34:02Z",
+      "end_utc": "2026-12-27T01:34:26Z",
+      "wall_seconds": 24,
+      "excluded_seconds": 2,
+      "credited_seconds": 22,
+      "category": "theory",
+      "artifact": "593",
+      "work": "Prove the full negative-token reporting result, including the master lottery upper bound and optimal paid removal of the disclosure right."
+    },
+    {
+      "start_utc": "2026-12-27T01:34:43Z",
+      "end_utc": "2026-12-27T01:35:11Z",
+      "wall_seconds": 28,
+      "excluded_seconds": 5,
+      "credited_seconds": 23,
+      "category": "computation",
+      "artifact": "tests/test_r0012_reports.py",
+      "work": "Verify recovery prices, disclosure beliefs and the revised endpoint and attainment calculations in exact arithmetic."
     }
   ],
   "credited_by_category": {
-    "theory": 8227,
-    "computation": 388,
+    "theory": 8641,
+    "computation": 411,
     "literature": 161
   },
-  "credited_seconds": 8776
+  "credited_seconds": 9213
 }

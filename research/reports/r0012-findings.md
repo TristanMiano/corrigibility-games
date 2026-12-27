@@ -346,6 +346,15 @@ owner more. The exact split uses a conditional invoice.
 The customer still decides whether to buy service.
 [Price draws](../notes/589-how-much-can-they-charge-in-an-inadequate-state.md) · [A lottery over agreements](../notes/590-a-draw-between-two-agreements.md)
 
+There is also a reason to limit future access to the test.
+A working processor loses business income under some tariffs
+and requires a high payment to show positive evidence.
+A negative token can be obtained for a cent. This second
+chance to learn can make the owner drop the diagnostic from
+a fixed agreement and keep it in a lottery. The maximum
+price for removing the copy from the lottery in advance is
+about 0.00402. [Pricing the copy](../notes/592-when-a-displaced-test-still-enters.md) · [Voluntary evidence](../notes/593-what-the-processor-will-voluntarily-reveal.md)
+
 ## Scope and review
 
 The [aim-preservation self-review](../runs/r0012.md) identified a risk
