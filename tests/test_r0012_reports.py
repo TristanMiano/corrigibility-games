@@ -246,3 +246,82 @@ class PriceIntervals(unittest.TestCase):
                     score = gross-d*(F("2.4")*u1+F(".4")*min(u1, u2))
                     score += max(0, g*u1-F(".65")*d)
                     self.assertLessEqual(score, z*(t-LOW), (b, t, modes))
+
+
+G0 = F(53974203, 553049800)
+G1 = F(963321579, 8164456000)
+
+
+class JointReservations(unittest.TestCase):
+    def test_lost_opportunities_and_test_gains(self):
+        self.assertEqual(F(".3")+F(".6")/F(25, 24)*F("4.6875"), 3)
+        for b, loss, q, prem, minimum in [
+            (CAP, F("4.6875"), Q[1], F(1131, 242800), F(".75")),
+            (FIRST, F("4.5"), Q[0], F(7, 2050), F(".79")),
+            (F(69, 79), F("3"), Q[0], F(29, 12710), F(".79")),
+        ]:
+            x = b*(PRIOR-LOW)/(b-LOW)
+            c = q/2/LOW-(3-3*q)-F(".4")
+            self.assertEqual(c*(PRIOR-x), prem)
+            self.assertEqual(c*(PRIOR-max(x, minimum)), prem if b == CAP else F(".00125"))
+            self.assertGreater((loss-q/2)*(1-HIGH), F(".034"))
+            for paired in [0, F(".4"), F(".6")]:
+                slack = max(0, c+F(".4")-paired)*LOW
+                self.assertLess(slack*(HIGH-b)/(b-LOW), F(".021"))
+        self.assertTrue(F(".0008") < F(7, 2050)-F(29, 12710) < F(".0015"))
+
+    def test_all_booking_decisions(self):
+        gains = list(map(F, ["1.44996875", "1.5075", "1.51", "1.57"]))
+        for a, b, winner in [
+            (".045", ".08", 1), (".075", ".055", 2),
+            (".056", ".060", 3), (".08", ".08", 0),
+        ]:
+            prices = [0, F(a), F(b), F(a)+F(b)]
+            net = [x-y for x, y in zip(gains, prices)]
+            self.assertEqual(net.index(max(net)), winner)
+            self.assertEqual(net.count(max(net)), 1)
+            self.assertLessEqual(max(net), F("1.4625"))
+
+    def test_grant_probabilities(self):
+        for denom, numbers, u, base in [
+            (83820, [51641, 959*20, 4333*3], PRIOR, F(18170439, 11176000)),
+            (49480980, [31171367, 520961*20, 2630131*3], X, F(10614845143, 6597464000)),
+        ]:
+            a, j, rest = [F(n, denom) for n in numbers]
+            self.assertEqual(a+j+rest, 1)
+            t = a+PRIOR*j+rest*u
+            self.assertEqual(a+F(".76")*j, F(".79"))
+            self.assertEqual(F("2.8")*t, F("3.1")-F(".65")*(a+F(".77")*j))
+            self.assertTrue(t >= F(".75") and F("2.55")*t < F("2.45"))
+            self.assertEqual(a*A+j*F("1.565")+rest*(C if u == X else F("1.57")), base)
+
+    def test_common_price_dual(self):
+        for g, d, gamma in [
+            (0, F(251, 1397), F(1269, 10160)),
+            (G0, F(986221, 2765249), F(53413669, 221219920)),
+            (G1, DELTA, GAMMA),
+        ]:
+            w = A-F(".35")*d+gamma
+            scores = [F("1.57")-g+F(".86")*d,
+                      F("1.565")-g+F(".3595")*d+F(".76")*gamma,
+                      C+(F("3.1")-F("2.8")*X)*d]
+            self.assertGreaterEqual(w, max(scores))
+            self.assertEqual(w, scores[1])
+            self.assertEqual(w == scores[0], g <= G0)
+            self.assertEqual(w == scores[2], g >= G0)
+            self.assertTrue(CAP <= F(".65")*d/gamma < HIGH)
+            self.assertGreater(w, F("3.1")*d+F(".24")*(F("1.35")+gamma))
+            self.assertGreater(F("2.1625")-F("2.8")*d, F(".8625"))
+            for t in [LOW, CAP, FIRST, HIGH, PRIOR]:
+                bound = (w+F(".165")-F("3.1")*d)*(t-LOW)/(PRIOR-LOW)
+                for i, j in product("0ID", repeat=2):
+                    (b1, u1), (b2, u2) = offer(0, t, i), offer(1, t, j)
+                    score = (b1+b2-F("2.4")*d*u1+F(".4")*(1-d)*min(u1, u2)
+                             +F(".05")*max(u1, u2)+max(0, gamma*u1-F(".65")*d))
+                    self.assertLessEqual(score, bound-(F(".005") if t == PRIOR else 0))
+            values = [F(18170439, 11176000)-F(32179, 83820)*g,
+                      F(10614845143, 6597464000)-F(520961, 2474049)*g,
+                      F(6466587883, 4082228000)]
+            self.assertEqual(w-F(".79")*gamma, max(values))
+            self.assertEqual(values[0] == values[1], g == G0)
+            self.assertEqual(values[1] == values[2], g == G1)

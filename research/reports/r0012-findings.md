@@ -378,6 +378,8 @@ If only one site can turn to a second supplier, the owner can use the processor�
 
 At an earlier power shift, even a limit on both prices needs a credible decision about when it applies. In one example protecting the crew’s right to reject a change of equipment allows peace at 50 units of surviving work. Separately, if the crew can activate its own use interest after refusal, the owner can preempt it by changing first. The result can cost the crew enough that it would attack before surrendering power. A larger target at the later vote can restore peace if the owner can keep that negotiating sequence in place. [Both limits](../notes/598-a-cap-the-crew-would-rather-refuse.md) · [A second signature](../notes/599-who-can-open-the-workshop-after-a-refusal.md)
 
+With two different grant votes and a shared licensing menu, either institution can be the only one receiving a reserved fallback. When a common booking covers both sites, the optimal agreement changes at booking prices near 0.09759 and 0.11799. Below the first threshold, the parties sometimes pay for the raw test solely to choose an invoice that the first trustee will approve often enough. The same jobs would be offered to the same users on both readings. [Separate windows](../notes/600-which-second-window-generates-a-real-award.md) · [One common reservation](../notes/601-when-both-slots-are-available-at-one-price.md)
+
 ## Scope and review
 
 The [aim-preservation self-review](../runs/r0012.md) identified a risk

@@ -2625,12 +2625,162 @@
       "category": "computation",
       "artifact": "599",
       "work": "Verify the review offer at exact retail indifference, insured and private costs, withdrawal and deterrence cutoffs, the two original incomes, value of the subsequent proposal and conversion comparison."
+    },
+    {
+      "start_utc": "2026-12-27T02:33:52Z",
+      "end_utc": "2026-12-27T02:34:25Z",
+      "wall_seconds": 33,
+      "excluded_seconds": 3,
+      "credited_seconds": 30,
+      "category": "theory",
+      "artifact": "600",
+      "work": "Set up common-fit joint licensing with two grant trustees and any second slot. Derive the low-report trade between reserve fuel and the paired option, and detect the case where an owner may trade a reserved failure opportunity for rent."
+    },
+    {
+      "start_utc": "2026-12-27T02:34:34Z",
+      "end_utc": "2026-12-27T02:35:16Z",
+      "wall_seconds": 42,
+      "excluded_seconds": 4,
+      "credited_seconds": 38,
+      "category": "theory",
+      "artifact": "600",
+      "work": "Use binary common fitting to order the two value per rent ratios uniformly over all O weights. Identify asymmetric expiry at t above 69/79, the physical loss of 3 in that cell and the no-loss case under a guaranteed return."
+    },
+    {
+      "start_utc": "2026-12-27T02:35:21Z",
+      "end_utc": "2026-12-27T02:36:10Z",
+      "wall_seconds": 49,
+      "excluded_seconds": 4,
+      "credited_seconds": 45,
+      "category": "theory",
+      "artifact": "600",
+      "work": "Derive a common two-piece physical envelope for either asymmetric reservation. At an overconfident report quantify the missing high-sale loss including the option to use early E, and dualize each grant probability to show when protecting slot return ceases to matter."
+    },
+    {
+      "start_utc": "2026-12-27T02:36:33Z",
+      "end_utc": "2026-12-27T02:37:32Z",
+      "wall_seconds": 59,
+      "excluded_seconds": 4,
+      "credited_seconds": 55,
+      "category": "theory",
+      "artifact": "600",
+      "work": "Formulate the six-signature game with common fit, a joint imitable mechanism, checked use weights and local grant terms. Separate return upon refusal from enforceable reassignment after choosing an entry and specify the needed ties."
+    },
+    {
+      "start_utc": "2026-12-27T02:37:48Z",
+      "end_utc": "2026-12-27T02:38:34Z",
+      "wall_seconds": 46,
+      "excluded_seconds": 3,
+      "credited_seconds": 43,
+      "category": "theory",
+      "artifact": "600",
+      "work": "Prove the common-type reduction (162) for every allowed weight, including selective gross use through the alternative processor. Separate initial physical payoffs and eligibility from the continuation controller's price objective."
+    },
+    {
+      "start_utc": "2026-12-27T02:38:43Z",
+      "end_utc": "2026-12-27T02:39:18Z",
+      "wall_seconds": 35,
+      "excluded_seconds": 3,
+      "credited_seconds": 32,
+      "category": "theory",
+      "artifact": "600",
+      "work": "Compute uniform slot-order and loss thresholds, including the case of strategic expiry. Define the grant-sensitive premiums (163) and the approval program (164), with checks on omission and selective pools."
+    },
+    {
+      "start_utc": "2026-12-27T02:39:33Z",
+      "end_utc": "2026-12-27T02:40:20Z",
+      "wall_seconds": 47,
+      "excluded_seconds": 5,
+      "credited_seconds": 42,
+      "category": "theory",
+      "artifact": "600",
+      "work": "Prove exclusion of pure monetary and unsealed pricing controls at the optimum, recover the no-slot bound, and prove both upper lines in (165), including a uniform strict gap above each collateral threshold."
+    },
+    {
+      "start_utc": "2026-12-27T02:40:30Z",
+      "end_utc": "2026-12-27T02:41:19Z",
+      "wall_seconds": 49,
+      "excluded_seconds": 3,
+      "credited_seconds": 46,
+      "category": "theory",
+      "artifact": "600",
+      "work": "Implement the optimal mixed relay, both entry types, early compensation, separate trustee votes and command rates. Exhibit all four slot choices, a change in the price of a guaranteed return and cases where the guarantee reduces joint awards."
+    },
+    {
+      "start_utc": "2026-12-27T02:41:32Z",
+      "end_utc": "2026-12-27T02:42:17Z",
+      "wall_seconds": 45,
+      "excluded_seconds": 3,
+      "credited_seconds": 42,
+      "category": "theory",
+      "artifact": "601",
+      "work": "Develop a pricing certificate for all reservation subsets when a common backup has one booking fee. Bound the score by fully backed coverage at each posterior and derive the first two intersections in the no-slot, raw, untested and dispatch menu."
+    },
+    {
+      "start_utc": "2026-12-27T02:42:31Z",
+      "end_utc": "2026-12-27T02:43:01Z",
+      "wall_seconds": 30,
+      "excluded_seconds": 3,
+      "credited_seconds": 27,
+      "category": "computation",
+      "artifact": "601",
+      "work": "Solve the exact three-arm primal equations for both ranges of the slot fee. Compute the two dual breakpoints as fractions and check the remaining nine unreserved price alternatives at every relevant endpoint."
+    },
+    {
+      "start_utc": "2026-12-27T02:43:04Z",
+      "end_utc": "2026-12-27T02:43:36Z",
+      "wall_seconds": 32,
+      "excluded_seconds": 3,
+      "credited_seconds": 29,
+      "category": "theory",
+      "artifact": "601",
+      "work": "Fix timing of the new common reservation and payments and derive the ordinary and master price comparison, conditional compensation, eligibility and residual command constraints for each arm."
+    },
+    {
+      "start_utc": "2026-12-27T02:43:46Z",
+      "end_utc": "2026-12-27T02:44:19Z",
+      "wall_seconds": 33,
+      "excluded_seconds": 3,
+      "credited_seconds": 30,
+      "category": "theory",
+      "artifact": "601",
+      "work": "Derive and implement (166)\u2013(167) with actual early invoices, a protected mass on the higher raw reading and arm-specific compensation, distinguishing each adoption probability from active service and adequate awards."
+    },
+    {
+      "start_utc": "2026-12-27T02:44:26Z",
+      "end_utc": "2026-12-27T02:45:00Z",
+      "wall_seconds": 34,
+      "excluded_seconds": 2,
+      "credited_seconds": 32,
+      "category": "theory",
+      "artifact": "601",
+      "work": "Establish the support prices at both transitions and the common upper bound (169) for bookings of either or both ports, including arbitrary expiration and charge draws. Show why the raw report, when bought, attains the endpoint chord."
+    },
+    {
+      "start_utc": "2026-12-27T02:45:09Z",
+      "end_utc": "2026-12-27T02:46:00Z",
+      "wall_seconds": 51,
+      "excluded_seconds": 4,
+      "credited_seconds": 47,
+      "category": "theory",
+      "artifact": "601",
+      "work": "Prove the unreserved and remaining arms fit the same dual ceiling with joint licenses, checking partial sale probabilities, all support endpoints, the monetary dismissal bound and the initial decision to pay for master authorization."
+    },
+    {
+      "start_utc": "2026-12-27T02:46:10Z",
+      "end_utc": "2026-12-27T02:46:42Z",
+      "wall_seconds": 32,
+      "excluded_seconds": 2,
+      "credited_seconds": 30,
+      "category": "computation",
+      "artifact": "600\u2013601",
+      "work": "Construct exact tests for the four booking choices, the report endpoints, date of assignment, two full approval schedules, price breakpoints and uniform inequalities against unreserved and revocable alternatives."
     }
   ],
   "credited_by_category": {
-    "theory": 10517,
-    "computation": 540,
+    "theory": 11028,
+    "computation": 597,
     "literature": 161
   },
-  "credited_seconds": 11218
+  "credited_seconds": 11786
 }

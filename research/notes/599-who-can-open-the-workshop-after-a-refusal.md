@@ -149,9 +149,9 @@ This proves (157), with no visit on an O tie. At
 $c=.408$ the crew never exercises the activation right on
 these terms, and O has no reason to change. A positive
 $c$ below $.408$ makes the crew's refusal to visit at the
-higher $\lambda$ strict. No change in the standing O goal
-at refusal is needed to establish the existence of the
-commercial use opportunity under commitment.
+higher $\lambda$ strict. The crew's increased reservation payoff requires
+both public observability and a reason for O to continue
+insuring losses in the business account.
 
 ## The price of the higher veto
 
@@ -389,8 +389,8 @@ $$
 $$
 Both cases give the site a full command. On the second path
 the owner captures more but the crew could have earned more
-by rejecting the **first** joint terms, had they been offered
-against a plant without the earlier use change. The actual
+by refusing a joint proposal for the same income on the
+plant without the earlier O change. The actual
 later crew vote uses the changed fallback.
 
 For an explicit joint test return to the four parties of
@@ -408,7 +408,7 @@ that can already pay $.44$ could directly solve the
 capacity problem. Give no direct claims in this example,
 and keep an optional adapter specified below. All terminal
 payment and challenge powers remain, including physically
-refusing to dock. Neither the over-time hardware of 598
+refusing to dock. Neither the extra docking register of 598
 nor a new channel to the user's output is assumed.
 
 Without the agreement about income, the split arrangement
