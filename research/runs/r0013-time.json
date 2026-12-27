@@ -6,11 +6,11 @@
   "theory_share_min": 0.75,
   "accounting": "UTC observations at the boundaries of active work. Gaps excluded. Deduct overhead and boundary uncertainty in each segment. No credit for waits, preparation, publication, self-review of framing or handoff.",
   "credited_by_category": {
-    "theory": 11539,
-    "computation": 677,
+    "theory": 11793,
+    "computation": 692,
     "literature": 133
   },
-  "credited_seconds": 12349,
+  "credited_seconds": 12618,
   "segments": [
     {
       "start_utc": "2026-12-27T13:41:06Z",
@@ -5261,6 +5261,136 @@
       "category": "computation",
       "artifact": "test_r0013_arrivals.py",
       "work": "Verify the integrated private proposer and responder formulas and the fixed-point brackets at two scales, with and without the commissioning charge. Recompute strict adoption and use of the alternative site."
+    },
+    {
+      "start_utc": "2026-12-27T19:19:02Z",
+      "end_utc": "2026-12-27T19:19:51Z",
+      "wall_seconds": 49,
+      "excluded_seconds": 3,
+      "credited_seconds": 46,
+      "category": "theory",
+      "artifact": "667–680",
+      "work": "Check the two-budget envelope, protected cap, lottery chord and release power calculations. Identify a consequential uniqueness hypothesis on the unbound delivery by designing a multi-optimal worker payment."
+    },
+    {
+      "start_utc": "2026-12-27T19:19:53Z",
+      "end_utc": "2026-12-27T19:20:17Z",
+      "wall_seconds": 24,
+      "excluded_seconds": 3,
+      "credited_seconds": 21,
+      "category": "theory",
+      "artifact": "681–686",
+      "work": "Recheck lower and upper commitment gains, the signed slope, the lottery and receipt controls and the strict joint-product vote. Solve the outside payment and best response under a tied bare optimum."
+    },
+    {
+      "start_utc": "2026-12-27T19:20:21Z",
+      "end_utc": "2026-12-27T19:20:48Z",
+      "wall_seconds": 27,
+      "excluded_seconds": 3,
+      "credited_seconds": 24,
+      "category": "theory",
+      "artifact": "760",
+      "work": "Construct a concave output-only criterion with a face of optimal payments, and derive the response when release is credible after refusal, including a tie broken by genuine preference change."
+    },
+    {
+      "start_utc": "2026-12-27T19:20:50Z",
+      "end_utc": "2026-12-27T19:21:08Z",
+      "wall_seconds": 18,
+      "excluded_seconds": 3,
+      "credited_seconds": 15,
+      "category": "theory",
+      "artifact": "760",
+      "work": "Solve all proposer and effort deviations with either deadline and every release penalty. Verify exact growth under agreement and the displacement of the costly history service."
+    },
+    {
+      "start_utc": "2026-12-27T19:21:12Z",
+      "end_utc": "2026-12-27T19:21:39Z",
+      "wall_seconds": 27,
+      "excluded_seconds": 3,
+      "credited_seconds": 24,
+      "category": "theory",
+      "artifact": "761",
+      "work": "Investigate the necessary range of maximizing net payments. Derive a candidate lower diameter via a purchase deviation at the lowest selectable optimum and an upper construction with a narrow plateau."
+    },
+    {
+      "start_utc": "2026-12-27T19:21:50Z",
+      "end_utc": "2026-12-27T19:22:39Z",
+      "wall_seconds": 49,
+      "excluded_seconds": 3,
+      "credited_seconds": 46,
+      "category": "theory",
+      "artifact": "761",
+      "work": "Derive and separate two ways partial indifference can matter, namely through avoiding an earlier deadline and through randomizing a last dispatch. Compute the candidate infimum for both prices."
+    },
+    {
+      "start_utc": "2026-12-27T19:22:46Z",
+      "end_utc": "2026-12-27T19:23:07Z",
+      "wall_seconds": 21,
+      "excluded_seconds": 3,
+      "credited_seconds": 18,
+      "category": "theory",
+      "artifact": "761",
+      "work": "Prove a uniform gap from performance-weighted branches with arbitrary selection, including positive effective release fees, mixing on deadline decisions and conventional controls. Check both deadline deviations."
+    },
+    {
+      "start_utc": "2026-12-27T19:23:28Z",
+      "end_utc": "2026-12-27T19:23:45Z",
+      "wall_seconds": 17,
+      "excluded_seconds": 3,
+      "credited_seconds": 14,
+      "category": "theory",
+      "artifact": "762",
+      "work": "Construct an exact protective cap with a prescribed interval of unconstrained C receipts, and verify both the credible final dispatch and the pre-commitment deviation at the diameter boundary."
+    },
+    {
+      "start_utc": "2026-12-27T19:23:49Z",
+      "end_utc": "2026-12-27T19:24:01Z",
+      "wall_seconds": 12,
+      "excluded_seconds": 3,
+      "credited_seconds": 9,
+      "category": "theory",
+      "artifact": "762",
+      "work": "Resolve high personal release barriers, confirm actual preemptive choices against every investor deviation, and extend the equality to a strict no-purchase case."
+    },
+    {
+      "start_utc": "2026-12-27T19:24:04Z",
+      "end_utc": "2026-12-27T19:24:29Z",
+      "wall_seconds": 25,
+      "excluded_seconds": 3,
+      "credited_seconds": 22,
+      "category": "theory",
+      "artifact": "763",
+      "work": "Calibrate a final voluntary dispatch with zero net payment and solve for the fallback, feasible tie diameter and investor's maximizing job proposal including lotteries."
+    },
+    {
+      "start_utc": "2026-12-27T19:24:34Z",
+      "end_utc": "2026-12-27T19:24:52Z",
+      "wall_seconds": 18,
+      "excluded_seconds": 3,
+      "credited_seconds": 15,
+      "category": "theory",
+      "artifact": "763",
+      "work": "Solve closing assent, sales, high and low self-imposed compensation and the earlier deadline against mixed final dispatch. Check that both original reservations and the clean frontier are reached."
+    },
+    {
+      "start_utc": "2026-12-27T19:24:57Z",
+      "end_utc": "2026-12-27T19:25:12Z",
+      "wall_seconds": 15,
+      "excluded_seconds": 3,
+      "credited_seconds": 12,
+      "category": "computation",
+      "artifact": "test_r0013_protection.py",
+      "work": "Independently verify the diameter brackets, mixing probability, approval cap, current offer set and worker deviations using rational arithmetic."
+    },
+    {
+      "start_utc": "2026-12-27T19:25:16Z",
+      "end_utc": "2026-12-27T19:25:21Z",
+      "wall_seconds": 5,
+      "excluded_seconds": 2,
+      "credited_seconds": 3,
+      "category": "computation",
+      "artifact": "test_r0013_protection.py",
+      "work": "Identify a floating zero created by integer division on the flat portion of the bid comparison. Repeat exact payment and incentive checks."
     }
   ],
   "excluded_windows": [

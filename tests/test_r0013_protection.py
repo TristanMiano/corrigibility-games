@@ -1,4 +1,4 @@
-"""Founding participation, conditional protection and dispatch in 667–680.
+"""Founding participation, conditional protection and dispatch in 667–680 and 760–763.
 
 Run python3 -m unittest discover -s tests -p 'test_r0013*.py'
 """
@@ -133,3 +133,33 @@ class Protection(unittest.TestCase):
         self.assertEqual(worker(v, v+h)-F(".01"), F(17, 300))
         self.assertTrue(F(".02") < worker(Z)-F(17, 300) < F(".05"))
         self.assertEqual(worker(F(".22"), F(".38"))-F(".01"), F(".056"))
+
+
+class BareOptima(unittest.TestCase):
+    def test_diameter_boundary(self):
+        for k, lo, hi in [(".05", ".1096", ".1097"), (".09", ".0165", ".0166")]:
+            for b, sign in [(F(lo), 1), (F(hi), -1)]:
+                debt = worker((M+Z-b)/2)-F(k)-worker(Z)
+                self.assertGreater(sign*debt, 0)
+        self.assertEqual(worker(F(".19"), F(".41"))-F(".01"), F(".049625"))
+        self.assertEqual(worker(F(".475"))-F(".10"), F(".07578125"))
+        self.assertLess(worker(F(".355"))-worker(Z), F(".0032"))
+        self.assertLess(F(".41")**2/F("2.4")-F(".01"), worker(Z))
+
+    def test_mixed_dispatch(self):
+        j = M+F("1.35")/F("150.5")
+        fallback = 1+F(27, 32)*(F("2.6")-1)
+
+        def holder(x, y, w):
+            return (x+B*y+w-150*max(1-x, 0)-max(INPUT-w, 0)
+                    +INPUT-max(w-INPUT-ELL, F(0))/2)
+
+        self.assertTrue(M < j < F(".61"))
+        self.assertEqual(holder(1, 0, INPUT+M), fallback)
+        self.assertEqual(holder(R-j, 0, INPUT+j), 1)
+        self.assertEqual(holder(1+GAIN, SERVICE, INPUT+ELL), F("2.6"))
+        for i in range(-50, 161):
+            z = F(i, 100)
+            v = holder(R-z, 0, INPUT+z)
+            self.assertLessEqual(v, F("2.6")-P*(z-ELL)-150*max(z-M, 0))
+            self.assertEqual(v == F("2.6"), 0 <= z <= ELL)
