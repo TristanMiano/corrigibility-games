@@ -50,8 +50,12 @@ the private visit. A purchase decision follows the visit and precedes
 the read. W cannot require evidence of the purchaser's actual goal.
 It can always decline. Use small ticks of $.00001$ including its
 best prices in 554. The monetary Z customer buys W on the exact
-indifference in (28), or strictly below that price. Take D on a
-posterior tie. Use weak acceptance and unlimited divisibility of
+indifference in (28), or strictly below that price. Allow O to mix between optimal quotes on a
+posterior tie as in 548. With a revocable manager controlling
+evidence, use the continuation of 556 where applicable, keeping
+all fitted appointments at its exact price cutoff. In particular,
+requiring D with certainty whenever optimal would remove the mixed
+reply to a cut below that price. Use weak acceptance and unlimited divisibility of
 early transfers up to 3 each for both voters here.
 
 ## A sharp bound at the original vote

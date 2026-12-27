@@ -46,22 +46,52 @@ choose its unrelated job. It therefore earns $\max(14-X,14-t)$ on
 refusal. Taking the current seller's service wins an exact tie.
 
 Suppose the link is observed before O's proposal and any setup expense
-is sunk. Replacing $H$ by $t$ in the entire pricing subgame is exact:
-the seller faces willingness 6 or $t$ with the old probabilities,
-and priors are unchanged. In particular
+is sunk. Replacing $H$ by $t$ gives the correct **purchase
+thresholds**. There is an extra effect at R. The independent
+calibration still counts under either seller's use criterion.
+Following refusal the high type actually commands it, so a
+processor with weight $b$ already gets $qb$ without paying a
+license. Subtract this term from all its choices. Its incremental
+gross values are
+$$
+ 5-w+(1-q)b,\qquad q(t-1-w),\qquad 0 .
+$$
+In particular a high-only sale cannot extract any of the
+processor's weight. It earns O $S(t)=q(t-3)$ in money.
+The incentive and coverage thresholds are still
 
 $$
 r_i(t)=5-\frac{q_i(t-6)}{1-q_i},\qquad
 C_i(t)=2-r_i(t).
 $$
 
-Fee limits never bind since $T_i(t)\le 20/3$. At $t\le7.8$ both
+Indeed pooling requires
+$0\le w\le\min(r_i(t)+b,5+(1-q_i)b)$. At the largest such
+royalty the fixed fee collecting the rest is
+$(T_i(t)-q_i b)_+$, where $T_i(t)=5-r_i(t)\le20/3$. It
+fits the port. O nets $3+(1-q_i)b$, R nets $-(1-q_i)b$.
+No larger monetary receipt to O is consistent with R's
+incremental participation. Selection instead collects $t-1$
+per sale with zero fee. R breaks even before its sunk use
+benefit. The price comparisons for O therefore again require
+$\lambda+b\ge C_i(t)$ for pooling, given feasibility.
+Any legacy selective or idle outcome loses to the efficient
+selective offer even crediting independent uses. Pooled legacy
+loses to a feasible pooled license and is too costly to win
+when $r_i(t)+b<0$, since then $S_i(t)>3$ and
+$.5+(1-q_i)\lambda\le2.1$. On a public switch from $\beta$
+to $b$ the incumbent's value above the certain **opportunity**
+of expected use $q_i\beta$ is $(1-q_i)(\beta-b)$ for pooling
+and zero for selection, before the visit expense. This is a
+change to (6) even with exactly the same customer behavior.
+
+At $t\le7.8$ both
 $C_i(t)\le0$, so both jobs pool even without a change. For
 $8<t\le9$, both $r_i(t)\ge0$ and $0<C_i(t)\le2$. Both markets
 would serve selectively without any agreement. A single O change
 to 2.1 on each permits both to pool, with R unchanged. Staying at
 zero earns R zero, and no public revision can improve this, since
-any positive weight only loses R income. O passes on the bid. The
+a positive weight lowers R income on a pooled license and leaves it unchanged on a selective one. O passes on the bid. The
 rate 6 is then chosen even when the link is never used. For $t>9$
 the second operation again needs a downstream change, a price mandate
 or a different tariff such as a rebate to reach coverage via R.
@@ -137,8 +167,8 @@ O can buy a joint withdrawal with stated separate payments, sequential
 assent and installation on either refusal. It must offer at least
 $.34+.43=.77$, since the registration cost and any signing transfer
 are then sunk. At $J=.50$ O therefore buys one expiration when
-authority is separate but passes when release is joint. This is a
-strict interval, $.328\le J<.758$, with endpoint conventions as
+authority is separate but passes when release is joint. This gives the
+interval $.328\le J<.758$, with endpoint conventions as
 above. At the lower endpoint O is indifferent in the joint procedure.
 
 Give site 2 the initiative to propose registration, pay the $.03$

@@ -1955,12 +1955,162 @@
       "category": "computation",
       "artifact": "tests/test_r0012_reports.py",
       "work": "Verify recovery prices, disclosure beliefs and the revised endpoint and attainment calculations in exact arithmetic."
+    },
+    {
+      "start_utc": "2026-12-27T01:39:15Z",
+      "end_utc": "2026-12-27T01:39:59Z",
+      "wall_seconds": 44,
+      "excluded_seconds": 4,
+      "credited_seconds": 40,
+      "category": "theory",
+      "artifact": "532\u2013537",
+      "work": "Recheck commercial margins and pooling, bond incidence, retention targets, transferable gains and post-connection loss caps. Construct a nonattainment example for either single bid restriction in 535."
+    },
+    {
+      "start_utc": "2026-12-27T01:40:07Z",
+      "end_utc": "2026-12-27T01:40:47Z",
+      "wall_seconds": 40,
+      "excluded_seconds": 3,
+      "credited_seconds": 37,
+      "category": "theory",
+      "artifact": "538\u2013541",
+      "work": "Check interim participation, posterior vetoes, strict tariffication, late visit incentives and lower bounds on pivotal rents. Derive the minimum rents for a fixed number of price draws."
+    },
+    {
+      "start_utc": "2026-12-27T01:41:03Z",
+      "end_utc": "2026-12-27T01:41:50Z",
+      "wall_seconds": 47,
+      "excluded_seconds": 4,
+      "credited_seconds": 43,
+      "category": "theory",
+      "artifact": "540",
+      "work": "Prove a strict rent formula for D equal draw slots and public purchase bits. Check efficient and inefficient slot bounds, three counterexamples to monotonicity and paid equipment choice."
+    },
+    {
+      "start_utc": "2026-12-27T01:42:02Z",
+      "end_utc": "2026-12-27T01:42:14Z",
+      "wall_seconds": 12,
+      "excluded_seconds": 2,
+      "credited_seconds": 10,
+      "category": "computation",
+      "artifact": "tests/test_r0012_renewal.py",
+      "work": "Search strict discount counts for 80 slot counts, check actual payoffs, missed-sale gap and nested-menu dominance."
+    },
+    {
+      "start_utc": "2026-12-27T01:42:20Z",
+      "end_utc": "2026-12-27T01:42:54Z",
+      "wall_seconds": 34,
+      "excluded_seconds": 3,
+      "credited_seconds": 31,
+      "category": "theory",
+      "artifact": "542\u2013543",
+      "work": "Check site retirement, public pledges and hidden dependence of the processor reservation on independent calibration. Derive corrected incremental revenue and a piecewise pooled royalty cap."
+    },
+    {
+      "start_utc": "2026-12-27T01:43:02Z",
+      "end_utc": "2026-12-27T01:43:41Z",
+      "wall_seconds": 39,
+      "excluded_seconds": 4,
+      "credited_seconds": 35,
+      "category": "theory",
+      "artifact": "542",
+      "work": "Prove the three-outcome incremental price comparison including fallback use, reprice all license arms and calculate a first high-t retention and signing case under the corrected incentives."
+    },
+    {
+      "start_utc": "2026-12-27T01:43:47Z",
+      "end_utc": "2026-12-27T01:44:21Z",
+      "wall_seconds": 34,
+      "excluded_seconds": 2,
+      "credited_seconds": 32,
+      "category": "theory",
+      "artifact": "542, 594",
+      "work": "Derive exact billing residuals at high fallback costs. Solve the congruences for both minimum installed weights, prove a free retention choice, and bound all offers needing a second visit."
+    },
+    {
+      "start_utc": "2026-12-27T01:44:29Z",
+      "end_utc": "2026-12-27T01:44:58Z",
+      "wall_seconds": 29,
+      "excluded_seconds": 3,
+      "credited_seconds": 26,
+      "category": "theory",
+      "artifact": "594",
+      "work": "Integrate the backup threshold with access after the vote, a prospective buyout and docking. Define the sharp portable comparison with local command and seller receipts."
+    },
+    {
+      "start_utc": "2026-12-27T01:45:09Z",
+      "end_utc": "2026-12-27T01:45:50Z",
+      "wall_seconds": 41,
+      "excluded_seconds": 2,
+      "credited_seconds": 39,
+      "category": "theory",
+      "artifact": "594",
+      "work": "Prove the complete three-range optimum, including exact ordinary discounts, all visits, paid alternatives and a discontinuity as the independent option becomes barely useful."
+    },
+    {
+      "start_utc": "2026-12-27T01:45:57Z",
+      "end_utc": "2026-12-27T01:46:22Z",
+      "wall_seconds": 25,
+      "excluded_seconds": 2,
+      "credited_seconds": 23,
+      "category": "theory",
+      "artifact": "594",
+      "work": "Solve the earlier purchases at 9.50, including buyout counteroffers, expense limits and the anticipation of combat and a docking adapter. Contrast a price at which no site will pay."
+    },
+    {
+      "start_utc": "2026-12-27T01:46:38Z",
+      "end_utc": "2026-12-27T01:47:06Z",
+      "wall_seconds": 28,
+      "excluded_seconds": 2,
+      "credited_seconds": 26,
+      "category": "computation",
+      "artifact": "tests/test_r0012_renewal.py",
+      "work": "Compare every binding coefficient and billing breakpoint with direct enumeration, test royalty reservation when the independent input is used and verify retirement incentives."
+    },
+    {
+      "start_utc": "2026-12-27T01:47:31Z",
+      "end_utc": "2026-12-27T01:48:22Z",
+      "wall_seconds": 51,
+      "excluded_seconds": 4,
+      "credited_seconds": 47,
+      "category": "theory",
+      "artifact": "544\u2013546",
+      "work": "Check entrant price ranges and sale votes, conditional bid slack, ex ante bounds on missed jobs, all excess bills and caps. Identify when the old portable bill must also be bounded."
+    },
+    {
+      "start_utc": "2026-12-27T01:48:53Z",
+      "end_utc": "2026-12-27T01:49:37Z",
+      "wall_seconds": 44,
+      "excluded_seconds": 4,
+      "credited_seconds": 40,
+      "category": "theory",
+      "artifact": "547\u2013550",
+      "work": "Verify erased-read indifference across pricing splits and both noisy posterior thresholds, R recall incentives and bid choices. Find a missing mixed continuation for an uncommissioned O and an untested monetary manager."
+    },
+    {
+      "start_utc": "2026-12-27T01:50:07Z",
+      "end_utc": "2026-12-27T01:50:41Z",
+      "wall_seconds": 34,
+      "excluded_seconds": 3,
+      "credited_seconds": 31,
+      "category": "theory",
+      "artifact": "551\u2013553",
+      "work": "Check H refusal and reauthorization prices, both utility dates in voluntary disclosure, laboratory pricing outside options and inequalities for each recall and disclosure split."
+    },
+    {
+      "start_utc": "2026-12-27T01:50:57Z",
+      "end_utc": "2026-12-27T01:51:28Z",
+      "wall_seconds": 31,
+      "excluded_seconds": 2,
+      "credited_seconds": 29,
+      "category": "theory",
+      "artifact": "554\u2013556",
+      "work": "Check both opponents under hidden provider choice, price deviations and equality conditions in the tied signing bound. Reconcile 555 with the mixed response required after undercutting in 556."
     }
   ],
   "credited_by_category": {
-    "theory": 8641,
-    "computation": 411,
+    "theory": 9094,
+    "computation": 447,
     "literature": 161
   },
-  "credited_seconds": 9213
+  "credited_seconds": 9702
 }

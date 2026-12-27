@@ -355,6 +355,14 @@ a fixed agreement and keep it in a lottery. The maximum
 price for removing the copy from the lottery in advance is
 about 0.00402. [Pricing the copy](../notes/592-when-a-displaced-test-still-enters.md) · [Voluntary evidence](../notes/593-what-the-processor-will-voluntarily-reveal.md)
 
+One subtlety matters for every source of replacement supply.
+An interest in the actual local measurement counts independent
+production after a refusal. This can make the processor content
+to keep the goal without a late payment. At an independent cost
+of 9.50 each site pays 0.20 to reduce its bill by 0.27. At 9.99
+the same technology would leave both bills unchanged and nobody
+would pay to install it. [An unused backup](../notes/594-how-an-unused-stream-changes-retention.md)
+
 ## Scope and review
 
 The [aim-preservation self-review](../runs/r0012.md) identified a risk

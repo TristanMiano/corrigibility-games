@@ -163,3 +163,79 @@ docking on a $.001$ transfer grid can be met at $.988$ with these
 changes. These examples isolate a mechanism robust to these adverse
 ties. The small commercial margins could still be erased by pricing
 error, a poorly verified objective, or a cheaper credible substitute.
+## Exact boundary for a specified ordinary draw
+
+The open strip in the preceding comparison comes from how much
+strict consent costs. It admits an exact answer when the portable
+offers have a known settlement resolution. Keep the strict votes
+and unbound opportunities above. Specify a portable menu for both
+markets with votes by all and a public draw of $D$ equally likely
+slots **after binding acceptance** and before demand. Repetition
+of slots is possible. Conditional on a slot the interface binds
+deterministic simultaneous orders with optional participation by
+each final customer, and can settle any covered grid transfers
+depending on the slot and the two purchase bits. Give the ordinary
+principal R control of its own vote and allow signed shares,
+including an exact copy of the service and transfer outcome of
+a matched mandate where feasible. All net receipts except the
+interface cost paid by O are in $\delta$ units. There is no other
+verifiable signal, no bid after demand, and no other independent
+draw on the portable contract. The separate early invoices
+remain in lots. A contest can still be initiated as in 537.
+This is one implementation of portable dispatch. The preceding
+more general upper bound still applies to larger menus.
+
+Define
+$$
+ r_D(t)=(\lfloor Dt\rfloor+1-Dt)/D,\qquad
+ J_D=r_D(.6)+r_D(.625)+r_D(.325).
+$$
+The owner obtains exactly $2.325-z-J_D\delta$ from the best
+such order. To prove it, first consider a fully efficient contract.
+Both customers take delivery in every slot for every demand.
+There is then no variation in either bit. The two customers'
+expected gains are therefore multiples of $\delta/D$ **less**
+$q_i\delta$, since under a selective sale a high customer previously
+kept $\delta$ above exit. Here $4q_i$ and the invoices are
+multiples of $\delta$. Likewise R's improvement is a multiple
+of $\delta/D$ less $.325\delta$. Strict approval costs at least
+the three terms of $J_D\delta$ combined. If a deterministic slot
+loses a sale or uses legacy, even a single state in it has prior
+mass at least $.375(.4)=.15$. The physical loss conditional
+on that state is at least $2.5$, the smaller of the legacy
+inefficiency and the low type's gain from delivery. That one
+slot costs at least $.375/D>3\delta/D$. To apply this comparison
+use pure customer decisions with refusal on ties and signed
+delivery terms with no additional lottery over reports. There
+is no loss from changing the supplier payment split alone.
+
+For attainment start from the two prices $5.97,5.98$ and early
+bills $2.43,2.52$. Before further discounts the sites break even
+against **old** selection at 10. Lower each price by one tick
+in exactly $\lfloor Dq_i\rfloor+1$ slots. In
+$\lfloor .325D\rfloor+1$ slots give R one extra tick on just
+the first job, and otherwise pay operating cost. Sets of slots
+can overlap arbitrarily. All customers strictly buy, all original
+votes pass and the three lower bounds bind. There is no new
+demand for credit. Keeping the same price and share adjustments
+through the draw requires the very authority sold with the order.
+
+Thus ordinary dispatch wins below
+$$
+ z=.322+(2.45-J_D)\delta
+$$
+and the two changes win above it. In the deterministic case
+$J_1=1.45$, improving the earlier feasible order by $\delta$.
+For $D=3,4,40$ respectively the rents in ticks are $7/60,.45,.075$.
+At $z=.322+2.1\delta$ a ternary draw selects dispatch, a four-slot
+draw selects the two changes and forty slots again select dispatch.
+The draw need never randomize the physical allocation. The four-slot
+device cannot reproduce exact thirds, so these menus are not nested.
+If a holder of that device can instead buy the ternary option after
+docking, it pays less than $(.35-7/60)\delta$ extra to switch, out
+of its own original product, when the vote and all other costs
+are as above. If a slot is disclosed **before** approval and each
+signer retains its ordinary reservation at that date, the deterministic
+bound applies conditional on every accepted slot. These are narrowly
+priced effects of consent and settlement. Any appreciable difference
+in the actual cost of the randomizer would overwhelm the last example.

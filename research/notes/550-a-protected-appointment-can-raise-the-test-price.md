@@ -191,8 +191,22 @@ The inclusive low-price quote earns only $3.4$ and the best legacy
 choice is worse. Thus replace $A,S$ by $4.8$ and the relevant common
 return. No test can increase physical surplus over the old assignment
 in this branch. To specify continuations even for these offers, set
-$r=p$ if sealed or untested, and use the posterior maximizing quote.
-Absent protection a genuine holder has the same deviation incentive
+$r=p$ if sealed, and use the posterior maximizing quote.
+With no test, a genuine holder also keeps on fit. It cannot
+save anything by restoration under its current goal since each
+quote has the same pre-visit value under both responses.
+With E present, the untested monetary principal keeps the
+appointment too, since $p<4.5/4.8$ leads to E. Without E and
+without a test, however, $p>4.2/4.8=.875$. If the manager
+always stayed on fit, O would target it, and the monetary principal
+would pay $.12$ to save $.6$. Use $r=.875$ with no test and no seal
+for this manager. It survives conditional on fit with probability
+$.875/.89$. O uses the exclusive quote with probability $.2$ and
+the common selective royalty 9 otherwise, giving indifference to
+both. The customer still faces 10 or no service, so this correction
+does not alter the original choice.
+
+With a test and absent protection a genuine holder has the same deviation incentive
 (20). A monetary R firing its pricing manager now saves $.6$ on
 the exclusive quote, since that quote extracts $.6$ of money from
 the manager in expectation. It therefore replaces the first term

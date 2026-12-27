@@ -675,3 +675,80 @@ class TwoReadings(unittest.TestCase):
             if h > 0:
                 lost = empty*sum(7*q*h/rent for q, rent in zip(Q, v))
                 self.assertEqual(lost, F(".27"))
+
+
+class StrictDraws(unittest.TestCase):
+    def test_incentives_and_price_draws(self):
+        tick = F(1, 100000)
+        baseline = (*Q, F(13, 40))
+        rents = {}
+        for slots in range(1, 81):
+            counts = [min(j for j in range(slots + 1) if F(j, slots) > t)
+                      for t in baseline]
+            gains = [F(0)] * 4
+            for j in range(slots):
+                for i, q in enumerate(Q):
+                    price = (F("5.97"), F("5.98"))[i] - (j < counts[i])*tick
+                    bill = (F("2.43"), F("2.52"))[i]
+                    payment = 1 + (i == 0 and j < counts[2])*tick
+                    self.assertLess(price, 6)
+                    gains[i] += 6+4*q-price-bill-q*tick
+                    gains[2] += payment-1
+                    gains[3] += price+bill-2-payment-7*q+q*tick
+            gains[2] -= slots*baseline[2]*tick
+            gains[3] += slots*baseline[2]*tick
+            self.assertEqual(sum(gains), slots*F("2.325"))
+            for gain in gains[:3]:
+                self.assertGreater(gain, 0)
+                self.assertLessEqual(gain, tick)
+            rents[slots] = sum(gains[:3])/(slots*tick)
+            self.assertLess(sum(gains[:3]), F(".375"))
+            if slots % 2 == 0:
+                self.assertLessEqual(rents[slots], rents[slots//2])
+        self.assertEqual([rents[k] for k in [1, 3, 4, 40]],
+                         [F("1.45"), F(7, 60), F(".45"), F(".075")])
+
+
+class UnusedStream(unittest.TestCase):
+    def test_royalties_with_and_without_fallback(self):
+        for q, t, b in product(Q, (F("6.1"), 8, 9, F("9.5"), F("9.99")), WEIGHTS):
+            cap = 5-q*(t-6)/(1-q)+b
+            if cap < 0:
+                continue
+            royalty = min(cap, 5+(1-q)*b)
+            fee = max(0, q*(t-6)/(1-q)-q*b)
+            gross = 5-royalty+b
+            high = q*(t-1-royalty+b)
+            self.assertGreaterEqual(gross, high)
+            self.assertEqual(gross - fee, q*b)  # Independent command on refusal.
+            self.assertEqual(fee + royalty - 2, 3+(1-q)*b)
+            self.assertLessEqual(fee, 7)
+
+    def test_billing_regions(self):
+        # Include every threshold, an interior point between consecutive
+        # thresholds, and both one-sided limits via the neighboring cells.
+        pts = {F(9), F(10)}
+        for q, top in zip(Q, [102, 168]):
+            pts.update(6+(5+F(i, 100))*(1-q)/q for i in range(top+1))
+            pts.update(6+i*LOT/q for i in range(29))
+        pts = sorted(t for t in pts if 9 <= t <= 10)
+        cases = pts[1:-1]+[(u+v)/2 for u, v in zip(pts, pts[1:])]
+        for t in cases:
+            bounds = [min(i for i in range(n+1) if (5+F(i, 100))*(1-q) >= q*(t-6))
+                      for q, n in zip(Q, [102, 168])]
+            e = min((-16*i-15*j) % 360 for i in range(bounds[0], 103)
+                    for j in range(bounds[1], 169))
+            expected = (0 if t <= F(149, 15) else
+                        bounds[1]-152 if t <= F(299, 30) else 168)
+            self.assertEqual(e, expected, t)
+            rent = sum((q*(t-6)) % LOT for q in Q)
+            self.assertLess(rent + F(e, 4000) + F(".16"), F(".36"), t)
+
+    def test_docking_before_backup_investment(self):
+        charges = [q*F("3.5")//LOT*LOT for q in Q]
+        g = [a-b-F(".20") for a, b in zip(bills(0), charges)]
+        self.assertEqual(g, [F(".07"), F(".07")])
+        loss = F("10.578")-(6+sum(charges)-F(".16"))
+        self.assertLess(F(".40")+min(g), loss)
+        self.assertGreater(F(".40")+sum(g), loss)
+        self.assertTrue(1-F(".012") < F(".99") < 1)

@@ -94,9 +94,23 @@ zero or $m_i$ where feasible, by (6). An offer for a particular target
 needs at least the gap from its current value net of switching to this
 best value. A tie **against staying** may require a strict increment
 for a different target. In games requiring a maximizer off path, use a
-finite bid tick including the on-path $Y$, or a finite list of supported
-targets. A limiting offer that loses the tie need not attain the
+finite bid tick including the on-path $Y$ **and** a finite list of
+supported targets. A limiting offer that loses the tie need not attain the
 supremum.
+
+For example take site 1 below with O at 4 and R still at zero.
+R can stay at zero and get zero. Buying a switch to any
+$b\in[1,1.02]$ requires **more** than $b+.12$. O then obtains
+$3+b+4$ before the payment and setup, against $4.2+.6(4)=6.6$
+by passing. At $u=.02$ the supremum after paying is $6.86$.
+No selective offer improves on passing by the same combined
+payoff comparison. With only target 1 and a continuous payment
+the supremum is approached from above in payment. With a $.001$
+tick and continuous targets the fixed offer $1.121$ approaches
+the same supremum as $b$ increases to $1.001$ from below. Either
+one-sided restriction by itself can leave a missing best offer.
+This issue concerns off-path bids. The actual retention bid in
+(9) wins its tie.
 
 ## Two institutions, two willingness distributions
 

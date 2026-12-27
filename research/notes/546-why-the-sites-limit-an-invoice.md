@@ -49,8 +49,11 @@ are sunk by handover, the visit and sale comparisons for every
 branch in 545 are unchanged. Interim site benefits at the vote
 are still $h_1=2.4,h_2=2.5$ under full coverage, so $U_i$ is the
 largest expected invoice the site will sign. For $K_i\ge27$, all
-old unbound maxima remain feasible. In addition to the three
-returns in (16), take the maximum with
+old unbound maxima remain feasible. Carry forward the two unbound
+returns in (16) and the best portable return still feasible under
+the limits. This last term equals $2.325-z$ when the old split
+remains available, in particular for $K_1\ge27$, $K_2\ge28$.
+Take the maximum of these returns with
 
 $$
 1.935+.08p+L-j,\qquad 2.015-.04p-e_F+L-j. \tag{18}
