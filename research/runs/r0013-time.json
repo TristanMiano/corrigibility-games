@@ -6,11 +6,11 @@
   "theory_share_min": 0.75,
   "accounting": "UTC observations at the boundaries of active work. Gaps excluded. Deduct overhead and boundary uncertainty in each segment. No credit for waits, preparation, publication, self-review of framing or handoff.",
   "credited_by_category": {
-    "theory": 478,
-    "computation": 27,
+    "theory": 1078,
+    "computation": 56,
     "literature": 0
   },
-  "credited_seconds": 505,
+  "credited_seconds": 1134,
   "segments": [
     {
       "start_utc": "2026-12-27T13:41:06Z",
@@ -111,6 +111,156 @@
       "category": "computation",
       "artifact": "test_r0013_preparation",
       "work": "Construct rational spot checks from role-specific conditional product, optimize against the grid, compare search profits, recoverable goods and early arms."
+    },
+    {
+      "start_utc": "2026-12-27T13:52:02Z",
+      "end_utc": "2026-12-27T13:52:59Z",
+      "wall_seconds": 57,
+      "excluded_seconds": 4,
+      "credited_seconds": 53,
+      "category": "theory",
+      "artifact": "620",
+      "work": "Derive endogenous loss of search on high surplus after a late public move, uniform plateaus and the best initial threshold. Identify selective protection against unilateral hardening and the role of a final output cap."
+    },
+    {
+      "start_utc": "2026-12-27T13:53:04Z",
+      "end_utc": "2026-12-27T13:53:55Z",
+      "wall_seconds": 51,
+      "excluded_seconds": 4,
+      "credited_seconds": 47,
+      "category": "theory",
+      "artifact": "620",
+      "work": "Prove (14)–(16) with both self-chosen reservation and direct production goal. Compute founder, holder and worker gains, ordinary fallback boundary, priced revision and vanishing search cases."
+    },
+    {
+      "start_utc": "2026-12-27T13:54:06Z",
+      "end_utc": "2026-12-27T13:54:30Z",
+      "wall_seconds": 24,
+      "excluded_seconds": 3,
+      "credited_seconds": 21,
+      "category": "theory",
+      "artifact": "620",
+      "work": "Prove global resistance peak with revision (17) and exact examples at p=.25 and .72. Compare against optimal waiting including the same future public decision."
+    },
+    {
+      "start_utc": "2026-12-27T13:55:05Z",
+      "end_utc": "2026-12-27T13:55:48Z",
+      "wall_seconds": 43,
+      "excluded_seconds": 4,
+      "credited_seconds": 39,
+      "category": "theory",
+      "artifact": "621",
+      "work": "Develop upper bound over arbitrary splits and early rules via the worker's gain on a find and no-find floor. Derive proportional change criterion and prevent unilateral bypass before and after the proposer draw. Identify a fully open range relative to inherited K."
+    },
+    {
+      "start_utc": "2026-12-27T13:55:57Z",
+      "end_utc": "2026-12-27T13:56:56Z",
+      "wall_seconds": 59,
+      "excluded_seconds": 4,
+      "credited_seconds": 55,
+      "category": "theory",
+      "artifact": "621",
+      "work": "Prove the hidden-effort product bound (18) using conditional receipts including off-path no-find payoffs. Construct (19), verify both proposal rights, release and stability and bound preemptive threats."
+    },
+    {
+      "start_utc": "2026-12-27T13:57:14Z",
+      "end_utc": "2026-12-27T13:58:04Z",
+      "wall_seconds": 50,
+      "excluded_seconds": 3,
+      "credited_seconds": 47,
+      "category": "theory",
+      "artifact": "621",
+      "work": "Compute the exact optimum with a conditional goal, a full delegate controlling revision and release, and a separately priced bonus on a verifiable find. Compare all combinations permitted in (20)."
+    },
+    {
+      "start_utc": "2026-12-27T13:58:45Z",
+      "end_utc": "2026-12-27T13:59:31Z",
+      "wall_seconds": 46,
+      "excluded_seconds": 4,
+      "credited_seconds": 42,
+      "category": "theory",
+      "artifact": "622",
+      "work": "Analyze the direct payment bypass, unbound bonus on a completed job, and anticipation by richer early goals. Identify the gap between a one-edit optimum and a need to change again when identities are unknown."
+    },
+    {
+      "start_utc": "2026-12-27T14:00:03Z",
+      "end_utc": "2026-12-27T14:01:07Z",
+      "wall_seconds": 64,
+      "excluded_seconds": 4,
+      "credited_seconds": 60,
+      "category": "theory",
+      "artifact": "622",
+      "work": "Derive an information bound for fresh response to an unknown productive destination. Replace a deterministic coverage argument by an award sum robust to lotteries and a lower bound on actual post-discovery changes inside old-refused packages."
+    },
+    {
+      "start_utc": "2026-12-27T14:01:31Z",
+      "end_utc": "2026-12-27T14:02:09Z",
+      "wall_seconds": 38,
+      "excluded_seconds": 3,
+      "credited_seconds": 35,
+      "category": "theory",
+      "artifact": "622",
+      "work": "Bound waiting even with binding lotteries by the right to make a final public cap at a small positive cost. Find the dilution of the incumbent's penalty in randomized release and construct an amended share-sensitive criterion."
+    },
+    {
+      "start_utc": "2026-12-27T14:02:14Z",
+      "end_utc": "2026-12-27T14:02:49Z",
+      "wall_seconds": 35,
+      "excluded_seconds": 3,
+      "credited_seconds": 32,
+      "category": "theory",
+      "artifact": "622",
+      "work": "Derive exact two-role randomized volume choices, invert effective willingness cost to attain the same frontier, check a cheaper prepared direct demand and quantitative near-efficient bounds under four directions."
+    },
+    {
+      "start_utc": "2026-12-27T14:02:52Z",
+      "end_utc": "2026-12-27T14:03:59Z",
+      "wall_seconds": 67,
+      "excluded_seconds": 4,
+      "credited_seconds": 63,
+      "category": "theory",
+      "artifact": "622",
+      "work": "Specify unknown project and response capacity, solve strengthened lottery game and reconstruct a strictly more receptive criterion (21) attaining (18). Bound waiting even with the same unilateral cap and randomized bargaining."
+    },
+    {
+      "start_utc": "2026-12-27T14:04:09Z",
+      "end_utc": "2026-12-27T14:05:07Z",
+      "wall_seconds": 58,
+      "excluded_seconds": 4,
+      "credited_seconds": 54,
+      "category": "theory",
+      "artifact": "622",
+      "work": "Prove (23)–(25), hidden effort near-optimality, physical delivery counting across lotteries, and lower bounds on changes in the strict expansion of the old feasible willingness set. Construct a complete advance substitute at m=n."
+    },
+    {
+      "start_utc": "2026-12-27T14:07:48Z",
+      "end_utc": "2026-12-27T14:08:33Z",
+      "wall_seconds": 45,
+      "excluded_seconds": 7,
+      "credited_seconds": 38,
+      "category": "theory",
+      "artifact": "620, 621",
+      "work": "Check extension of (16) against high inherited standards, derive the missing maximum at k=1, audit public release after refusal and conditions for (21)–(25)."
+    },
+    {
+      "start_utc": "2026-12-27T14:08:36Z",
+      "end_utc": "2026-12-27T14:08:54Z",
+      "wall_seconds": 18,
+      "excluded_seconds": 4,
+      "credited_seconds": 14,
+      "category": "theory",
+      "artifact": "622",
+      "work": "Specify composition restrictions for the joint board after checking veto timing, post-discovery deviations, contest losses, and unamended delivery capacity in the near-optimal bound."
+    },
+    {
+      "start_utc": "2026-12-27T14:08:58Z",
+      "end_utc": "2026-12-27T14:09:31Z",
+      "wall_seconds": 33,
+      "excluded_seconds": 4,
+      "credited_seconds": 29,
+      "category": "computation",
+      "artifact": "tests/test_r0013_discovery.py",
+      "work": "Build exact independent piecewise integration for ordinary and goal-specific review, search comparisons, correct and uncorrected lotteries and conservative changes lower bounds."
     }
   ]
 }
