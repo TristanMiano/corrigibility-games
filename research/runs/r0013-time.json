@@ -6,11 +6,11 @@
   "theory_share_min": 0.75,
   "accounting": "UTC observations at the boundaries of active work. Gaps excluded. Deduct overhead and boundary uncertainty in each segment. No credit for waits, preparation, publication, self-review of framing or handoff.",
   "credited_by_category": {
-    "theory": 12028,
-    "computation": 704,
+    "theory": 12502,
+    "computation": 742,
     "literature": 133
   },
-  "credited_seconds": 12865,
+  "credited_seconds": 13377,
   "segments": [
     {
       "start_utc": "2026-12-27T13:41:06Z",
@@ -5531,6 +5531,186 @@
       "category": "computation",
       "artifact": "test_r0013_patience.py, test_r0013_reputation.py",
       "work": "Test the zero-charge contradiction with exact values implied by three higher thresholds. Compare all subsets of the two possible approvals at a fixed mean, including strict approval with an extra bonus."
+    },
+    {
+      "start_utc": "2026-12-27T19:34:08Z",
+      "end_utc": "2026-12-27T19:34:54Z",
+      "wall_seconds": 46,
+      "excluded_seconds": 4,
+      "credited_seconds": 42,
+      "category": "theory",
+      "artifact": "766–768",
+      "work": "Derive a candidate infinite-horizon reduction for unresolved service to an old partner with only goods in preferences. Show that an active holder wants the maximal next survey. Express the pressure on initially inactive holders as the intercept of the attainable operating frontier with a recurring tail."
+    },
+    {
+      "start_utc": "2026-12-27T19:35:32Z",
+      "end_utc": "2026-12-27T19:36:18Z",
+      "wall_seconds": 46,
+      "excluded_seconds": 5,
+      "credited_seconds": 41,
+      "category": "theory",
+      "artifact": "766",
+      "work": "Specify a durable teaching input and persistent goods preferences with an actual opportunity to rewrite every season. Separate conditional power to assign the next service weight from the present delivery vote. Verify the stock, effort and attack comparison with the earlier lifting costs."
+    },
+    {
+      "start_utc": "2026-12-27T19:36:20Z",
+      "end_utc": "2026-12-27T19:36:48Z",
+      "wall_seconds": 28,
+      "excluded_seconds": 3,
+      "credited_seconds": 25,
+      "category": "theory",
+      "artifact": "766",
+      "work": "Reduce the current bargaining and search incentives under a still-live service claim to the old-holder flow F_k. Prove why future opportunities for reassignment cancel in the current vote even with endogenous successor actions. Extract the slope condition from the investment response."
+    },
+    {
+      "start_utc": "2026-12-27T19:36:51Z",
+      "end_utc": "2026-12-27T19:37:33Z",
+      "wall_seconds": 42,
+      "excluded_seconds": 4,
+      "credited_seconds": 38,
+      "category": "theory",
+      "artifact": "767",
+      "work": "Prove eventual maximal receptiveness after any active period. Characterize the inactive holder's exact threshold for relaxing a still-live service obligation via the first active period and a renewal tail. Check availability of perpetual protection, agreement incentives and stationary existence."
+    },
+    {
+      "start_utc": "2026-12-27T19:37:37Z",
+      "end_utc": "2026-12-27T19:38:14Z",
+      "wall_seconds": 37,
+      "excluded_seconds": 4,
+      "credited_seconds": 33,
+      "category": "theory",
+      "artifact": "767–768",
+      "work": "Derive the patience boundary at a persistent obligation and its limits. Compute the attainable frontier for all initial lotteries, allowing arbitrary postponement of the first active season and different valuations of the service stream."
+    },
+    {
+      "start_utc": "2026-12-27T19:38:17Z",
+      "end_utc": "2026-12-27T19:38:54Z",
+      "wall_seconds": 37,
+      "excluded_seconds": 3,
+      "credited_seconds": 34,
+      "category": "theory",
+      "artifact": "768",
+      "work": "Prove both strict directions of a founding weight choice. Derive the exact identified range of recurrent careers behind one discounted agreement rate. Implement its upper limit by the current holder's indifference at a stopping opportunity and identify the restriction removing that outcome."
+    },
+    {
+      "start_utc": "2026-12-27T19:39:04Z",
+      "end_utc": "2026-12-27T19:39:42Z",
+      "wall_seconds": 38,
+      "excluded_seconds": 4,
+      "credited_seconds": 34,
+      "category": "theory",
+      "artifact": "769",
+      "work": "Derive the initial edit price against arbitrary lotteries and an unchanged holder who can edit later. Find the tangent at a binding teaching requirement, the limits at either end and a common numerical instance with strict prices for both directions."
+    },
+    {
+      "start_utc": "2026-12-27T19:39:44Z",
+      "end_utc": "2026-12-27T19:40:06Z",
+      "wall_seconds": 22,
+      "excluded_seconds": 4,
+      "credited_seconds": 18,
+      "category": "theory",
+      "artifact": "769",
+      "work": "Determine every range of preparation prices with endogenous mixing, sparse payments for durable protection, and a sharp exit from costly relaxation to teaching with the original preference. Verify signs of the two tangent movements and no-launch option."
+    },
+    {
+      "start_utc": "2026-12-27T19:40:13Z",
+      "end_utc": "2026-12-27T19:40:32Z",
+      "wall_seconds": 19,
+      "excluded_seconds": 3,
+      "credited_seconds": 16,
+      "category": "theory",
+      "artifact": "769",
+      "work": "Calculate the numerical choice of the same intermediate willingness from both sides, investment and approval rates, required reserve stocks, expected original benefit from paying now and the range of active lives for a costlier lesson."
+    },
+    {
+      "start_utc": "2026-12-27T19:40:36Z",
+      "end_utc": "2026-12-27T19:41:05Z",
+      "wall_seconds": 29,
+      "excluded_seconds": 5,
+      "credited_seconds": 24,
+      "category": "computation",
+      "artifact": "test_r0013_durable.py",
+      "work": "Bracket the unique activation contact at nine discounts using rational arithmetic. Independently check original values, exact activation lotteries, conditional investments and fee comparisons in both directions."
+    },
+    {
+      "start_utc": "2026-12-27T19:41:08Z",
+      "end_utc": "2026-12-27T19:41:40Z",
+      "wall_seconds": 32,
+      "excluded_seconds": 4,
+      "credited_seconds": 28,
+      "category": "theory",
+      "artifact": "770–772",
+      "work": "Derive a release choice for an enduring preference that can still be replaced unilaterally at a real cost, with the client register freely renewable. Compute the pressure to release from the two continuing scores at every weight, including weights which initially attract no survey."
+    },
+    {
+      "start_utc": "2026-12-27T19:41:47Z",
+      "end_utc": "2026-12-27T19:42:20Z",
+      "wall_seconds": 33,
+      "excluded_seconds": 4,
+      "credited_seconds": 29,
+      "category": "theory",
+      "artifact": "770",
+      "work": "Construct a separately protected service criterion alongside an accessible client register. Derive the Bellman release test (423)–(424) and verify it remains voluntary at either type of final appointment."
+    },
+    {
+      "start_utc": "2026-12-27T19:42:24Z",
+      "end_utc": "2026-12-27T19:42:58Z",
+      "wall_seconds": 34,
+      "excluded_seconds": 4,
+      "credited_seconds": 30,
+      "category": "theory",
+      "artifact": "770–772",
+      "work": "Identify exactly which service weights would undo a costly protection, including the opposite effects of patience. Derive the prospective launch frontier combining selectively protected arms with the no-cover envelope. Check the timing of the release payment and the case of a mixed choice to break."
+    },
+    {
+      "start_utc": "2026-12-27T19:43:10Z",
+      "end_utc": "2026-12-27T19:43:40Z",
+      "wall_seconds": 30,
+      "excluded_seconds": 4,
+      "credited_seconds": 26,
+      "category": "theory",
+      "artifact": "771",
+      "work": "Prove the full fee frontier (426)–(427) by matching tangencies at two distinct dates of an active career. Check all four branches against both achievable frontiers, assignment mixtures, the teacher's constraint and the no-lesson alternative."
+    },
+    {
+      "start_utc": "2026-12-27T19:43:49Z",
+      "end_utc": "2026-12-27T19:44:09Z",
+      "wall_seconds": 20,
+      "excluded_seconds": 3,
+      "credited_seconds": 17,
+      "category": "theory",
+      "artifact": "771–772",
+      "work": "Calculate a pure purchase, a partial purchase with identical initial willingness and a no-purchase threshold at the same teaching price. Identify the proportionality between the cost of first installation and the price of retaining it in the marginal launch lottery."
+    },
+    {
+      "start_utc": "2026-12-27T19:44:13Z",
+      "end_utc": "2026-12-27T19:44:56Z",
+      "wall_seconds": 43,
+      "excluded_seconds": 4,
+      "credited_seconds": 39,
+      "category": "theory",
+      "artifact": "771–772",
+      "work": "Verify the price regions for retaining a standard with the same first goal in every arm and calculate net benefits. Derive the full envelope for two launch fees and locate a switch from unprotected changes to sparse paid protection."
+    },
+    {
+      "start_utc": "2026-12-27T19:44:58Z",
+      "end_utc": "2026-12-27T19:45:25Z",
+      "wall_seconds": 27,
+      "excluded_seconds": 3,
+      "credited_seconds": 24,
+      "category": "theory",
+      "artifact": "772",
+      "work": "Prove the three relative-price cases including a joint contact for an unedited, protected and unprotected arm, and give numbers where higher edit expense first induces purchase of protection while lowering original value."
+    },
+    {
+      "start_utc": "2026-12-27T19:46:15Z",
+      "end_utc": "2026-12-27T19:46:33Z",
+      "wall_seconds": 18,
+      "excluded_seconds": 4,
+      "credited_seconds": 14,
+      "category": "computation",
+      "artifact": "test_r0013_durable.py",
+      "work": "Test the release incentive at two horizons, both housing price cutoffs, the partial-protection lottery and the price reversal. Compare all three tangent heights and effort against the exact mean service promise."
     }
   ],
   "excluded_windows": [
