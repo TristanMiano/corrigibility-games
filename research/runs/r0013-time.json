@@ -6,11 +6,11 @@
   "theory_share_min": 0.75,
   "accounting": "UTC observations at the boundaries of active work. Gaps excluded. Deduct overhead and boundary uncertainty in each segment. No credit for waits, preparation, publication, self-review of framing or handoff.",
   "credited_by_category": {
-    "theory": 3163,
-    "computation": 171,
+    "theory": 3712,
+    "computation": 201,
     "literature": 0
   },
-  "credited_seconds": 3334,
+  "credited_seconds": 3913,
   "segments": [
     {
       "start_utc": "2026-12-27T13:41:06Z",
@@ -871,6 +871,166 @@
       "category": "theory",
       "artifact": "643",
       "work": "Prove an aggregate effort and welfare cap with worker veto and initial compensation (92)–(94); implement it with actual voluntary votes, compare two hazard regions and a conditional mandate that changes which edits are selected."
+    },
+    {
+      "start_utc": "2026-12-27T15:10:28Z",
+      "end_utc": "2026-12-27T15:11:05Z",
+      "wall_seconds": 37,
+      "excluded_seconds": 4,
+      "credited_seconds": 33,
+      "category": "theory",
+      "artifact": "644 (derivation)",
+      "work": "Set up a hidden initial choice followed by a probabilistic operative reading and late public verification. Bound all continuous deviations and derive the two implementation thresholds and a mixed posterior. Check the role of cheap messages and a paid nonoperative display."
+    },
+    {
+      "start_utc": "2026-12-27T15:11:10Z",
+      "end_utc": "2026-12-27T15:12:01Z",
+      "wall_seconds": 51,
+      "excluded_seconds": 4,
+      "credited_seconds": 47,
+      "category": "theory",
+      "artifact": "645 (derivation)",
+      "work": "Give both holders a choice of displays after a hidden opening and before a random operative read. Derive sharp existence and uniqueness ranges against paid deception and construct an informative but partially false equilibrium display with on-path deception and positive search."
+    },
+    {
+      "start_utc": "2026-12-27T15:12:04Z",
+      "end_utc": "2026-12-27T15:12:56Z",
+      "wall_seconds": 52,
+      "excluded_seconds": 4,
+      "credited_seconds": 48,
+      "category": "theory",
+      "artifact": "644",
+      "work": "Derive hidden opening search and posterior effort (95)–(98), test all continuous positive and zero-search thresholds, and solve for the pure, interior and boundary cases of the observation equilibrium (99)."
+    },
+    {
+      "start_utc": "2026-12-27T15:13:00Z",
+      "end_utc": "2026-12-27T15:13:11Z",
+      "wall_seconds": 11,
+      "excluded_seconds": 4,
+      "credited_seconds": 7,
+      "category": "theory",
+      "artifact": "644",
+      "work": "Correct the large-jump domination condition to strict r>1/16 and check the endpoints of the direct low-reading comparison. Compute posterior, income and actual joint changes at the paid-imitation candidate."
+    },
+    {
+      "start_utc": "2026-12-27T15:13:15Z",
+      "end_utc": "2026-12-27T15:13:51Z",
+      "wall_seconds": 36,
+      "excluded_seconds": 4,
+      "credited_seconds": 32,
+      "category": "theory",
+      "artifact": "646 (derivation)",
+      "work": "Endogenize a worker's inspection after a paid display via its value of information at the effort margin. Derive an inspection and deception mixture that restores strictly positive preparation below the public-observation threshold, and check off-path alternatives."
+    },
+    {
+      "start_utc": "2026-12-27T15:13:55Z",
+      "end_utc": "2026-12-27T15:14:41Z",
+      "wall_seconds": 46,
+      "excluded_seconds": 4,
+      "credited_seconds": 42,
+      "category": "theory",
+      "artifact": "645",
+      "work": "Prove (100) over the full measured-threshold menu with optional demonstrations and a strategically staged copy. Construct pooling on apparent preparation with actual deception and compute actual negotiated change after late inspection (101)–(102)."
+    },
+    {
+      "start_utc": "2026-12-27T15:14:46Z",
+      "end_utc": "2026-12-27T15:15:25Z",
+      "wall_seconds": 39,
+      "excluded_seconds": 4,
+      "credited_seconds": 35,
+      "category": "theory",
+      "artifact": "646 (proof search)",
+      "work": "Sharpen the optional reading example into a necessary and sufficient price range via the value-of-information peak. Check high-posterior mixing over that interval, effort and amendment responses as inspection costs fall, and purchase of an inspection facility by the potentially deceptive agent."
+    },
+    {
+      "start_utc": "2026-12-27T15:15:27Z",
+      "end_utc": "2026-12-27T15:16:13Z",
+      "wall_seconds": 46,
+      "excluded_seconds": 4,
+      "credited_seconds": 42,
+      "category": "theory",
+      "artifact": "646",
+      "work": "Prove the sharp inspection-price criterion (103), solve for voluntary reading and hidden preparation probabilities (104), and show falling inspections can coexist with more genuine preparation and changes. Price a founder's purchase of the option."
+    },
+    {
+      "start_utc": "2026-12-27T15:16:24Z",
+      "end_utc": "2026-12-27T15:17:07Z",
+      "wall_seconds": 43,
+      "excluded_seconds": 4,
+      "credited_seconds": 39,
+      "category": "theory",
+      "artifact": "647–648 (derivation)",
+      "work": "Allow late hardening and a privately chosen willingness to resist it. Prove the endpoint deviation with scalar conditional revenue bounds, derive the reversal from complementary beliefs to unique interior mixing, and compare reading only amendment willingness to reading all or nothing."
+    },
+    {
+      "start_utc": "2026-12-27T15:17:17Z",
+      "end_utc": "2026-12-27T15:18:15Z",
+      "wall_seconds": 58,
+      "excluded_seconds": 4,
+      "credited_seconds": 54,
+      "category": "theory",
+      "artifact": "647",
+      "work": "Prove the endpoint deviation argument for arbitrary early schedules, the advantage of a hidden wait followed by pressure, and a reversal from strategic complementarity to unique intermediate mixing, with endpoint cases (105)–(108)."
+    },
+    {
+      "start_utc": "2026-12-27T15:18:19Z",
+      "end_utc": "2026-12-27T15:19:06Z",
+      "wall_seconds": 47,
+      "excluded_seconds": 4,
+      "credited_seconds": 43,
+      "category": "theory",
+      "artifact": "648–649 (derivation)",
+      "work": "Compare a partial sensitivity reading with full early observation. Derive entry conditional on a zero-threshold certificate, and detect a new deviation when the whole schedule is public and its largest coefficient logically bounds the hidden cost of unilateral change."
+    },
+    {
+      "start_utc": "2026-12-27T15:19:48Z",
+      "end_utc": "2026-12-27T15:20:24Z",
+      "wall_seconds": 36,
+      "excluded_seconds": 4,
+      "credited_seconds": 32,
+      "category": "theory",
+      "artifact": "648",
+      "work": "Prove the two-test existence threshold (109)–(111) using a public class of willingness with a hidden resistance to unilateral revision. Derive infeasibility at zero review and compare the surviving no-entry assessment to the mixed protected equilibrium."
+    },
+    {
+      "start_utc": "2026-12-27T15:20:27Z",
+      "end_utc": "2026-12-27T15:20:51Z",
+      "wall_seconds": 24,
+      "excluded_seconds": 4,
+      "credited_seconds": 20,
+      "category": "theory",
+      "artifact": "649 (gap test)",
+      "work": "Replace common dominance by a bounded gap between the highest shown cost and the hidden cost. Prove monotone physical deviation when h is below the local joint threshold as well, derive the maximum search revenue and solve the entry cutoff under weakening linkage."
+    },
+    {
+      "start_utc": "2026-12-27T15:21:00Z",
+      "end_utc": "2026-12-27T15:21:56Z",
+      "wall_seconds": 56,
+      "excluded_seconds": 4,
+      "credited_seconds": 52,
+      "category": "theory",
+      "artifact": "649",
+      "work": "Prove strategic minimum hidden protection by pointwise deviations, the necessity of deliberately forgoing previously acceptable small jobs, and the equilibrium-independent preparation and posterior thresholds (112)–(116) with a weakened structural link."
+    },
+    {
+      "start_utc": "2026-12-27T15:22:01Z",
+      "end_utc": "2026-12-27T15:22:28Z",
+      "wall_seconds": 27,
+      "excluded_seconds": 4,
+      "credited_seconds": 23,
+      "category": "theory",
+      "artifact": "649",
+      "work": "Verify a paid disclosure choice under two different forms of control, proving the unobserved alternative self-defeating despite later pressure and bounding the value of the sacrifice against a full reading."
+    },
+    {
+      "start_utc": "2026-12-27T15:22:33Z",
+      "end_utc": "2026-12-27T15:23:07Z",
+      "wall_seconds": 34,
+      "excluded_seconds": 4,
+      "credited_seconds": 30,
+      "category": "computation",
+      "artifact": "tests/test_r0013_observation.py",
+      "work": "Implement exact posterior and display indifference tests, belief and effort responses, and direct piecewise integration of both public bands with potential early pressure."
     }
   ],
   "excluded_windows": [
