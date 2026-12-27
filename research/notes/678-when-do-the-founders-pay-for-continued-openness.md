@@ -107,8 +107,8 @@ for A. The first holder is voluntarily
 installed. Within all additional designs
 using the same record at this fee, (176)
 bounds A's original payoff by this very
-number. The chosen standing objective
-also really needs a working change on
+number. With the control-transfer receipt of 673,
+the chosen standing objective needs a working change on
 **both** kinds of agreement to supply
 the stated jobs without paying for an
 order. It would otherwise give C nothing.

@@ -6,11 +6,11 @@
   "theory_share_min": 0.75,
   "accounting": "UTC observations at the boundaries of active work. Gaps excluded. Deduct overhead and boundary uncertainty in each segment. No credit for waits, preparation, publication, self-review of framing or handoff.",
   "credited_by_category": {
-    "theory": 6081,
-    "computation": 334,
+    "theory": 6668,
+    "computation": 363,
     "literature": 91
   },
-  "credited_seconds": 6506,
+  "credited_seconds": 7122,
   "segments": [
     {
       "start_utc": "2026-12-27T13:41:06Z",
@@ -1961,6 +1961,256 @@
       "category": "computation",
       "artifact": "tests/test_r0013_protection.py",
       "work": "Validate the affine majorant, signed and naked maxima, broken-release mixture, outward deadline deviation and exact incentive for the investor to alter its willingness."
+    },
+    {
+      "start_utc": "2026-12-27T16:31:38Z",
+      "end_utc": "2026-12-27T16:32:05Z",
+      "wall_seconds": 27,
+      "excluded_seconds": 3,
+      "credited_seconds": 24,
+      "category": "theory",
+      "artifact": "681 (derivation)",
+      "work": "Derive a universal bargaining bound from the investor's ability to post an independently enforceable minimum before expending effort. Use the investor's guaranteed utility and the two separate measures of its incentive to sharpen a simple cost bound."
+    },
+    {
+      "start_utc": "2026-12-27T16:32:21Z",
+      "end_utc": "2026-12-27T16:32:46Z",
+      "wall_seconds": 25,
+      "excluded_seconds": 4,
+      "credited_seconds": 21,
+      "category": "theory",
+      "artifact": "682–683 (derivation)",
+      "work": "Construct an alternative endogenous safeguard by preserving a relative stake in the presence of large investor receipts. Parameterize a common split of residual gains at both proposers to sustain voluntary agreement and deter any independent minimum by the investor."
+    },
+    {
+      "start_utc": "2026-12-27T16:32:51Z",
+      "end_utc": "2026-12-27T16:33:21Z",
+      "wall_seconds": 30,
+      "excluded_seconds": 3,
+      "credited_seconds": 27,
+      "category": "theory",
+      "artifact": "682–683 (derivation)",
+      "work": "Derive a piecewise linear preference over proportional incremental gains, signed shortfalls and excess worker rewards. Show the highest approved worker receipt across lotteries and a reserve-deterrence inequality even under arbitrary priced precommitments."
+    },
+    {
+      "start_utc": "2026-12-27T16:33:24Z",
+      "end_utc": "2026-12-27T16:33:46Z",
+      "wall_seconds": 22,
+      "excluded_seconds": 4,
+      "credited_seconds": 18,
+      "category": "theory",
+      "artifact": "683 (derivation)",
+      "work": "Find an unsigned competitor to the new design. A sufficiently strong concern for the worker makes voluntary delivery optimal while a global affine upper bound caps all feasible rewards under a threatened minimum. Check the distinction between this and the signed implementation."
+    },
+    {
+      "start_utc": "2026-12-27T16:33:52Z",
+      "end_utc": "2026-12-27T16:34:28Z",
+      "wall_seconds": 36,
+      "excluded_seconds": 3,
+      "credited_seconds": 33,
+      "category": "theory",
+      "artifact": "681",
+      "work": "Prove investor earnings and combined participation bounds with a physical minimum enforceable on every delivery. Include the stronger control among the worker's pre-investment choices and test the first votes."
+    },
+    {
+      "start_utc": "2026-12-27T16:34:32Z",
+      "end_utc": "2026-12-27T16:35:00Z",
+      "wall_seconds": 28,
+      "excluded_seconds": 3,
+      "credited_seconds": 25,
+      "category": "theory",
+      "artifact": "681",
+      "work": "Tighten the participation condition using the clipped survey envelope and characterize the founding margin. Restore feasibility with a signed design that voluntarily offers enough to discourage the strategic minimum."
+    },
+    {
+      "start_utc": "2026-12-27T16:35:05Z",
+      "end_utc": "2026-12-27T16:35:51Z",
+      "wall_seconds": 46,
+      "excluded_seconds": 4,
+      "credited_seconds": 42,
+      "category": "theory",
+      "artifact": "682",
+      "work": "Construct pressure against excessive awards with a kinked interest in service and a proportional objective over the old gains. Derive the two offer levels, limiting slope and the class of deviations whose returns must be bounded."
+    },
+    {
+      "start_utc": "2026-12-27T16:35:56Z",
+      "end_utc": "2026-12-27T16:36:24Z",
+      "wall_seconds": 28,
+      "excluded_seconds": 3,
+      "credited_seconds": 25,
+      "category": "theory",
+      "artifact": "682",
+      "work": "Verify signed and naked releases and a uniform affine cap on payments through any consented lottery or costly instrument. Check the active controller and combat rights and prove attainment of prior welfare and actual repeated changes."
+    },
+    {
+      "start_utc": "2026-12-27T16:36:50Z",
+      "end_utc": "2026-12-27T16:37:19Z",
+      "wall_seconds": 29,
+      "excluded_seconds": 3,
+      "credited_seconds": 26,
+      "category": "theory",
+      "artifact": "683–684 (derivation)",
+      "work": "Extend to general nonmonotone output preferences with bounded concession slopes. Test an attempted necessity of the signed interest and find a distinct way to attain the bound by inducing the investor to buy its own minimum. Identify what remains necessary about actual new deliveries."
+    },
+    {
+      "start_utc": "2026-12-27T16:37:40Z",
+      "end_utc": "2026-12-27T16:38:05Z",
+      "wall_seconds": 25,
+      "excluded_seconds": 3,
+      "credited_seconds": 22,
+      "category": "theory",
+      "artifact": "683",
+      "work": "Derive separate relative marginal resistance requirements for the signed and unbound implementations. Verify that available minimum purchases approach the upper bound and obtain the inverse cost scaling, with normalization made explicit."
+    },
+    {
+      "start_utc": "2026-12-27T16:38:11Z",
+      "end_utc": "2026-12-27T16:38:44Z",
+      "wall_seconds": 33,
+      "excluded_seconds": 3,
+      "credited_seconds": 30,
+      "category": "theory",
+      "artifact": "683",
+      "work": "Exhibit two detector-free and signed deterrence prices and a separate equilibrium using the purchased minimum to implement the target with lower sensitivity. Verify actual delegation, exercise and the approval tie."
+    },
+    {
+      "start_utc": "2026-12-27T16:38:51Z",
+      "end_utc": "2026-12-27T16:39:23Z",
+      "wall_seconds": 32,
+      "excluded_seconds": 4,
+      "credited_seconds": 28,
+      "category": "theory",
+      "artifact": "684 (derivation)",
+      "work": "Derive a quantitative lower bound on effective reassignments for any nearly optimal public design that can concede an additional .08. Track weak branches, founder downside and paid ordinary coverage in a single weighted loss budget, including mixtures."
+    },
+    {
+      "start_utc": "2026-12-27T16:40:04Z",
+      "end_utc": "2026-12-27T16:40:24Z",
+      "wall_seconds": 20,
+      "excluded_seconds": 3,
+      "credited_seconds": 17,
+      "category": "theory",
+      "artifact": "673, 678, 684 (audit)",
+      "work": "Diagnose when the signed-receipt argument itself supplies an alternative to a second genuine change. Separate release with a registered handover, a negotiated receipt alone and a receipt still obtainable after bargaining, and derive the investor's responses."
+    },
+    {
+      "start_utc": "2026-12-27T16:40:27Z",
+      "end_utc": "2026-12-27T16:40:43Z",
+      "wall_seconds": 16,
+      "excluded_seconds": 4,
+      "credited_seconds": 12,
+      "category": "theory",
+      "artifact": "673, 678, 680 (proof correction)",
+      "work": "Reconstruct the low lottery arm as an actual operative installation under the transfer-record interpretation. Scope the claimed change frequency to that physical service and flag the receipt-only alternative at the points of use."
+    },
+    {
+      "start_utc": "2026-12-27T16:40:50Z",
+      "end_utc": "2026-12-27T16:41:09Z",
+      "wall_seconds": 19,
+      "excluded_seconds": 3,
+      "credited_seconds": 16,
+      "category": "theory",
+      "artifact": "684",
+      "work": "Check prices and operative choices with a negotiated receipt but no transfer of control. Prove an alternative with the same payoffs and half the joint changes and verify the worker's incentive to alter its preference."
+    },
+    {
+      "start_utc": "2026-12-27T16:41:13Z",
+      "end_utc": "2026-12-27T16:41:40Z",
+      "wall_seconds": 27,
+      "excluded_seconds": 3,
+      "credited_seconds": 24,
+      "category": "theory",
+      "artifact": "684",
+      "work": "Verify the final opportunity to get a receipt, the gate decision, the worker's optimal self-imposed demand and the resulting loss of the B vote. Reconstruct a two-change outcome using revocable release without the signing assumption."
+    },
+    {
+      "start_utc": "2026-12-27T16:41:44Z",
+      "end_utc": "2026-12-27T16:42:23Z",
+      "wall_seconds": 39,
+      "excluded_seconds": 3,
+      "credited_seconds": 36,
+      "category": "theory",
+      "artifact": "685",
+      "work": "Define what counts as a reassignment across the corrected receipt alternatives and a test for scope to negotiate an additional payment. Set quantitative near-optimal usage bounds and identify where a chosen resistance slope can prevent them."
+    },
+    {
+      "start_utc": "2026-12-27T16:44:18Z",
+      "end_utc": "2026-12-27T16:44:40Z",
+      "wall_seconds": 22,
+      "excluded_seconds": 4,
+      "credited_seconds": 18,
+      "category": "theory",
+      "artifact": "685",
+      "work": "Derive the conditional original investor participation inequality under a distortion to release and bound search loss by regions, separating random outcomes from mixing across designs."
+    },
+    {
+      "start_utc": "2026-12-27T16:44:45Z",
+      "end_utc": "2026-12-27T16:45:14Z",
+      "wall_seconds": 29,
+      "excluded_seconds": 3,
+      "credited_seconds": 26,
+      "category": "theory",
+      "artifact": "685",
+      "work": "Prove the two use inequalities by separating physical shortfall, inefficient search, and fees. Formulate a sharp cost boundary for any strictly convex investment technology with one interior optimal reward."
+    },
+    {
+      "start_utc": "2026-12-27T16:45:21Z",
+      "end_utc": "2026-12-27T16:45:46Z",
+      "wall_seconds": 25,
+      "excluded_seconds": 3,
+      "credited_seconds": 22,
+      "category": "theory",
+      "artifact": "685",
+      "work": "Derive explicit uniform constants for positive change below the general boundary and construct a no-change optimum at and above it by matching the holder's upper approval threshold. Check the endpoint, opportunity discipline, and calculated fee."
+    },
+    {
+      "start_utc": "2026-12-27T16:45:50Z",
+      "end_utc": "2026-12-27T16:46:43Z",
+      "wall_seconds": 53,
+      "excluded_seconds": 4,
+      "credited_seconds": 49,
+      "category": "theory",
+      "artifact": "686",
+      "work": "Construct requirements for strict approval at both dates. Analyze why a simple ceiling on delivery can let the unchanged owner win. Substitute joint production, discrete payment and votes after any draw."
+    },
+    {
+      "start_utc": "2026-12-27T16:46:50Z",
+      "end_utc": "2026-12-27T16:47:24Z",
+      "wall_seconds": 34,
+      "excluded_seconds": 3,
+      "credited_seconds": 31,
+      "category": "theory",
+      "artifact": "686",
+      "work": "Derive the initial bound from joint production and attain it with positive slack on every acceptance test. Compare high minimum, deadline, private hardening and orders, and identify the residual offer selection."
+    },
+    {
+      "start_utc": "2026-12-27T16:47:35Z",
+      "end_utc": "2026-12-27T16:47:53Z",
+      "wall_seconds": 18,
+      "excluded_seconds": 3,
+      "credited_seconds": 15,
+      "category": "theory",
+      "artifact": "686",
+      "work": "Rule out leaving the old criterion in power through a profitable investor deviation to .55 and check strict votes against the counterexample of another unmodified delivery thereafter. Distinguish strict approvals from unique play."
+    },
+    {
+      "start_utc": "2026-12-27T16:48:03Z",
+      "end_utc": "2026-12-27T16:48:23Z",
+      "wall_seconds": 20,
+      "excluded_seconds": 4,
+      "credited_seconds": 16,
+      "category": "computation",
+      "artifact": "test_r0013_limits.py",
+      "work": "Construct rational grid checks for the two participation regimes, slope examples, affine upper comparison over receipts and the selections with and without recording."
+    },
+    {
+      "start_utc": "2026-12-27T16:48:27Z",
+      "end_utc": "2026-12-27T16:48:43Z",
+      "wall_seconds": 16,
+      "excluded_seconds": 3,
+      "credited_seconds": 13,
+      "category": "computation",
+      "artifact": "test_r0013_limits.py",
+      "work": "Implement exact usage, scaled offer and strict vote deviation checks, including commitment constraints on integer consignments and spotting the gap to the real-valued approval bound."
     }
   ],
   "excluded_windows": [

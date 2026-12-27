@@ -158,6 +158,14 @@ A comparison of whether anyone physically
 used the added instrument would miss the
 effect on what is offered to them.
 
+This uses the receipt of actual control
+transfer in 673. On the alternative
+technology in [684](684-can-the-investor-get-a-receipt-without-a-handover.md) the voter may
+be paid on the holder's offer with no
+new operating preference or mandate.
+That bypass can remove the doubling
+of the actual change rate.
+
 At $.02$ the first and at $.12$ the last
 arrangement of 678 still attain (194),
 respectively. A still more effective
