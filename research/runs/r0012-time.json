@@ -2945,12 +2945,212 @@
       "category": "computation",
       "artifact": "602\u2013604",
       "work": "Check the endpoint multipliers for the two public procedures, the commercial exception, release prices and the whole delayed-price supporting envelope by exact rational tests."
+    },
+    {
+      "start_utc": "2026-12-27T03:04:07Z",
+      "end_utc": "2026-12-27T03:04:53Z",
+      "wall_seconds": 46,
+      "excluded_seconds": 5,
+      "credited_seconds": 41,
+      "category": "theory",
+      "artifact": "605\u2013606",
+      "work": "Extend the independent imitation bound to two grant trustees and nonseparable options. Derive the additional high-type rent bound from protected product, the invoice cap and actual low-price exposure. Identify where each bound must bite."
+    },
+    {
+      "start_utc": "2026-12-27T03:04:56Z",
+      "end_utc": "2026-12-27T03:05:37Z",
+      "wall_seconds": 41,
+      "excluded_seconds": 3,
+      "credited_seconds": 38,
+      "category": "theory",
+      "artifact": "605\u2013606",
+      "work": "Derive the overlap limit using independent type profiles. Price extra low users and the loss of joint opportunities. Solve the candidate binding second-site rent condition and find an allocation using just cross-type service on lows."
+    },
+    {
+      "start_utc": "2026-12-27T03:05:42Z",
+      "end_utc": "2026-12-27T03:06:41Z",
+      "wall_seconds": 59,
+      "excluded_seconds": 5,
+      "credited_seconds": 54,
+      "category": "theory",
+      "artifact": "605",
+      "work": "Solve the transfer problem on the four type pairs, verify full high imitation and reverse deviations including retained options, then state the larger class and prove the interim rent inequality. Separate real seller costs from receipt accounting."
+    },
+    {
+      "start_utc": "2026-12-27T03:06:47Z",
+      "end_utc": "2026-12-27T03:07:23Z",
+      "wall_seconds": 36,
+      "excluded_seconds": 3,
+      "credited_seconds": 33,
+      "category": "theory",
+      "artifact": "605",
+      "work": "Prove the arbitrary-message impossibility with both actual grant votes. Bound nonqualifying high jobs by the invoice and service pair, charge missing pairs against union payoffs and optimize the resulting piecewise linear support."
+    },
+    {
+      "start_utc": "2026-12-27T03:07:27Z",
+      "end_utc": "2026-12-27T03:07:58Z",
+      "wall_seconds": 31,
+      "excluded_seconds": 3,
+      "credited_seconds": 28,
+      "category": "theory",
+      "artifact": "605",
+      "work": "Implement the sharp deficit with voluntary dual messages, nested coverage, separate invoices, honest report and purchase tests. Calculate which types direct on inadequate jobs and test whether institution funds can already cover the loss."
+    },
+    {
+      "start_utc": "2026-12-27T03:08:06Z",
+      "end_utc": "2026-12-27T03:08:45Z",
+      "wall_seconds": 39,
+      "excluded_seconds": 3,
+      "credited_seconds": 36,
+      "category": "theory",
+      "artifact": "605\u2013606",
+      "work": "Model a voluntary tender paying the proved deficit and solve the contribution. Derive the two high rents with sunk advances, joint lost-option slack, the cross-type capacity constraint and the new terms needed in the first high vote."
+    },
+    {
+      "start_utc": "2026-12-27T03:08:50Z",
+      "end_utc": "2026-12-27T03:09:01Z",
+      "wall_seconds": 11,
+      "excluded_seconds": 1,
+      "credited_seconds": 10,
+      "category": "computation",
+      "artifact": "606",
+      "work": "Use rational elimination to locate the breakpoints of the binding rent equations, the financing threshold and the last feasible cross-type allocation."
+    },
+    {
+      "start_utc": "2026-12-27T03:09:08Z",
+      "end_utc": "2026-12-27T03:09:28Z",
+      "wall_seconds": 20,
+      "excluded_seconds": 1,
+      "credited_seconds": 19,
+      "category": "theory",
+      "artifact": "606",
+      "work": "Show how to put extra protected mass on the pair of low reports. Derive a second exact region by paired saturation at .75, with a second supporting weight for each rent. Bound possible gains from all extra high options, including after low approvals."
+    },
+    {
+      "start_utc": "2026-12-27T03:09:29Z",
+      "end_utc": "2026-12-27T03:09:34Z",
+      "wall_seconds": 5,
+      "excluded_seconds": 1,
+      "credited_seconds": 4,
+      "category": "computation",
+      "artifact": "606",
+      "work": "Verify the meeting, minimum retained utilities and exact roots for two different setup charges."
+    },
+    {
+      "start_utc": "2026-12-27T03:10:01Z",
+      "end_utc": "2026-12-27T03:10:38Z",
+      "wall_seconds": 37,
+      "excluded_seconds": 3,
+      "credited_seconds": 34,
+      "category": "theory",
+      "artifact": "606\u2013607",
+      "work": "Consider larger prepayments with both original user votes. Handle saturation of the low-low cell by co-locating high-type shortfalls. Find why discounting unprotected high-only prices cannot exhaust the gain when an early veto binds. Derive the slack available for additional general offers."
+    },
+    {
+      "start_utc": "2026-12-27T03:10:42Z",
+      "end_utc": "2026-12-27T03:11:23Z",
+      "wall_seconds": 41,
+      "excluded_seconds": 6,
+      "credited_seconds": 35,
+      "category": "theory",
+      "artifact": "606",
+      "work": "Define the limited advance with original and informed votes and payment caps. Solve the binding recipes up to 1.40 and derive the common upper bound (183) using an arbitrary supporting fraction on each grant rent."
+    },
+    {
+      "start_utc": "2026-12-27T03:11:53Z",
+      "end_utc": "2026-12-27T03:12:24Z",
+      "wall_seconds": 31,
+      "excluded_seconds": 2,
+      "credited_seconds": 29,
+      "category": "theory",
+      "artifact": "606",
+      "work": "Prove (183) exact on the three deposit regions. Handle the slack first receipt on the low range by charging the extra high opportunities to their required low jobs. Construct the four reporting cells with nested opportunities and prove feasibility."
+    },
+    {
+      "start_utc": "2026-12-27T03:12:28Z",
+      "end_utc": "2026-12-27T03:13:03Z",
+      "wall_seconds": 35,
+      "excluded_seconds": 4,
+      "credited_seconds": 31,
+      "category": "theory",
+      "artifact": "606",
+      "work": "Test the two initial votes, truthful versus mimicking purchases, active commands, outside resources and least budget at four setup prices. Solve a register purchase with priced duty and the exposure of the last office."
+    },
+    {
+      "start_utc": "2026-12-27T03:13:12Z",
+      "end_utc": "2026-12-27T03:13:41Z",
+      "wall_seconds": 29,
+      "excluded_seconds": 2,
+      "credited_seconds": 27,
+      "category": "theory",
+      "artifact": "607",
+      "work": "Reduce high-budget optimality to one overlap variable by charging each missing vote against low mass. Derive the two positive-part capacities and a new four-profile allocation for different excess probabilities under both informed and original approvals."
+    },
+    {
+      "start_utc": "2026-12-27T03:13:49Z",
+      "end_utc": "2026-12-27T03:14:02Z",
+      "wall_seconds": 13,
+      "excluded_seconds": 2,
+      "credited_seconds": 11,
+      "category": "computation",
+      "artifact": "607",
+      "work": "Check the four regions of the full voting problem on the high budget interval. Solve breakpoints and test simultaneous probability capacities and both retained gains with exact fractions."
+    },
+    {
+      "start_utc": "2026-12-27T03:14:07Z",
+      "end_utc": "2026-12-27T03:14:57Z",
+      "wall_seconds": 50,
+      "excluded_seconds": 5,
+      "credited_seconds": 45,
+      "category": "theory",
+      "artifact": "607",
+      "work": "Prove the strong voting bound (185) by optimizing the required low mass against two participation costs. Solve both marginal general-offer choices for any overlap, the kink over overlap and the exact regions of initial assent."
+    },
+    {
+      "start_utc": "2026-12-27T03:15:00Z",
+      "end_utc": "2026-12-27T03:15:35Z",
+      "wall_seconds": 35,
+      "excluded_seconds": 4,
+      "credited_seconds": 31,
+      "category": "theory",
+      "artifact": "607",
+      "work": "Construct and verify a single allocation for all high ceilings, mark insufficient awards and test reverse imitation. Compute actual joint commands, joint adequate receipts and both users' foregone gains from a higher limit."
+    },
+    {
+      "start_utc": "2026-12-27T03:15:47Z",
+      "end_utc": "2026-12-27T03:16:06Z",
+      "wall_seconds": 19,
+      "excluded_seconds": 2,
+      "credited_seconds": 17,
+      "category": "computation",
+      "artifact": "607",
+      "work": "Test a live amendment of a signed old order. With actual approval floors recover the linear increase from old authority and narrow slack for the low-low allocation. Compute joint command and adequacy outcomes at both endpoints."
+    },
+    {
+      "start_utc": "2026-12-27T03:16:13Z",
+      "end_utc": "2026-12-27T03:16:44Z",
+      "wall_seconds": 31,
+      "excluded_seconds": 3,
+      "credited_seconds": 28,
+      "category": "theory",
+      "artifact": "607",
+      "work": "Give each office its actual outside opportunity under a signed contract. Solve the optimal amendment, verify capacities through the largest expansion, compute both users' original gains and price acquisition before or after the fallback becomes enforceable."
+    },
+    {
+      "start_utc": "2026-12-27T03:16:49Z",
+      "end_utc": "2026-12-27T03:17:37Z",
+      "wall_seconds": 48,
+      "excluded_seconds": 4,
+      "credited_seconds": 44,
+      "category": "computation",
+      "artifact": "605\u2013607",
+      "work": "Implement exact checks on cited roots, invoice and rent slack, old contract, independent type profiles and implied cash flows from realized charges and production. Compare every breakpoint with the surplus proof."
     }
   ],
   "credited_by_category": {
-    "theory": 11610,
-    "computation": 622,
+    "theory": 12119,
+    "computation": 708,
     "literature": 161
   },
-  "credited_seconds": 12393
+  "credited_seconds": 12988
 }
