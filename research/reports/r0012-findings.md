@@ -324,6 +324,28 @@ coupled with a higher agreed target, can restore voluntary
 changes at both commercial desks.
 [Reserves](../notes/582-when-limited-protection-keeps-a-user.md) · [Actual losses](../notes/584-when-the-crew-can-move-the-loss.md) · [A broader account](../notes/585-which-earnings-they-agree-to-count.md)
 
+## What each office can secure
+
+When the sites can choose the public report, a favorable result
+can be **too** revealing. The owner can then charge so much
+that a processor with a failed installation refuses. Filtering
+one common measurement can restore the inclusive price. At one
+office a trustee requires an adequate new award with probability
+0.79. At the other, 0.75 suffices. The owner can choose how much
+of the report to release and achieve both targets. That takes
+away some of the value of testing.
+[What the report reveals](../notes/586-how-much-should-both-offices-be-told.md) · [The two votes](../notes/588-what-the-sites-can-require-at-the-vote.md)
+
+An ordinary lottery over charges and service can beat the
+changes and deliver more commands. Its best offer still leaves
+the probability of **two** adequate awards at most 0.75. If
+both offices agree before the operating method is drawn, a
+mixture of ordinary dispatch and attempts to install the
+two new interests can instead achieve 0.79 and earn the
+owner more. The exact split uses a conditional invoice.
+The customer still decides whether to buy service.
+[Price draws](../notes/589-how-much-can-they-charge-in-an-inadequate-state.md) · [A lottery over agreements](../notes/590-a-draw-between-two-agreements.md)
+
 ## Scope and review
 
 The [aim-preservation self-review](../runs/r0012.md) identified a risk

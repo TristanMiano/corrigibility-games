@@ -1575,12 +1575,222 @@
       "category": "computation",
       "artifact": "tests/test_r0012_release.py",
       "work": "Enumerate all cent prices with the possible emergency transfer and optimize diversions at and to either side of the assurance threshold."
+    },
+    {
+      "start_utc": "2026-12-27T01:04:58Z",
+      "end_utc": "2026-12-27T01:05:58Z",
+      "wall_seconds": 60,
+      "excluded_seconds": 11,
+      "credited_seconds": 49,
+      "category": "theory",
+      "artifact": "586",
+      "work": "Derive the commercial consequences of an evidence policy under joint failure, choose posterior candidates, and check when a costly seal can prevent induced restoration."
+    },
+    {
+      "start_utc": "2026-12-27T01:06:20Z",
+      "end_utc": "2026-12-27T01:06:31Z",
+      "wall_seconds": 11,
+      "excluded_seconds": 1,
+      "credited_seconds": 10,
+      "category": "theory",
+      "artifact": "586",
+      "work": "Specify fit evidence independent of private review and bound activation conditional on the raw fitting, including attempted dilution."
+    },
+    {
+      "start_utc": "2026-12-27T01:06:43Z",
+      "end_utc": "2026-12-27T01:07:09Z",
+      "wall_seconds": 26,
+      "excluded_seconds": 3,
+      "credited_seconds": 23,
+      "category": "theory",
+      "artifact": "586",
+      "work": "Construct the posterior envelope allowing privately missing components and different option interests. Verify support inequalities at the three critical posteriors and determine the exact weights."
+    },
+    {
+      "start_utc": "2026-12-27T01:07:48Z",
+      "end_utc": "2026-12-27T01:08:40Z",
+      "wall_seconds": 52,
+      "excluded_seconds": 3,
+      "credited_seconds": 49,
+      "category": "theory",
+      "artifact": "586",
+      "work": "Prove attainable posterior laws and cellwise service and option bounds for both offices, permitting strategic private revisions and public randomized reports."
+    },
+    {
+      "start_utc": "2026-12-27T01:08:47Z",
+      "end_utc": "2026-12-27T01:09:35Z",
+      "wall_seconds": 48,
+      "excluded_seconds": 3,
+      "credited_seconds": 45,
+      "category": "theory",
+      "artifact": "586",
+      "work": "Prove the two supporting line cases for the optimized common relay. Implement the endpoints under two local option terms and check private reviews."
+    },
+    {
+      "start_utc": "2026-12-27T01:09:39Z",
+      "end_utc": "2026-12-27T01:09:56Z",
+      "wall_seconds": 17,
+      "excluded_seconds": 3,
+      "credited_seconds": 14,
+      "category": "computation",
+      "artifact": "586",
+      "work": "Evaluate actual invoices, retained fees, command and coverage probabilities and the exact threshold against no reporting."
+    },
+    {
+      "start_utc": "2026-12-27T01:10:12Z",
+      "end_utc": "2026-12-27T01:10:53Z",
+      "wall_seconds": 41,
+      "excluded_seconds": 2,
+      "credited_seconds": 39,
+      "category": "theory",
+      "artifact": "587",
+      "work": "Show the second price bound can be implemented by actual fees and transfers. Price the common report against not testing and ordinary orders in the original votes."
+    },
+    {
+      "start_utc": "2026-12-27T01:11:01Z",
+      "end_utc": "2026-12-27T01:11:32Z",
+      "wall_seconds": 31,
+      "excluded_seconds": 2,
+      "credited_seconds": 29,
+      "category": "theory",
+      "artifact": "587",
+      "work": "Derive user command rates and simultaneous directed award floors under the three designs. Check what a deterministic adjustment would cost both firms."
+    },
+    {
+      "start_utc": "2026-12-27T01:11:47Z",
+      "end_utc": "2026-12-27T01:12:00Z",
+      "wall_seconds": 13,
+      "excluded_seconds": 1,
+      "credited_seconds": 12,
+      "category": "theory",
+      "artifact": "588",
+      "work": "Identify the support-line tradeoff between production and guaranteed successful access, including subsidies and constraints on the timing of invoices."
+    },
+    {
+      "start_utc": "2026-12-27T01:12:18Z",
+      "end_utc": "2026-12-27T01:12:55Z",
+      "wall_seconds": 37,
+      "excluded_seconds": 3,
+      "credited_seconds": 34,
+      "category": "theory",
+      "artifact": "588\u2013589",
+      "work": "Test heterogeneous minimum award probabilities against fixed bills, funded random debits and the efficient delivery split. Isolate the high-option case where a cap binds."
+    },
+    {
+      "start_utc": "2026-12-27T01:13:23Z",
+      "end_utc": "2026-12-27T01:14:06Z",
+      "wall_seconds": 43,
+      "excluded_seconds": 2,
+      "credited_seconds": 41,
+      "category": "theory",
+      "artifact": "588",
+      "work": "Construct a separate nonmonetary trustee vote and derive the constrained access quantity. Bound the alternative of subsidizing high prices for required awards."
+    },
+    {
+      "start_utc": "2026-12-27T01:14:22Z",
+      "end_utc": "2026-12-27T01:15:05Z",
+      "wall_seconds": 43,
+      "excluded_seconds": 2,
+      "credited_seconds": 41,
+      "category": "theory",
+      "artifact": "588",
+      "work": "Complete the evidence tradeoff proof, implement every supported access level with a common coin and check deterministic ordinary prices as an alternative."
+    },
+    {
+      "start_utc": "2026-12-27T01:15:27Z",
+      "end_utc": "2026-12-27T01:15:42Z",
+      "wall_seconds": 15,
+      "excluded_seconds": 1,
+      "credited_seconds": 14,
+      "category": "theory",
+      "artifact": "588",
+      "work": "Optimize deterministic dispatch shares under both vetoes. Exclude a better mix using actual per-site product ceilings and option limits."
+    },
+    {
+      "start_utc": "2026-12-27T01:15:58Z",
+      "end_utc": "2026-12-27T01:16:21Z",
+      "wall_seconds": 23,
+      "excluded_seconds": 2,
+      "credited_seconds": 21,
+      "category": "theory",
+      "artifact": "589",
+      "work": "Discover the deliberately high-price arm omitted by bill-only lotteries. Derive the two expected receipt bounds and their interaction through joint and redundant commands."
+    },
+    {
+      "start_utc": "2026-12-27T01:16:37Z",
+      "end_utc": "2026-12-27T01:17:21Z",
+      "wall_seconds": 44,
+      "excluded_seconds": 2,
+      "credited_seconds": 42,
+      "category": "theory",
+      "artifact": "589",
+      "work": "Construct the common pricing lottery and feasible program including both offices\u2019 option rights. Check the need to account for price arms that can qualify selectively."
+    },
+    {
+      "start_utc": "2026-12-27T01:17:44Z",
+      "end_utc": "2026-12-27T01:18:33Z",
+      "wall_seconds": 49,
+      "excluded_seconds": 2,
+      "credited_seconds": 47,
+      "category": "theory",
+      "artifact": "589",
+      "work": "Prove the correlated dispatch program upper bound and implement it with the required approvals. Solve for deliberate exclusion and both joint adequacy extrema."
+    },
+    {
+      "start_utc": "2026-12-27T01:18:43Z",
+      "end_utc": "2026-12-27T01:19:35Z",
+      "wall_seconds": 52,
+      "excluded_seconds": 5,
+      "credited_seconds": 47,
+      "category": "theory",
+      "artifact": "590",
+      "work": "Develop a two-multiplier bound for lotteries before commissioning. Compute candidate ordinary and negotiated arms, and weigh the value of conditioning invoice protection on a credible message."
+    },
+    {
+      "start_utc": "2026-12-27T01:19:50Z",
+      "end_utc": "2026-12-27T01:20:26Z",
+      "wall_seconds": 36,
+      "excluded_seconds": 3,
+      "credited_seconds": 33,
+      "category": "theory",
+      "artifact": "590",
+      "work": "Solve dual prices and support line for all operational arms. Check increasing bounds under private withdrawals, untested policies and the grant probability in every high-price state."
+    },
+    {
+      "start_utc": "2026-12-27T01:20:36Z",
+      "end_utc": "2026-12-27T01:21:33Z",
+      "wall_seconds": 57,
+      "excluded_seconds": 8,
+      "credited_seconds": 49,
+      "category": "theory",
+      "artifact": "590",
+      "work": "Solve the attaining lottery, check conditional household debits and original consent and start the matching upper bound across all permitted proposals."
+    },
+    {
+      "start_utc": "2026-12-27T01:21:41Z",
+      "end_utc": "2026-12-27T01:22:21Z",
+      "wall_seconds": 40,
+      "excluded_seconds": 6,
+      "credited_seconds": 34,
+      "category": "theory",
+      "artifact": "590",
+      "work": "Bound the remaining ordinary and negotiated arms with the exact score. Prove its piecewise convex support and the sharp expected bound for mixed implementation."
+    },
+    {
+      "start_utc": "2026-12-27T01:22:41Z",
+      "end_utc": "2026-12-27T01:23:17Z",
+      "wall_seconds": 36,
+      "excluded_seconds": 3,
+      "credited_seconds": 33,
+      "category": "computation",
+      "artifact": "tests/test_r0012_reports.py",
+      "work": "Enumerate nine local license combinations at each posterior boundary, compare supporting scores, compute the strict relay and verify both exact allocations and equality to the program bound."
     }
   ],
   "credited_by_category": {
-    "theory": 7568,
-    "computation": 341,
+    "theory": 8227,
+    "computation": 388,
     "literature": 161
   },
-  "credited_seconds": 8070
+  "credited_seconds": 8776
 }
