@@ -6,11 +6,11 @@
   "theory_share_min": 0.75,
   "accounting": "UTC observations at the boundaries of active work. Gaps excluded. Deduct overhead and boundary uncertainty in each segment. No credit for waits, preparation, publication, self-review of framing or handoff.",
   "credited_by_category": {
-    "theory": 1576,
-    "computation": 93,
+    "theory": 1973,
+    "computation": 121,
     "literature": 0
   },
-  "credited_seconds": 1669,
+  "credited_seconds": 2094,
   "segments": [
     {
       "start_utc": "2026-12-27T13:41:06Z",
@@ -381,6 +381,126 @@
       "category": "computation",
       "artifact": "tests/test_r0013_both.py",
       "work": "Construct exact sequential best-response enumeration without using the strict-sales formula, and compute numerical witnesses and margins at the early worker and selective owner boundaries."
+    },
+    {
+      "start_utc": "2026-12-27T14:22:22Z",
+      "end_utc": "2026-12-27T14:23:07Z",
+      "wall_seconds": 45,
+      "excluded_seconds": 5,
+      "credited_seconds": 40,
+      "category": "theory",
+      "artifact": "627–628 (derivation)",
+      "work": "Construct a renewal game that lets the parties choose the next holder's aversion at each closing. Solve the effective reservation under a further end appointment. Derive the implementing aversion, incentive to retain it at future starts and comparison with waiting at an arbitrary inherited cost."
+    },
+    {
+      "start_utc": "2026-12-27T14:23:11Z",
+      "end_utc": "2026-12-27T14:24:38Z",
+      "wall_seconds": 87,
+      "excluded_seconds": 4,
+      "credited_seconds": 83,
+      "category": "theory",
+      "artifact": "627",
+      "work": "Specify the long-lived state, active client-specific rankings, amendment charges applied by successive holders, information and appointment game, including feasible combat, unchanged continuation deviations and resource renewal."
+    },
+    {
+      "start_utc": "2026-12-27T14:24:42Z",
+      "end_utc": "2026-12-27T14:25:22Z",
+      "wall_seconds": 40,
+      "excluded_seconds": 4,
+      "credited_seconds": 36,
+      "category": "theory",
+      "artifact": "628 (necessity argument)",
+      "work": "Derive equilibrium-independent upper and lower equations for the stationary best product, including supremacy before versus after an opening choice, same-goal exceptions and the lower bound from a trial standard with effective threshold at the one-season peak."
+    },
+    {
+      "start_utc": "2026-12-27T14:25:31Z",
+      "end_utc": "2026-12-27T14:26:11Z",
+      "wall_seconds": 40,
+      "excluded_seconds": 4,
+      "credited_seconds": 36,
+      "category": "theory",
+      "artifact": "628",
+      "work": "Formulate the recursive theorem and prove the reservation and search equations (44)–(47), including both proposal rights, prices for early vs later choice and uniqueness of the individual value at fixed best continuation."
+    },
+    {
+      "start_utc": "2026-12-27T14:26:16Z",
+      "end_utc": "2026-12-27T14:26:46Z",
+      "wall_seconds": 30,
+      "excluded_seconds": 4,
+      "credited_seconds": 26,
+      "category": "theory",
+      "artifact": "628",
+      "work": "Prove best product equality by a feasible trial standard (48) and verify equilibrium at all inherited and candidate states including arbitrary proposal continuations, infinite deviations and recurrent adoption probability."
+    },
+    {
+      "start_utc": "2026-12-27T14:26:49Z",
+      "end_utc": "2026-12-27T14:27:28Z",
+      "wall_seconds": 39,
+      "excluded_seconds": 5,
+      "credited_seconds": 34,
+      "category": "theory",
+      "artifact": "629 (derivation)",
+      "work": "Derive the transformed early-choice and no-search boundaries, compare patient and impatient renewal for the same inherited coefficients at p=.25 and .72, and check the steep response and high-penalty comparative statics."
+    },
+    {
+      "start_utc": "2026-12-27T14:27:32Z",
+      "end_utc": "2026-12-27T14:28:24Z",
+      "wall_seconds": 52,
+      "excluded_seconds": 4,
+      "credited_seconds": 48,
+      "category": "theory",
+      "artifact": "629",
+      "work": "Prove the exact inherited-choice transform (49)–(51), separate a one-season delay from the value comparison, characterize permanent preservation vs recurrence (52), discounted welfare (53), and disappearance of early relaxation with patience."
+    },
+    {
+      "start_utc": "2026-12-27T14:28:26Z",
+      "end_utc": "2026-12-27T14:28:46Z",
+      "wall_seconds": 20,
+      "excluded_seconds": 4,
+      "credited_seconds": 16,
+      "category": "theory",
+      "artifact": "629",
+      "work": "Derive two patience crossings from permanent retention through delayed change to paid early hardening. Check the example in which the chosen aversion exceeds every job but the holder still agrees repeatedly."
+    },
+    {
+      "start_utc": "2026-12-27T14:28:50Z",
+      "end_utc": "2026-12-27T14:29:24Z",
+      "wall_seconds": 34,
+      "excluded_seconds": 4,
+      "credited_seconds": 30,
+      "category": "theory",
+      "artifact": "630 (derivation)",
+      "work": "Derive a decreasing consistency map under a fixed maximum aversion, prove equivalence to a constrained static peak despite potentially nonmonotone implementation cost, and find the patient limit and the p=.72 closed solution."
+    },
+    {
+      "start_utc": "2026-12-27T14:29:27Z",
+      "end_utc": "2026-12-27T14:30:02Z",
+      "wall_seconds": 35,
+      "excluded_seconds": 4,
+      "credited_seconds": 31,
+      "category": "theory",
+      "artifact": "630",
+      "work": "Prove bounded implementation (54) both ways using a near-supremum sequence, continuation product at an attainable trial, last crossing from zero, and a deviation bound for entry after a missed opening."
+    },
+    {
+      "start_utc": "2026-12-27T14:30:05Z",
+      "end_utc": "2026-12-27T14:30:26Z",
+      "wall_seconds": 21,
+      "excluded_seconds": 4,
+      "credited_seconds": 17,
+      "category": "theory",
+      "artifact": "630",
+      "work": "Prove uniqueness and asymptotics of a binding range limit, disappearance of every positive-price premature amendment at high patience, and the two contrasting renewal examples with rate tending to one."
+    },
+    {
+      "start_utc": "2026-12-27T14:30:33Z",
+      "end_utc": "2026-12-27T14:31:05Z",
+      "wall_seconds": 32,
+      "excluded_seconds": 4,
+      "credited_seconds": 28,
+      "category": "computation",
+      "artifact": "tests/test_r0013_renewal.py",
+      "work": "Independently evaluate refusal and both live proposal incomes on a grid of rational renewal states, actual one-season deviations, physical/utility gap, bounded implementation and both crossing brackets."
     }
   ]
 }
