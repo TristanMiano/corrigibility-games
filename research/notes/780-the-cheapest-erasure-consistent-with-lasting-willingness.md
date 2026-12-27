@@ -112,7 +112,7 @@ trial season is
 
 $$
      F_n(q(t-h))-F_n(q(t))
-          =h[-q'(t)](\psi(t)-n)+o(h),                          \tag{459}
+          =h\big[-q'(t)\big]\big(\psi(t)-n\big)+o(h),                          \tag{459}
 $$
 
 with a strictly positive coefficient.

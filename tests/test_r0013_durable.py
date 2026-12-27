@@ -360,8 +360,7 @@ class LessonInheritance(unittest.TestCase):
                     offer = utility(LOW, n, k)+slope_here*(free_x-alpha)
                     self.assertGreater(offer-free_y, FEE)
 
-
-def test_fixation_loss(self):
+    def test_fixation_loss(self):
         alpha = q(LOW)
         x_star = F(".25")+RHO*alpha+flow(LOW)
         omega, r0 = F(".4"), F(".5")
