@@ -6,11 +6,11 @@
   "theory_share_min": 0.75,
   "accounting": "UTC observations at the boundaries of active work. Gaps excluded. Deduct overhead and boundary uncertainty in each segment. No credit for waits, preparation, publication, self-review of framing or handoff.",
   "credited_by_category": {
-    "theory": 8015,
-    "computation": 451,
+    "theory": 8642,
+    "computation": 485,
     "literature": 102
   },
-  "credited_seconds": 8568,
+  "credited_seconds": 9229,
   "segments": [
     {
       "start_utc": "2026-12-27T13:41:06Z",
@@ -2811,6 +2811,356 @@
       "category": "computation",
       "artifact": "test_r0013_both.py",
       "work": "Check the tied worker construction, the scalar extremum bracket in tail length coordinates, and the two adoption estimates with exact fractions."
+    },
+    {
+      "start_utc": "2026-12-27T17:26:44Z",
+      "end_utc": "2026-12-27T17:27:23Z",
+      "wall_seconds": 39,
+      "excluded_seconds": 4,
+      "credited_seconds": 35,
+      "category": "theory",
+      "artifact": "627–634",
+      "work": "Audit the supremum and truncation proofs, survival bounds and the sustained manager option. Verify interaction with settled client labels, redundant attacks and changes outside a slot. Clarify the ranking witness when the charge exceeds one job."
+    },
+    {
+      "start_utc": "2026-12-27T17:27:43Z",
+      "end_utc": "2026-12-27T17:28:23Z",
+      "wall_seconds": 40,
+      "excluded_seconds": 3,
+      "credited_seconds": 37,
+      "category": "theory",
+      "artifact": "703",
+      "work": "Analyze the lower end of the two-rate implementation test at high patience. Identify a restriction from the desired current threshold on the next holder's incentives and a universal alternative that may prevent a sequence of near-optimal continuations."
+    },
+    {
+      "start_utc": "2026-12-27T17:28:29Z",
+      "end_utc": "2026-12-27T17:29:23Z",
+      "wall_seconds": 54,
+      "excluded_seconds": 4,
+      "credited_seconds": 50,
+      "category": "theory",
+      "artifact": "703",
+      "work": "Analyze equilibrium existence through pre- and post-opening continuation hulls, identify identical switches and public tie selection as the key constraints, and isolate a needed correction to the product benchmark argument with heterogeneous charges."
+    },
+    {
+      "start_utc": "2026-12-27T17:29:31Z",
+      "end_utc": "2026-12-27T17:29:51Z",
+      "wall_seconds": 20,
+      "excluded_seconds": 3,
+      "credited_seconds": 17,
+      "category": "theory",
+      "artifact": "703",
+      "work": "Repair the universal benchmark via a post-opening product upper bound in the trial calculation. Deduce actual change counts at the maximum and formulate a two-season obstruction which tests arbitrary operating charges."
+    },
+    {
+      "start_utc": "2026-12-27T17:29:59Z",
+      "end_utc": "2026-12-27T17:30:21Z",
+      "wall_seconds": 22,
+      "excluded_seconds": 3,
+      "credited_seconds": 19,
+      "category": "theory",
+      "artifact": "703",
+      "work": "Prove a uniform gap by controlling discounted occupation outside the best threshold region. Calibrate a high-patience example, check the product trial range and compare with the earlier implementable case."
+    },
+    {
+      "start_utc": "2026-12-27T17:30:28Z",
+      "end_utc": "2026-12-27T17:31:15Z",
+      "wall_seconds": 47,
+      "excluded_seconds": 3,
+      "credited_seconds": 44,
+      "category": "theory",
+      "artifact": "704",
+      "work": "Build a finite and limiting existence argument with separate pre- and post-opening support values. Identify how to exclude fictitious writes after solving and specify the continuous scalar crossing needed for a convex fixed-point construction."
+    },
+    {
+      "start_utc": "2026-12-27T17:31:27Z",
+      "end_utc": "2026-12-27T17:31:53Z",
+      "wall_seconds": 26,
+      "excluded_seconds": 3,
+      "credited_seconds": 23,
+      "category": "theory",
+      "artifact": "704",
+      "work": "Construct a bounded convex response correspondence with separate old pre- and post-opening coordinates, prove closed graph and supply a self-contained finite fixed-point proof covering ties."
+    },
+    {
+      "start_utc": "2026-12-27T17:31:56Z",
+      "end_utc": "2026-12-27T17:32:21Z",
+      "wall_seconds": 25,
+      "excluded_seconds": 3,
+      "credited_seconds": 22,
+      "category": "theory",
+      "artifact": "704",
+      "work": "Verify the formal product and count pairs and the first-event recursion at the fixed point. Exclude artificial identical switches on both dates including duplicate labels and off-path refusals."
+    },
+    {
+      "start_utc": "2026-12-27T17:32:35Z",
+      "end_utc": "2026-12-27T17:33:07Z",
+      "wall_seconds": 32,
+      "excluded_seconds": 3,
+      "credited_seconds": 29,
+      "category": "theory",
+      "artifact": "705",
+      "work": "Pass from grids to compact public states by direct Hausdorff extraction. Reduce all support witnesses to two actual target states and describe the information needed to preserve distinct continuations at a common pair."
+    },
+    {
+      "start_utc": "2026-12-27T17:33:10Z",
+      "end_utc": "2026-12-27T17:33:24Z",
+      "wall_seconds": 14,
+      "excluded_seconds": 3,
+      "credited_seconds": 11,
+      "category": "theory",
+      "artifact": "705",
+      "work": "Complete the limiting support and policy argument, including compact graph selection, arbitrary off-path records, identity at equal coefficients and continuation verification on measurable mark states."
+    },
+    {
+      "start_utc": "2026-12-27T17:33:43Z",
+      "end_utc": "2026-12-27T17:34:29Z",
+      "wall_seconds": 46,
+      "excluded_seconds": 3,
+      "credited_seconds": 43,
+      "category": "theory",
+      "artifact": "706",
+      "work": "Prove finite-grid performance of a rounded trial at the unknown equilibrium support, bound the excess counts on that path, and derive a usable lower benchmark for nearby continuing rates."
+    },
+    {
+      "start_utc": "2026-12-27T17:34:42Z",
+      "end_utc": "2026-12-27T17:35:07Z",
+      "wall_seconds": 25,
+      "excluded_seconds": 3,
+      "credited_seconds": 22,
+      "category": "theory",
+      "artifact": "706",
+      "work": "Sharpen the grid bound via the slope of the implementation cost and derive a large count requirement at every sale below .416 by comparing two supporting charges on the same continuation. Test exact constants."
+    },
+    {
+      "start_utc": "2026-12-27T17:35:09Z",
+      "end_utc": "2026-12-27T17:35:20Z",
+      "wall_seconds": 11,
+      "excluded_seconds": 3,
+      "credited_seconds": 8,
+      "category": "theory",
+      "artifact": "706",
+      "work": "Use first-hit occupation accounting to get a quantitative uniform loss over two percent, without double counting future terms or conditioning the visit on a favorable realization."
+    },
+    {
+      "start_utc": "2026-12-27T17:36:00Z",
+      "end_utc": "2026-12-27T17:36:24Z",
+      "wall_seconds": 24,
+      "excluded_seconds": 3,
+      "credited_seconds": 21,
+      "category": "theory",
+      "artifact": "707",
+      "work": "Develop a repair using endogenous time preference, without a bonus for changing. Compute discount cutoffs, simplify the ratio controlling their order, and check whether initial willingness and welfare could also change at a positive service price."
+    },
+    {
+      "start_utc": "2026-12-27T17:36:29Z",
+      "end_utc": "2026-12-27T17:36:57Z",
+      "wall_seconds": 28,
+      "excluded_seconds": 3,
+      "credited_seconds": 25,
+      "category": "theory",
+      "artifact": "707",
+      "work": "Prove a general continuing optimum with revision of time preferences by separating the discount evaluating a stream from the one used to choose it. Check operating targets at both opening and end, including the zero-survey case."
+    },
+    {
+      "start_utc": "2026-12-27T17:37:21Z",
+      "end_utc": "2026-12-27T17:37:43Z",
+      "wall_seconds": 22,
+      "excluded_seconds": 3,
+      "credited_seconds": 19,
+      "category": "theory",
+      "artifact": "708",
+      "work": "Find a continuation argument in the charge parameter that may remove the equilibrium-selection qualification. Set the compact slack test and distinguish post-opening support values from those a sale can choose."
+    },
+    {
+      "start_utc": "2026-12-27T17:39:53Z",
+      "end_utc": "2026-12-27T17:40:08Z",
+      "wall_seconds": 15,
+      "excluded_seconds": 4,
+      "credited_seconds": 11,
+      "category": "theory",
+      "artifact": "708",
+      "work": "Show uniform continuity of the continuing supports in any equilibrium and give an abstaining state attaining both at all zero-benefit charges."
+    },
+    {
+      "start_utc": "2026-12-27T17:40:11Z",
+      "end_utc": "2026-12-27T17:40:32Z",
+      "wall_seconds": 21,
+      "excluded_seconds": 5,
+      "credited_seconds": 16,
+      "category": "theory",
+      "artifact": "708",
+      "work": "Check the identical-goal restriction with duplicate public records. Derive uniqueness of acting value via the raw negative-threshold extension and eliminate fictitious changes before bounding product."
+    },
+    {
+      "start_utc": "2026-12-27T17:40:35Z",
+      "end_utc": "2026-12-27T17:40:51Z",
+      "wall_seconds": 16,
+      "excluded_seconds": 3,
+      "credited_seconds": 13,
+      "category": "theory",
+      "artifact": "708",
+      "work": "Complete the trial-state proof pinning down the continuing support on a whole charge interval via a uniform forbidden range for a continuous valuation gap."
+    },
+    {
+      "start_utc": "2026-12-27T17:40:54Z",
+      "end_utc": "2026-12-27T17:41:12Z",
+      "wall_seconds": 18,
+      "excluded_seconds": 3,
+      "credited_seconds": 15,
+      "category": "theory",
+      "artifact": "708",
+      "work": "Move equality season by season between different geometric valuations. Examine when early and end adoption can use the same continuation and identify the tie issue for cheaper ordinary work."
+    },
+    {
+      "start_utc": "2026-12-27T17:41:16Z",
+      "end_utc": "2026-12-27T17:41:34Z",
+      "wall_seconds": 18,
+      "excluded_seconds": 4,
+      "credited_seconds": 14,
+      "category": "theory",
+      "artifact": "708",
+      "work": "Extend the theorem to a competitive ordinary or delegated order. Force support attainment near a boundary maximizer by a strictly interior trial that requires an actual sale optimum."
+    },
+    {
+      "start_utc": "2026-12-27T17:41:40Z",
+      "end_utc": "2026-12-27T17:41:56Z",
+      "wall_seconds": 16,
+      "excluded_seconds": 3,
+      "credited_seconds": 13,
+      "category": "theory",
+      "artifact": "709",
+      "work": "Derive the analytic maximum of required horizon adjustments in the full uniform example, verify the exact fractional cutoff and prove sufficiency in both strict and boundary cases."
+    },
+    {
+      "start_utc": "2026-12-27T17:42:00Z",
+      "end_utc": "2026-12-27T17:42:18Z",
+      "wall_seconds": 18,
+      "excluded_seconds": 3,
+      "credited_seconds": 15,
+      "category": "theory",
+      "artifact": "709",
+      "work": "Prove necessity via the acting holder's own continuation optimization following a sale. Identify its ongoing charge by the interior derivative and recover its admissible horizon."
+    },
+    {
+      "start_utc": "2026-12-27T17:42:26Z",
+      "end_utc": "2026-12-27T17:42:45Z",
+      "wall_seconds": 19,
+      "excluded_seconds": 3,
+      "credited_seconds": 16,
+      "category": "theory",
+      "artifact": "709",
+      "work": "Check the individual implication of the horizon bound with a two-point and an interval menu. Test relaxing simultaneous attainment using the chord from the product-maximizing state and the zero-charge boundary."
+    },
+    {
+      "start_utc": "2026-12-27T17:42:48Z",
+      "end_utc": "2026-12-27T17:42:56Z",
+      "wall_seconds": 8,
+      "excluded_seconds": 4,
+      "credited_seconds": 4,
+      "category": "theory",
+      "artifact": "710",
+      "work": "Solve the incumbent's initial waiting problem with unknown equilibrium continuation support. Bound the opening edit using only the first-season deficit and compute three initial reservation and value comparisons."
+    },
+    {
+      "start_utc": "2026-12-27T17:43:05Z",
+      "end_utc": "2026-12-27T17:43:19Z",
+      "wall_seconds": 14,
+      "excluded_seconds": 3,
+      "credited_seconds": 11,
+      "category": "theory",
+      "artifact": "710",
+      "work": "Find a band of first charges where the short-horizon option activates an otherwise silent market. Compare a job-time retrofit by deriving its initial threshold effect and the exact local investment elasticity test."
+    },
+    {
+      "start_utc": "2026-12-27T17:43:26Z",
+      "end_utc": "2026-12-27T17:43:43Z",
+      "wall_seconds": 17,
+      "excluded_seconds": 3,
+      "credited_seconds": 14,
+      "category": "theory",
+      "artifact": "710",
+      "work": "Specify the costly option, its observability and its timing in the career game. Check the equipment, strategic access, and equilibrium existence needed for the payoff comparison."
+    },
+    {
+      "start_utc": "2026-12-27T17:43:47Z",
+      "end_utc": "2026-12-27T17:44:03Z",
+      "wall_seconds": 16,
+      "excluded_seconds": 3,
+      "credited_seconds": 13,
+      "category": "theory",
+      "artifact": "710",
+      "work": "Translate the continuing loss bound into exact operating and purchase inequalities for two first charges, including an interval with no entry absent the option and strict search with it."
+    },
+    {
+      "start_utc": "2026-12-27T17:44:05Z",
+      "end_utc": "2026-12-27T17:44:17Z",
+      "wall_seconds": 12,
+      "excluded_seconds": 3,
+      "credited_seconds": 9,
+      "category": "theory",
+      "artifact": "710",
+      "work": "Separate installed willingness, effective threshold and actual participation after purchase. Check the post-sale charge, product and response and bracket the pay-later counterfactual."
+    },
+    {
+      "start_utc": "2026-12-27T17:44:29Z",
+      "end_utc": "2026-12-27T17:44:49Z",
+      "wall_seconds": 20,
+      "excluded_seconds": 3,
+      "credited_seconds": 17,
+      "category": "theory",
+      "artifact": "711",
+      "work": "Design a retrofit at any initial-tenure appointment, including closing with a worker. Prove that fitting strictly improves the owner's continuation at the same product split for all relevant fees."
+    },
+    {
+      "start_utc": "2026-12-27T17:44:53Z",
+      "end_utc": "2026-12-27T17:45:06Z",
+      "wall_seconds": 13,
+      "excluded_seconds": 3,
+      "credited_seconds": 10,
+      "category": "theory",
+      "artifact": "711",
+      "work": "Solve for optional timing with re-entry at every opening and end, verifying the value of a delay followed by an optimal change of timing and the off-path worker threshold."
+    },
+    {
+      "start_utc": "2026-12-27T17:45:11Z",
+      "end_utc": "2026-12-27T17:45:25Z",
+      "wall_seconds": 14,
+      "excluded_seconds": 3,
+      "credited_seconds": 11,
+      "category": "theory",
+      "artifact": "711",
+      "work": "Derive a discount-independent finite difference for early versus job-time payment and a local investment elasticity condition. Identify the restriction with an exogenous survey response."
+    },
+    {
+      "start_utc": "2026-12-27T17:45:42Z",
+      "end_utc": "2026-12-27T17:45:57Z",
+      "wall_seconds": 15,
+      "excluded_seconds": 3,
+      "credited_seconds": 12,
+      "category": "computation",
+      "artifact": "test_r0013_patience.py",
+      "work": "Build rational job, support, inverse reservation and finite-grid loss checks at the benchmark threshold."
+    },
+    {
+      "start_utc": "2026-12-27T17:45:59Z",
+      "end_utc": "2026-12-27T17:46:15Z",
+      "wall_seconds": 16,
+      "excluded_seconds": 3,
+      "credited_seconds": 13,
+      "category": "computation",
+      "artifact": "test_r0013_patience.py",
+      "work": "Check the finite loss, exact horizon fractions and all rounded thresholds and utilities with rational bracketing. Correct the inverse-slope bound direction."
+    },
+    {
+      "start_utc": "2026-12-27T17:46:18Z",
+      "end_utc": "2026-12-27T17:46:30Z",
+      "wall_seconds": 12,
+      "excluded_seconds": 3,
+      "credited_seconds": 9,
+      "category": "computation",
+      "artifact": "test_r0013_patience.py",
+      "work": "Correct the zero-search extension above the support and certify strict gains both ways from optional earlier fitting using outer rational bounds on values and slopes."
     }
   ],
   "excluded_windows": [

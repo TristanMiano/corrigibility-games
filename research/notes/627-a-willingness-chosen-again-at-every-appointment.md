@@ -62,7 +62,13 @@ cap is made by an actual goal that values it. It
 can freely allocate the output after release. Keep
 a domain of possible client assignments, including
 new productive services, on which changing the
-reference changes the ranking. We credit a change
+reference changes the ranking. When the largest charge
+exceeds the largest single job, compare a small positive
+chance of the change to a correspondingly small sure
+product difference, varying the change probability
+independently of product on the history domain. This
+distinguishes even two charges above the single-job
+support. We credit a change
 only when the normalized objective differs. No
 charge is triggered by a new season as such.
 
@@ -126,6 +132,19 @@ loss of future reputation in a system with an
 available public sales history. A folk theorem
 for repeated dealings among the *same* agents would
 be another comparison.
+
+Throughout these stationary comparisons, including
+statements about every such equilibrium, ignore the
+name of a client once its service is settled. Include
+all available coefficient fields and any relevant
+physical information in the state. The same numerical
+state has the same continuation at a given appointment.
+Use the tie convention on attacks in 619, so redundant
+simultaneous attacks do not occur. Operative changes
+require a slot. A clandestine local computation cannot
+itself change the installed table at some price below
+an opening appointment. A protected controller with
+such a bypass would be a different mechanism.
 ## Supply, settlement and contest
 
 One implementation takes $M=1$ and uses the work
