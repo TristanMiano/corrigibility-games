@@ -1,6 +1,6 @@
 {
   "run_id": "r0013",
-  "status": "PARTIAL",
+  "status": "COMPLETE",
   "input_commit": "8476829fc8bab82b2c5a16b84dd4354cbd86e2ed",
   "floor_seconds": 14400,
   "theory_share_min": 0.75,
