@@ -6,11 +6,11 @@
   "theory_share_min": 0.75,
   "accounting": "UTC observations at the boundaries of active work. Gaps excluded. Deduct overhead and boundary uncertainty in each segment. No credit for waits, preparation, publication, self-review of framing or handoff.",
   "credited_by_category": {
-    "theory": 6668,
-    "computation": 363,
+    "theory": 7053,
+    "computation": 396,
     "literature": 91
   },
-  "credited_seconds": 7122,
+  "credited_seconds": 7540,
   "segments": [
     {
       "start_utc": "2026-12-27T13:41:06Z",
@@ -2211,6 +2211,176 @@
       "category": "computation",
       "artifact": "test_r0013_limits.py",
       "work": "Implement exact usage, scaled offer and strict vote deviation checks, including commitment constraints on integer consignments and spotting the gap to the real-valued approval bound."
+    },
+    {
+      "start_utc": "2026-12-27T16:49:57Z",
+      "end_utc": "2026-12-27T16:50:58Z",
+      "wall_seconds": 61,
+      "excluded_seconds": 4,
+      "credited_seconds": 57,
+      "category": "theory",
+      "artifact": "687",
+      "work": "Derive the common descendant valuation as an endogenous floor to current change costs. Analyze how enforcing that floor modifies implementability and distinguish the target with a different continuation charge at the ordinary switch."
+    },
+    {
+      "start_utc": "2026-12-27T16:51:05Z",
+      "end_utc": "2026-12-27T16:51:38Z",
+      "wall_seconds": 33,
+      "excluded_seconds": 3,
+      "credited_seconds": 30,
+      "category": "theory",
+      "artifact": "687",
+      "work": "Prove the placement transformation at all decisions conditional on the current career, account for the client cap and compare the attack and reserve returns under record-based utility."
+    },
+    {
+      "start_utc": "2026-12-27T16:51:48Z",
+      "end_utc": "2026-12-27T16:52:16Z",
+      "wall_seconds": 28,
+      "excluded_seconds": 4,
+      "credited_seconds": 24,
+      "category": "theory",
+      "artifact": "688",
+      "work": "Derive the effective price discount relative to selection and a necessary fixed-point inequality over even dormant thresholds in any stationary equilibrium when every goal values placements."
+    },
+    {
+      "start_utc": "2026-12-27T16:52:20Z",
+      "end_utc": "2026-12-27T16:52:55Z",
+      "wall_seconds": 35,
+      "excluded_seconds": 3,
+      "credited_seconds": 32,
+      "category": "theory",
+      "artifact": "688",
+      "work": "Prove rigidity above the price of the ordinary device and at a lower interior bound. Formulate a two-endpoint attainment test with a deliberately different charge for the chosen successor."
+    },
+    {
+      "start_utc": "2026-12-27T16:52:58Z",
+      "end_utc": "2026-12-27T16:53:28Z",
+      "wall_seconds": 30,
+      "excluded_seconds": 3,
+      "credited_seconds": 27,
+      "category": "theory",
+      "artifact": "688",
+      "work": "Verify all deviations with restricted effective rates and separate the equilibrium-existence calculation from the necessary bound. Check clipping at .40–.42, a failure of own-rate implementation and its repair."
+    },
+    {
+      "start_utc": "2026-12-27T16:53:58Z",
+      "end_utc": "2026-12-27T16:54:26Z",
+      "wall_seconds": 28,
+      "excluded_seconds": 3,
+      "credited_seconds": 25,
+      "category": "theory",
+      "artifact": "689",
+      "work": "Formulate the stationarity and rare growth tests with newborn raw preferences. Derive a scalar consistency equation by eliminating the population mixture, including the extension beyond the ordinary cutoff."
+    },
+    {
+      "start_utc": "2026-12-27T16:54:31Z",
+      "end_utc": "2026-12-27T16:54:58Z",
+      "wall_seconds": 27,
+      "excluded_seconds": 3,
+      "credited_seconds": 24,
+      "category": "theory",
+      "artifact": "689",
+      "work": "Prove equivalence between rare-entry resistance and a supporting seasonal comparison. Check the extension when no sales involve change and construct a stationary distribution of raw standards solving the two-source problem."
+    },
+    {
+      "start_utc": "2026-12-27T16:55:02Z",
+      "end_utc": "2026-12-27T16:55:30Z",
+      "wall_seconds": 28,
+      "excluded_seconds": 4,
+      "credited_seconds": 24,
+      "category": "theory",
+      "artifact": "689",
+      "work": "Solve the interior equation for the parent effect independently of source shares. Search for opposite changes in prevalence and actual rate, including loss of either operation, and isolate examples for rational brackets."
+    },
+    {
+      "start_utc": "2026-12-27T16:55:34Z",
+      "end_utc": "2026-12-27T16:55:58Z",
+      "wall_seconds": 24,
+      "excluded_seconds": 3,
+      "credited_seconds": 21,
+      "category": "theory",
+      "artifact": "689",
+      "work": "Separate seasonal occurrence, population shares and the distribution of lifetime changes. Compute how initial adoption and retention can rise together despite a fall in mean and upper-tail changes."
+    },
+    {
+      "start_utc": "2026-12-27T16:56:30Z",
+      "end_utc": "2026-12-27T16:56:36Z",
+      "wall_seconds": 6,
+      "excluded_seconds": 4,
+      "credited_seconds": 2,
+      "category": "theory",
+      "artifact": "689",
+      "work": "Check the lifetime threshold equation and identify when a population realized by the lowest raw charges ceases to be represented by the stationary endpoint as prices move."
+    },
+    {
+      "start_utc": "2026-12-27T16:56:52Z",
+      "end_utc": "2026-12-27T16:57:32Z",
+      "wall_seconds": 40,
+      "excluded_seconds": 3,
+      "credited_seconds": 37,
+      "category": "theory",
+      "artifact": "690",
+      "work": "Derive cohort-specific price consistency for two raw endowments. Investigate the low-price transient, the upper implementation discontinuity and numerical ranges for entry into the self-consistent region."
+    },
+    {
+      "start_utc": "2026-12-27T16:57:45Z",
+      "end_utc": "2026-12-27T16:58:12Z",
+      "wall_seconds": 27,
+      "excluded_seconds": 3,
+      "credited_seconds": 24,
+      "category": "theory",
+      "artifact": "690",
+      "work": "Derive the waiting root, exclude paid and solitary revisions across all consistent low prices, and compute the transient occupation mixture. Resolve the ordinary implementation discontinuity by a real consent tie."
+    },
+    {
+      "start_utc": "2026-12-27T16:58:30Z",
+      "end_utc": "2026-12-27T16:58:42Z",
+      "wall_seconds": 12,
+      "excluded_seconds": 3,
+      "credited_seconds": 9,
+      "category": "theory",
+      "artifact": "690",
+      "work": "Bound the derivatives of lifetime supplies through the career mixture, show strict price crossing on each interval, and prove existence and uniqueness of consistent outcomes at any positive share."
+    },
+    {
+      "start_utc": "2026-12-27T16:58:47Z",
+      "end_utc": "2026-12-27T16:59:18Z",
+      "wall_seconds": 31,
+      "excluded_seconds": 3,
+      "credited_seconds": 28,
+      "category": "theory",
+      "artifact": "691",
+      "work": "Check continuity at implementation switches and prove the update is strictly increasing. Bound the endogenous fall in product per change relative to increasing total change to establish the first source's monotonicity."
+    },
+    {
+      "start_utc": "2026-12-27T16:59:21Z",
+      "end_utc": "2026-12-27T16:59:45Z",
+      "wall_seconds": 24,
+      "excluded_seconds": 3,
+      "credited_seconds": 21,
+      "category": "theory",
+      "artifact": "691",
+      "work": "Prove the growth inequalities on both parts of the transient region, compare actual marginal productivity to the price in the constrained region and derive monotone convergence from every interior mix in each example."
+    },
+    {
+      "start_utc": "2026-12-27T16:59:50Z",
+      "end_utc": "2026-12-27T17:00:10Z",
+      "wall_seconds": 20,
+      "excluded_seconds": 3,
+      "credited_seconds": 17,
+      "category": "computation",
+      "artifact": "tests/test_r0013_parents.py",
+      "work": "Implement exact bisection and verify price signs, all aggregate brackets, and the argument for changing the continuing charge by reproducing the values of the two controls."
+    },
+    {
+      "start_utc": "2026-12-27T17:00:13Z",
+      "end_utc": "2026-12-27T17:00:32Z",
+      "wall_seconds": 19,
+      "excluded_seconds": 3,
+      "credited_seconds": 16,
+      "category": "computation",
+      "artifact": "tests/test_r0013_parents.py",
+      "work": "Test changes before retirement, the tails and mean identity, and certify numerical signs in the career and price derivative arguments using rational expressions."
     }
   ],
   "excluded_windows": [
