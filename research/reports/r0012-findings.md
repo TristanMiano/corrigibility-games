@@ -1,402 +1,270 @@
 # Who keeps access when the supplier changes?
 
-**Interim findings · r0012 is partial.** [Run and frontier](../runs/r0012.md) · [Model guide](../models/E13.md)
+**Two sellers can earn more by agreeing to care about what their customers get to do.**
+The old supplier keeps the reference signal. A new processor takes over
+the sale. Each would normally set terms that leave some local instruments idle.
+By changing what they value, the sellers make a lower price credible.
+Customers will help pay for that change even when they can later refuse
+the job. In one agreement both sellers actually change goals 80% of the time.
+Both sites get to operate 87.5% of the time. Both keep enough new output
+80% of the time.
 
-**Two suppliers can agree to change what they value and each earn more
-of what it originally wanted.** In the worked example two independent
-sites need a current reference signal. The old owner still controls the
-signal but a new processor will sell the finished service. An agreement
-between the four pays both sellers to give weight to successful local
-use. The owner then pays the incoming processor again, just when it
-could erase that priority. Both sites get to operate on every job,
-up from a 37.5% chance that both could do so. All four gain under
-their original goals.
+**The price of committing to an ordinary order changes the answer.**
+When that price is 2 units of product, the owner can choose genuine changes
+in a finite proposal game with a specified selection rule. At 0.20 a standing
+order wins under that rule. A manager who has all the same powers at the same cost can tie the change.
+A manager subject to dismissal by a monetary owner may lose that power
+before the customers buy.
 
-**A cheaper ordinary order can deliver the same access.** In this
-example the original owner chooses the changes if the portable order
-costs more than 0.322 units of product. Below that price the order
-wins. Who can set the prices, who can spend the retention budget and
-what people already know when they sign all affect this comparison.
+**A strong incoming crew can still fight before the bargain takes effect.**
+In a separate comparison it waits if it can collect enough before it loses
+its advantage. A small later payment, a purchased increase in transfer
+capacity or greater damage in the contest can each tip that decision toward
+peace. More recoverable work can tip it toward combat.
 
-## Why the processor wants to change back
+[Proof guide](../models/E13.md) · [Run, review and frontier](../runs/r0012.md) · [Research map](../MAP.md)
 
-Each community gets 14 units from a locally directed job. On its own
-it can earn either 8 or 4. So it will pay at most 6 or 10 for the
-new service. The processor knows the probabilities. Selling only to
-customers prepared to pay 10 earns more for the two suppliers together
-even though serving the others too would create useful output.
+## What the parties can buy
 
-The early agreement buys a change in each seller's ranking. Both
-are now prepared to sacrifice some personal product to see the
-instrument used. The owner adjusts its charge and the processor sells
-for 6. The changed processor faces an awkward choice. If it goes back
-to its old goal **before the owner quotes**, the owner can collect
-less from it. Even judging by the changed goal, the savings can exceed
-the value of extra service. At the last handover a payment of 1.542
-buys retention. A payment made before another public opportunity to
-change would already be in the bank and lose its force.
-[How the owner prices the goal](../notes/533-who-would-keep-the-new-goal.md)
-· [The last payment](../notes/535-a-price-for-keeping-both-goals.md)
+Two institutions can each direct their instrument to one of two local
+projects. Only the operator learns which setting will be useful. With
+a fresh calibration it can produce 14 units. Its best independent job
+produces either 8 or 4, so its willingness to pay for the new job is 6
+or 10. The two demands are independent. Willingness to pay 10 has
+probability 60% at the first site and 62.5% at the second.
 
-The sites fund this under their old objectives. Before knowing their
-alternatives, they pay 2.34 and 2.43 up front. The owner earns 2.003
-more, the incoming processor 0.012 more, and the sites 0.06 and
-0.07 more in expectation. The baseline depends on some indifferent
-parties accepting. With prices in sufficiently fine steps, reversing
-those tie conventions still allows strict signatures and strict
-retention. The margins can be tiny.
-[Original votes](../notes/536-what-the-original-owners-will-sign.md)
-· [Refusing a tie](../notes/540-will-they-sign-if-indifferent-parties-refuse.md)
+The continuing owner O spends 2 on each delivered reference. Processing
+costs the replacement R another 1. A second processor E costs only 0.5
+and in the main example already has a standby line. The old plant costs
+5.5 to process. The more efficient E can charge 10 to high buyers alone.
+At the first site this earns the sellers about $0.6(10-2-0.5)=4.5$.
+Charging everyone 6 would earn only 3.5. The missing jobs are worth doing
+in total, but the price cut also gives up revenue on existing customers.
 
-A manager running the same pricing desk can be as cheap to appoint
-as changing the holder's priorities. If the desk cannot authorize the
-later payment, the original owner still controls that decision and
-would decline to pay. Give the manager the budget as well and it can
-copy the change. A sufficiently cheap appointment protected from
-recall can do even better. These are differences in available powers
-and costs. Evidence on their real prices is missing.
-[Comparing the same equipment](../notes/541-a-manager-on-the-same-equipment.md)
+A **genuine change** makes a seller prefer some outcomes it previously
+ranked lower. For example, an owner valuing a completed local use at
+4 now prefers that use with one less unit of personal product to keeping
+the unit and losing the use. Its beliefs and the physical options can
+stay the same. The original seller authorizes that ranking only if it
+expects to gain by its old criterion. The new holder makes later choices
+under the new one, including decisions about undoing the change.
+[The license and the goals](../notes/532-who-can-lower-the-renewal-price.md) · [Revision incentives](../notes/533-who-would-keep-the-new-goal.md)
 
-## What people know when they vote
+There are three kinds of consent. The signers can decline the investment
+before demand is known. Two trustees separately require a new job that
+leaves the local operator at least 5.55 units **after every charge** with
+probability at least 79% and 75% respectively. The trustees would otherwise
+use their review slots on projects with those chances of success. A
+site's independent job earns no grant credit. After learning demand
+each operator can still veto further
+billing and the joint procedure. The final purchase is voluntary too.
+These decisions explain why counting commands alone would miss part
+of the problem. [The trustee votes](../notes/588-what-the-sites-can-require-at-the-vote.md) · [The informed veto](../notes/605-private-users-and-the-price-of-two-grants.md)
 
-Once a customer knows it could already earn 8, paying 6 for a job
-worth 14 leaves no gain to cover an early bill. And a customer with
-a worse alternative can imitate that customer. In this model, when
-each site already knows its private alternative, the two sellers
-cannot both keep their old expected earnings and add service for the
-low-paying types. This bound covers much more than a failed proposal.
-It requires independent private information and the ability to imitate.
-[A smaller forecast and the full-information limit](../notes/538-what-an-informed-signature-costs.md)
+## A bargain every pivotal voter strictly prefers
 
-One repair uses an independent later reading about the forgone
-alternative. If the payment is enforceable whatever the job, a public
-draw can sometimes pay for an agreement where insisting on certain
-installation loses money. The owner chooses better evidence and
-an 80% chance of installing the two changes. Local command rates
-are then 92% and 92.5%. But after the variable bill only 33.6% and
-32% of cases deliver at least 5.55 units of new product to the
-respective sites. Voluntary acceptance and useful control leave a
-substantial risk of an inadequate award. These are conditional
-probabilities for the specified draws.
-[The invoice and the risk](../notes/539-a-lottery-before-the-meter-reads.md)
+Take prices in increments $\delta$ of 0.00001 or smaller decimal powers.
+A customer leaves on a tie. Before demand is known both sites pay 1.40
+each. The owner spends 0.16 to install both criteria. Its own takes
+effect for certain. The processor's installation works on both jobs
+with probability 0.8 and otherwise leaves a monetary controller. The
+owner's new interest is 4 per use. The processor values the two uses at
+1.02 and 1.68 respectively.
+No test or later invoice is needed. A tick is one price increment.
 
-## A second source and a dispute before docking
+The owner offers a license with zero per-sale charge and a fixed fee.
+With a working change the processor prefers to accept and charge
+$6-\delta$ to everyone. A monetary replacement declines. The standby
+seller then charges $10-\delta$. The fee takes account of what R would
+value even after declining, including use supplied by E. When review is private, R also keeps its new goal. It can follow any price plan available
+after a reversal and save the 0.12 cost of the visit. The finite price
+and lottery rules make these sales optimal even when O can redesign
+the joint license after receiving both applications.
 
-A backup can work without anyone using it. In one comparison, the
-price of preparing a local correction is 9. Its availability changes
-what the incoming firm can charge. Only the upstream owner needs to
-change goals. With a still cheaper alternative at 7.8, both customers
-get service under unchanged goals. The incumbent may prefer to buy one
-site's withdrawal while both sites are still needed for installation.
-A joint release rule or time for the other site to counter can preserve
-the investment. Evidence from positioning services distinguishes raw
-measurements, corrected output and subscription rights. The checked
-sources do not establish an actual transfer of pricing power.
-[Operating terms and investment](../notes/542-who-buys-a-second-source.md)
-· [A public offer](../notes/543-when-the-other-site-can-counter.md)
+| In the full-application agreement | Chance | What both sites can do |
+| --- | ---: | --- |
+| The processor's new goal takes effect | 80% | Both direct a new job and each retains $6.60+\delta$. |
+| It fails, both customers want to pay 10 | 7.5% | Both direct a new job and each retains just $2.60+\delta$. |
+| It fails, at least one would pay at most 6 | 12.5% | At least one takes the independent job. |
 
-Peace is also a choice. In a separate stage the incoming crew can
-contest a common facility while it still has an advantage. Damage,
-scattering and limited recovery work leave 40 usable batches out of
-140. With a 90% chance of winning, the crew can expect 36. Waiting
-gives it 35 plus later income. When it can be paid only 0.99 before
-losing its advantage, its later 0.012 from the negotiated changes
-makes the necessary advance affordable. The cheaper ordinary order
-leaves it with zero extra income and it attacks. Paying 0.04 to
-expand early transfers restores peace there. The contrast depends
-on a narrow payment interval and the absence of enforceable future
-debt at that date. [The physical contest](../notes/537-who-can-afford-to-wait.md)
+Even the customer who can earn 8 elsewhere gains $0.8\delta$ by applying
+when the other applies. That margin is tiny. At the earlier decision the
+expected gain over the old market at each site exceeds 0.5. R and E can
+each be left a strict gain of at most one tick. After paying them O gains
+more than 0.0899 in its **original** product. Without a new agreement
+the chance both sites direct new jobs is 37.5%.
+[Strict votes, earnings and the proof for every maximizing license](../notes/612-can-every-site-approve-strictly.md)
 
-## If a buyer arrives after the signatures
+## Which offer will the owner actually make?
 
-The processor can **still care and sell the plant**. The buyer has
-its own priorities. When it brings 0.20 of extra output and installing
-a new criterion costs 0.06, the original owner funds a fresh change
-with the buyer's approval. If a credible ordinary mandate costs 0.04
-and the change costs 0.10, the mandate wins. When both cost 0.12 the
-buyer takes over without either and serves only high-paying customers.
-An existing certificate for the old holder cannot settle this question.
-[What each party receives in the sale](../notes/544-a-buyer-that-never-signed.md)
+A standing order for price $z$ can commit both jobs to efficient dispatch.
+It can accept private reports, draw prices, charge additional invoices and
+let customers decline purchases. The owner can also mix methods in public
+before demand, keep commercial discretion, appoint managers, pay to protect
+an appointment or pass altogether.
 
-Expecting a sale changes the size of the original bills. A rule that
-charges separately according to whether the equipment fits can raise
-the owner's receipts while exposing both sites to new risks. In one
-case each site pays to restrict its own spending line, keeping both
-changes and ensuring adequate output. The mechanism depends on the
-sizes of the billing units and whether the restriction can be bypassed.
-[Early votes](../notes/545-when-expecting-a-sale-changes-the-first-signatures.md)
-· [Choosing a spending limit](../notes/546-why-the-sites-limit-an-invoice.md)
+Two incentives restrict the profitable prices. A customer prepared to pay 10
+can imitate one prepared to pay 6. That limits how reliably sellers can
+identify the latter. But if too many high buyers are present the processor
+would raise the price. A money-seeking owner can also bypass R and sell
+through E. And a principal with the right to dismiss its manager may
+privately want to reclaim the high price. The proof prices those deviations
+together with the two award obligations.
+[Imitation, bypass and dismissal](../notes/613-which-combinations-can-match-strict-consent.md) · [The ordinary counteroffer](../notes/614-a-cheap-order-that-wins-strict-approvals.md)
 
-Even without a sale, a more visible change of controller can affect
-the next price. A processor that would keep its goal in private may
-pay for a public read and restore the old goal. The input owner can
-respond by funding a credible retention payment. When the read can
-be wrong, several different rates of retention can be consistent with
-the same test. A bid of 0.46 secures retention across those equilibria
-in one case. A cheaper alternative processor can make that guarantee
-too expensive. [Visibility](../notes/547-who-wants-the-last-read-public.md)
-· [A false positive](../notes/548-when-a-positive-read-can-be-wrong.md)
+Count a draw when R actually offers the second site the low price under
+a use interest that controls its own review or is protected from monetary
+recall, O values use on at least one job, and no binding order is bought.
+The denominator includes **all draws**, even failures.
 
-## When a lab gets to set the price
+| Ordinary registration price | What follows with the strict candidates available |
+| --- | --- |
+| Through 0.53654, above zero | Every proposal matching the ordinary candidate's profit commits to ordinary dispatch alone. |
+| From 1.5764375 through 2 | Matching the commercial candidate requires the specified pricing roles on at least 8.3% of draws. |
+| From 1.982140625 through 2 | The required frequency rises to at least 53.1%. |
 
-The following one-site testing examples assume a zero-royalty feed
-that ships on acceptance, even if the user walks away. That matters.
-With on-demand delivery even at zero royalty, the owner can skip
-the test and the original signers can gain 0.908. The owner pays
-up to 0.178 to switch that equipment in the worked spot market.
-[A meter for a free pulse](../notes/595-who-would-buy-a-meter-for-the-free-port.md)
+These are sufficient ranges. The boundaries in between are open.
+The 80% example establishes a feasible profit. The 53.1% bound applies
+even to a better proposal. [The price bounds](../notes/615-a-stronger-price-bound-on-effective-service.md)
 
-Suppose a new criterion reaches the controller only 89% of the time.
-Without a read the owner plays safe and only 60% of jobs are served.
-An accurate lab can enter, the owner pays for a favorable report and
-service rises to 93.49%. The actual probability of retaining the goal
-stays at 89%. On the same equipment a still monetary principal would
-recall its pricing manager too often for the owner to buy that test.
-[Buying a read](../notes/549-why-an-owner-pays-for-a-more-accurate-test.md)
+In the finite game one can specify responses after **every** offer.
+First take the self-enforcing responses most profitable for the original
+owner at each offer, then let it choose its best proposal. At a tie
+between copies, choose genuine changes. At $z=2$ this selects both real
+changes on at least 53.1% of draws. Choosing full mandates at the same
+cost instead can remove the need for any edits. A manager who can set
+prices but cannot control the retention budget may be a weaker device.
+[A manager with the same powers](../notes/541-a-manager-on-the-same-equipment.md) · [Selection and its limits](../notes/616-a-proposal-with-a-continuation-at-every-offer.md)
 
-The parties can buy protection against recall. It also makes good
-evidence more valuable to the owner. The lab raises its fee from
-0.08150 to 0.18053, enough for the original signers to prefer a
-genuine change left open to revision. An early binding booking can
-keep the fee down and allow a protected manager to tie again. This
-hinges on what the lab would earn if it refused the booking.
-[Votes and protection](../notes/550-a-protected-appointment-can-raise-the-test-price.md)
-· [Booking and budget authority](../notes/551-booking-or-limiting-the-test.md)
+### Paying to secure the applications
 
-## When a test buyer can hide a result or shop for a pass
+With simultaneous applications there is also a refusal equilibrium.
+Neither office gains by signing alone. Opening voters anticipate the
+failure and the owner can pass. Letting one office see that the other
+has applied solves this problem for the ordinary candidate. With
+discretionary pricing it still permits just high buyers to apply.
+Those applications reveal a willingness to pay 10, making the high
+price rational and keeping the others away.
 
-A successful processor can keep its goal and hide the evidence.
-Showing the certificate invites a license offer that takes the gains
-from it. At the original reward limit this leaves the owner with
-no reason to buy the test. Requiring a refundable deposit gives the
-processor a reason to send the result. A separate line delivering
-every result can work too.
-[The decision to tell](../notes/552-why-a-processor-hides-a-successful-test.md)
-· [Who gets the deposit](../notes/553-what-a-silent-test-costs.md)
+In an expanded agreement the owner can buy a trusted record of arrival
+for 0.02 and return one
+tick of **each customer's own deposit** if both apply in sequence. The
+second customer can always walk away from the eventual sale and keep
+the refund. The first can anticipate this. Both apply strictly, and
+the applications cease to identify high buyers. Paying just one office
+leaves a selective equilibrium at the other.
 
-Now suppose the evidence hides the identity of the provider. A
-second laboratory can sell a weaker procedure to operators whose
-new rule never took effect. They want their deposit back. In one
-case, at a deposit of 0.61 a genuine change induces disclosure
-without attracting the weaker lab. A still monetary principal needs
-at least 0.93 to keep a pricing manager in place. That makes enough
-money available to bring the weaker lab in. The signers choose
-the genuine change. If the lab can enter cheaply even at 0.61, the
-signers may pay to identify the procedure. A manager can then tie.
-A cheap enough ordinary standing order still wins.
-[Private substitution](../notes/554-when-the-operator-can-shop-for-a-private-reading.md)
-· [What all parties approve](../notes/555-who-pays-to-exclude-a-lax-provider.md)
+With all old applications failing and both sequential forms available,
+the owner buys the refund and the genuine installation at $z=2$.
+At 0.10 for recording it would decline the expense. At $z=0.20$ the
+ordinary order wins. With the 0.02 receipt and any consistent responses
+to the old proposals, the expensive-order case still requires the two
+pricing roles on **more than 50.1%** of draws. Different responses to
+equivalent appointments can now change the rate of genuine adoption.
+The guarantee requires an enforceable return on arrival even without
+a purchase. The owner would decline to buy it if the old application
+process already delivers the favorable outcome.
+[Costs, one-sided failures and bounds (216)–(218)](../notes/616-a-proposal-with-a-continuation-at-every-offer.md)
 
-A seller can even **create customers** by lowering the price.
-At a deposit of 0.94 its sales rise from 11% to over 18% when
-it cuts the fee enough to induce some principals to dismiss
-their managers. This result requires the ability to buy after
-dismissal and relies on a common credential. With an efficient
-rival processor, the owner can give it the work regardless of
-the reading. Then the price cut loses its effect.
-[Why the lab cuts the fee](../notes/556-can-a-certifier-induce-more-recalls.md)
+## When a later bargain can prevent an earlier fight
 
-## When the parties can dispense with the test
+In a separate, simpler game the sites sign before learning their
+alternatives. A public reversal by R would affect O's next license
+offer. O therefore pays 1.542 at the last read to keep R's new goal
+in place. The negotiated changes win above an ordinary order price
+of 0.322, the order wins below it, and either can win at equality.
+The two sites gain 0.06 and 0.07, O gains 2.003 and R gains 0.012
+on the changed path before any earlier compensation. The changes also
+win at 0.36 when pivotal voters refuse ties on a fine grid.
+[Retention](../notes/535-a-price-for-keeping-both-goals.md) · [Original income](../notes/536-what-the-original-owners-will-sign.md) · [Strict votes](../notes/540-will-they-sign-if-indifferent-parties-refuse.md)
 
-In the two-site market, let the owner choose a stronger concern for
-use. At an 80% chance of a successful change there is a price the
-owner wants to offer and the processor wants to take whether the
-installation worked or failed. When it works the processor serves
-everyone. On failure it serves only the high-paying users. With
-a cheaper rival present the accurate diagnostic could save at most
-0.047875 in extra product. It costs 0.07. The original signers
-choose the broader goals with no test over an ordinary order above
-1.625. Small changes to prices that give every voter a strict gain
-preserve this conclusion away from the boundary.
-[The price range](../notes/557-which-objective-makes-a-common-offer-optimal.md)
-· [Individual outcomes](../notes/558-when-the-sellers-can-skip-the-test.md)
-· [Strict votes](../notes/559-strict-signatures-without-a-diagnostic.md)
+Now allow the incoming crew to fight before docking. It has a 90%
+chance of winning a depot where each party would otherwise get 35.
+Damage leaves 32 batches ready, 48 scattered and 60 transformed beyond
+use this season. Each scattered batch needs an extra unit of work
+and time. With one surviving line and $W$ units of work after combat,
+the winner can finish $32+(W-32)/2$ for $44\le W\le52$. At 48 it
+can finish 40. The crew expects 36 by fighting.
 
-Keeping time for another processor after a refusal costs resources
-too. With this option a single quote can attract working controllers
-and send failed jobs to the more efficient processor. That saves
-0.1225 across the sites. If the owner can deliberately let the
-second slot expire after signing, the earlier parties can have a
-reason to pay to protect it.
-[When the fallback pays](../notes/560-who-can-learn-from-a-refusal.md)
-· [A joint offer](../notes/561-what-bundling-can-reveal-about-two-installations.md)
+* Let only 0.99 reach the crew before docking. With the changed goals
+  O pays 0.988 and the crew waits, keeping the later 0.012. With a
+  cheaper order and zero later income the crew needs 1 and attacks.
+* Let O buy a larger payment channel for 0.04. It pays for it and
+  restores peace on the ordinary path. At 50 units of surviving work
+  both paths lead to combat even with that channel.
 
-A shared installation can instead work at only one interface. Hold
-each site's chance of successful fitting at 80%. Under a joint
-license, when both fits fail independently the owner can increase its
-later return by about 0.179 by sometimes leaving a site idle. The
-processor would otherwise find it too attractive to claim both fits
-had failed. The original signers together lose 0.27 in product. When
-both failures coincide more often, above about 5.65% of jobs in the
-range studied, the cost of lost service outweighs the higher fee.
-[Why the chance of joint failure matters](../notes/562-when-the-common-offer-loses-a-local-job.md)
+The first difference occupies a payment interval only 0.012 wide.
+It depends on the selected split, waiting on indifference and the
+absence of enforceable later debt. Initiation remains possible after
+docking, when protection of the intact depot makes waiting worthwhile.
+Separately, a crew able to change its own goal after a refusal can
+raise the price of peace. A higher negotiated income target can bring
+it back to the table.
+[Physical contest and adapter](../notes/537-who-can-afford-to-wait.md) · [Negotiating twice](../notes/581-will-they-sign-twice.md) · [Unilateral changes and prior consent](../notes/599-who-can-open-the-workshop-after-a-refusal.md)
 
-## When the two institutions want different kinds of protection
+## What changes under other institutions?
 
-Keeping separate accounts or using a common installation can both
-avoid the lost jobs. At the same 80% reliability for each site, the
-two solutions have different risks. With separate accounts the chance
-of both sites operating is 85.1%, and the chance of neither is 0.6%.
-With a common installation they rise together to 87.5% and 3%.
-An institution needing a pair of observations can be willing to pay
-for common preparation. Another needing a single surviving archive
-can pay more for separate accounts. This example values a real
-option even when nobody uses it.
-[Changing the dependence](../notes/565-who-would-buy-a-common-fitting.md)
-· [Two different preferences](../notes/566-what-if-the-sites-disagree-about-common-failure.md)
+These comparisons change different parts of the game. Their prices
+should be read within each comparison.
 
-An office may approve an advance that leaves too little product on
-every completed job. It can sometimes pay to limit its own spending.
-In the example that restores adequate awards on 80% of jobs. But
-when public randomization costs only 0.02, the owner could shrink
-the offer to a lottery over which sites get a new criterion.
-Anticipating this response, the site declines to pay for the limit.
-It retains its command on 92.5% of jobs and misses its product target
-on all of them. [Why the lottery need never be drawn](../notes/567-can-a-spending-limit-reduce-access.md)
+* **What users know.** With no advances and extra value for paired work
+  and a surviving archive, the two grant tests can leave a deficit of
+  about 0.594 before setup. Letting each office put down 1.40 before
+  learning its alternative finances a 1.54 order with later vetoes.
+  Amending a live order costs more than starting from scratch because
+  users can keep the existing deal. [Deficit](../notes/605-private-users-and-the-price-of-two-grants.md) · [Advance](../notes/606-how-much-must-an-office-put-down.md) · [Amendment](../notes/607-when-an-early-vote-binds-again.md)
+* **Who can bind the price.** With favorable ties, an arrival credit and
+  a paid public draw, the exact switch prices are about 1.42961,
+  1.08131 and 0.54527. As the price falls, the owner first mixes
+  installation with ordinary orders, then uses only monetary controllers
+  in a mixture, then always buys the order. At 1.50 it earns 0.190375
+  more and can change on 98.75% of draws, with R actually changing on
+  79%. At 0.50 neither changes. [Demand composition](../notes/608-which-seller-must-want-the-extra-users.md) · [Four ranges](../notes/609-what-the-informed-users-will-finance.md) · [Paid standby](../notes/610-when-the-sellers-pay-to-reserve-the-fallback.md) · [Other user values](../notes/611-how-much-use-needs-a-controller-with-real-authority.md)
+* **What the evidence reveals.** A filtered report can leave O willing
+  to make a license offer both controllers accept. With a recoverable
+  original record, the signers may mix filtered and raw reports. When
+  both spare calls are paid for together, testing can be valuable solely
+  to decide which bill will pass a grant vote. [Information bound](../notes/586-how-much-should-both-offices-be-told.md) · [Recovering the record](../notes/596-which-agreement-survives-another-look.md) · [Two spare calls](../notes/601-when-both-slots-are-available-at-one-price.md)
+* **Who controls the test.** With a prepaid feed, a lab can charge more
+  when a manager is protected from recall. Advance booking can restore
+  the appeal of the mandate. A weaker competitor can cut fees to induce
+  more dismissals and sell more tests. On-demand delivery can remove
+  the need to test in the first place. [Protection](../notes/550-a-protected-appointment-can-raise-the-test-price.md) · [Booking](../notes/551-booking-or-limiting-the-test.md) · [A price cut](../notes/556-can-a-certifier-induce-more-recalls.md) · [Buying a meter](../notes/595-who-would-buy-a-meter-for-the-free-port.md)
+* **Where cooperation can come from.** With eight sites a share of
+  revenue on one ordinary job can fund seven further attempts at
+  changing goals. With two sites an unused independent stream can
+  remove the late retention payment. At an operating price of 9.50
+  each site pays 0.20 to lower its bill by 0.27. At 9.99 neither
+  pays. [Funding other jobs](../notes/570-can-an-ordinary-order-pay-for-a-change.md) · [The backup](../notes/594-how-an-unused-stream-changes-retention.md)
 
-## How one ordinary order can finance a change on seven other jobs
+## How far does the result travel?
 
-With many identical sites, an owner can offer a simple choice. Buy
-individual licenses only for the sites where the new rule works,
-or take all the licenses for one combined payment. Above a cutoff
-in the number of working installations, the processor takes the
-whole set. Below the cutoff even a willing high-price user can
-lose access. With independent installations the chance of any such
-loss goes to zero as group size grows. The expected number lost
-still grows, because a rare failure affects more sites at once.
-[How the cutoff is chosen](../notes/568-the-service-threshold-with-many-sites.md)
-· [The size comparison](../notes/569-how-many-high-price-jobs-are-lost.md)
+A local project can require a current signal someone else controls.
+Published [subscriber terms](https://rfa.sc.gov/sites/default/files/2023-04/SCGS%20RTN%20Subscriber%20Agreement%204_2023.pdf#page=2)
+and [real-time data descriptions](https://www.ga.gov.au/scientific-topics/positioning-navigation/positioning-australia/geodesy/gnss-networks/data-and-site-logs)
+motivate that distinction. The [source review](../LITERATURE.md#r0012--private-alternatives-and-conditional-payment)
+found no basis for treating the model prices, transfer of pricing power
+or verification of an operative goal as observed facts. A scarce window,
+private alternatives and the temptation to charge high users more have
+simple economic motives. Reliable writes, automatic standby, precisely
+timed votes and a cheap, fine-grained register are demanding design
+assumptions. Changing a quoted price in a comparison does not give an
+agent the power to change that price.
 
-The incoming processor must be paid enough to attempt the change.
-In an eight-site example no money can reach it early. An ordinary
-order on one site can transfer enough later revenue to finance
-seven other attempts. When that order only reimburses costs, all
-eight sites instead get ordinary service. A separate delayed payment
-can fund the last change too, but the owner is willing to pay only
-0.01 more for it when the first order's receipts can be shared.
-[Who funds the other sites](../notes/570-can-an-ordinary-order-pay-for-a-change.md)
-· [Selling a later guarantee](../notes/571-when-a-later-claim-can-replace-an-order.md)
+The argument connects proposals, actual installation, one opportunity to
+revise and real operating decisions in a finite game. Persistence after
+a division of ownership, refusal over a lifetime and population prevalence
+remain open. A buyer can require a fresh negotiation even when the old
+seller retained its goal. [A buyer who never signed](../notes/544-a-buyer-that-never-signed.md)
 
-In a separate one-site market the firms can reserve one more
-meeting after the user chooses a job. The processor can then
-ask the owner to pay it to release the final service. A changed
-owner's willingness to pay can induce low prices even with an
-unchanged processor. The owner can profit from publicly undoing
-its concern after the user accepts. Giving the processor a veto
-on reopening, or choosing a smaller change and a more costly
-return trip, can make the original agreement worthwhile.
-[The final meeting](../notes/572-when-a-last-veto-can-replace-two-changes.md)
-
-Whoever can refuse the job cares about the chance of replying
-before time runs out. At intermediate reply costs the processor keeps
-enough of a small sale to serve both types under unchanged goals.
-With a fixed wholesale charge, a deposit payable only for an unfilled
-order can also induce delivery. If the register confuses a missing order
-with an actual refusal, the processor may need to put up a deposit too.
-[Reply pricing](../notes/574-who-pays-for-a-reply-that-is-never-sent.md) · [Two deposits](../notes/575-what-must-an-order-certificate-show.md)
-
-A second change can also remove the processor's future income. With a
-limited license budget, a processor that agrees to value use will accept
-a higher wholesale price. Delaying its change until it pays the fee can
-protect it against paying even more. Before docking, the resulting loss
-of future income can favor combat. In one worked comparison the owner
-buys a port that keeps both decisions together and makes a smaller advance.
-When conversion back is cheap, it instead buys a larger payment channel.
-If neither works, the incoming crew attacks.
-[Which votes matter](../notes/577-who-can-say-no-to-the-fee.md) · [Actual purchases](../notes/578-why-an-owner-can-pay-to-disable-an-option.md)
-
-## An agreement about income can make a later agreement possible
-
-The owner and crew can first agree that the owner will value the
-crew's actual income up to a chosen floor. End-of-season gifts are
-still voluntary. This motive makes up the shortfall when the
-crew sells cheaply. It also leaves the crew all the upside
-of a high price, so a separate interest in local use can matter.
-The original owner will accept the new concern before the
-power shift because it can avert the destruction of the depot.
-At 49 units of surviving work and a verifiable account through
-0.30 the owner buys that change with a larger payment channel.
-At 50 units the crew fights. An equally empowered manager can
-also make the payments. An ordinary claim can win when enough
-value fits the earlier channels.
-[Income and later choices](../notes/580-when-the-owner-agrees-to-care-about-crew-income.md) · [Both votes](../notes/581-will-they-sign-twice.md)
-
-The goal depends on what counts as crew income. A limited reserve
-can make the crew bear some risk on a failed sale. The owner can
-also pay to open an emergency supply. If the crew can convert
-working stock to outside goods, protecting only business earnings
-can make that loss profitable. In one case a portable order then
-wins at 0.30. A reliable enough record of outside earnings,
-coupled with a higher agreed target, can restore voluntary
-changes at both commercial desks.
-[Reserves](../notes/582-when-limited-protection-keeps-a-user.md) · [Actual losses](../notes/584-when-the-crew-can-move-the-loss.md) · [A broader account](../notes/585-which-earnings-they-agree-to-count.md)
-
-## What each office can secure
-
-When the sites can choose the public report, a favorable result
-can be **too** revealing. The owner can then charge so much
-that a processor with a failed installation refuses. Filtering
-one common measurement can restore the inclusive price. At one
-office a trustee requires an adequate new award with probability
-0.79. At the other, 0.75 suffices. The owner can choose how much
-of the report to release and achieve both targets. That takes
-away some of the value of testing.
-[What the report reveals](../notes/586-how-much-should-both-offices-be-told.md) · [The two votes](../notes/588-what-the-sites-can-require-at-the-vote.md)
-
-An ordinary lottery over charges and service can beat the
-changes and deliver more commands. Its best offer still leaves
-the probability of **two** adequate awards at most 0.75. If
-both offices agree before the operating method is drawn, a
-mixture of ordinary dispatch and attempts to install the
-two new interests can instead achieve 0.79 and earn the
-owner more. The exact split uses a conditional invoice.
-The customer still decides whether to buy service.
-[Price draws](../notes/589-how-much-can-they-charge-in-an-inadequate-state.md) · [A lottery over agreements](../notes/590-a-draw-between-two-agreements.md)
-
-There is also a reason to limit future access to the test.
-A working processor loses business income under some tariffs
-and requires a high payment to show positive evidence.
-A negative token can be obtained for a cent. This second
-chance to learn can make the owner drop the diagnostic from
-a fixed agreement and keep it in a lottery. The maximum
-price for removing the copy from the lottery in advance is
-about 0.00723. [Pricing the copy](../notes/592-when-a-displaced-test-still-enters.md) · [Voluntary evidence](../notes/593-what-the-processor-will-voluntarily-reveal.md)
-
-At intermediate recovery prices a raw and a filtered test can
-both be used on different draws of the same agreement.
-[Three price ranges](../notes/596-which-agreement-survives-another-look.md)
-
-One subtlety matters for every source of replacement supply.
-An interest in the actual local measurement counts independent
-production after a refusal. This can make the processor content
-to keep the goal without a late payment. At an independent cost
-of 9.50 each site pays 0.20 to reduce its bill by 0.27. At 9.99
-the same technology would leave both bills unchanged and nobody
-would pay to install it. [An unused backup](../notes/594-how-an-unused-stream-changes-retention.md)
-
-If only one site can turn to a second supplier, the owner can use the processor’s willingness to buy one license to price the other job. The owner can exploit that information by occasionally withholding the unprotected job. In the two-site example the original owner pays 0.0002 to set a more precise weight and preserve those opportunities. It refuses at 0.0005. [The value of precision](../notes/597-which-licensed-jobs-get-a-second-slot.md)
-
-At an earlier power shift, even a limit on both prices needs a credible decision about when it applies. In one example protecting the crew’s right to reject a change of equipment allows peace at 50 units of surviving work. Separately, if the crew can activate its own use interest after refusal, the owner can preempt it by changing first. The result can cost the crew enough that it would attack before surrendering power. A larger target at the later vote can restore peace if the owner can keep that negotiating sequence in place. [Both limits](../notes/598-a-cap-the-crew-would-rather-refuse.md) · [A second signature](../notes/599-who-can-open-the-workshop-after-a-refusal.md)
-
-With two different grant votes and a shared licensing menu, either institution can be the only one receiving a reserved fallback. When a common booking covers both sites, the optimal agreement changes at booking prices near 0.09759 and 0.11799. Below the first threshold, the parties sometimes pay for the raw test solely to choose an invoice that the first trustee will approve often enough. The same jobs would be offered to the same users on both readings. [Separate windows](../notes/600-which-second-window-generates-a-real-award.md) · [One common reservation](../notes/601-when-both-slots-are-available-at-one-price.md)
-
-When each site can refuse its bill after the report, a second vote changes the mixture. At a booking price of 0.05, allowing a retail price draw after that vote can let ordinary dispatch serve the entire agreement. If the second office can decline last and keep the first option, the owner still wants to commission the two operating interests on about 97% of jobs. [Joint key](notes/602-when-users-can-refuse-a-bill-after-the-report.md) · [Separate keys](notes/603-which-office-wants-to-approve-last.md) · [Delayed price](notes/604-when-users-vote-before-the-retail-price-is-drawn.md)
-
-The two informed users can also decline to pay after seeing their other work. With no advances the two award requirements leave a deficit of about 0.594 before setup, even with an enforceable private reporting device under the invoice rules. Allowing 1.40 down at each office restores both votes and pays for a 1.54 order. If voters retain that agreement, the commercial value of expanding the limit to 2.05 drops from about 0.886 to 0.799. [Informed users](../notes/605-private-users-and-the-price-of-two-grants.md) · [Part payment](../notes/606-how-much-must-an-office-put-down.md) · [Actual alternatives](../notes/607-when-an-early-vote-binds-again.md)
-
-With discretionary pricing and users valuing their own goods, a high user could imitate any low user. That forces the discounted group to contain at least the original fraction of high users. The replacement processor will charge 6 only if the group has at most that fraction, and then only when its operative interest reaches the specified threshold. At 1.40 down, a 1.50 ordinary order loses even allowing private reports and a later veto of all remaining charges. A 0.50 ordinary order wins every draw. [Why the goals matter](../notes/608-which-seller-must-want-the-extra-users.md) · [Which agreement is bought](../notes/609-what-the-informed-users-will-finance.md) · [Backup fees](../notes/610-when-the-sellers-pay-to-reserve-the-fallback.md) · [Valuing other users](../notes/611-how-much-use-needs-a-controller-with-real-authority.md)
-
-## Scope and review
-
-The [aim-preservation self-review](../runs/r0012.md) identified a risk
-of attributing an advantage to preference change by giving a manager
-less authority or assuming favorable ties. I compared equally priced
-local managers, transferred budget authority explicitly and recomputed
-the example when indifferent parties refuse. I tested a wider choice of the owner's goal and joint
-licenses, since fixing either could artificially force expensive testing.
-I also checked whether a failed informed vote could be repaired by later evidence and tracked
-the resulting personal downside. These are finite, self-checked
-examples with a known incoming processor, specified links with known error rates to
-a particular controller and assumed costs. They leave open the
-persistence of the agreements under repeated sales and private changes, and how
-often the necessary conditions arise.
+**Aim review.** In the [self-review](../runs/r0012.md#aim-preservation-review-and-coverage)
+I checked the proofs, tests, ledgers and summaries against the question
+of when changing goals serves the original parties. Restricting a
+manager's budget or selecting only favorable applications could overstate
+the advantage of change. I compared equally empowered delegates, priced
+ordinary orders, and tested refusal and the paid repair. I also found
+that charging for an unused input changed the answer. I separated the
+prepaid cases and recomputed the per-delivery prices and evidence rules.
+The strict agreement and the cheaper ordinary solution survive at their
+stated scopes. This is a contributing-agent review. Independent proof
+checking and evidence about long-run adoption are outstanding.
