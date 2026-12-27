@@ -131,6 +131,15 @@ the owner's own write can be local line time. Later consider paying
 for entry or service in other ways. The physical implementation and
 attack test are explicit conditions on using this calculation.
 
+In this first technology there is no way to bind the design
+to **unsecured release before a draw**. Every branch binding
+it before inspection must itself purchase the protected order
+or make the actual change at closing. If neither, the worker
+can withhold after seeing the terms in that branch. An
+appointment that can first collect the worker's design and
+then decide by lottery whether to change is substantially
+different. See [622](622-when-the-job-itself-is-new.md).
+
 At the bargaining date, with probability $p\in(0,1)$ the worker
 can make the final offer and otherwise the owner can. Think of which
 side has the remaining opportunity to submit terms before a closing

@@ -23,8 +23,8 @@ standing order at fee $z_m>.1101$ if desired, giving
 it even the ability to avoid both changes.
 
 **Two-sided preparation.** A founder optimum of
-.2604 is attained. For every choice within .0001
-of this gain, with optimal responses,
+.2604 is attained. For every fixed public schedule
+within .0001 of this gain, with optimal responses,
 
 1. The owner makes an initial genuine change and
    raises its resistance to unilateral change to
@@ -41,8 +41,11 @@ of this gain, with optimal responses,
    uses such a test at the joint agreement before
    making any public change after discovery.
 4. The worker would be able to raise its own demands
-   before searching. It chooses not to. Its ability
-   to do so is consequential.
+   before searching. At an exact optimum or with
+   a pure optimal worker response in this range,
+   it does not. Under an optimal mixed worker response
+   within the stated loss it pays with probability
+   at most .01. Its ability to pay is consequential.
 
 This compares the responses to common opportunities
 before any offer. It does not require rejection of
@@ -71,7 +74,12 @@ search choice and gains no additional private
 benefit from release. A protected standing order
 as cheap as .09 wins as in 624.
 
-**Effort and absence of an early worker change.**
+**Effort and the worker's early choice.**
+First consider a pure worker response. The proof
+for mixed worker choices and the sharp counterexample
+to absence throughout the approximate range are in
+[701](701-which-near-optimality-test-rules-out-worker-preparation.md).
+
 In any qualifying response the owner has therefore
 changed. Let $B$ be its product before its charge
 and $u$ the search probability. Equations (18),
@@ -150,7 +158,7 @@ $$
             .10(.335u-\sqrt{.0002u})>.032 .                      \tag{43}
 $$
 
-This proves all four statements. In particular
+This proves all four statements for pure worker responses. In particular
 the schedule with $k=0$ that tied the optimum in
 623 is now displaced. The worker would buy its
 demand and leave the original owner with only

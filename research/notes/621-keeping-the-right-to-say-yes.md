@@ -29,7 +29,8 @@ applies without comparing two utility functions.
 Use these restrictions on the agreement space:
 
 * The worker can withdraw with zero before the survey, chooses
-  a success probability $u$ at cost $C(u)$ and at this decision
+  a success probability $u$ at nonnegative cost $C(u)$,
+  $C(0)=0$, and at this decision
   values its own product. Conditional on a find the opportunity
   law is independent of $u$. Neither the actual search effort
   nor its cost is observable and no one can condition later
@@ -67,7 +68,7 @@ Under ties use the specific optimal effort when evaluating
 an outcome and maximize also over tied efforts for an upper
 bound. Imitation or independence from sunk effort implies
 that actual effort must be a best response to $v$. If
-$v<0$ and $C$ strictly increases, search is zero. By the
+$v<0$, search is zero by comparison to $u=0$. By the
 physical product inequality, the owner's expected product
 increment **before its own preliminary expense** satisfies
 

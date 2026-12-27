@@ -6,11 +6,11 @@
   "theory_share_min": 0.75,
   "accounting": "UTC observations at the boundaries of active work. Gaps excluded. Deduct overhead and boundary uncertainty in each segment. No credit for waits, preparation, publication, self-review of framing or handoff.",
   "credited_by_category": {
-    "theory": 7752,
-    "computation": 437,
+    "theory": 8015,
+    "computation": 451,
     "literature": 102
   },
-  "credited_seconds": 8291,
+  "credited_seconds": 8568,
   "segments": [
     {
       "start_utc": "2026-12-27T13:41:06Z",
@@ -2701,6 +2701,116 @@
       "category": "computation",
       "artifact": "tests/test_r0013_parents.py",
       "work": "Verify exactly the efficient interval, two opposite binding controls, calibrated charges, identical-career willingness and matching comparisons with and without the opening expense."
+    },
+    {
+      "start_utc": "2026-12-27T17:19:51Z",
+      "end_utc": "2026-12-27T17:20:28Z",
+      "wall_seconds": 37,
+      "excluded_seconds": 5,
+      "credited_seconds": 32,
+      "category": "theory",
+      "artifact": "617–618, 621–622",
+      "work": "Check the early derivations against unsecured release, public and private changes, both price branches, and the hidden effort envelope. Make the branchwise refusal and nonnegative survey cost assumptions local to the proofs that need them."
+    },
+    {
+      "start_utc": "2026-12-27T17:20:32Z",
+      "end_utc": "2026-12-27T17:20:57Z",
+      "wall_seconds": 25,
+      "excluded_seconds": 4,
+      "credited_seconds": 21,
+      "category": "theory",
+      "artifact": "619–620",
+      "work": "Check the docking, early advantage, port and review thresholds with responder incentives after installation. Verify endpoints including the direct cap, and account separately for physical reserves on a zero marginal cost extra public write."
+    },
+    {
+      "start_utc": "2026-12-27T17:21:03Z",
+      "end_utc": "2026-12-27T17:22:02Z",
+      "wall_seconds": 59,
+      "excluded_seconds": 4,
+      "credited_seconds": 55,
+      "category": "theory",
+      "artifact": "701",
+      "work": "Audit (26)–(43) against deterministic unilateral changes, discrete consent and mixtures before survey. Find a tied optimal worker response escaping the pointwise no-payment claim and design a schedule exposing it."
+    },
+    {
+      "start_utc": "2026-12-27T17:22:07Z",
+      "end_utc": "2026-12-27T17:22:38Z",
+      "wall_seconds": 31,
+      "excluded_seconds": 3,
+      "credited_seconds": 28,
+      "category": "theory",
+      "artifact": "701",
+      "work": "Verify the mixed counterexample and derive a sharp 1% upper bound by offsetting the paid branch's reduced participation requirement against losses on the waiting branch. Check exact attainment and exact optimum."
+    },
+    {
+      "start_utc": "2026-12-27T17:22:46Z",
+      "end_utc": "2026-12-27T17:23:01Z",
+      "wall_seconds": 15,
+      "excluded_seconds": 3,
+      "credited_seconds": 12,
+      "category": "theory",
+      "artifact": "701",
+      "work": "Extend both event-count estimates to optimal worker mixtures via the unconditional missed mass. Verify truncation on positive-effort responses, order independence and scope for randomization at the initial choice."
+    },
+    {
+      "start_utc": "2026-12-27T17:23:18Z",
+      "end_utc": "2026-12-27T17:24:00Z",
+      "wall_seconds": 42,
+      "excluded_seconds": 3,
+      "credited_seconds": 39,
+      "category": "theory",
+      "artifact": "702",
+      "work": "Derive a new marginal inequality on every optimal paid worker response from the schedule program, distinguishing claims over early public lotteries from mixed reactions. Identify the costly sacrifice required to restore the last units of effort."
+    },
+    {
+      "start_utc": "2026-12-27T17:24:04Z",
+      "end_utc": "2026-12-27T17:24:28Z",
+      "wall_seconds": 24,
+      "excluded_seconds": 3,
+      "credited_seconds": 21,
+      "category": "theory",
+      "artifact": "702",
+      "work": "Prove the marginal bound at kinks and endpoints. Solve the tail-budget comparison for the least expensive worker payment by combining the owner's total product with the best reward on the hidden tail."
+    },
+    {
+      "start_utc": "2026-12-27T17:24:33Z",
+      "end_utc": "2026-12-27T17:24:52Z",
+      "wall_seconds": 19,
+      "excluded_seconds": 3,
+      "credited_seconds": 16,
+      "category": "theory",
+      "artifact": "702",
+      "work": "Derive and bracket the scalar lower loss threshold using the tail available for preemption. Prove both effort and worker-receipt monotonicities and compare to the original option to wait."
+    },
+    {
+      "start_utc": "2026-12-27T17:24:55Z",
+      "end_utc": "2026-12-27T17:25:09Z",
+      "wall_seconds": 14,
+      "excluded_seconds": 3,
+      "credited_seconds": 11,
+      "category": "theory",
+      "artifact": "702",
+      "work": "Construct the extremal conditional schedule and use it to attain the exact mixed-schedule payment frequency. Distinguish random near-optimal choices from an exact equilibrium or a comparison with expanded ordinary mandates."
+    },
+    {
+      "start_utc": "2026-12-27T17:25:29Z",
+      "end_utc": "2026-12-27T17:26:00Z",
+      "wall_seconds": 31,
+      "excluded_seconds": 3,
+      "credited_seconds": 28,
+      "category": "theory",
+      "artifact": "702",
+      "work": "Prove the substantive low and high change bounds and probabilistic resistance tests across arbitrary revealed near-optimal owner lotteries. Strengthen the worker deviation and bound the share of possible early preemption, including the no-edit lottery arm."
+    },
+    {
+      "start_utc": "2026-12-27T17:26:03Z",
+      "end_utc": "2026-12-27T17:26:20Z",
+      "wall_seconds": 17,
+      "excluded_seconds": 3,
+      "credited_seconds": 14,
+      "category": "computation",
+      "artifact": "test_r0013_both.py",
+      "work": "Check the tied worker construction, the scalar extremum bracket in tail length coordinates, and the two adoption estimates with exact fractions."
     }
   ],
   "excluded_windows": [

@@ -117,3 +117,37 @@ class BothSides(unittest.TestCase):
         self.assertGreater((K*u-F(".085"))**2, F(".0002"))
         self.assertGreater((F(".335")*u-F(".032")/RHO)**2, F(".0002"))
         self.assertEqual((1-F(".7408"))/2, I+A)
+class PublicDraws(unittest.TestCase):
+    def test_tied_preparation(self):
+        h = F(".90")
+        tail = (1-h)*(F(".95")-(F(".95")-F(1, 9)))
+        bottom = I+A-F(1, 900)
+        self.assertEqual(bottom+RHO*tail, I+A)
+        z = bottom+tail
+        self.assertEqual(z-(1-h)**2/2, F(".1346"))
+        self.assertEqual(profit(1, z)-C, profit(1, I+A))
+        self.assertEqual(1-F(".99"), F(".0001")/C)
+        self.assertLess(1+A/F(".3508"), 2)
+
+    def test_public_lottery_loss(self):
+        for t, sign in ((F(".02117"), -1), (F(".02118"), 1)):
+            loss = t*t/2
+            self.assertTrue(F(".000224") < loss < F(".000225"))
+            z = I+A+loss
+            waiting = z-(1-RHO)*(t-loss)
+            self.assertTrue(I < waiting < I+A)
+            self.assertGreater(sign*(profit(1, z)-C-profit((waiting-I)/A, waiting)), 0)
+            self.assertTrue(F(".444") < F(".0001")/loss < F(".447"))
+            coeff = 2*(z-t+loss)/(1-t)**2
+            self.assertTrue(0 < coeff < 1)
+
+    def test_probability_bounds(self):
+        loss = F(".0001")
+        low = F(".10")*(1-loss/F(".26")-loss/F(".14"))
+        self.assertGreater((low-F(".085"))**2, 2*loss)
+        high = F(".34")*(F(".99")-loss/F(".26"))
+        self.assertGreater((high-F(".32"))**2, 2*loss)
+        u = (F(".12555")-I)/A
+        self.assertGreater(profit(u, F(".1568"))-C, F(".020"))
+        self.assertGreater(F(".3508")*F(".00022")/A, F(".0039"))
+        self.assertLess(loss/F(".0039"), F(".026"))

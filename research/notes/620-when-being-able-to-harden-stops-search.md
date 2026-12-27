@@ -19,7 +19,16 @@ checking the allocation rule is already charged as in
 $j\in[0,1]$ from the owner's separate stock. For example,
 it must interrupt its own earlier task to announce and check
 a change before the offer. It can install any $F_l$ at this
-new opportunity. Continue at indifference between paying
+new opportunity. To accommodate even $j=0$, reserve a
+separate .05 unit of work on the board for the extra
+inspection and write and an extra subslot among the
+preparation ticks. It is unavailable to conversion even
+if idle. Thus $j$ measures only the additional competing
+use of the operator’s stock. In the direct-cap version
+below the equipment also has to certify delivery against
+the installed cap at the common closing cost including
+the .05 commercial check, even without a second write.
+Continue at indifference between paying
 and doing nothing.
 
 At the last offer select trade on a budget tie at
