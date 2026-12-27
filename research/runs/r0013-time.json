@@ -6,11 +6,11 @@
   "theory_share_min": 0.75,
   "accounting": "UTC observations at the boundaries of active work. Gaps excluded. Deduct overhead and boundary uncertainty in each segment. No credit for waits, preparation, publication, self-review of framing or handoff.",
   "credited_by_category": {
-    "theory": 1973,
-    "computation": 121,
+    "theory": 2443,
+    "computation": 146,
     "literature": 0
   },
-  "credited_seconds": 2094,
+  "credited_seconds": 2589,
   "segments": [
     {
       "start_utc": "2026-12-27T13:41:06Z",
@@ -501,6 +501,156 @@
       "category": "computation",
       "artifact": "tests/test_r0013_renewal.py",
       "work": "Independently evaluate refusal and both live proposal incomes on a grid of rational renewal states, actual one-season deviations, physical/utility gap, bounded implementation and both crossing brackets."
+    },
+    {
+      "start_utc": "2026-12-27T14:31:44Z",
+      "end_utc": "2026-12-27T14:32:31Z",
+      "wall_seconds": 47,
+      "excluded_seconds": 4,
+      "credited_seconds": 43,
+      "category": "theory",
+      "artifact": "631 (derivation)",
+      "work": "Replace first-event utility by a cost on every future amendment. Derive the support-function bound on all possible successor paths and identify a common self-enforcing standard for a whole interval of recurrent concerns, plus a high-aversion refusal threshold."
+    },
+    {
+      "start_utc": "2026-12-27T14:32:38Z",
+      "end_utc": "2026-12-27T14:33:12Z",
+      "wall_seconds": 34,
+      "excluded_seconds": 4,
+      "credited_seconds": 30,
+      "category": "theory",
+      "artifact": "631–632 (derivation)",
+      "work": "Construct the two-rate preference family charging w on the next change and l thereafter. Derive the implementing w=t+βq(t)(t−l)/(1−β), and verify its incentive against preemptive switching, end adjustment, and delivery conditional on observing the new standard."
+    },
+    {
+      "start_utc": "2026-12-27T14:33:16Z",
+      "end_utc": "2026-12-27T14:33:57Z",
+      "wall_seconds": 41,
+      "excluded_seconds": 4,
+      "credited_seconds": 37,
+      "category": "theory",
+      "artifact": "631–633 (derivation)",
+      "work": "Integrate a competing ordinary order into the two-rate family. Derive truncated proposal threshold, the stage support envelope including ties and a persistent ordinary regime. Identify the special case of a strictly beneficial first bargain deliberately followed by an indefinite stop."
+    },
+    {
+      "start_utc": "2026-12-27T14:34:00Z",
+      "end_utc": "2026-12-27T14:34:42Z",
+      "wall_seconds": 42,
+      "excluded_seconds": 4,
+      "credited_seconds": 38,
+      "category": "theory",
+      "artifact": "631",
+      "work": "Define two charges on histories and matched per-job protected direction. Prove the support bound (57) for any stationary sequence of operative thresholds, including survival of a solitary write, equal-threshold mixing by job and the same-type case."
+    },
+    {
+      "start_utc": "2026-12-27T14:34:46Z",
+      "end_utc": "2026-12-27T14:35:46Z",
+      "wall_seconds": 60,
+      "excluded_seconds": 4,
+      "credited_seconds": 56,
+      "category": "theory",
+      "artifact": "631",
+      "work": "Derive the two-rate target condition (58) including its lower implementation failure. Prove the equilibrium construction for arbitrary two-rate attitudes, target retention, ordinary assignment and cross-type deviations, double changes and discounted welfare."
+    },
+    {
+      "start_utc": "2026-12-27T14:35:51Z",
+      "end_utc": "2026-12-27T14:36:31Z",
+      "wall_seconds": 40,
+      "excluded_seconds": 4,
+      "credited_seconds": 36,
+      "category": "theory",
+      "artifact": "632–633 (derivation)",
+      "work": "Derive the monotone charge-to-rate comparison, a recurring-change stopping boundary, the exact uniform saturated and interior optimum equations, and a finite bound proving the required initial cost remains nonnegative up to discount .9."
+    },
+    {
+      "start_utc": "2026-12-27T14:36:33Z",
+      "end_utc": "2026-12-27T14:37:18Z",
+      "wall_seconds": 45,
+      "excluded_seconds": 4,
+      "credited_seconds": 41,
+      "category": "theory",
+      "artifact": "632",
+      "work": "Derive the continuing-cost cutoff (61), comparative theorem for change counts, the opening test and initial indefinite retention boundary (62)–(63). Prove one negotiated change followed by chosen stability with and without ongoing ordinary work."
+    },
+    {
+      "start_utc": "2026-12-27T14:37:22Z",
+      "end_utc": "2026-12-27T14:37:47Z",
+      "wall_seconds": 25,
+      "excluded_seconds": 4,
+      "credited_seconds": 21,
+      "category": "theory",
+      "artifact": "633 (derivation)",
+      "work": "Compute brackets for the interior optimum, discharge the nonnegative-cost constraint at .9 by interval splits, and contrast two holders with the same first charge, an all-recurrent holder, and a cheaper ordinary job at d=.42."
+    },
+    {
+      "start_utc": "2026-12-27T14:37:49Z",
+      "end_utc": "2026-12-27T14:38:21Z",
+      "wall_seconds": 32,
+      "excluded_seconds": 4,
+      "credited_seconds": 28,
+      "category": "theory",
+      "artifact": "633",
+      "work": "Prove the full positive-rate schedule via a monotone ratio (64)–(65); verify feasibility of every targeted standard, immediate versus delayed adoption and permanent remaining at the same initial .50, and a strict benefit from one change followed by retention."
+    },
+    {
+      "start_utc": "2026-12-27T14:38:25Z",
+      "end_utc": "2026-12-27T14:38:44Z",
+      "wall_seconds": 19,
+      "excluded_seconds": 4,
+      "credited_seconds": 15,
+      "category": "theory",
+      "artifact": "633",
+      "work": "Solve the cheaper ordinary assignment case (66) for all continuing concerns. Verify that trade survives deliberate end of amendment, and a continuing holder can strictly prefer repeated changes despite a cheaper order per job."
+    },
+    {
+      "start_utc": "2026-12-27T14:38:49Z",
+      "end_utc": "2026-12-27T14:39:31Z",
+      "wall_seconds": 42,
+      "excluded_seconds": 4,
+      "credited_seconds": 38,
+      "category": "theory",
+      "artifact": "634 (derivation)",
+      "work": "Endogenize the operating holder's choice of recurring mandates. Derive a constraint absent from the product envelope and a region where improving an option lowers founder welfare by making optimal targets unwilling to bargain. Construct a choice of a control preference to relax the constraint."
+    },
+    {
+      "start_utc": "2026-12-27T14:39:35Z",
+      "end_utc": "2026-12-27T14:39:53Z",
+      "wall_seconds": 18,
+      "excluded_seconds": 4,
+      "credited_seconds": 14,
+      "category": "theory",
+      "artifact": "634 (additional derivation)",
+      "work": "Verify the mandate extension with a private-control term charged only while in office. Separate actual mandate earnings from the ongoing feasibility of the negotiating standard, and check physical product, first-change welfare and target selection."
+    },
+    {
+      "start_utc": "2026-12-27T14:39:57Z",
+      "end_utc": "2026-12-27T14:40:45Z",
+      "wall_seconds": 48,
+      "excluded_seconds": 4,
+      "credited_seconds": 44,
+      "category": "theory",
+      "artifact": "634",
+      "work": "Derive the endogenous authority constraint (67), prove reachability of the amended flow bound (68) and show why improving a current manager reduces best sustainable product in (69), including the actual willingness and rate response."
+    },
+    {
+      "start_utc": "2026-12-27T14:40:48Z",
+      "end_utc": "2026-12-27T14:41:21Z",
+      "wall_seconds": 33,
+      "excluded_seconds": 4,
+      "credited_seconds": 29,
+      "category": "theory",
+      "artifact": "634",
+      "work": "Construct the paid traveling guard, recheck its survival against later reconsideration and cheaper disaggregated control, and establish the crossing to unchanged recurring management."
+    },
+    {
+      "start_utc": "2026-12-27T14:41:39Z",
+      "end_utc": "2026-12-27T14:42:08Z",
+      "wall_seconds": 29,
+      "excluded_seconds": 4,
+      "credited_seconds": 25,
+      "category": "computation",
+      "artifact": "tests/test_r0013_successors.py",
+      "work": "Independently compute active utility by discounted first and subsequent event counts. Test chosen thresholds against a rational grid of alternative rates, both retention cases, ordinary cutoff and mandate/guard decisions across later charges."
     }
   ]
 }
