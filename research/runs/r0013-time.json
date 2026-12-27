@@ -6,11 +6,11 @@
   "theory_share_min": 0.75,
   "accounting": "UTC observations at the boundaries of active work. Gaps excluded. Deduct overhead and boundary uncertainty in each segment. No credit for waits, preparation, publication, self-review of framing or handoff.",
   "credited_by_category": {
-    "theory": 12891,
-    "computation": 768,
+    "theory": 13220,
+    "computation": 781,
     "literature": 133
   },
-  "credited_seconds": 13792,
+  "credited_seconds": 14134,
   "segments": [
     {
       "start_utc": "2026-12-27T13:41:06Z",
@@ -5851,6 +5851,136 @@
       "category": "computation",
       "artifact": "test_r0013_durable.py",
       "work": "Verify the supporting no-find valuations over a grid of weights, both teaching and review tests with exact slopes, and the separate negotiation and delegation price bounds for (449)–(450)."
+    },
+    {
+      "start_utc": "2026-12-27T19:57:30Z",
+      "end_utc": "2026-12-27T19:58:08Z",
+      "wall_seconds": 38,
+      "excluded_seconds": 4,
+      "credited_seconds": 34,
+      "category": "theory",
+      "artifact": "779–781",
+      "work": "Distinguish strategic concealment before disclosure from the student's ability to erase an announcement after refusal. Derive the new reservation, an upper bound on later service value allowing erased refusals and a sufficient range in which all active choices lead to maximal openness."
+    },
+    {
+      "start_utc": "2026-12-27T19:58:19Z",
+      "end_utc": "2026-12-27T19:58:51Z",
+      "wall_seconds": 32,
+      "excluded_seconds": 4,
+      "credited_seconds": 28,
+      "category": "theory",
+      "artifact": "779–782",
+      "work": "Derive the envelope over durable goals when failed discoveries stay private. Obtain a direct bound on the next reservation by comparing an available history with its own stationary repetition. Analyze where self-sustaining effort becomes feasible as erasure gets pricier, and where derivative and secant tests differ."
+    },
+    {
+      "start_utc": "2026-12-27T19:59:17Z",
+      "end_utc": "2026-12-27T19:59:52Z",
+      "wall_seconds": 35,
+      "excluded_seconds": 4,
+      "credited_seconds": 31,
+      "category": "theory",
+      "artifact": "779",
+      "work": "Specify concealment before and after a proposed job. Verify optimal disclosure, the student's erasure decision in the fallback, and the exact constraint linking a current effective threshold to the future valuation of unmarked service."
+    },
+    {
+      "start_utc": "2026-12-27T19:59:54Z",
+      "end_utc": "2026-12-27T20:00:27Z",
+      "wall_seconds": 33,
+      "excluded_seconds": 4,
+      "credited_seconds": 29,
+      "category": "theory",
+      "artifact": "780",
+      "work": "Prove necessity as well as sufficiency of the exact willingness test. Control the equilibrium cost of unwanted later revisions after a nearby change by two secants of a convex support, then show a first-order improvement on the very first affected survey."
+    },
+    {
+      "start_utc": "2026-12-27T20:00:31Z",
+      "end_utc": "2026-12-27T20:01:10Z",
+      "wall_seconds": 39,
+      "excluded_seconds": 4,
+      "credited_seconds": 35,
+      "category": "theory",
+      "artifact": "781",
+      "work": "Classify the long-run direction of successive active thresholds. Use compactness and a strict gain on the first season of each supported continuation to prove finite eventual saturation or convergence to an interval. Construct the contrasting decision to return permanently to service."
+    },
+    {
+      "start_utc": "2026-12-27T20:01:13Z",
+      "end_utc": "2026-12-27T20:01:41Z",
+      "wall_seconds": 28,
+      "excluded_seconds": 4,
+      "credited_seconds": 24,
+      "category": "theory",
+      "artifact": "782–783",
+      "work": "Develop unmarked existence on the continuous goal set. Show when the same state could matter for two compensating support slopes, identify which extremal rate should be kept, and examine inactive initial states separately via attainable endpoints of exposed faces."
+    },
+    {
+      "start_utc": "2026-12-27T20:01:44Z",
+      "end_utc": "2026-12-27T20:02:19Z",
+      "wall_seconds": 35,
+      "excluded_seconds": 4,
+      "credited_seconds": 31,
+      "category": "theory",
+      "artifact": "782",
+      "work": "Construct a continuous equilibrium with public selection via finite grids and a compact graph. Prove that each active fiber can preserve all exposed outcomes in a single pair, using nearby jointly shifted thresholds and old-evaluator comparisons of future scores."
+    },
+    {
+      "start_utc": "2026-12-27T20:02:22Z",
+      "end_utc": "2026-12-27T20:02:38Z",
+      "wall_seconds": 16,
+      "excluded_seconds": 3,
+      "credited_seconds": 13,
+      "category": "theory",
+      "artifact": "782",
+      "work": "Finish removal of public tie records by retaining both extreme outcomes at every supporting slope, proving the zero-value endpoint exclusion for inactive duplicates, and constructing a measurable best-response kernel on the original pair of goals."
+    },
+    {
+      "start_utc": "2026-12-27T20:02:51Z",
+      "end_utc": "2026-12-27T20:03:23Z",
+      "wall_seconds": 32,
+      "excluded_seconds": 4,
+      "credited_seconds": 28,
+      "category": "theory",
+      "artifact": "783",
+      "work": "Prove a positive shortfall below the erasure boundary uniform across equilibrium selections and launch lotteries. Take a limit of support functions only, preserving the gain from a nearby goal without requiring convergent strategies."
+    },
+    {
+      "start_utc": "2026-12-27T20:03:26Z",
+      "end_utc": "2026-12-27T20:04:02Z",
+      "wall_seconds": 36,
+      "excluded_seconds": 4,
+      "credited_seconds": 32,
+      "category": "theory",
+      "artifact": "783",
+      "work": "Recover the full two-technology frontier from the effective operating sets, compute all-versus-partial purchase thresholds and demonstrate how the owner can choose to pay to raise an erasure cost that will never be spent."
+    },
+    {
+      "start_utc": "2026-12-27T20:04:16Z",
+      "end_utc": "2026-12-27T20:04:46Z",
+      "wall_seconds": 30,
+      "excluded_seconds": 4,
+      "credited_seconds": 26,
+      "category": "theory",
+      "artifact": "784",
+      "work": "Remove the worker disclosure tie by making registration use actual resources before proposal. Recompute the distribution of submitted jobs, reservation and investment responses, shifted output frontier and the exact larger protection requirement. Check continued existence and convergence conditions."
+    },
+    {
+      "start_utc": "2026-12-27T20:04:59Z",
+      "end_utc": "2026-12-27T20:05:20Z",
+      "wall_seconds": 21,
+      "excluded_seconds": 3,
+      "credited_seconds": 18,
+      "category": "theory",
+      "artifact": "784",
+      "work": "Identify a small real registration change that crosses (467) and prove strict purchase by the other party against every launch lottery via a lower bound on the difference in tangent values. Verify the high-price refusal comparison."
+    },
+    {
+      "start_utc": "2026-12-27T20:05:22Z",
+      "end_utc": "2026-12-27T20:05:39Z",
+      "wall_seconds": 17,
+      "excluded_seconds": 4,
+      "credited_seconds": 13,
+      "category": "computation",
+      "artifact": "test_r0013_durable.py",
+      "work": "Verify the erasure threshold formula, repeatable weight, full investment and conditional purchase tests. Check strict disclosure either side of the cutoff and the actual expected product paid to the previous holder on the registered discoveries."
     }
   ],
   "excluded_windows": [

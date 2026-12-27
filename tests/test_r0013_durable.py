@@ -254,3 +254,48 @@ class OperatingChoices(unittest.TestCase):
         self.assertTrue(gain2+abs(derivative) < F(".035") < manager(k2)-F(".02"))
         control = RHO+manager(k2)+k2*alpha-LAUNCH-F(".02")
         self.assertLess(abs(control-F(".372459")), F(".0000005"))
+class RefusalRecords(unittest.TestCase):
+    def test_erasure_boundary(self):
+        self.assertEqual(slope(F(0)), F(18, 53))
+        previous = F(0)
+        for j in range(62):
+            t = F(j, 1000)
+            y = 1-t
+            boundary = slope(t)-t
+            numerator = y*(F(".0625")*y*y+F(".0275"))
+            self.assertEqual(boundary, numerator/(F(".375")*y*y-F(".11")))
+            self.assertGreater(boundary, previous)
+            previous = boundary
+            # At and above the boundary the fallback still pays t.
+            self.assertEqual(max(t, slope(t)-boundary), t)
+            self.assertGreater(max(t, slope(t)-boundary+F(".001")), t)
+        self.assertLess(previous**2, F(".375")**2*F(".88"))
+        self.assertLess(F(".375")**2*F(".88"), F(".40")**2)
+        self.assertGreater(q(LOW), 0)
+        self.assertGreater(F(".345"), slope(LOW)-LOW)
+
+    def test_both_registration_technologies(self):
+        alpha = q(LOW)
+        for t in contact():
+            surplus = flow(LOW)-slope(t)*alpha
+            self.assertTrue(F(".00307") < surplus < F(".00308"))
+            k_max = flow(t)-slope(t)*q(t)
+            self.assertTrue(q(t) < alpha < pair(t)[0])
+            self.assertTrue(F(".001") < cover_price(LOW) < F(".003")
+                            < k_max < F(".005"))
+
+    def test_strict_disclosure(self):
+        e, p = F(".345"), F(".25")
+        for fee in (F(".001"), F(".0005")):
+            t = LOW-fee/p
+            n = slope(LOW)-fee
+            self.assertEqual(max(t, n-e) == t, fee == F(".0005"))
+            self.assertEqual(e >= slope(LOW)-LOW+(1/p-1)*fee, fee == F(".0005"))
+            self.assertEqual(p*(LOW-t), fee)
+            self.assertLess(p*(LOW-F(".0001")-t), fee)
+            self.assertGreater(p*(LOW+F(".0001")-t), fee)
+            mean = (1+LOW)/2
+            self.assertEqual(q(LOW)*((1-p)*mean+p*t), flow(LOW)-fee*q(LOW))
+        self.assertGreater(slope(F(".025")), slope(LOW)+F(".0005"))
+        self.assertGreater(q(F(".025")), F(".40"))
+        self.assertEqual(F(".0005")*F(".40"), F(".0002"))
