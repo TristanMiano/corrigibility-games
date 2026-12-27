@@ -6,11 +6,11 @@
   "theory_share_min": 0.75,
   "accounting": "UTC observations at the boundaries of active work. Gaps excluded. Deduct overhead and boundary uncertainty in each segment. No credit for waits, preparation, publication, self-review of framing or handoff.",
   "credited_by_category": {
-    "theory": 9735,
-    "computation": 580,
-    "literature": 102
+    "theory": 10592,
+    "computation": 626,
+    "literature": 120
   },
-  "credited_seconds": 10417,
+  "credited_seconds": 11338,
   "segments": [
     {
       "start_utc": "2026-12-27T13:41:06Z",
@@ -4141,6 +4141,666 @@
       "category": "computation",
       "artifact": "test_r0013_review.py",
       "work": "Enclose the retained lottery and the full-order solution with rational bounds. Check both price reversals against the worker-financed and protected strategies."
+    },
+    {
+      "start_utc": "2026-12-27T18:24:20Z",
+      "end_utc": "2026-12-27T18:24:32Z",
+      "wall_seconds": 12,
+      "excluded_seconds": 3,
+      "credited_seconds": 9,
+      "category": "theory",
+      "artifact": "644–649",
+      "work": "Audit deviations using cheap or imitation signals, the difference between testing a joint schedule and a private revision charge, and the tie used after a credible demand. Check 620–621 against the hidden-choice bound."
+    },
+    {
+      "start_utc": "2026-12-27T18:24:44Z",
+      "end_utc": "2026-12-27T18:25:14Z",
+      "wall_seconds": 30,
+      "excluded_seconds": 3,
+      "credited_seconds": 27,
+      "category": "theory",
+      "artifact": "732",
+      "work": "Develop a repeated counterparty reputation mechanism with renewal, partial observation and a costly way to hide a unilateral change. Derive the anticipated effort, possession incentive and normalized continuation ceiling including future losses."
+    },
+    {
+      "start_utc": "2026-12-27T18:25:19Z",
+      "end_utc": "2026-12-27T18:25:42Z",
+      "wall_seconds": 23,
+      "excluded_seconds": 3,
+      "credited_seconds": 20,
+      "category": "theory",
+      "artifact": "732",
+      "work": "Specify the distinction between preemptive and negotiated client goals with settled interests, fresh optimizing surveyors and a common future product evaluation. Verify the two proposal outcomes and counts."
+    },
+    {
+      "start_utc": "2026-12-27T18:25:46Z",
+      "end_utc": "2026-12-27T18:26:01Z",
+      "wall_seconds": 15,
+      "excluded_seconds": 3,
+      "credited_seconds": 12,
+      "category": "theory",
+      "artifact": "732",
+      "work": "Separate operative local inspection from a public record of prior preemption. Specify the feasible concealment action and information surviving settlement, including a one-bit implementation."
+    },
+    {
+      "start_utc": "2026-12-27T18:26:06Z",
+      "end_utc": "2026-12-27T18:26:21Z",
+      "wall_seconds": 15,
+      "excluded_seconds": 3,
+      "credited_seconds": 12,
+      "category": "theory",
+      "artifact": "732",
+      "work": "Check the observability and timing of attacks, alternative public preemptions, withdrawal and settlement. Isolate the informational restriction supporting a public-history incentive test."
+    },
+    {
+      "start_utc": "2026-12-27T18:26:31Z",
+      "end_utc": "2026-12-27T18:26:49Z",
+      "wall_seconds": 18,
+      "excluded_seconds": 3,
+      "credited_seconds": 15,
+      "category": "theory",
+      "artifact": "733",
+      "work": "Derive effective pressure from a binary reputation and costly concealment. Check continuation bounds, the sign reversal when a flag is desirable, and the distinction between a current and a repeatable level of restraint."
+    },
+    {
+      "start_utc": "2026-12-27T18:26:51Z",
+      "end_utc": "2026-12-27T18:27:02Z",
+      "wall_seconds": 11,
+      "excluded_seconds": 3,
+      "credited_seconds": 8,
+      "category": "theory",
+      "artifact": "733",
+      "work": "Compute the worker's true demand and the owner's Bellman contribution, separating immediate physical product, foregone later business, unilateral changes and negotiated ones."
+    },
+    {
+      "start_utc": "2026-12-27T18:27:06Z",
+      "end_utc": "2026-12-27T18:27:16Z",
+      "wall_seconds": 10,
+      "excluded_seconds": 3,
+      "credited_seconds": 7,
+      "category": "theory",
+      "artifact": "733",
+      "work": "Bound the entire public-equilibrium set by taking a subsequence of near-maximal owner states and pricing the largest possible continuation loss against the effort response."
+    },
+    {
+      "start_utc": "2026-12-27T18:27:19Z",
+      "end_utc": "2026-12-27T18:27:34Z",
+      "wall_seconds": 15,
+      "excluded_seconds": 3,
+      "credited_seconds": 12,
+      "category": "theory",
+      "artifact": "733",
+      "work": "Construct a bit-valued active and inactive equilibrium realizing the primary bound. Compare active concealment with an ex post public selection lottery and verify sequential rationality at unused records."
+    },
+    {
+      "start_utc": "2026-12-27T18:27:41Z",
+      "end_utc": "2026-12-27T18:28:00Z",
+      "wall_seconds": 19,
+      "excluded_seconds": 3,
+      "credited_seconds": 16,
+      "category": "theory",
+      "artifact": "733",
+      "work": "Identify and implement maximal present receptiveness using distinct good and bad continuation equilibria. Separate a temporary foothold, recurring activity with possible exclusion and a history-uniform guarantee."
+    },
+    {
+      "start_utc": "2026-12-27T18:28:21Z",
+      "end_utc": "2026-12-27T18:28:41Z",
+      "wall_seconds": 20,
+      "excluded_seconds": 4,
+      "credited_seconds": 16,
+      "category": "theory",
+      "artifact": "734",
+      "work": "Define history-uniform negotiated willingness and derive its two distinct continuation tests, separating unobserved concealment from genuine business after a recorded preemption."
+    },
+    {
+      "start_utc": "2026-12-27T18:28:46Z",
+      "end_utc": "2026-12-27T18:29:02Z",
+      "wall_seconds": 16,
+      "excluded_seconds": 3,
+      "credited_seconds": 13,
+      "category": "theory",
+      "artifact": "734",
+      "work": "Find the additional boundary case in the proposed two-state proof. A temporary maximal concession with a zero-probability flag can serve as the lowest active value. Derive its normalized lower bound and the matching future promise it needs."
+    },
+    {
+      "start_utc": "2026-12-27T18:29:11Z",
+      "end_utc": "2026-12-27T18:29:21Z",
+      "wall_seconds": 10,
+      "excluded_seconds": 3,
+      "credited_seconds": 7,
+      "category": "theory",
+      "artifact": "734",
+      "work": "Add the cap transition with a valuable future and unreachable flag state. Separate sufficiency of the interior signal test and its possible endpoint limit."
+    },
+    {
+      "start_utc": "2026-12-27T18:29:27Z",
+      "end_utc": "2026-12-27T18:29:39Z",
+      "wall_seconds": 12,
+      "excluded_seconds": 3,
+      "credited_seconds": 9,
+      "category": "theory",
+      "artifact": "734",
+      "work": "Derive the positive-flag incentive bounds using essential extrema over all reached dates and the monotone lower payoff comparison under the endogenous survey response."
+    },
+    {
+      "start_utc": "2026-12-27T18:29:42Z",
+      "end_utc": "2026-12-27T18:29:53Z",
+      "wall_seconds": 11,
+      "excluded_seconds": 3,
+      "credited_seconds": 8,
+      "category": "theory",
+      "artifact": "734",
+      "work": "Complete necessity by separating reachable adverse signals and the one-sided cap case at low values. Check that the upper-value limit cannot use the cap when the stationary cap test fails."
+    },
+    {
+      "start_utc": "2026-12-27T18:29:55Z",
+      "end_utc": "2026-12-27T18:30:09Z",
+      "wall_seconds": 14,
+      "excluded_seconds": 3,
+      "credited_seconds": 11,
+      "category": "theory",
+      "artifact": "734",
+      "work": "Construct the high and low histories, public selection weights and owner values for both nontrivial cases. Confirm the zero-probability flag after full openness or concealment."
+    },
+    {
+      "start_utc": "2026-12-27T18:30:31Z",
+      "end_utc": "2026-12-27T18:30:49Z",
+      "wall_seconds": 18,
+      "excluded_seconds": 3,
+      "credited_seconds": 15,
+      "category": "theory",
+      "artifact": "735",
+      "work": "Derive the unique productive operating threshold for both investment technologies, verify the monotone product-per-threshold ratio before and after saturation, and identify exact entry versus continuation prices."
+    },
+    {
+      "start_utc": "2026-12-27T18:30:51Z",
+      "end_utc": "2026-12-27T18:31:05Z",
+      "wall_seconds": 14,
+      "excluded_seconds": 3,
+      "credited_seconds": 11,
+      "category": "theory",
+      "artifact": "735",
+      "work": "Show impossibility of positive investment at all dates even though a first fully generous season is possible. Implement the optimal product by random finite suspensions and credible unused responses."
+    },
+    {
+      "start_utc": "2026-12-27T18:31:07Z",
+      "end_utc": "2026-12-27T18:31:18Z",
+      "wall_seconds": 11,
+      "excluded_seconds": 3,
+      "credited_seconds": 8,
+      "category": "theory",
+      "artifact": "735",
+      "work": "Verify a full-investment example requiring some state with no adverse signal. Derive the two normalized owner promises and the optional return to better terms after handling every client."
+    },
+    {
+      "start_utc": "2026-12-27T18:31:20Z",
+      "end_utc": "2026-12-27T18:31:31Z",
+      "wall_seconds": 11,
+      "excluded_seconds": 3,
+      "credited_seconds": 8,
+      "category": "theory",
+      "artifact": "735",
+      "work": "Solve the two-state probability recurrence and contrast persistent nearly universal negotiated changes with eventual exclusion at the same initial optimized owner product."
+    },
+    {
+      "start_utc": "2026-12-27T18:31:44Z",
+      "end_utc": "2026-12-27T18:32:00Z",
+      "wall_seconds": 16,
+      "excluded_seconds": 3,
+      "credited_seconds": 13,
+      "category": "theory",
+      "artifact": "736",
+      "work": "Derive fixed-terms Pareto renewal at the maximal blank continuation. Establish a contraction argument on the range of attainable values showing why punishment cannot be efficient after every history."
+    },
+    {
+      "start_utc": "2026-12-27T18:32:14Z",
+      "end_utc": "2026-12-27T18:32:31Z",
+      "wall_seconds": 17,
+      "excluded_seconds": 3,
+      "credited_seconds": 14,
+      "category": "theory",
+      "artifact": "736",
+      "work": "Strengthen the reopening test to compare only pairs of continuations within the same public equilibrium. Identify the exact voters, history boundary and time horizons needed for a strict joint gain."
+    },
+    {
+      "start_utc": "2026-12-27T18:32:36Z",
+      "end_utc": "2026-12-27T18:32:50Z",
+      "wall_seconds": 14,
+      "excluded_seconds": 3,
+      "credited_seconds": 11,
+      "category": "theory",
+      "artifact": "736",
+      "work": "Prove the strict Pareto ordering of an attainable pair via the extremal owner values and monotone cost-adjusted demand. Check effort plateaus and null flag histories in the limiting argument."
+    },
+    {
+      "start_utc": "2026-12-27T18:33:18Z",
+      "end_utc": "2026-12-27T18:33:33Z",
+      "wall_seconds": 15,
+      "excluded_seconds": 3,
+      "credited_seconds": 12,
+      "category": "theory",
+      "artifact": "737",
+      "work": "Specify voluntary record substitution with a contemporaneous worker veto before irreversible effort. Distinguish actual use, the inherited default label and the size of the continuation options."
+    },
+    {
+      "start_utc": "2026-12-27T18:33:37Z",
+      "end_utc": "2026-12-27T18:33:52Z",
+      "wall_seconds": 15,
+      "excluded_seconds": 3,
+      "credited_seconds": 12,
+      "category": "theory",
+      "artifact": "737",
+      "work": "Establish the extremal relation between raw operating values and actual pre-reset values with nonnegative fees. Preserve current worker choice at the low-value default."
+    },
+    {
+      "start_utc": "2026-12-27T18:33:54Z",
+      "end_utc": "2026-12-27T18:34:11Z",
+      "wall_seconds": 17,
+      "excluded_seconds": 3,
+      "credited_seconds": 14,
+      "category": "theory",
+      "artifact": "737",
+      "work": "Prove the sharp additional price cap using accepted pairwise deviations. Verify an equilibrium with an unused inactive operating label that can induce actual purchases under rational worker responses."
+    },
+    {
+      "start_utc": "2026-12-27T18:34:19Z",
+      "end_utc": "2026-12-27T18:34:30Z",
+      "wall_seconds": 11,
+      "excluded_seconds": 3,
+      "credited_seconds": 8,
+      "category": "theory",
+      "artifact": "737",
+      "work": "Solve the priced-reset example and obtain the exact critical root, the no-entry case, and exercised restart with full continued effort despite successive unilateral changes."
+    },
+    {
+      "start_utc": "2026-12-27T18:34:44Z",
+      "end_utc": "2026-12-27T18:35:07Z",
+      "wall_seconds": 23,
+      "excluded_seconds": 3,
+      "credited_seconds": 20,
+      "category": "theory",
+      "artifact": "738",
+      "work": "Analyze voluntary preservation of a preemption deterrent with renewed controller choice. Resolve the worker's limited payment constraint using an actual exit appointment and distinct implementable schedules for the same best income."
+    },
+    {
+      "start_utc": "2026-12-27T18:35:14Z",
+      "end_utc": "2026-12-27T18:35:27Z",
+      "wall_seconds": 13,
+      "excluded_seconds": 3,
+      "credited_seconds": 10,
+      "category": "theory",
+      "artifact": "738",
+      "work": "Derive the difference between pre- and post-opening suprema when voluntary edits can remove the charge on future preemption. Identify a discontinuous incentive for repeated opening changes and a new choice of protection."
+    },
+    {
+      "start_utc": "2026-12-27T18:35:43Z",
+      "end_utc": "2026-12-27T18:36:02Z",
+      "wall_seconds": 19,
+      "excluded_seconds": 3,
+      "credited_seconds": 16,
+      "category": "theory",
+      "artifact": "738",
+      "work": "Specify continual physical renewal with separate opening, pressure and nonproductive closing opportunities and no access to reputational sanctions. Distinguish the three exercises of amendment authority."
+    },
+    {
+      "start_utc": "2026-12-27T18:36:04Z",
+      "end_utc": "2026-12-27T18:36:18Z",
+      "wall_seconds": 14,
+      "excluded_seconds": 3,
+      "credited_seconds": 11,
+      "category": "theory",
+      "artifact": "738",
+      "work": "Specify the first-change valuations at each appointment. Construct distinct conditional schedules with identical intended operating incentives and verify meaningful preference differences off the operating path."
+    },
+    {
+      "start_utc": "2026-12-27T18:36:24Z",
+      "end_utc": "2026-12-27T18:36:40Z",
+      "wall_seconds": 16,
+      "excluded_seconds": 3,
+      "credited_seconds": 13,
+      "category": "theory",
+      "artifact": "738",
+      "work": "Derive the operating threshold in every state with access to a distinct best renewal. Verify both proposers must deliver that continuation as well as pricing a prior pressure action."
+    },
+    {
+      "start_utc": "2026-12-27T18:36:49Z",
+      "end_utc": "2026-12-27T18:37:02Z",
+      "wall_seconds": 13,
+      "excluded_seconds": 3,
+      "credited_seconds": 10,
+      "category": "theory",
+      "artifact": "738",
+      "work": "Bound both acting utility and prior physical product when a proposer can leave an inferior continuation under a binding split constraint. Use the effort revenue ceiling without assuming unique posterior terms."
+    },
+    {
+      "start_utc": "2026-12-27T18:37:12Z",
+      "end_utc": "2026-12-27T18:37:27Z",
+      "wall_seconds": 15,
+      "excluded_seconds": 3,
+      "credited_seconds": 12,
+      "category": "theory",
+      "artifact": "738",
+      "work": "Derive a tight menu-wide upper bound for a potential exceptional state by matching its actual investor revenue to a lower threshold with a larger acting rent. Identify strict and weak retention envelopes and the role of isolated ties."
+    },
+    {
+      "start_utc": "2026-12-27T18:37:30Z",
+      "end_utc": "2026-12-27T18:37:44Z",
+      "wall_seconds": 14,
+      "excluded_seconds": 3,
+      "credited_seconds": 11,
+      "category": "theory",
+      "artifact": "738",
+      "work": "Record paired statewise bounds and derive the candidate range of attainable stationary values under first, late and successor protection, with a separate strict-retention test."
+    },
+    {
+      "start_utc": "2026-12-27T18:37:48Z",
+      "end_utc": "2026-12-27T18:37:58Z",
+      "wall_seconds": 10,
+      "excluded_seconds": 3,
+      "credited_seconds": 7,
+      "category": "theory",
+      "artifact": "738",
+      "work": "Prove both bounds in the stationary protection comparison. Check physically attainable counterfactual edits, at most one exceptional state, and why weakly underperforming targets cannot dominate through a changed worker payoff."
+    },
+    {
+      "start_utc": "2026-12-27T18:38:03Z",
+      "end_utc": "2026-12-27T18:38:16Z",
+      "wall_seconds": 13,
+      "excluded_seconds": 3,
+      "credited_seconds": 10,
+      "category": "theory",
+      "artifact": "738",
+      "work": "Construct and verify attainment of the weak-retention bound, including payments on every opening, different targets on real solitary changes and the case in which the best successor is expected to edit immediately."
+    },
+    {
+      "start_utc": "2026-12-27T18:38:27Z",
+      "end_utc": "2026-12-27T18:38:42Z",
+      "wall_seconds": 15,
+      "excluded_seconds": 3,
+      "credited_seconds": 12,
+      "category": "theory",
+      "artifact": "739",
+      "work": "Identify the coincident optimal survey threshold and the acting penalty as a price of retention. Verify the numerical protected and recurring-edit values and plan the all-equilibrium split."
+    },
+    {
+      "start_utc": "2026-12-27T18:38:48Z",
+      "end_utc": "2026-12-27T18:39:02Z",
+      "wall_seconds": 14,
+      "excluded_seconds": 3,
+      "credited_seconds": 11,
+      "category": "theory",
+      "artifact": "739",
+      "work": "Prove the strict all-stationary-equilibrium classification and the two outcomes at equality. Show why the pressure-to-renegotiate terms are required on actual closing transitions but elective on first opening edits."
+    },
+    {
+      "start_utc": "2026-12-27T18:39:04Z",
+      "end_utc": "2026-12-27T18:39:19Z",
+      "wall_seconds": 15,
+      "excluded_seconds": 3,
+      "credited_seconds": 12,
+      "category": "theory",
+      "artifact": "739",
+      "work": "Price access to a larger range of opening protection under true optimal successors. Recover the founder's separate value of waiting and discount the exact repeated writing savings."
+    },
+    {
+      "start_utc": "2026-12-27T18:39:23Z",
+      "end_utc": "2026-12-27T18:39:33Z",
+      "wall_seconds": 10,
+      "excluded_seconds": 3,
+      "credited_seconds": 7,
+      "category": "theory",
+      "artifact": "739",
+      "work": "Separate sales, pressure and extra revisions on the two selected operating paths. Check the distinct effect of an exogenous rise in the appointment price."
+    },
+    {
+      "start_utc": "2026-12-27T18:39:58Z",
+      "end_utc": "2026-12-27T18:40:20Z",
+      "wall_seconds": 22,
+      "excluded_seconds": 3,
+      "credited_seconds": 19,
+      "category": "theory",
+      "artifact": "739",
+      "work": "Analyze a competitive manager revisable each season. Find a possible unique operating state that cannot make a genuine replacement to itself on a managed or failed site, reducing the actual benefits of delegation."
+    },
+    {
+      "start_utc": "2026-12-27T18:40:40Z",
+      "end_utc": "2026-12-27T18:40:56Z",
+      "wall_seconds": 16,
+      "excluded_seconds": 3,
+      "credited_seconds": 13,
+      "category": "theory",
+      "artifact": "740",
+      "work": "Specify a costed matched manager after preventive editing with paid authority through production and free appointment after a managed sale. Identify the condition controlling an exceptional nondelegating state."
+    },
+    {
+      "start_utc": "2026-12-27T18:41:04Z",
+      "end_utc": "2026-12-27T18:41:22Z",
+      "wall_seconds": 18,
+      "excluded_seconds": 3,
+      "credited_seconds": 15,
+      "category": "theory",
+      "artifact": "740",
+      "work": "Prove universal delegation away from any isolated best successor and construct the stationary ordinary solution, including the response if an operating holder deviates to negotiation."
+    },
+    {
+      "start_utc": "2026-12-27T18:41:26Z",
+      "end_utc": "2026-12-27T18:41:40Z",
+      "wall_seconds": 14,
+      "excluded_seconds": 3,
+      "credited_seconds": 11,
+      "category": "theory",
+      "artifact": "740",
+      "work": "Bound the sole high-product controller's alternative of delegation and a real successor change. Use the different controller's opening repair to limit the product gap by both costs, deriving necessity."
+    },
+    {
+      "start_utc": "2026-12-27T18:41:43Z",
+      "end_utc": "2026-12-27T18:41:56Z",
+      "wall_seconds": 13,
+      "excluded_seconds": 3,
+      "credited_seconds": 10,
+      "category": "theory",
+      "artifact": "740",
+      "work": "Construct the isolated optimum with selected maximal renewals on both sides, and verify its deviations at opening, after a miss, on a competing mandate, and on the worker's binding receipt cap."
+    },
+    {
+      "start_utc": "2026-12-27T18:42:18Z",
+      "end_utc": "2026-12-27T18:42:34Z",
+      "wall_seconds": 16,
+      "excluded_seconds": 3,
+      "credited_seconds": 13,
+      "category": "theory",
+      "artifact": "740",
+      "work": "Solve the strict price threshold and value of the initial mandate followed by voluntary change. Identify payoff continuity, multiple selected controllers and genuine change on a managed job as distinct restrictions."
+    },
+    {
+      "start_utc": "2026-12-27T18:42:37Z",
+      "end_utc": "2026-12-27T18:43:04Z",
+      "wall_seconds": 27,
+      "excluded_seconds": 3,
+      "credited_seconds": 24,
+      "category": "theory",
+      "artifact": "741",
+      "work": "Design a manager that enforces a minimum and optionally permits an actual compatible client interest at conversion. Check that the option is voluntary, that the criterion differs over allocations and that worker investment remains optimal."
+    },
+    {
+      "start_utc": "2026-12-27T18:43:09Z",
+      "end_utc": "2026-12-27T18:43:20Z",
+      "wall_seconds": 11,
+      "excluded_seconds": 3,
+      "credited_seconds": 8,
+      "category": "theory",
+      "artifact": "741",
+      "work": "Prove elimination of the exceptional high-product controller under an attainable client appointment. Rule out purchase of the added capacity at every strictly positive qualifying price."
+    },
+    {
+      "start_utc": "2026-12-27T18:43:24Z",
+      "end_utc": "2026-12-27T18:43:38Z",
+      "wall_seconds": 14,
+      "excluded_seconds": 3,
+      "credited_seconds": 11,
+      "category": "theory",
+      "artifact": "741",
+      "work": "Complete the reverse construction at high combined fees. Verify both zero-fee equilibria over actual preferences and control, and calculate the sharp numerical transition."
+    },
+    {
+      "start_utc": "2026-12-27T18:43:40Z",
+      "end_utc": "2026-12-27T18:44:00Z",
+      "wall_seconds": 20,
+      "excluded_seconds": 3,
+      "credited_seconds": 17,
+      "category": "computation",
+      "artifact": "test_r0013_reputation.py",
+      "work": "Implement exact tests of the suspension durations, two active states, value gaps, public transition probabilities and limiting negotiated rates."
+    },
+    {
+      "start_utc": "2026-12-27T18:44:03Z",
+      "end_utc": "2026-12-27T18:44:17Z",
+      "wall_seconds": 14,
+      "excluded_seconds": 3,
+      "credited_seconds": 11,
+      "category": "computation",
+      "artifact": "test_r0013_reputation.py",
+      "work": "Check exact reset-price brackets and the late ability to preempt, the incremental value of a protective field, coexistence and the mixed-assignment exception prices."
+    },
+    {
+      "start_utc": "2026-12-27T18:44:20Z",
+      "end_utc": "2026-12-27T18:44:24Z",
+      "wall_seconds": 4,
+      "excluded_seconds": 2,
+      "credited_seconds": 2,
+      "category": "computation",
+      "artifact": "test_r0013_reputation.py",
+      "work": "Ensure normalization stays in exact rational arithmetic at an integer endpoint and recheck all threshold and strategy comparisons."
+    },
+    {
+      "start_utc": "2026-12-27T18:46:19Z",
+      "end_utc": "2026-12-27T18:46:23Z",
+      "wall_seconds": 4,
+      "excluded_seconds": 2,
+      "credited_seconds": 2,
+      "category": "literature",
+      "artifact": "742",
+      "work": "Compare newcomer treatment, public identity histories and turnover in Friedman and Resnick §2 with the reset and veto in (333)."
+    },
+    {
+      "start_utc": "2026-12-27T18:46:26Z",
+      "end_utc": "2026-12-27T18:46:45Z",
+      "wall_seconds": 19,
+      "excluded_seconds": 3,
+      "credited_seconds": 16,
+      "category": "literature",
+      "artifact": "742",
+      "work": "Check §4 fees and incidence against (333), distinguish endogenous distrust and reset consent, and compare the two-continuation test and public record with L107/128/129."
+    },
+    {
+      "start_utc": "2026-12-27T18:47:00Z",
+      "end_utc": "2026-12-27T18:47:37Z",
+      "wall_seconds": 37,
+      "excluded_seconds": 3,
+      "credited_seconds": 34,
+      "category": "theory",
+      "artifact": "743",
+      "work": "Derive transferable reset values with veto. Resolve apparent gain from deliberately low worker defaults via the low-label deviation and formulate a two-level construction."
+    },
+    {
+      "start_utc": "2026-12-27T18:47:40Z",
+      "end_utc": "2026-12-27T18:47:57Z",
+      "wall_seconds": 17,
+      "excluded_seconds": 3,
+      "credited_seconds": 14,
+      "category": "theory",
+      "artifact": "743",
+      "work": "Prove highest operating value equals highest inherited despite sale of reset, then derive all three necessary inequalities with limiting thresholds and nonattainment."
+    },
+    {
+      "start_utc": "2026-12-27T18:48:00Z",
+      "end_utc": "2026-12-27T18:48:20Z",
+      "wall_seconds": 20,
+      "excluded_seconds": 3,
+      "credited_seconds": 17,
+      "category": "theory",
+      "artifact": "743",
+      "work": "Complete attainment with two labels, endogenous transfer and off-path operating responses. Apply the reset-price test and derive the extra loss and the alternative proposer comparison."
+    },
+    {
+      "start_utc": "2026-12-27T18:48:24Z",
+      "end_utc": "2026-12-27T18:49:08Z",
+      "wall_seconds": 44,
+      "excluded_seconds": 4,
+      "credited_seconds": 40,
+      "category": "theory",
+      "artifact": "744",
+      "work": "Test random reset proposal rights. Derive operator continuation recursion and identify the unresolved step in extending a two-label bound to mixed offers."
+    },
+    {
+      "start_utc": "2026-12-27T18:49:17Z",
+      "end_utc": "2026-12-27T18:49:44Z",
+      "wall_seconds": 27,
+      "excluded_seconds": 3,
+      "credited_seconds": 24,
+      "category": "theory",
+      "artifact": "744",
+      "work": "Correct the intermediate proposal conjecture to a sharp entry theorem. Bound cases with and without switches on the top sequence, then construct both price proposals and solve for the low value."
+    },
+    {
+      "start_utc": "2026-12-27T18:49:48Z",
+      "end_utc": "2026-12-27T18:50:25Z",
+      "wall_seconds": 37,
+      "excluded_seconds": 3,
+      "credited_seconds": 34,
+      "category": "theory",
+      "artifact": "745",
+      "work": "Work out the free-renegotiation value problem. Derive the span inequality, three possibly distinct operating thresholds and the effect of prospective transfers on incumbent value."
+    },
+    {
+      "start_utc": "2026-12-27T18:50:27Z",
+      "end_utc": "2026-12-27T18:50:44Z",
+      "wall_seconds": 17,
+      "excluded_seconds": 3,
+      "credited_seconds": 14,
+      "category": "theory",
+      "artifact": "745",
+      "work": "Prove the maximum with free reset from the spread of inherited values and construct three labels, public transitions, assignment at indifference and sharp off-path threshold."
+    },
+    {
+      "start_utc": "2026-12-27T18:50:49Z",
+      "end_utc": "2026-12-27T18:51:17Z",
+      "wall_seconds": 28,
+      "excluded_seconds": 3,
+      "credited_seconds": 25,
+      "category": "theory",
+      "artifact": "746",
+      "work": "Compute exact entry and maximal product for free reset offers, prove monotonicity of the entry test and derive the owner and worker optima using full survey effort."
+    },
+    {
+      "start_utc": "2026-12-27T18:51:19Z",
+      "end_utc": "2026-12-27T18:51:42Z",
+      "wall_seconds": 23,
+      "excluded_seconds": 3,
+      "credited_seconds": 20,
+      "category": "theory",
+      "artifact": "746",
+      "work": "Optimize the public proposal lottery including actual agreement rates after all records. Prove uniqueness and distinguish owner-value and adoption maxima."
+    },
+    {
+      "start_utc": "2026-12-27T18:51:47Z",
+      "end_utc": "2026-12-27T18:52:11Z",
+      "wall_seconds": 24,
+      "excluded_seconds": 3,
+      "credited_seconds": 21,
+      "category": "theory",
+      "artifact": "746",
+      "work": "Check the value comparison against a standing order and paid willingness protection, test revocation and inactive equilibria, and budget the switch and physical attack incentives."
+    },
+    {
+      "start_utc": "2026-12-27T18:52:13Z",
+      "end_utc": "2026-12-27T18:52:33Z",
+      "wall_seconds": 20,
+      "excluded_seconds": 4,
+      "credited_seconds": 16,
+      "category": "computation",
+      "artifact": "test_r0013_reputation.py",
+      "work": "Check signed charges and bargaining power boundaries. Verify every row, transfer, continuation and maximizing power bracket in (354)–(355)."
     }
   ],
   "excluded_windows": [
