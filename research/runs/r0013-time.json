@@ -6,11 +6,11 @@
   "theory_share_min": 0.75,
   "accounting": "UTC observations at the boundaries of active work. Gaps excluded. Deduct overhead and boundary uncertainty in each segment. No credit for waits, preparation, publication, self-review of framing or handoff.",
   "credited_by_category": {
-    "theory": 2802,
+    "theory": 3163,
     "computation": 171,
     "literature": 0
   },
-  "credited_seconds": 2973,
+  "credited_seconds": 3334,
   "segments": [
     {
       "start_utc": "2026-12-27T13:41:06Z",
@@ -771,6 +771,113 @@
       "category": "computation",
       "artifact": "tests/test_r0013_teacher.py",
       "work": "Verify the original student's opposite-direction choices, search and service volumes. Build rational enclosures for the role-dependent optimizer, including square roots, derivative signs and order/goal crossings."
+    },
+    {
+      "start_utc": "2026-12-27T14:52:57Z",
+      "end_utc": "2026-12-27T14:53:36Z",
+      "wall_seconds": 39,
+      "excluded_seconds": 4,
+      "credited_seconds": 35,
+      "category": "theory",
+      "artifact": "640–641 (derivation)",
+      "work": "Endogenize the teacher's late threat. Solve the credible service floor, crowding out of later search, and stochastic advantage that can fund an initially accepted lesson ending in combat. Identify the bilateral protection repair requiring prior teacher consent."
+    },
+    {
+      "start_utc": "2026-12-27T14:53:39Z",
+      "end_utc": "2026-12-27T14:54:09Z",
+      "wall_seconds": 30,
+      "excluded_seconds": 4,
+      "credited_seconds": 26,
+      "category": "theory",
+      "artifact": "640 (strategic and parameter checks)",
+      "work": "Derive allocation with a last visible routing decision, attack veto and no public command after release. Prove the piecewise monotone search/actual adoption and lesson thresholds as teacher leverage increases. Check a paid way of creating that leverage."
+    },
+    {
+      "start_utc": "2026-12-27T14:54:14Z",
+      "end_utc": "2026-12-27T14:55:03Z",
+      "wall_seconds": 49,
+      "excluded_seconds": 4,
+      "credited_seconds": 45,
+      "category": "theory",
+      "artifact": "640",
+      "work": "Prove the late service threat and constrained proposals (86), derive training/ordinary reentry and adoption reversals (87), and check a teacher's optimal costly strengthening response and its displacement by control of service."
+    },
+    {
+      "start_utc": "2026-12-27T14:55:07Z",
+      "end_utc": "2026-12-27T14:55:59Z",
+      "wall_seconds": 52,
+      "excluded_seconds": 4,
+      "credited_seconds": 48,
+      "category": "theory",
+      "artifact": "641–642 (derivation)",
+      "work": "Solve the stochastic strength and partial protection problem, derive the real combat loss and teacher's ex ante constraint, and construct a concave frontier covering mixed service weights, teacher protections and partial combat."
+    },
+    {
+      "start_utc": "2026-12-27T14:56:11Z",
+      "end_utc": "2026-12-27T14:56:37Z",
+      "wall_seconds": 26,
+      "excluded_seconds": 4,
+      "credited_seconds": 22,
+      "category": "theory",
+      "artifact": "642 (derivation)",
+      "work": "Sharpen the mixed protection bound with a supporting tangent that covers saved installation expense on unchanged arms. Derive a strictly concave optimum over endogenous probability of combat, attained by randomized preservation of the teacher's attack criterion."
+    },
+    {
+      "start_utc": "2026-12-27T14:56:42Z",
+      "end_utc": "2026-12-27T14:57:24Z",
+      "wall_seconds": 42,
+      "excluded_seconds": 4,
+      "credited_seconds": 38,
+      "category": "theory",
+      "artifact": "641",
+      "work": "Prove threat, ex ante consent, individual welfare and combat/adoption rates under uncertain control. Derive the unique crossing (88)–(89), check the worker externality and delimit the impossibility after strength is revealed."
+    },
+    {
+      "start_utc": "2026-12-27T14:57:30Z",
+      "end_utc": "2026-12-27T14:58:12Z",
+      "wall_seconds": 42,
+      "excluded_seconds": 4,
+      "credited_seconds": 38,
+      "category": "theory",
+      "artifact": "642",
+      "work": "Model a teacher's own genuinely changed attitude to force before learning strength and the equipment to randomize that protection. Prove the teacher participation and conditional concave product bounds covering partial threats and unpaid arms."
+    },
+    {
+      "start_utc": "2026-12-27T14:58:17Z",
+      "end_utc": "2026-12-27T14:58:45Z",
+      "wall_seconds": 28,
+      "excluded_seconds": 4,
+      "credited_seconds": 24,
+      "category": "theory",
+      "artifact": "642",
+      "work": "Prove the sharp supporting-tangent bound over correlated protection choices, including saved fees, solve the strictly concave probability of combat and comparative amendment responses for three prices, and check the implementation timing."
+    },
+    {
+      "start_utc": "2026-12-27T14:58:48Z",
+      "end_utc": "2026-12-27T14:59:24Z",
+      "wall_seconds": 36,
+      "excluded_seconds": 4,
+      "credited_seconds": 32,
+      "category": "theory",
+      "artifact": "643 (derivation)",
+      "work": "Solve a transferable three-party launch with a worker veto and continuing hidden effort. Bound total operating surplus across all service weights, threats and lotteries, derive optimal control, and test whether actual battles and removal of an early change survive the repair."
+    },
+    {
+      "start_utc": "2026-12-27T14:59:28Z",
+      "end_utc": "2026-12-27T15:00:26Z",
+      "wall_seconds": 58,
+      "excluded_seconds": 5,
+      "credited_seconds": 53,
+      "category": "theory",
+      "artifact": "643",
+      "work": "Prove an aggregate effort and welfare cap with worker veto and initial compensation (92)–(94); implement it with actual voluntary votes, compare two hazard regions and a conditional mandate that changes which edits are selected."
+    }
+  ],
+  "excluded_windows": [
+    {
+      "start_utc": "2026-12-27T15:00:31Z",
+      "end_utc": "2026-12-27T15:09:26Z",
+      "reason": "Unexplained elapsed-time gap during preparation of the conflict checks. Excluded the entire 535-second window because active time cannot be isolated."
     }
   ]
 }
