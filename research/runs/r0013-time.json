@@ -6,11 +6,11 @@
   "theory_share_min": 0.75,
   "accounting": "UTC observations at the boundaries of active work. Gaps excluded. Deduct overhead and boundary uncertainty in each segment. No credit for waits, preparation, publication, self-review of framing or handoff.",
   "credited_by_category": {
-    "theory": 4426,
-    "computation": 250,
+    "theory": 4936,
+    "computation": 299,
     "literature": 0
   },
-  "credited_seconds": 4676,
+  "credited_seconds": 5235,
   "segments": [
     {
       "start_utc": "2026-12-27T13:41:06Z",
@@ -1271,6 +1271,206 @@
       "category": "computation",
       "artifact": "tests/test_r0013_innovation.py",
       "work": "Build rational finite stationary laws by recovering the entry distribution from retirement flows, verify normalization and compare the two relative entropy bounds over a grid of populations."
+    },
+    {
+      "start_utc": "2026-12-27T15:44:16Z",
+      "end_utc": "2026-12-27T15:44:53Z",
+      "wall_seconds": 37,
+      "excluded_seconds": 4,
+      "credited_seconds": 33,
+      "category": "theory",
+      "artifact": "659 (derivation)",
+      "work": "Develop a competition model with costly travel and endogenous search. Change variables to utility offered to the worker, show log concavity of the efficient revenue curve using the earlier hazard and effort conditions, and derive a candidate symmetric competition condition."
+    },
+    {
+      "start_utc": "2026-12-27T15:45:01Z",
+      "end_utc": "2026-12-27T15:45:35Z",
+      "wall_seconds": 34,
+      "excluded_seconds": 4,
+      "credited_seconds": 30,
+      "category": "theory",
+      "artifact": "659–660 (derivation)",
+      "work": "Solve the symmetric traffic condition, including the participation boundary where destinations just touch. Derive the travel-cost reversal of willingness and the separate test against retaining the inherited criterion. Identify a candidate with costly hardening, waiting and paid relaxation."
+    },
+    {
+      "start_utc": "2026-12-27T15:45:37Z",
+      "end_utc": "2026-12-27T15:46:03Z",
+      "wall_seconds": 26,
+      "excluded_seconds": 6,
+      "credited_seconds": 20,
+      "category": "computation",
+      "artifact": "660–661 (exploratory calculations)",
+      "work": "Evaluate the two different implementation margins under uniform opportunities across travel costs and inherited thresholds to identify examples with pure hardening, multiple outcomes, waiting and early relaxation."
+    },
+    {
+      "start_utc": "2026-12-27T15:46:17Z",
+      "end_utc": "2026-12-27T15:46:45Z",
+      "wall_seconds": 28,
+      "excluded_seconds": 5,
+      "credited_seconds": 23,
+      "category": "theory",
+      "artifact": "661 (derivation)",
+      "work": "Analyze the support of mixed owner policies. Bound the least worker value using the worst positive logarithmic slope of destination demand. Construct a common deviation beating waiting against every remaining rival at travel cost .35."
+    },
+    {
+      "start_utc": "2026-12-27T15:46:47Z",
+      "end_utc": "2026-12-27T15:47:12Z",
+      "wall_seconds": 25,
+      "excluded_seconds": 3,
+      "credited_seconds": 22,
+      "category": "theory",
+      "artifact": "661–662 (derivation)",
+      "work": "Derive all-equilibrium conclusions for moderately close and very close rivals, using the least offer in joint support and exact margins. Construct a symmetric mixed equilibrium separating coexistence of all-wait and all-harden outcomes."
+    },
+    {
+      "start_utc": "2026-12-27T15:47:16Z",
+      "end_utc": "2026-12-27T15:48:03Z",
+      "wall_seconds": 47,
+      "excluded_seconds": 4,
+      "credited_seconds": 43,
+      "category": "theory",
+      "artifact": "659",
+      "work": "Prove the worker-value transformation and log concavity of founder product along the efficient response curve. Give comparative statics and the participation test against a choice of alternative destinations or staying home."
+    },
+    {
+      "start_utc": "2026-12-27T15:48:05Z",
+      "end_utc": "2026-12-27T15:48:46Z",
+      "wall_seconds": 41,
+      "excluded_seconds": 3,
+      "credited_seconds": 38,
+      "category": "theory",
+      "artifact": "660",
+      "work": "Derive destination choice from spatial costs. Solve all symmetric pure preparation choices in three regimes with the covered-edge kink and inherited waiting, proving a reversal as travel becomes cheaper."
+    },
+    {
+      "start_utc": "2026-12-27T15:48:52Z",
+      "end_utc": "2026-12-27T15:49:29Z",
+      "wall_seconds": 37,
+      "excluded_seconds": 7,
+      "credited_seconds": 30,
+      "category": "theory",
+      "artifact": "661",
+      "work": "Establish the lower bound on all mixed equilibrium offers with a formal duplicate action. Check the worker-value and derivative brackets and adjust the hardening travel example to preserve a strict uniform margin."
+    },
+    {
+      "start_utc": "2026-12-27T15:49:34Z",
+      "end_utc": "2026-12-27T15:50:06Z",
+      "wall_seconds": 32,
+      "excluded_seconds": 3,
+      "credited_seconds": 29,
+      "category": "theory",
+      "artifact": "661",
+      "work": "Prove all-equilibrium hardening, waiting and paid opening in three markets. Bound every mixed response and calculate adoption rates, same-terms preference reversal and the mutual cost to the founders."
+    },
+    {
+      "start_utc": "2026-12-27T15:50:11Z",
+      "end_utc": "2026-12-27T15:50:39Z",
+      "wall_seconds": 28,
+      "excluded_seconds": 3,
+      "credited_seconds": 25,
+      "category": "theory",
+      "artifact": "663 (derivation)",
+      "work": "Derive an owner coalition optimum, participation surplus and counterparty loss. Identify the reach cutoff on a unilateral preparation against waiting, and a worker buyout of early resistance funded by the extra survey returns."
+    },
+    {
+      "start_utc": "2026-12-27T15:50:45Z",
+      "end_utc": "2026-12-27T15:51:17Z",
+      "wall_seconds": 32,
+      "excluded_seconds": 4,
+      "credited_seconds": 28,
+      "category": "theory",
+      "artifact": "662",
+      "work": "Certify strict pure equilibria with and without preparatory goal changes and a simultaneous mixed equilibrium by bounding all deviations using the linear competitive branch. Bracket the terms and mixing weights."
+    },
+    {
+      "start_utc": "2026-12-27T15:51:22Z",
+      "end_utc": "2026-12-27T15:52:01Z",
+      "wall_seconds": 39,
+      "excluded_seconds": 3,
+      "credited_seconds": 36,
+      "category": "theory",
+      "artifact": "663–664 (derivation)",
+      "work": "Formulate endogenously purchased coordination between competing owners. Compare joint changes and ordinary protected reservation levels. Derive the incentive to direct mobile clients toward the line that has already paid for a change and test hybrids."
+    },
+    {
+      "start_utc": "2026-12-27T15:52:11Z",
+      "end_utc": "2026-12-27T15:52:43Z",
+      "wall_seconds": 32,
+      "excluded_seconds": 3,
+      "credited_seconds": 29,
+      "category": "theory",
+      "artifact": "663–665 (derivation)",
+      "work": "Check that unilateral protected reservations do not remove the competitive fallback. Bound achievable welfare of a pre-travel three-party agreement, including unchanged operating goals, early writes, hybrids and missed jobs. Prove efficiency of agreeing to wait with full worker standing."
+    },
+    {
+      "start_utc": "2026-12-27T15:52:47Z",
+      "end_utc": "2026-12-27T15:53:32Z",
+      "wall_seconds": 45,
+      "excluded_seconds": 3,
+      "credited_seconds": 42,
+      "category": "theory",
+      "artifact": "663",
+      "work": "Derive value and best responses of owners using a protected closing minimum, include unilateral alternatives in disagreement and specify a joint advance choice with funded conditional transfers."
+    },
+    {
+      "start_utc": "2026-12-27T15:53:34Z",
+      "end_utc": "2026-12-27T15:53:51Z",
+      "wall_seconds": 17,
+      "excluded_seconds": 3,
+      "credited_seconds": 14,
+      "category": "theory",
+      "artifact": "664 (derivation)",
+      "work": "Optimize the mixed portfolio of control and goal change. Show full diversion to the already changed site at the smallest return serving everyone, and derive the exact two price thresholds by an envelope in visitor shares."
+    },
+    {
+      "start_utc": "2026-12-27T15:53:58Z",
+      "end_utc": "2026-12-27T15:54:29Z",
+      "wall_seconds": 31,
+      "excluded_seconds": 4,
+      "credited_seconds": 27,
+      "category": "theory",
+      "artifact": "663–664",
+      "work": "Derive upper bounds over all coordinated resistance levels and credible controls, including one or two unchanged sites. Prove optimal concentration of all visits in the mixed solution by the capacity of a return to attract the distant worker."
+    },
+    {
+      "start_utc": "2026-12-27T15:54:31Z",
+      "end_utc": "2026-12-27T15:55:03Z",
+      "wall_seconds": 32,
+      "excluded_seconds": 3,
+      "credited_seconds": 29,
+      "category": "theory",
+      "artifact": "664–665",
+      "work": "Find the two crossings and distinguish visits, pre-emptive and joint changes. Specify advance bargaining with an investor under the endogenous two-owner fallback and derive the proposed aggregate benchmark."
+    },
+    {
+      "start_utc": "2026-12-27T15:55:07Z",
+      "end_utc": "2026-12-27T15:55:42Z",
+      "wall_seconds": 35,
+      "excluded_seconds": 3,
+      "credited_seconds": 32,
+      "category": "theory",
+      "artifact": "665",
+      "work": "Prove the transferable upper bound on all pre-travel agreements, derive the worker access price including the actual outside utilities and exhibit the payments. Check the adopted and refused regions against the operating responses."
+    },
+    {
+      "start_utc": "2026-12-27T15:55:46Z",
+      "end_utc": "2026-12-27T15:56:08Z",
+      "wall_seconds": 22,
+      "excluded_seconds": 4,
+      "credited_seconds": 18,
+      "category": "computation",
+      "artifact": "tests/test_r0013_destinations.py",
+      "work": "Check the turning points, uniform incentive margins and the two-atom indifference condition by exact arithmetic."
+    },
+    {
+      "start_utc": "2026-12-27T15:56:12Z",
+      "end_utc": "2026-12-27T15:56:25Z",
+      "wall_seconds": 13,
+      "excluded_seconds": 2,
+      "credited_seconds": 11,
+      "category": "computation",
+      "artifact": "tests/test_r0013_destinations.py",
+      "work": "Bound the threshold giving full coverage by rational endpoints, check coalition instrument selection and confirm the investor's transfer, participation and owner's gain at both product endpoints."
     }
   ],
   "excluded_windows": [
