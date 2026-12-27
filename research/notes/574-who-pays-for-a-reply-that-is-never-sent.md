@@ -21,6 +21,7 @@ chance after a failure. The owner can also choose zero. The
 price $a$ is observable and unrelated to the earlier fitting.
 A self-operated return channel with no seller who can reprice
 at rejection is a substantive assumption.
+
 ## The price of rejecting
 
 Put $u=P-3+l$ on an authorized job. If $u<0$ nobody can
@@ -66,6 +67,7 @@ $.6(7+l)$ under selection. These are above legacy service
 at the same high or low price. For $0\le l\le3.6$ they
 also beat the *other* legacy option whenever they are
 the chosen license path. For example $3+l>.6(4.5+l)$.
+
 ## A bounded interval for ordinary pooling
 
 At zero interest, split the price of the return channel into
@@ -111,6 +113,7 @@ the original joint extra product of $1.2$. Thus any extra
 positive cost on this route is dominated. A separate certain
 order beats it for $z<.20$. A zero price to change some goals
 would change the tie but not that total.
+
 ## Beyond the two boundaries
 
 Allow a public reduction from $\lambda$ to any $l\le\lambda$

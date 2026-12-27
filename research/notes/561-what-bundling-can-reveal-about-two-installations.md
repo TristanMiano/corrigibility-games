@@ -139,6 +139,7 @@ one transaction for a common holder with an auditable tariff,
 without needing evidence of a successful fitting. Costless
 enlargement of this menu is a stress test. With an extra customer
 fee for contracting it would have to earn at least that fee.
+
 ## A commitment to waste after assent
 
 Raise the prior to $.9$ keeping both weights at $3.6$ and an

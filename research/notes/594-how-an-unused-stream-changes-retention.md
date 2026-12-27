@@ -140,6 +140,7 @@ $.02$ in work but increasing R's rent from $.012$ to
 $.042$. A hidden change to the fallback command or an
 income interest only in use of the original reference
 could undo this result.
+
 ## Will anyone create this fallback?
 
 The previous comparison holds the link fixed. At $t=9.99$,

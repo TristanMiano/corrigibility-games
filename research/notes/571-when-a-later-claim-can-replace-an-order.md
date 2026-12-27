@@ -65,6 +65,7 @@ with the debit alone. The inequality $F<J+.01$ selects the debit
 over split flexibility, provided it also beats reimbursement.
 The split finances seven attempts at a transfer cost structure
 that can make the last one privately expensive.
+
 ## A revocable promise
 
 Allow O to choose the amount again after **all** operating

@@ -34,8 +34,7 @@ $$
 At the same prices any setup on a fixed arm
 must still be purchased before personal reports.
 The reported maximum is O's original gain after
-all expenses. The only commercial decisions left
-to be made after an actual report include whether
+all expenses. After a report the commercial parties still decide whether
 to reserve while still ignorant of fit, what
 to send across the ports, and all otherwise
 permitted choices of entry, fees, prices,

@@ -71,6 +71,7 @@ At $C=4$ any positive expense can work. The
 fee can make failure leave an arbitrarily small
 **unfunded** loss. Exact implementation of that
 small difference requires sufficient price resolution.
+
 ## A second route when (107) fails
 
 Suppose $K\le C<6$ and $D\le6$. Take $C<s<D$,
@@ -128,6 +129,7 @@ offer $w=9-K,f=0$ attains the no-use-interest refusal
 value as before. On the high sale and failure it
 pays no emergency cost. Low prices cannot increase
 revenue for R and will lose on the secondary test.
+
 ## Three different choices as the cost goes up
 
 Fix $C=1$, $\alpha=1.01$. The costless-on-path test
@@ -205,6 +207,7 @@ are the same on all three paths. The user pays $2.4$
 up front and retains 8 from the actual job.
 A portable order at $z=.15$ would displace only the
 middle plan among these three cases.
+
 ## The account can be designed
 
 Let the owner with $\alpha=1.01$ in place reserve an

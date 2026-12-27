@@ -44,7 +44,7 @@ $$
  \begin{aligned}
  S&=q(C+\sigma-k+\lambda),\\
  D(t)&=t(T-k+\lambda),\\
- I(t)&=qC+[q+(1-q)t](\lambda-k),\\
+ I(t)&=qC+[q+(1-q)t] (\lambda-k),\\
  P&=L-d+\lambda .
  \end{aligned}
 $$
@@ -116,6 +116,7 @@ the same $1-t$ factor. Thus including the legacy technology
 still gives an interval for continuous weights. On a grid apply
 all three comparisons at an actually writable weight. A positive
 real interval for $\lambda$ can miss every code on that grid.
+
 ## A common weight over two unlike sites
 
 Return to $L=6,H=10,c=1,k=2,d=5.5$ and $q_1=.6,q_2=.625$.

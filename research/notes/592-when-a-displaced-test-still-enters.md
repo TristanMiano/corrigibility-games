@@ -71,6 +71,7 @@ grant target. No reading in U leaves an
 independent probability $.80$ that both
 changes will work, while office 1's higher bill
 there prevents **any** adequate receipt for it.
+
 ## Proof that the three arms are optimal
 
 Apply (129) with new multipliers
@@ -133,6 +134,7 @@ is exactly (133), establishing optimality over
 all the master offers. An uncharged loss of a
 sale following a mistaken reading would invalidate
 this accounting.
+
 ## Who wants the record protected?
 
 For $c\ge Q_*$ the two-arm solution in 590

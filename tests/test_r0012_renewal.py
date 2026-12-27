@@ -183,6 +183,8 @@ class Renewal(unittest.TestCase):
                     if (high or activate) and 14-price-(bit-F(".1"))*4 >= F("5.55"):
                         success += prob
             self.assertEqual(success, expected)
+
+
 class AdverseTies(unittest.TestCase):
     def test_selective_and_pooled_ticks(self):
         for n in (5, 6, 9):
@@ -226,6 +228,8 @@ class AdverseTies(unittest.TestCase):
             self.assertLess(35+F(".99")+r_outside+F("2.45")*step, 36)
             for q, bill in zip(Q, bills(0)):
                 self.assertGreater(4*q+(1-q)*step, bill)
+
+
 class LocalAppointments(unittest.TestCase):
     def test_upper_billing_interval_and_withdrawal(self):
         for visit, edit, appointment in [(F(".12"), F("2.003"), F("1.955")),
@@ -246,6 +250,8 @@ class LocalAppointments(unittest.TestCase):
             self.assertEqual(max(gains[False]), appointment)
         self.assertEqual(sum(WEIGHTS), LOT*30)
         self.assertEqual(F("2.195")-F(".16")-F(".032"), F("2.003"))
+
+
 class Backup(unittest.TestCase):
     def test_new_price(self):
         for q in Q:
@@ -365,6 +371,8 @@ class Resale(unittest.TestCase):
                 if LOT*((1-p)*n+p*m) == full:
                     risks.append((1-p)*(LOT*n > F("2.45")) + p*(LOT*m > F("2.45")))
             self.assertEqual(min(risks), F(".44"))
+
+
 class Evidence(unittest.TestCase):
     def test_quotes_and_erasure(self):
         a = F(".6")

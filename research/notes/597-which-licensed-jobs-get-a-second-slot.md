@@ -140,6 +140,7 @@ $D_i\ge s_i+v_i$. This gives the separate optima
 of (43) at every marginal and **any dependence**.
 For $0<|P|<|N|$ both the outside value and the
 incentive to distinguish working sets can bind.
+
 ## What conditional information is worth
 
 Let $Q=N\setminus P$ be the unreserved sites.
@@ -186,6 +187,7 @@ as in the $.9$ example in 561. Conditional information
 can be valuable even then only when one of the conditional
 optimizations in (147) requires different decisions
 from a common optimum.
+
 ## A second route to separation
 
 Suppose now that every unused reserved job must return
@@ -251,6 +253,7 @@ therefore bounded by that right side. This proves
 A payment by the original holder for a return rule
 must also reflect production losses, compensating
 transfers and the other rights present at that vote.
+
 ## When the bound can be strictly positive
 
 Let $Q$ consist of a single job $o$. Assume
@@ -304,6 +307,7 @@ through $s/(s+v)$ when the reserved entry starts
 working. This is one way to see why a comparison
 with equal $h_i$ and $v_i$ can miss genuine price
 differences.
+
 ## An actual reason to buy the exact coefficient
 
 Take 560's two markets, E available, the cent

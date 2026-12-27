@@ -79,6 +79,7 @@ current holder's utility on any given quote, since K directly
 maximizes that criterion. There is no signal from which O could
 infer the switch. A strict cost for the visit makes retention
 strict. This establishes the required posterior at both sites.
+
 ## Votes, including an ordinary rival
 
 At rejection the unchanged licensees sell at $10-\delta$.
@@ -103,6 +104,7 @@ tick lost per voter. The total paid by O is below 1 in advances
 to the processors. Thus the achieved O gain is between
 $G_{\rm edit}-4\delta$ and $G_{\rm edit}$ with every vote strict.
 All gains here include the original income from refusal.
+
 ## Could a manager or tested alternative beat these strict votes?
 
 A revocable manager facing these price opportunities trades away

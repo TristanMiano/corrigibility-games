@@ -80,6 +80,7 @@ moving to $m=F$ compared with any $m<F$ for the
 same production. R's return is unchanged. Thus the
 first question is when the bilateral payment can
 buy that gain without inducing a different sale.
+
 ## Price choice determines where diversion occurs
 
 Apply (95) with $F$ in place of $K$ at every price.

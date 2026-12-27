@@ -18,6 +18,7 @@ $$
 $$
 These are about $.02736$ and $.05649$. The first is where
 $u_2$ vanishes, the second where $L=\pi_{12}-u_1-u_2$ vanishes.
+
 ## Three regions
 
 There is an optimal menu with the following rents and selective

@@ -80,6 +80,7 @@ high offer the owner **would** expend $r$ to avoid a
 gift of $5+h$. This credible comparison changes actual
 retail incentives without consuming that work on the
 successful path.
+
 ## A sincere holder with limited funds
 
 Instead let O actually have the concern $\alpha>1$,
@@ -117,6 +118,7 @@ manager can implement a low price, while a bin of
 $.50$ is too small. Above 6 both approaches replace
 too much lost fee income to sustain pooling with money
 alone at these entry funds.
+
 ## Other license funds and crew targets
 
 Write $S=K+B$ and keep the liability limits of 580.
@@ -148,6 +150,7 @@ meet there. Taking $r=2.4$ suffices for all $S>2.4$
 with these $K$. This makes the differences about
 funding substantive even when both can choose their
 own limit.
+
 ## Will O actually use this instrument?
 
 At $\lambda=0$ with monetary R, the $w=9-K,f=0$

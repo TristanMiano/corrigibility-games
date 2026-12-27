@@ -96,6 +96,7 @@ specialized to a given binary experiment. See L186.
 The initial criterion is not the later fee setter's
 criterion. The response of the changed sellers has
 to be derived in the operating game.
+
 ## Upper bound allowing imperfect retention
 
 At message $t$, let $u_i$ be the actual posterior
@@ -138,6 +139,7 @@ retentions, reviews motivated by the reports they
 expect and a different appointed objective on each
 job. The upper bound can be loose even in one cell.
 The same O weights must operate across all of them.
+
 ## A sharp common report
 
 Put $v=a+d$, $r=r_2$ and

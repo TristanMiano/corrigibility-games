@@ -163,6 +163,7 @@ docking on a $.001$ transfer grid can be met at $.988$ with these
 changes. These examples isolate a mechanism robust to these adverse
 ties. The small commercial margins could still be erased by pricing
 error, a poorly verified objective, or a cheaper credible substitute.
+
 ## Exact boundary for a specified ordinary draw
 
 The open strip in the preceding comparison comes from how much

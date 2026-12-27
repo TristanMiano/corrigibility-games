@@ -94,6 +94,7 @@ moment below $r$ of the distance $r-K$, without conditioning,
 is at most $O(P_r(V/d)^2)$ by the same upper geometric series.
 Compared with $(n-r)\Pr(K<r)$ this is negligible. Multiplying
 by $n-r\sim n(1-p)$ gives the last line of (62).
+
 ## Interpreting a larger agreement
 
 Among the rare withheld cases, the conditional expected fraction
@@ -155,6 +156,7 @@ This is a sufficient construction and a demanding one.
 Increasing relative recovery, asymmetry or early exposure can
 make commitment before the power shift essential. The operating
 technology alone does not give the agents these growing reserves.
+
 ## Scale check for a specified market
 
 Take copies of site 1 with $p=.8$, $\lambda=3.6$, $b=1.02$,

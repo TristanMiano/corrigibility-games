@@ -20,6 +20,7 @@ affected. O observes the purchased limit. It applies to all of
 site 2's net early payment **including payments to third parties**
 and cannot be enlarged by a loan or by retaining a contingent claim.
 This price constraint can affect who gets a job.
+
 ## Anticipating a flexible response
 
 Permit a funded public lottery between complete commissioning
@@ -128,6 +129,7 @@ all strictly positive.
 
 Both coordinates average over any signed public lottery with
 early risk-neutral approval. This proves (56).
+
 ## Who actually buys the cap?
 
 Excluding a lottery expense, O can receive at most

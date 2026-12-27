@@ -66,6 +66,8 @@ class LastMeeting(unittest.TestCase):
                     self.assertEqual(max(prices, key=prices.get) == 6,
                                      saving <= cost and
                                      retained(3+goal, a) >= q*retained(7+goal, a))
+
+
 class OrderAndDocking(unittest.TestCase):
     def test_signed_deposits(self):
         for v, d, r, rent in [(".1", F(10, 3), F(0), 0),
@@ -120,7 +122,6 @@ class OrderAndDocking(unittest.TestCase):
                     if transfer <= (F(reach) if adapter else F(".80")):
                         choices[piece, adapter] = gain-transfer-F(".03")*piece-F(".04")*adapter
             self.assertEqual(max(choices, key=choices.get, default=None), winning)
-
 
 
 class CrewIncome(unittest.TestCase):
@@ -197,6 +198,7 @@ class CrewIncome(unittest.TestCase):
             premium = F(".9")*(16+F(work, 2))-35
             self.assertGreater(premium, F("1.20") + F(".14") + F(".01"))
             self.assertEqual(premium <= F("1.20") + F(".14") + F(".30"), feasible)
+
 
 class ReliefAndDiversion(unittest.TestCase):
     def test_reserve_implementations(self):

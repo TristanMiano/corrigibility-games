@@ -127,6 +127,7 @@ entry and the best retail prices directly. A positive visit
 charge keeps all fitted goals, even on an entry tie. This proof
 uses a genuine utility at the type-contingent choices. Recall
 by an unchanged monetary owner is a different comparison.
+
 ## A switch under fixed marginal reliability
 
 Use $\lambda_i=3.6$, the two cent weights at R, $p_1=p_2=.8$

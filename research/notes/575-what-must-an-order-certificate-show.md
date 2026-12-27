@@ -139,6 +139,7 @@ A sharper test or a larger conditional debit can restore the
 low price at unchanged preferences. An external loss on a
 refused order instead of a payment to R would have a different
 effect on the selective comparison.
+
 ## Who purchases the capability?
 
 Consider this explicit opening menu, in place of the alternative

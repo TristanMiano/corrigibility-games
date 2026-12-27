@@ -170,6 +170,7 @@ at 3 to the actual threshold $1.98$. A holder at
 $\lambda=2$ could pool even under the income guarantee.
 This difference is due to the cost of deliberate selectivity
 when R is insured and values coverage.
+
 ## Is it worth publicly withdrawing the income concern?
 
 The commercial comparison so far holds the two criteria fixed

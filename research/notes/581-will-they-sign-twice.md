@@ -239,6 +239,7 @@ bill, $5.6$ after. An ordinary claim with the split fee
 veto still leads to real commercial changes under the
 corresponding selection. It displaces **the initial
 agreement about income**, not all subsequent accommodation.
+
 ## A change that alters the fight decision
 
 Limit the verifiable targets to cents through $.30$ on

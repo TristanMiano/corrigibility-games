@@ -27,6 +27,7 @@ but no sale, outside job or bill can be conditioned
 by the original parties on an ex post protest.
 O pays only if it chooses to recover. Assume
 $c\le2$ and no retrieval on ties.
+
 ## A threshold over all owner weights
 
 First use the operative R controller or protected
@@ -69,7 +70,7 @@ on $Q(t)$ is the sum over $i$ of
 $$
  (1-\pi)q_i(7.5+\lambda_i)
  +\pi h(T_i-2+\lambda_i)
- -\{9q_i+[q_i+(1-q_i)t](\lambda_i-2)\}.
+ -\{9q_i+[q_i+(1-q_i)t] (\lambda_i-2)\}.
 $$
 The derivative in $\lambda_i$ is
 $-(1-\pi)(1-q_i)l-\pi q_i(1-h)<0$.
@@ -151,6 +152,7 @@ It never warrants recovery. In particular all
 this accounts for an endogenous selection of
 what to reveal. Even the best tested gross
 outcome is below the untested $1.6075$.
+
 ## A manager cannot profitably thin the credible pool much
 
 The upper argument with $t$ as the exact active

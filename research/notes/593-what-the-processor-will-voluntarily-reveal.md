@@ -65,6 +65,7 @@ beliefs and evidence unaffected, cannot improve
 on these choices. Use a genuine or fully
 protected controller here, with no new monetary
 principal able to dismiss it during disclosure.
+
 ## Which type sends a positive result?
 
 Let $M=2736/3035$ be the probability of a
@@ -175,6 +176,7 @@ does not preserve simultaneous inclusion in a
 mixed cell when $k_b<Q_N(5/12)$. In a pure low or
 high cell the two I responses were never
 available together.
+
 ## Original settlement and choice of evidence line
 
 Consider first the fixed filtered design of

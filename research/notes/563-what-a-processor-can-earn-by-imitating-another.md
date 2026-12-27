@@ -43,6 +43,7 @@ subtracted separately. A finite table of outcomes with public
 randomization is available, as in 562. The number of entries,
 computational cost and required randomization accuracy matter
 for a larger plant.
+
 ## An exact program
 
 Put $s_i=q_i(C_i-k_i+\lambda_i)$ and
@@ -131,6 +132,7 @@ a separate check. The projection is for continuations where a
 single actor actually uses each current preference. A monetary
 recall decision taken before that choice still requires its own
 test as in 559.
+
 ## Comparison with ordinary two-value sales
 
 In the single-buyer formulation of [Daskalakis, Deckelbaum and

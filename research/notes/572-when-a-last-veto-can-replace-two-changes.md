@@ -7,6 +7,7 @@ The opportunity to name the final payment changes who must
 care about local use. Trace this back to a **new approval** by
 the original O. Later examine whether O itself would try to
 change again as soon as the processor's fee is in the bank.
+
 ## A new implementation at a single port
 
 Use the posted-price environment of 532 with one site and
@@ -50,6 +51,7 @@ The ordinary fee window remains earlier.
    safeguard or a different last proposer is considered below.
    Requiring this public stability through the meeting is a
    consequential condition.
+
 ## The charge and the response
 
 Write $b$ for R's actual weight, $\lambda$ for O's,
@@ -95,6 +97,7 @@ The user's additional expected output is $2.4$. Before any
 other proposal, the joint gain is $1.2-\gamma-.12$ with
 one commissioning. The sale now incorporates O's concern
 through what a late counterparty can persuade it to spend.
+
 ## What do the original holders actually pick?
 
 For precision use this opening book. An early user can pay up
@@ -207,6 +210,7 @@ $3.6+1.02=4.62$ versus $.6(7+1.02)=4.812$ by offering 10.
 At a selective quote an operative R criterion would again lose
 money to the cap-free entry charge. Thus early R participation
 does not restore low-price purchase at these terms.
+
 ## Two safeguards and the price of undoing them
 
 Give the early voters an opportunity to buy a shutter over

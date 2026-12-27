@@ -44,6 +44,7 @@ late contest no extra use is possible. Foregoing the option
 cannot by itself make attack more attractive than under the
 already sufficient monetary margins of 537. This is a different
 preference class on the same physical transitions.
+
 ## What each office authorizes
 
 Keep the commercial menu, mandate, second-source terms, seals,

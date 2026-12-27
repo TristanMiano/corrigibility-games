@@ -57,6 +57,7 @@ feasible, conditional on all approvals.
    mandatory choice to spend anything. These purchases are
    proposals before the operating criteria change. No award
    or transfer has to be funded by the unappointed sites.
+
 ## The best objective alone
 
 Suppose first that both R entries are high enough to pool under
@@ -155,6 +156,7 @@ the actual pooling probabilities by $.30$ even ignoring fitting
 failures, ruling out an improvement. An R seal can give a manager
 the same decision at extra cost. A mandate at O can match
 the whole pricing comparison without that extra cost.
+
 ## Pay to separate or to correlate?
 
 In the unprotected bundle, R earns current operating value
@@ -195,6 +197,7 @@ of authorization without altering any local production technology.
 Receipt of a payment demands the actual board or actual division
 of accounts, both verified before the simultaneous commercial
 offer. Undetectable rejoining would defeat the second mechanism.
+
 ## What one site can count on when the other fails
 
 For the determinate price and split conventions above, $v=14$

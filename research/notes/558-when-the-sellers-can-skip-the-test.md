@@ -200,6 +200,7 @@ of both managers whenever fitted, and the same inclusive charge
 to avoid any loss on Z. Thus an unsealed revocable R appointment
 cannot tie. A seal for either implementation strictly costs extra.
 At zero seal cost a protected R manager can copy the edit.
+
 ## Commands, receipts and feasibility
 
 Both commercial offers must be fixed before R responds to either,

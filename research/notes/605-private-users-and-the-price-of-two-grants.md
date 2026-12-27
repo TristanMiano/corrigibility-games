@@ -224,6 +224,7 @@ On that line its slope in $u$ is
 $d-(c_2-a+d)(4+d)/\rho<0$. Thus $u=0$ and
 $\Delta_2=5/341$ are best. Substitution gives
 $-D$, proving the claimed upper bound.
+
 ## A matching procedure
 
 Let $w=5/341$ and $\alpha=.125+w=381/2728$.

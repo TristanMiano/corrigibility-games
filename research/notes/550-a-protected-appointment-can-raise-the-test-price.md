@@ -174,6 +174,7 @@ require a laboratory with pricing power, public knowledge of the
 seal before quoting, and the stated timing of the mandate. A party
 able to buy the test before disclosing that it needs no conditional
 payment might undo the higher fee. That is a bargaining question.
+
 ### Completing the unused quotation branches
 
 Use laboratory prices in increments of $.00001$ up to 1 here, including

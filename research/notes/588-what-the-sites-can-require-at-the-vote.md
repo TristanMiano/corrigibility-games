@@ -148,6 +148,7 @@ public report and the earlier four signers' consent.
 The bound also shows that separate questions about
 the two job interests would need more than the same
 one public bit to give O a strictly better offer.
+
 ## Effective payment on the ordinary order
 
 For deterministic dispatch allow any fixed prices

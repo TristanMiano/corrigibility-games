@@ -145,6 +145,7 @@ binding. The stated aggregate cap suffices since
 $M+b=T+\eta$ and $\epsilon<\eta$. This is an attainable
 approximation with strict selection under the commercial
 terms. It does not claim O would pay unnecessarily large rebates.
+
 ## What the threshold buys
 
 Let $Q_r=\mathbb E[(n-K)\,\mathbf1\{K<r\}]$. This counts

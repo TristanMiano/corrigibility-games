@@ -118,6 +118,7 @@ low prices only with probability $x(1-w)$.
 An unchanged founder assigning all powers at
 the same cost could have an appointment in
 place on precisely those paths.
+
 ## An upper bound that includes different pricing responses
 
 Take $\delta,\gamma,W$ solving
@@ -181,6 +182,7 @@ order have even simpler comparison when they do
 **not** pay $z$. Joint gain then is at most zero,
 $H_1\ge-3.10$ in expectation and no high-priced
 sale qualifies. This gives at most $3.10\delta<W$.
+
 ## The changed arms, including single-site exclusions
 
 For an unbound commercial arm at a report of

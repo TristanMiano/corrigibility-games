@@ -1,4 +1,4 @@
-"""Private local alternatives and all six approvals. Exact spot checks of 605–607."""
+"""E13 informed users, 605–616. Run python3 -m unittest discover -s tests -p 'test_r0012*.py'."""
 
 from fractions import Fraction as F
 import unittest

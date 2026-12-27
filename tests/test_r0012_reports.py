@@ -74,6 +74,8 @@ class CommonEvidence(unittest.TestCase):
         h1 = (F("2.8")-limit)/F("2.8")
         self.assertEqual(h1, F(".07625"))
         self.assertEqual(F("2.55")+limit+h1-F("2.1875")-F("1.50"), F("1.52525"))
+
+
 class MixedAgreement(unittest.TestCase):
     def test_dual_cells(self):
         self.assertEqual(DELTA, F(1660197, 4082228))
@@ -106,6 +108,8 @@ class MixedAgreement(unittest.TestCase):
         self.assertEqual(value, W-F(".79")*GAMMA)
         self.assertEqual(value, F(6466587883, 4082228000))
         self.assertGreater(value, F("1.52525"))
+
+
 class EvidenceRetrieval(unittest.TestCase):
     def test_recovery_after_relay(self):
         rates = []

@@ -102,6 +102,7 @@ reader. Increasing both option values to $.60$
 makes the filtered report strictly worse than no
 information before expenses. These are actual
 price substitutions at the original proposal.
+
 ## Who can operate, and with what receipt?
 
 Let $u=x,p,1$ respectively for the filtered, no-report,

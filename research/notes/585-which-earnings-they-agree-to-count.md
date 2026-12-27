@@ -93,6 +93,7 @@ price comparisons of 584. The charging bounds
 still hold since $F\le1.3$. For instance on the
 ordinary port a monetary R never pools and with
 the 1.02 criterion every pooled sale has $m<F$.
+
 ## Price and votes for better records
 
 Use the commercial book of (113) with $0<z\le1$.

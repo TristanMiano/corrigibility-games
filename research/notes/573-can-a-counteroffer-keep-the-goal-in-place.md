@@ -110,6 +110,7 @@ under these powers. If it also wants to recall **before** R pays
 the fee, credible delegation of the earlier price decision needs
 a separate test. This comparison includes only the visible
 choice at the named visit.
+
 ## Paying for reply capacity
 
 Let O secure a public $\alpha$ at the joint signatures, paying

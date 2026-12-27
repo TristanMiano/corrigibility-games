@@ -33,6 +33,7 @@ $b=\beta+\eta$ with $\eta>0$, $B\ge M+(1-q)b$. An inclusive
 meter that records the executed service whoever performs it is
 important. An installed interest in personal sales would behave
 differently.
+
 ## Optimal use without knowing the fitting
 
 For any posterior $t$ of the changed operator the owner's maximal
@@ -92,6 +93,7 @@ Three consequences use different decision makers.
    proposed criterion still has to be worth this cost under
    its old one. More extraction from K cannot help this vote
    without paying the processor for the corresponding loss.
+
 ## Two signatures plus the new counterparty
 
 Use 558 with E, $p=.80$, $b_1=1.02,b_2=1.68$, $\lambda_i=3.6$,
@@ -115,6 +117,7 @@ further public information expenditure cannot raise this return
 since the maximum number of R jobs is already pooled and every
 other job uses E. This latter statement concerns **total original
 product** and assumes no extra installation attempt.
+
 ## Could a more flexible offer replace the extra slot?
 
 Allow elaborate communication with R **without** a later call

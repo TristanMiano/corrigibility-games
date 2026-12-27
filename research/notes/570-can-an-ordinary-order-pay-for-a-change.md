@@ -72,6 +72,7 @@ payment from an unchanged party would still need that party's
 consent. Reservation of an agreed split is automatic once all
 approve. A partial order that protects only its own recipients
 without allowing aggregate approval need not permit this repair.
+
 ## Which accounts can generate the late service?
 
 In a genuine account there is no gain from a secret costly
@@ -129,6 +130,7 @@ operative use value shows why R cannot obtain a positive
 original monetary balance even from such a bundle. Consequently unilateral appointments
 cannot help even through a hidden cross-job subsidy by O. These
 unused single changes may be priced at $.12$ apiece or more.
+
 ## A finite allocation rule
 
 For a genuine R account of size $m$, let $K_m$ be its count,
@@ -176,6 +178,7 @@ of its offers nor the uninformed users' outside jobs. No private
 visit can undo the order or change the money already due. This
 checks the incentive to operate after the payment assignments
 as well as the aggregate initial vote.
+
 ## Eight sites and an empty payment window
 
 At $B=0$ and $D_o=5$ one order can finance all seven other

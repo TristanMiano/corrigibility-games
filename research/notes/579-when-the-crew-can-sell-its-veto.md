@@ -50,6 +50,7 @@ keeping the old choice at a tie. All jobs, sale rights, attack
 options and implementation expenses must first be priced
 into those continuations. Transferability at this step
 alone cannot repair a sale the new holders would refuse.
+
 ## A specific right before connection
 
 Consider $0<t\le d_2$ and $J=P_s-P_c>0$ of 578. O can
