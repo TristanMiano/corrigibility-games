@@ -6,11 +6,11 @@
   "theory_share_min": 0.75,
   "accounting": "UTC observations at the boundaries of active work. Gaps excluded. Deduct overhead and boundary uncertainty in each segment. No credit for waits, preparation, publication, self-review of framing or handoff.",
   "credited_by_category": {
-    "theory": 13220,
-    "computation": 781,
+    "theory": 13463,
+    "computation": 804,
     "literature": 133
   },
-  "credited_seconds": 14134,
+  "credited_seconds": 14400,
   "segments": [
     {
       "start_utc": "2026-12-27T13:41:06Z",
@@ -5981,6 +5981,126 @@
       "category": "computation",
       "artifact": "test_r0013_durable.py",
       "work": "Verify the erasure threshold formula, repeatable weight, full investment and conditional purchase tests. Check strict disclosure either side of the cutoff and the actual expected product paid to the previous holder on the registered discoveries."
+    },
+    {
+      "start_utc": "2026-12-27T20:06:27Z",
+      "end_utc": "2026-12-27T20:07:01Z",
+      "wall_seconds": 34,
+      "excluded_seconds": 3,
+      "credited_seconds": 31,
+      "category": "theory",
+      "artifact": "785–787",
+      "work": "Join the unresolved service and exact retention result to competition for placements. Derive the supporting rate under either teacher, show which current holders can achieve that rate without a redundant change, and identify why a smooth initial population might fail to approach its copy yield."
+    },
+    {
+      "start_utc": "2026-12-27T20:07:04Z",
+      "end_utc": "2026-12-27T20:07:43Z",
+      "wall_seconds": 39,
+      "excluded_seconds": 4,
+      "credited_seconds": 35,
+      "category": "theory",
+      "artifact": "785",
+      "work": "Prove the exact rare-entry conclusion for the continuing lesson. Show that every efficient displacement can be chosen voluntarily by a corresponding birth pair, verify initial offer existence and determine when the competitive law must be a point mass."
+    },
+    {
+      "start_utc": "2026-12-27T20:07:49Z",
+      "end_utc": "2026-12-27T20:08:28Z",
+      "wall_seconds": 39,
+      "excluded_seconds": 4,
+      "credited_seconds": 35,
+      "category": "theory",
+      "artifact": "785–786",
+      "work": "Calculate the same selected standard in the two teaching examples and the disadvantage of the voluntarily paying founder. Prove global convergence of contributions, worker agreements and both inherited fields given supply of attainable near optimizers."
+    },
+    {
+      "start_utc": "2026-12-27T20:08:31Z",
+      "end_utc": "2026-12-27T20:09:18Z",
+      "wall_seconds": 47,
+      "excluded_seconds": 4,
+      "credited_seconds": 43,
+      "category": "theory",
+      "artifact": "786",
+      "work": "Prove the positive uniform loss from purely diffuse entry for both teaching requirements, using a lower bound on compulsory unilateral changes. Derive the exposed growth advantage for a missing entrant, verify the calibration number and identify an attainable paired commissioning rule."
+    },
+    {
+      "start_utc": "2026-12-27T20:09:31Z",
+      "end_utc": "2026-12-27T20:10:05Z",
+      "wall_seconds": 34,
+      "excluded_seconds": 4,
+      "credited_seconds": 30,
+      "category": "theory",
+      "artifact": "787",
+      "work": "Show that the paid installation optimum is locally constant around both founders under the fixed teaching requirements. Prove convergence from one pulse or persistent acquired transmission by tracking mass supplied to the exact optimum. Derive noncommuting population and transmission limits."
+    },
+    {
+      "start_utc": "2026-12-27T20:10:10Z",
+      "end_utc": "2026-12-27T20:10:30Z",
+      "wall_seconds": 20,
+      "excluded_seconds": 3,
+      "credited_seconds": 17,
+      "category": "computation",
+      "artifact": "test_r0013_durable.py",
+      "work": "Check both competitive price equations, exact rare growth and extra writes, mass balance after an acquired transmission, and eighteen perturbations of the two original preference pairs with strict tangent gaps."
+    },
+    {
+      "start_utc": "2026-12-27T20:10:33Z",
+      "end_utc": "2026-12-27T20:10:47Z",
+      "wall_seconds": 14,
+      "excluded_seconds": 3,
+      "credited_seconds": 11,
+      "category": "theory",
+      "artifact": "785–787",
+      "work": "Recheck population closure, Jensen and the exact seasonal count bound. Identify a path to convergence of the literal birth atom by controlling transfers to distinct pairs with the summed loss in normalized recording time."
+    },
+    {
+      "start_utc": "2026-12-27T20:12:16Z",
+      "end_utc": "2026-12-27T20:12:44Z",
+      "wall_seconds": 28,
+      "excluded_seconds": 4,
+      "credited_seconds": 24,
+      "category": "theory",
+      "artifact": "788",
+      "work": "Derive the uniform tangent loss and relative growth product estimates to distinguish weak concentration from fixation with continued transmission."
+    },
+    {
+      "start_utc": "2026-12-27T20:12:46Z",
+      "end_utc": "2026-12-27T20:13:04Z",
+      "wall_seconds": 18,
+      "excluded_seconds": 3,
+      "credited_seconds": 15,
+      "category": "theory",
+      "artifact": "787–788",
+      "work": "Prove the summability of new copies of different types using the first failure probability and a bounded recruitment weight. Iterate the measure domination with bounded convergence to establish exact fixation and qualify the weaker conclusion."
+    },
+    {
+      "start_utc": "2026-12-27T20:13:09Z",
+      "end_utc": "2026-12-27T20:13:26Z",
+      "wall_seconds": 17,
+      "excluded_seconds": 4,
+      "credited_seconds": 13,
+      "category": "theory",
+      "artifact": "788",
+      "work": "Check the uniform bounds from the frontier curvature and physical net output. Bound cumulative introductions and the number of generations with a specified deficit, and distinguish this finite test from exact fixation."
+    },
+    {
+      "start_utc": "2026-12-27T20:13:28Z",
+      "end_utc": "2026-12-27T20:13:37Z",
+      "wall_seconds": 9,
+      "excluded_seconds": 3,
+      "credited_seconds": 6,
+      "category": "computation",
+      "artifact": "test_r0013_durable.py",
+      "work": "Check the tangent loss identity and curvature, zero set and acquisition bounds on an exact rational grid, with and without an extra write."
+    },
+    {
+      "start_utc": "2026-12-27T20:13:39Z",
+      "end_utc": "2026-12-27T20:13:49Z",
+      "wall_seconds": 10,
+      "excluded_seconds": 4,
+      "credited_seconds": 6,
+      "category": "theory",
+      "artifact": "788",
+      "work": "Check the small-pulse limit and prove an explicit lower bound on the generation of half prevalence by iterating the largest recruit weight after a single pulse."
     }
   ],
   "excluded_windows": [

@@ -299,3 +299,78 @@ class RefusalRecords(unittest.TestCase):
         self.assertGreater(slope(F(".025")), slope(LOW)+F(".0005"))
         self.assertGreater(q(F(".025")), F(".40"))
         self.assertEqual(F(".0005")*F(".40"), F(".0002"))
+class LessonInheritance(unittest.TestCase):
+    def test_matched_markets(self):
+        omega, beta = F(".4"), F(".5")
+        x = q(LOW)
+        l = RHO+slope(LOW)
+        prod = F(".25")+RHO*x+flow(LOW)
+        arch = 1-omega*x
+        chi = omega*prod/(omega*prod+arch*l)
+        self.assertEqual(prod, F(".49496875"))
+        self.assertEqual(arch, F(".799"))
+        self.assertTrue(F(".348668") < chi < F(".348669"))
+        g = chi+(1-chi)*(arch-omega*(1-beta))/arch
+        self.assertTrue(F(".836963") < g < F(".836964"))
+        self.assertEqual((1-beta)*(1-q(0))*x/q(0), F(".07705"))
+        for j in range(62):
+            t = F(j, 1000)
+            other = F(".25")+RHO*q(t)+flow(t)
+            entrant = chi*other/prod+(1-chi)*(1-omega*q(t))/arch
+            if t == LOW:
+                self.assertEqual(entrant, 1)
+            else:
+                self.assertLess(entrant, 1)
+        # A population of payers creates no prepared births without
+        # acquired copying. When the first pulse is positive the
+        # continuing growth advantage uses just the recording slot.
+        for tau in (F(0), F(1, 10000), F(".5"), F(1)):
+            mean = arch-(1-tau)*omega*(1-beta)
+            old = chi+(1-chi)*(arch-omega*(1-beta))/mean
+            prepared = chi+(1-chi)*arch/mean
+            self.assertEqual(tau*prepared+(1-tau)*old, 1)
+            self.assertEqual(tau*prepared > tau, 0 < tau < 1)
+
+    def test_same_installed_pair_nearby(self):
+        alpha = q(LOW)
+        for dk in (-1, 0, 1):
+            k = LOW+F(dk, 10000)
+            for dn in (-1, 0, 1):
+                for high in (False, True):
+                    n = (F(".45") if high else LOW)+F(dn, 10000)
+                    self.assertLess(n-k, 5*I)
+                    if high:
+                        self.assertGreater((n-k+5*I)**2, (1-k)**2*8*I)
+                        z1, g1 = 0, n
+                    else:
+                        self.assertGreater(deriv(F(0), n, k), 0)
+                        z1, g1 = q(0), utility(F(0), n, k)
+                    free_x = (q(k)+z1)/2
+                    free_y = (utility(k, n, k)+g1)/2
+                    self.assertEqual(free_x < alpha, high)
+                    y = 1-LOW
+                    slope_here = deriv(LOW, n, k)/(y+4*A*alpha/y**2)
+                    self.assertEqual(slope_here < 0, high)
+                    offer = utility(LOW, n, k)+slope_here*(free_x-alpha)
+                    self.assertGreater(offer-free_y, FEE)
+def test_fixation_loss(self):
+        alpha = q(LOW)
+        x_star = F(".25")+RHO*alpha+flow(LOW)
+        omega, r0 = F(".4"), F(".5")
+        y_star, l = 1-omega*alpha, RHO+slope(LOW)
+        chi = omega*x_star/(omega*x_star+y_star*l)
+        curvature = F(".625")*A/F(".53")
+        for j in range(62):
+            t = F(j, 1000)
+            rate = q(t)
+            for extra in (F(0), r0*(1-q(0)), r0):
+                x = F(".25")+RHO*rate+flow(t)
+                y = 1-omega*(rate+extra)
+                loss = 1-chi*x/x_star-(1-chi)*y/y_star
+                raw = x_star-x+l*(rate-alpha)+l*extra
+                self.assertEqual(loss, chi*raw/x_star)
+                self.assertGreaterEqual(raw, curvature*(rate-alpha)**2+l*extra)
+                self.assertEqual(loss == 0, t == LOW and not extra)
+                if extra:
+                    bound = F("5.4")*x_star/(r0*(1-q(0))*chi*l)
+                    self.assertGreaterEqual(bound*loss, F("5.4"))
