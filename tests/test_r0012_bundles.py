@@ -182,3 +182,59 @@ class Compensation(unittest.TestCase):
                 best.append((q*max(0, price-3+effective), q, price))
             self.assertEqual(max(best)[2], goal)
         self.assertEqual(F("1.08")-F(".2")-F(".06")*F("2.88"), F(".7072"))
+
+
+class ReservedMarkets(unittest.TestCase):
+    def test_when_fallback_beats_a_license(self):
+        gross = 5-2+2+B[0]
+        outside = Q[0]*F("9.5")
+        self.assertEqual(gross-V[0], F("5.408"))
+        self.assertGreater(outside, gross-V[0])
+        self.assertEqual(outside+V[0], F("6.312"))
+
+    def test_all_imitation_choices_with_one_reserved(self):
+        probs = list(map(F, [".01", ".19", ".19", ".61"]))
+        for b2, expected in [(F("1.68"), F(".83135")), (F(5, 3), F(".8264"))]:
+            b = [B[0], b2]
+            v = [q*u for q, u in zip(Q, b)]
+            excess = 5+b2-9*Q[1]-v[1]
+            losing = excess/v[0]
+            due = 0
+            for p, actual in zip(probs, STATES):
+                payoffs = []
+                for report in STATES:
+                    z = v[0] if 1 in report else v[0]-excess
+                    rent = (v[1] if 1 in report else 0)+(z if 0 in report else 0)
+                    fee = sum(5+b[i] for i in report)-rent
+                    self.assertTrue(0 <= fee <= F("12.70"))
+                    gross = 0
+                    for i in range(2):
+                        u = b[i] if i in actual else 0
+                        if i in report:
+                            gross += max(5+u, Q[i]*(9+u))
+                        elif i == 1:
+                            gross += Q[i]*u  # Reserved return to E.
+                        else:
+                            gross += Q[i]*u*z/v[0]
+                    net = gross-fee
+                    payoffs.append(net)
+                    if actual == report:
+                        self.assertEqual(net, rent)
+                        due += p*(sum(b[i] for i in actual)-net)
+                truth = payoffs[STATES.index(actual)]
+                self.assertGreaterEqual(truth, v[1] if 1 in actual else 0)
+                self.assertEqual(truth, max(payoffs))
+            self.assertEqual(due, expected)
+            self.assertEqual(probs[0]*F("4.2")*losing, F(7, 20400) if excess else 0)
+
+    def test_four_rent_vertices(self):
+        s = F("6.36")
+        v, e = V[0], H[1]-V[1]
+        for a in [F(".01"), F(".04"), F(".15"), F(".2")]:
+            c0 = a*s/v - (F(".2")-a)
+            c1 = (F(".2")-a)*s/v - (F(".6")+a)
+            base = max(0, v*(c0+c1))
+            corners = [(0, 0), (0, e), (v-e, v), (v, v)]
+            gain = max(x*c0+y*c1 for x, y in corners)-base
+            self.assertEqual(gain, e*max(0, min(c1, -c0)))
+            self.assertEqual(gain, F(439, 1020000) if a == F(".01") else 0)

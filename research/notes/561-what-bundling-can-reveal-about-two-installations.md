@@ -49,10 +49,19 @@ $$
 $$
 Here $v_i$ denotes the value of selective use to R, distinct from
 the sites' gross job values in 532. Suppose K or Z operates the
-whole subset, with probabilities $t,1-t$. Then the upper envelope
+whole subset, with probabilities $t,1-t$. On a site with
+a reserved port R values fallback service even after declining
+the license. Include that use in the combined conditional return:
+$$
+ \widehat D_i=\begin{cases}
+ \max\{D_i,S_i+v_i\},&i\in P,\\
+ D_i,&i\notin P.
+ \end{cases}
+$$
+Then the upper envelope
 of current O payoffs from it is
 $$
- t\sum_i D_i+
+ t\sum_i \widehat D_i+
  \max_{0\le\alpha_i\le1}
  \left\{(1-t)\sum_i s_i\alpha_i-
  t\max\left(V_P,\sum_i v_i\alpha_i\right)\right\}. \tag{47}
@@ -67,16 +76,26 @@ service occurs with probability $q_i\alpha_i$. The operative K
 can copy the entire monetary strategy for at least $\sum v_i\alpha_i$
 and can walk away for $V_P$. Monetary R earns at least zero.
 Before deducting these rents the conditional totals for O and R
-are bounded by $\sum D_i$ on K and $\sum s_i\alpha_i$ on Z,
+are bounded by $\sum\widehat D_i$ on K and $\sum s_i\alpha_i$ on Z,
 by the same accounting as (43)–(45). In particular
 $D_i-S_i=q_i(\beta_i-\sigma_i)+\eta_i+
-(1-q_i)(\lambda_i-k_i)>0$. This proves the upper bound even
+(1-q_i)(\lambda_i-k_i)>0$. A selective sale by R even
+with the extra use term loses to pooling under $\lambda_i\ge k_i$,
+but selective service by E with its own cost saving can win.
+For example with site 1 of 560 at $\lambda_1=2$,
+$D_1=6.02$, whereas $S_1+v_1=5.70+.612=6.312$.
+At $t=1$ a refused port alone gives O $5.70$, higher
+than $D_1-v_1=5.408$. This proves the upper bound even
 for correlated allocations and successive messages imitable by K.
 For attainment put $U=\max\{V_P,\sum v_i\alpha_i\}$.
-Give a K entry with $w_i=\eta_i$ on every job and joint fee
-$\sum T_i-U$. With these tolls K pools on each tie, earning
-$U$. Z receives at most zero there since its gross returns
-are $T_i-v_i$ apiece and $U\le\sum v_i$. Give a Z entry
+Let $F\subseteq P$ be the jobs where $S_i+v_i>D_i$.
+Give a K entry returning these jobs to E and charging
+$w_i=\eta_i$ on all others, with joint fee
+$\sum_{i\notin F} T_i+\sum_{i\in F}v_i-U$. This is between
+zero and $\sum_i T_i$ since $v_i<T_i$ and $U\le\sum_i v_i$.
+With these tolls K pools on each R job and gets $U$ including
+its benefit from E. Z would earn $U-\sum_i v_i\le0$ on that
+entry since its R gross returns are $T_i-v_i$ apiece. Give a Z entry
 with the indicated marginal service probabilities. On a selected
 unreserved job offer the selective license with royalty $C_i$
 and zero fee. On a selected reserved job return the port to E.

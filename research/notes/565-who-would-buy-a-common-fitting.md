@@ -116,6 +116,34 @@ bound. Legacy pooling remains strictly worse than selective E
 at all these weights and cannot be an additional branch on a
 used port.
 
+For clarity, the claim for a monetary O extends to a
+positive R weight **below** the retail threshold on the
+second or first market. This matters for one-job plans
+with a spending cap in 567. At $\lambda=0$ selectivity
+strictly maximizes conditional joint return at every
+active job, since even the greatest $\eta_i$ is below
+$k_i=2$. On an active job use $s_i+v_i$ for the upper
+bound whether or not pooling is feasible. The downward
+inequalities of 562 still hold by copying a selective
+price. For both positive weights, $s_i/v_i=7/b_i>4$
+still gives $u_i>0$ and $c_i>\pi_{12}$ at independent
+fit. Relabel to put the smaller $v_i$ first and use
+(48) with the new conditional totals. It works for
+either sign of $L$. Its bound is attained using
+royalty $C_i$ on **every** awarded job, a full fee
+$h$ in the notation of 562 and the same sparse
+alternative. With common fit the imitation comparison
+in 561 works with those selective totals too, giving
+the full selective pair since $.2s_i>.8v_i$.
+With one positive weight, separate ports or one job
+assigned to E already, just apply that last comparison
+to the remaining informative job. A zero weight creates
+no additional type. Because the conditional bound is met
+without a single pool, a monetary O cannot intend a
+pooled job with positive probability in these optima.
+A revocable monetary R manager can also be bounded
+directly by the recall argument below.
+
 The new R can choose any of its menu actions even if it does
 not alter its preferences privately. Its actual installed entries
 all remain, whereas an unsealed revocable manager is subject to

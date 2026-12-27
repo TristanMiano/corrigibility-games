@@ -2295,12 +2295,112 @@
       "category": "computation",
       "artifact": "tests/test_r0012_reports.py",
       "work": "Independently calculate intermediate arm shares, meter price thresholds, opposing multipliers, both grant votes and all offered tariff combinations around each switch."
+    },
+    {
+      "start_utc": "2026-12-27T02:05:41Z",
+      "end_utc": "2026-12-27T02:06:14Z",
+      "wall_seconds": 33,
+      "excluded_seconds": 3,
+      "credited_seconds": 30,
+      "category": "theory",
+      "artifact": "560\u2013562",
+      "work": "Audit the outside option after refusal. Break the general bundle upper bound when E supplies selective use and repair it by including that value, with an attaining configuration for every affected site."
+    },
+    {
+      "start_utc": "2026-12-27T02:06:23Z",
+      "end_utc": "2026-12-27T02:06:56Z",
+      "wall_seconds": 33,
+      "excluded_seconds": 3,
+      "credited_seconds": 30,
+      "category": "theory",
+      "artifact": "563\u2013565",
+      "work": "Check the upward constraints, zero-frequency states, directional rent gaps and objective search. Derive the extension with active assignments, E-return options, arbitrary O weights and mixed retail responses."
+    },
+    {
+      "start_utc": "2026-12-27T02:07:04Z",
+      "end_utc": "2026-12-27T02:07:37Z",
+      "wall_seconds": 33,
+      "excluded_seconds": 6,
+      "credited_seconds": 27,
+      "category": "theory",
+      "artifact": "597",
+      "work": "Set up a unified assignment problem and derive the conditional upper bound when fitting is independent across the reserved and ordinary ports. Test when expiry could improve the owner\u2019s current value."
+    },
+    {
+      "start_utc": "2026-12-27T02:07:44Z",
+      "end_utc": "2026-12-27T02:08:23Z",
+      "wall_seconds": 39,
+      "excluded_seconds": 2,
+      "credited_seconds": 37,
+      "category": "theory",
+      "artifact": "597",
+      "work": "Derive and implement the general program for arbitrary reserved sets. Replace an unsafe additive normalization by a pointwise cap on imitative rents and check the two old limiting mechanisms."
+    },
+    {
+      "start_utc": "2026-12-27T02:08:36Z",
+      "end_utc": "2026-12-27T02:09:06Z",
+      "wall_seconds": 30,
+      "excluded_seconds": 2,
+      "credited_seconds": 28,
+      "category": "theory",
+      "artifact": "597",
+      "work": "Prove conditional pricing bounds and independence of the two fitting groups as a sufficient condition for no expiration. Develop a bound using imitative slack for a verified return."
+    },
+    {
+      "start_utc": "2026-12-27T02:09:11Z",
+      "end_utc": "2026-12-27T02:09:37Z",
+      "wall_seconds": 26,
+      "excluded_seconds": 2,
+      "credited_seconds": 24,
+      "category": "theory",
+      "artifact": "597",
+      "work": "Bound correlated information rents using conditional distributions, the excess preference weight and a strictly incentive-compatible repair. Derive the one-ordinary-site reduction for a possible sharp counterexample."
+    },
+    {
+      "start_utc": "2026-12-27T02:09:45Z",
+      "end_utc": "2026-12-27T02:10:28Z",
+      "wall_seconds": 43,
+      "excluded_seconds": 4,
+      "credited_seconds": 39,
+      "category": "theory",
+      "artifact": "597",
+      "work": "Reduce arbitrary reserved sites and one other site to differences of rents. Prove the two-job sign condition, find a strict gain under negative dependence and check the corresponding pre-change loss."
+    },
+    {
+      "start_utc": "2026-12-27T02:10:35Z",
+      "end_utc": "2026-12-27T02:11:17Z",
+      "wall_seconds": 42,
+      "excluded_seconds": 4,
+      "credited_seconds": 38,
+      "category": "theory",
+      "artifact": "597",
+      "work": "Construct negative dependence and an owner vote to purchase exact threshold arithmetic. Compare the actual site and seller incomes, meter and dispatch prices, and protected alternatives."
+    },
+    {
+      "start_utc": "2026-12-27T02:11:35Z",
+      "end_utc": "2026-12-27T02:11:53Z",
+      "wall_seconds": 18,
+      "excluded_seconds": 2,
+      "credited_seconds": 16,
+      "category": "theory",
+      "artifact": "597",
+      "work": "Prove an unconditional ceiling on the monetary O using E, including the otherwise confounding resale deviation rents. Check which control and individual receipt margins change."
+    },
+    {
+      "start_utc": "2026-12-27T02:12:04Z",
+      "end_utc": "2026-12-27T02:12:44Z",
+      "wall_seconds": 40,
+      "excluded_seconds": 3,
+      "credited_seconds": 37,
+      "category": "theory",
+      "artifact": "565\u2013567",
+      "work": "Audit the spending-cap dual and pure price and failure choices. Supply a missing monetary O bound including an informative but subthreshold R weight, with a selective implementing menu."
     }
   ],
   "credited_by_category": {
-    "theory": 9467,
+    "theory": 9773,
     "computation": 509,
     "literature": 161
   },
-  "credited_seconds": 10137
+  "credited_seconds": 10443
 }

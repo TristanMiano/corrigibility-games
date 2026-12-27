@@ -374,6 +374,8 @@ of 9.50 each site pays 0.20 to reduce its bill by 0.27. At 9.99
 the same technology would leave both bills unchanged and nobody
 would pay to install it. [An unused backup](../notes/594-how-an-unused-stream-changes-retention.md)
 
+If only one site can turn to a second supplier, the owner can use the processor’s willingness to buy one license to price the other job. The owner can exploit that information by occasionally withholding the unprotected job. In the two-site example the original owner pays 0.0002 to set a more precise weight and preserve those opportunities. It refuses at 0.0005. [The value of precision](../notes/597-which-licensed-jobs-get-a-second-slot.md)
+
 ## Scope and review
 
 The [aim-preservation self-review](../runs/r0012.md) identified a risk
