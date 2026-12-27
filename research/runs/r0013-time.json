@@ -6,11 +6,11 @@
   "theory_share_min": 0.75,
   "accounting": "UTC observations at the boundaries of active work. Gaps excluded. Deduct overhead and boundary uncertainty in each segment. No credit for waits, preparation, publication, self-review of framing or handoff.",
   "credited_by_category": {
-    "theory": 2443,
-    "computation": 146,
+    "theory": 2802,
+    "computation": 171,
     "literature": 0
   },
-  "credited_seconds": 2589,
+  "credited_seconds": 2973,
   "segments": [
     {
       "start_utc": "2026-12-27T13:41:06Z",
@@ -651,6 +651,126 @@
       "category": "computation",
       "artifact": "tests/test_r0013_successors.py",
       "work": "Independently compute active utility by discounted first and subsequent event counts. Test chosen thresholds against a rational grid of alternative rates, both retention cases, ordinary cutoff and mandate/guard decisions across later charges."
+    },
+    {
+      "start_utc": "2026-12-27T14:43:45Z",
+      "end_utc": "2026-12-27T14:44:13Z",
+      "wall_seconds": 28,
+      "excluded_seconds": 4,
+      "credited_seconds": 24,
+      "category": "theory",
+      "artifact": "635 (feasibility analysis)",
+      "work": "Check unbound and mixed delivery after teaching, derive the output frontier per unit of worker release, and locate when caring less than the opportunity cost fails to attract the teacher. Set the information, veto and role of persistent interests."
+    },
+    {
+      "start_utc": "2026-12-27T14:44:18Z",
+      "end_utc": "2026-12-27T14:45:22Z",
+      "wall_seconds": 64,
+      "excluded_seconds": 4,
+      "credited_seconds": 60,
+      "category": "theory",
+      "artifact": "635",
+      "work": "Formalize the two investment dates, service-only utility, divisible technology and unmatched service cost. Prove (71) over arbitrary split and lottery proposals and (72) for the active student, original student and teacher."
+    },
+    {
+      "start_utc": "2026-12-27T14:45:26Z",
+      "end_utc": "2026-12-27T14:45:51Z",
+      "wall_seconds": 25,
+      "excluded_seconds": 4,
+      "credited_seconds": 21,
+      "category": "theory",
+      "artifact": "635",
+      "work": "Build an interruptible three-agent physical realization with incompatible service, separate work paths, consumption and line loss, and verify the attack and withdrawal comparisons even for the displaced teacher."
+    },
+    {
+      "start_utc": "2026-12-27T14:46:30Z",
+      "end_utc": "2026-12-27T14:47:10Z",
+      "wall_seconds": 40,
+      "excluded_seconds": 4,
+      "credited_seconds": 36,
+      "category": "theory",
+      "artifact": "636",
+      "work": "Prove the two investor threshold reduction and marginal test (73)–(75). Bound the derivative over a survey parameter region. Compute common terminal weights chosen from opposite directions, and verify a strict teacher comparison on the discrete weight grid."
+    },
+    {
+      "start_utc": "2026-12-27T14:47:14Z",
+      "end_utc": "2026-12-27T14:48:07Z",
+      "wall_seconds": 53,
+      "excluded_seconds": 4,
+      "credited_seconds": 49,
+      "category": "theory",
+      "artifact": "637–638 (derivation)",
+      "work": "Derive sharp physical bound with the two investments and line congestion, solve its piecewise optimum with hidden effort and an allocation attaining the bound. Derive stricter search-incentive constraint and a second-best response under commercial effort plus an outcome-based service schedule."
+    },
+    {
+      "start_utc": "2026-12-27T14:48:10Z",
+      "end_utc": "2026-12-27T14:48:31Z",
+      "wall_seconds": 21,
+      "excluded_seconds": 4,
+      "credited_seconds": 17,
+      "category": "theory",
+      "artifact": "637–638 (boundary)",
+      "work": "Locate the exact intersection and the change in attainability as worker proposer power varies. Prove when the conditional standard can reach the physical upper bound, and check numerical brackets for survey effort, value and extra assignment cost."
+    },
+    {
+      "start_utc": "2026-12-27T14:48:35Z",
+      "end_utc": "2026-12-27T14:49:25Z",
+      "wall_seconds": 50,
+      "excluded_seconds": 4,
+      "credited_seconds": 46,
+      "category": "theory",
+      "artifact": "637",
+      "work": "Derive a capacity-constrained bound over variable and randomized releases, prove aggregation across ex ante orders, and optimize the attained manager payoff (76)–(79) when a simple fixed reserve loses search."
+    },
+    {
+      "start_utc": "2026-12-27T14:49:29Z",
+      "end_utc": "2026-12-27T14:49:43Z",
+      "wall_seconds": 14,
+      "excluded_seconds": 4,
+      "credited_seconds": 10,
+      "category": "theory",
+      "artifact": "638 (scope test)",
+      "work": "Check the proposal-revenue inequality with zero-surplus selection and contingent delivery. Identify a serious stronger design that recognizes who proposes and can reassign service toward worker offer dates."
+    },
+    {
+      "start_utc": "2026-12-27T14:49:48Z",
+      "end_utc": "2026-12-27T14:50:18Z",
+      "wall_seconds": 30,
+      "excluded_seconds": 5,
+      "credited_seconds": 25,
+      "category": "theory",
+      "artifact": "639 (derivation)",
+      "work": "Solve the two-role diversion problem using conditional moment bounds, a minimum volume on worker offers and a strictly concave reallocation cost. Find a uniquely implementing interior optimum and numerical derivative brackets."
+    },
+    {
+      "start_utc": "2026-12-27T14:50:20Z",
+      "end_utc": "2026-12-27T14:50:56Z",
+      "wall_seconds": 36,
+      "excluded_seconds": 4,
+      "credited_seconds": 32,
+      "category": "theory",
+      "artifact": "638",
+      "work": "Prove the proposer-power cutoff (80)–(82) against the full ordinary order, construct attaining conditional service weights, and solve the constrained schedule and its achieved effort and original payoffs (83)."
+    },
+    {
+      "start_utc": "2026-12-27T14:51:00Z",
+      "end_utc": "2026-12-27T14:51:44Z",
+      "wall_seconds": 44,
+      "excluded_seconds": 5,
+      "credited_seconds": 39,
+      "category": "theory",
+      "artifact": "639",
+      "work": "Prove and attain the role-dependent joint volume bound (84)–(85), verify strict concavity and numerical derivative signs, and price the ordinary-alternative crossing under identical productive and search resources."
+    },
+    {
+      "start_utc": "2026-12-27T14:51:50Z",
+      "end_utc": "2026-12-27T14:52:19Z",
+      "wall_seconds": 29,
+      "excluded_seconds": 4,
+      "credited_seconds": 25,
+      "category": "computation",
+      "artifact": "tests/test_r0013_teacher.py",
+      "work": "Verify the original student's opposite-direction choices, search and service volumes. Build rational enclosures for the role-dependent optimizer, including square roots, derivative signs and order/goal crossings."
     }
   ]
 }
