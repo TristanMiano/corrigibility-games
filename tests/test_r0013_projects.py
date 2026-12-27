@@ -94,8 +94,14 @@ class Demand(unittest.TestCase):
         self.assertEqual(F(".4325")/2-F(".15")/2-F(".01375"), z)
         self.assertGreater(F(".4325")+F(".15"), 4*z)
         self.assertEqual(z*F(2, 3), F(".085"))
-        self.assertGreater(F(".085"), F(".0825"))
-        self.assertLess(F(".07"), F(".07125"))
+        def near(t):
+            # Full near route after scaling both probabilities and costs.
+            return (F(".5")*(F(".5")-t)-F(".01")+F(".0005")/2)/2
+
+        self.assertEqual(near(F(".15")), F(".082625"))
+        self.assertGreater(F(".085"), near(F(".15")))
+        self.assertLess(F(".07"), near(F(".195")))
+        self.assertGreater(near(F(".405")), 0)
         self.assertEqual(F(".5825")-F(".4")-F(".01"), F(".1725"))
         self.assertEqual(F(".4325")-F(".15"), F(".2825"))
 

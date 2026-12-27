@@ -63,7 +63,8 @@ by monotonicity of the expected
 positive surplus. Below .15 this
 one gives full coverage. At .15
 it earns .085, strictly more than
-the near route's .0825. The lead
+the full near route's $.0825+D/4=.082625$
+including its intensity discount. The lead
 is even greater below .15 because
 the local worker return has slope
 $-.5$ there against $-.25$.
@@ -71,9 +72,9 @@ From .195 onward the first
 instrument wins whenever positive
 worker gains are available. At
 .195 one has $z=.105$,
-$W_L=(2/3)zy<.07<.07125$.
+$W_L=(2/3)zy<.07<.07125+D/4$.
 At .405 the near route alone
-still yields .01875 before using
+still yields $.01875+D/4$ before using
 the optimal remote choice. The
 local gain is convex between
 these points, being the supremum

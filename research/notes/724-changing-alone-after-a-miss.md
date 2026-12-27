@@ -189,9 +189,15 @@ wants to keep at the opening.
 At a failure it strictly wants
 a change below the upper endpoint,
 and can keep at that endpoint.
-The two endpoints alone give
-distinct continuing maximizers
-even on the smaller menu. A
+The full triangle gives both endpoints.
+On the smaller menu use the $z=0$
+endpoint and the **diagonal** target
+$z=w=s+\lambda sQ_*$ instead.
+At the latter, $V=a(s)/(1-\beta)$,
+keeping wins on a miss by $s$, and
+the opening comparison is unchanged.
+These are distinct continuing maximizers
+since $s>0$. A
 solitary change is therefore
 feasible by choosing a different
 target. On a sale any such target

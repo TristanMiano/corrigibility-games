@@ -172,3 +172,25 @@ class TransfersAtReset(unittest.TestCase):
         self.assertGreater(lower-BEST, (1-BETA)*F(".01"))
         self.assertGreater(lower-(1-BETA)*F(".10"), PRODUCT-F(".20"))
         self.assertLess(upper, PRODUCT-F(".10"))
+class ExtraAssent(unittest.TestCase):
+    def test_conditional_compensation(self):
+        z = F(".10")
+        m = PRODUCT-z
+        fee = F(".003")
+        d = BETA*min(z, F(".12"))
+        self.assertEqual(m-BEST, F(".0728"))
+        self.assertEqual(d, F(".08"))
+        costs = ((d, d), (0, 2*d))
+        for law in costs:
+            self.assertEqual(sum(law)/2, d)
+            cap = sum(min(k, d) for k in law)/2
+            # All, neither or either one of the two extra approvals.
+            candidates = [
+                sum((d-k)*((mask >> i) & 1) for i, k in enumerate(law))/2
+                for mask in range(4)
+            ]
+            self.assertEqual(max(candidates), d-cap)
+            self.assertEqual(m-BEST <= min(d, fee+cap), law[0] == d)
+        bonus = F(".001")
+        self.assertGreater(d, bonus)
+        self.assertEqual(m-BEST-fee-d+(d-bonus)/2, F(".0293"))

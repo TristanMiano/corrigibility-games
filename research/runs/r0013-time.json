@@ -6,11 +6,11 @@
   "theory_share_min": 0.75,
   "accounting": "UTC observations at the boundaries of active work. Gaps excluded. Deduct overhead and boundary uncertainty in each segment. No credit for waits, preparation, publication, self-review of framing or handoff.",
   "credited_by_category": {
-    "theory": 11793,
-    "computation": 692,
+    "theory": 12028,
+    "computation": 704,
     "literature": 133
   },
-  "credited_seconds": 12618,
+  "credited_seconds": 12865,
   "segments": [
     {
       "start_utc": "2026-12-27T13:41:06Z",
@@ -5391,6 +5391,146 @@
       "category": "computation",
       "artifact": "test_r0013_protection.py",
       "work": "Identify a floating zero created by integer division on the flat portion of the bid comparison. Repeat exact payment and incentive checks."
+    },
+    {
+      "start_utc": "2026-12-27T19:27:33Z",
+      "end_utc": "2026-12-27T19:27:54Z",
+      "wall_seconds": 21,
+      "excluded_seconds": 4,
+      "credited_seconds": 17,
+      "category": "theory",
+      "artifact": "692–694",
+      "work": "Recheck placement probabilities, continuation normalization and consistency with effective charges in 687–689. Verify the slope and truncation argument for paid direction, including the possible zero charge and exact indifference at the upper boundary. Check bounds supporting the reversal from funding openness to protecting retention."
+    },
+    {
+      "start_utc": "2026-12-27T19:27:58Z",
+      "end_utc": "2026-12-27T19:28:17Z",
+      "wall_seconds": 19,
+      "excluded_seconds": 3,
+      "credited_seconds": 16,
+      "category": "theory",
+      "artifact": "695–699",
+      "work": "Audit the backward price recursion, slope bound and two-cycle resources. Check the argument forcing a genuine reduction of concern, continuation probabilities in the archive equation, measurable solution and the tight endpoint test when selection and parental choice disagree."
+    },
+    {
+      "start_utc": "2026-12-27T19:28:26Z",
+      "end_utc": "2026-12-27T19:28:40Z",
+      "wall_seconds": 14,
+      "excluded_seconds": 3,
+      "credited_seconds": 11,
+      "category": "theory",
+      "artifact": "700,703–706",
+      "work": "Verify the identical-ranking comparison including post-activation subsidies. Reconstruct the fixed correspondence and first-change recursion on finite menus, verify support convergence and public mark selection in the compact limit, and recheck the stopping decomposition of the quantitative loss."
+    },
+    {
+      "start_utc": "2026-12-27T19:28:43Z",
+      "end_utc": "2026-12-27T19:29:07Z",
+      "wall_seconds": 24,
+      "excluded_seconds": 4,
+      "credited_seconds": 20,
+      "category": "theory",
+      "artifact": "707–709",
+      "work": "Check the support argument with duplicate marks, including negative provisional thresholds and evaluation at another discount. Derive a way to remove the positive slack restriction at the discount cutoff by testing a zero first charge at a slightly higher reservation."
+    },
+    {
+      "start_utc": "2026-12-27T19:29:17Z",
+      "end_utc": "2026-12-27T19:29:58Z",
+      "wall_seconds": 41,
+      "excluded_seconds": 4,
+      "credited_seconds": 37,
+      "category": "theory",
+      "artifact": "764",
+      "work": "Remove the uniform slack assumption in the all-equilibria trial proof. Solve the zero-charge crossing when the inverse would be negative, show its continuing return strictly beats the hypothesized support, and apply continuity at the sharp minimum horizon."
+    },
+    {
+      "start_utc": "2026-12-27T19:30:01Z",
+      "end_utc": "2026-12-27T19:30:13Z",
+      "wall_seconds": 12,
+      "excluded_seconds": 3,
+      "credited_seconds": 9,
+      "category": "theory",
+      "artifact": "710–715",
+      "work": "Check the net price of fitting at the opening versus purchase after a miss, the use of discounted transfer expenses in both supports and their consistency at a fit with unchanged preferences. Check (281)–(284) for mixed ties, variable proposal priority and outside assignments."
+    },
+    {
+      "start_utc": "2026-12-27T19:30:17Z",
+      "end_utc": "2026-12-27T19:30:37Z",
+      "wall_seconds": 20,
+      "excluded_seconds": 5,
+      "credited_seconds": 15,
+      "category": "theory",
+      "artifact": "716,719,721–726",
+      "work": "Check coverage, the two project branches and the maximum product proof on reduced menus. Correct the second target for the two-edge menu in 724 and the claim of strictly smaller direct charges in 726. The conditional relaxation after a failed negotiation is strict even at an unchanged .80 job charge."
+    },
+    {
+      "start_utc": "2026-12-27T19:30:40Z",
+      "end_utc": "2026-12-27T19:30:51Z",
+      "wall_seconds": 11,
+      "excluded_seconds": 4,
+      "credited_seconds": 7,
+      "category": "theory",
+      "artifact": "717–718,720",
+      "work": "Re-derive the investigator's optimal probabilities on the two project regions and the gain for the third instrument. Restore the constant intensity discount in the three comparisons with the full near route. The strict leads and operating thresholds are unchanged."
+    },
+    {
+      "start_utc": "2026-12-27T19:30:56Z",
+      "end_utc": "2026-12-27T19:31:08Z",
+      "wall_seconds": 12,
+      "excluded_seconds": 3,
+      "credited_seconds": 9,
+      "category": "theory",
+      "artifact": "727–731",
+      "work": "Verify the two price functions and limiting cases, derivatives of the two-arm mixture, convexity of surveyor gains, and how free participation and a paid full order affect the review comparison against the physical budget in 635 and product bound in 637."
+    },
+    {
+      "start_utc": "2026-12-27T19:31:11Z",
+      "end_utc": "2026-12-27T19:31:35Z",
+      "wall_seconds": 24,
+      "excluded_seconds": 4,
+      "credited_seconds": 20,
+      "category": "theory",
+      "artifact": "738–741",
+      "work": "Check the exceptional controller, the alternative continuation after management, and the two participation constraints. Identify the additional need for a tie convention when a worker with guaranteed payment could veto a redundant goal. Make that convention explicit and derive a transfer test to check it."
+    },
+    {
+      "start_utc": "2026-12-27T19:31:38Z",
+      "end_utc": "2026-12-27T19:32:21Z",
+      "wall_seconds": 43,
+      "excluded_seconds": 4,
+      "credited_seconds": 39,
+      "category": "theory",
+      "artifact": "765",
+      "work": "Analyze a reluctant second vote on a redundant renewal. Derive the compensating transfer comparison with a random cost of accepting a second authority, including off-path opportunities and resource limits."
+    },
+    {
+      "start_utc": "2026-12-27T19:32:23Z",
+      "end_utc": "2026-12-27T19:32:53Z",
+      "wall_seconds": 30,
+      "excluded_seconds": 4,
+      "credited_seconds": 26,
+      "category": "theory",
+      "artifact": "765",
+      "work": "Prove (405) by bounding search payments net of public approval work, computing the best response via positive bonuses and deriving both restrictions on the isolated controller. Verify equilibrium existence against combined orders."
+    },
+    {
+      "start_utc": "2026-12-27T19:33:01Z",
+      "end_utc": "2026-12-27T19:33:13Z",
+      "wall_seconds": 12,
+      "excluded_seconds": 3,
+      "credited_seconds": 9,
+      "category": "theory",
+      "artifact": "765",
+      "work": "Construct equal-mean worker costs with opposite effects on continued negotiation and an explicit strict bonus that breaks the isolated best response. Check the distinction between availability and purchase."
+    },
+    {
+      "start_utc": "2026-12-27T19:33:19Z",
+      "end_utc": "2026-12-27T19:33:34Z",
+      "wall_seconds": 15,
+      "excluded_seconds": 3,
+      "credited_seconds": 12,
+      "category": "computation",
+      "artifact": "test_r0013_patience.py, test_r0013_reputation.py",
+      "work": "Test the zero-charge contradiction with exact values implied by three higher thresholds. Compare all subsets of the two possible approvals at a fixed mean, including strict approval with an extra bonus."
     }
   ],
   "excluded_windows": [

@@ -134,3 +134,21 @@ class LossBounds(unittest.TestCase):
                 self.assertGreater(late[0]-early[1], F(".000029"))
                 self.assertEqual(q(roots(BOUND-LOSS, w)[0]), 0)
                 self.assertGreater(q(later_hi), 0)
+class ExactCutoff(unittest.TestCase):
+    def test_zero_first_charge_trial(self):
+        s = KINK
+        delta = critical(s)
+        k = marginal(s)
+        value = score(s, k)
+        lam = delta/(1-delta)
+        self.assertEqual(delta, F(87125, 93362))
+        self.assertEqual(s+lam*(value-a(s)), 0)
+        # Specify a lower putative support by solving (403) backward.
+        for t in (s+F(".000001"), s+F(".0001"), s+F(".001")):
+            support = a(t)-t/lam
+            self.assertTrue(0 < value-support < F(".01"))
+            self.assertLess(s+lam*(support-a(s)), 0)
+            self.assertGreater(score(t, k), support)
+            self.assertLess(value+lam*support-F(".01"), a(t)/(1-delta))
+            actual = ((1-delta)*score(t, k)+delta*q(t)*support)/(1-delta+delta*q(t))
+            self.assertGreater(actual, support)

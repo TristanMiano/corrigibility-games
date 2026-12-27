@@ -176,10 +176,14 @@ whenever $F<2.58$ and declines
 for $F>2.58$, for fees feasible
 out of initial reserves. At
 $.10$ the purchase is strict.
-It then lowers its first charge
-from .80 and in particular
+The first charge on agreements
+can fall as low as .698 or stay
+at .80. Both are feasible by the
+two-target construction of 725.
+In every case the owner strictly
 **relaxes** its conditional
-resistance on a miss. Its
+resistance on a miss, from .80
+to at most .102. Its
 effective job reservation
 **rises** from .08 to .598.
 Survey and joint changes in

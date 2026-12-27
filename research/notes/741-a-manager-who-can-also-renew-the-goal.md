@@ -55,7 +55,14 @@ offered the manager's full-effort
 rule with its receipt secured on
 a released design, even if the
 joint change is declined. Both
-can assent on ties. No new bid
+can assent on ties. For the combined
+service give the owner the choice of
+which new goal to propose and take
+worker assent on an unchanged secured
+receipt. This is an implementation
+convention even off the proposed path.
+We test it separately in [765](765-who-will-accept-a-redundant-goal.md).
+No new bid
 right to change the manager's
 terms is provided. The commitment
 must hold through settlement.
