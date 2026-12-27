@@ -6,11 +6,11 @@
   "theory_share_min": 0.75,
   "accounting": "UTC observations at the boundaries of active work. Gaps excluded. Deduct overhead and boundary uncertainty in each segment. No credit for waits, preparation, publication, self-review of framing or handoff.",
   "credited_by_category": {
-    "theory": 7053,
-    "computation": 396,
-    "literature": 91
+    "theory": 7752,
+    "computation": 437,
+    "literature": 102
   },
-  "credited_seconds": 7540,
+  "credited_seconds": 8291,
   "segments": [
     {
       "start_utc": "2026-12-27T13:41:06Z",
@@ -2381,6 +2381,326 @@
       "category": "computation",
       "artifact": "tests/test_r0013_parents.py",
       "work": "Test changes before retirement, the tails and mean identity, and certify numerical signs in the career and price derivative arguments using rational expressions."
+    },
+    {
+      "start_utc": "2026-12-27T17:01:24Z",
+      "end_utc": "2026-12-27T17:02:21Z",
+      "wall_seconds": 57,
+      "excluded_seconds": 4,
+      "credited_seconds": 53,
+      "category": "theory",
+      "artifact": "692",
+      "work": "Analyze how an endogenous preference for children's careers feeds back on prices. Compare per-read choices to early binding, derive the possibility of an interior willingness purchase through declining marginal career returns, and specify the new placement action."
+    },
+    {
+      "start_utc": "2026-12-27T17:02:26Z",
+      "end_utc": "2026-12-27T17:03:13Z",
+      "wall_seconds": 47,
+      "excluded_seconds": 3,
+      "credited_seconds": 44,
+      "category": "theory",
+      "artifact": "692",
+      "work": "Choose a bounded recruitment implementation and separate operating records from retirement costs. Analyze high versus low direct placement valuation, the potential feedback through pressure on effort and a reverse recording interest."
+    },
+    {
+      "start_utc": "2026-12-27T17:03:15Z",
+      "end_utc": "2026-12-27T17:03:26Z",
+      "wall_seconds": 11,
+      "excluded_seconds": 3,
+      "credited_seconds": 8,
+      "category": "theory",
+      "artifact": "692",
+      "work": "Specify the parent and child evaluations without recursive welfare and test physical interference and post-award rewrites against the free default."
+    },
+    {
+      "start_utc": "2026-12-27T17:03:30Z",
+      "end_utc": "2026-12-27T17:03:53Z",
+      "wall_seconds": 23,
+      "excluded_seconds": 3,
+      "credited_seconds": 20,
+      "category": "theory",
+      "artifact": "692",
+      "work": "Bound the attainable child outcome for all parental rates including those below the child's effective minimum, prove the payment condition, and verify consistency of every pre-retirement evaluation."
+    },
+    {
+      "start_utc": "2026-12-27T17:03:58Z",
+      "end_utc": "2026-12-27T17:04:25Z",
+      "wall_seconds": 27,
+      "excluded_seconds": 3,
+      "credited_seconds": 24,
+      "category": "theory",
+      "artifact": "693",
+      "work": "Develop the population consistency condition for choices of transmission under endogenous service gains. Compute candidate fee boundaries and interior and reversal examples. Check for free end changes at zero parental penalty."
+    },
+    {
+      "start_utc": "2026-12-27T17:04:29Z",
+      "end_utc": "2026-12-27T17:04:51Z",
+      "wall_seconds": 22,
+      "excluded_seconds": 3,
+      "credited_seconds": 19,
+      "category": "theory",
+      "artifact": "693",
+      "work": "Prove all, none and mixed installation regions, including the flat threshold at the upper purchase price. Check price consistency, upper equipment ceiling and exact reproduction of the stationary choices."
+    },
+    {
+      "start_utc": "2026-12-27T17:04:54Z",
+      "end_utc": "2026-12-27T17:05:15Z",
+      "wall_seconds": 21,
+      "excluded_seconds": 3,
+      "credited_seconds": 18,
+      "category": "theory",
+      "artifact": "694",
+      "work": "Derive the numerical placement gap and check that the child raw pairs have a reproductive disadvantage under automatic transmission. Construct reverse default with a recording interest and locate its score maximum."
+    },
+    {
+      "start_utc": "2026-12-27T17:05:29Z",
+      "end_utc": "2026-12-27T17:05:40Z",
+      "wall_seconds": 11,
+      "excluded_seconds": 3,
+      "credited_seconds": 8,
+      "category": "theory",
+      "artifact": "694",
+      "work": "Prove the default child strictly pays at opening and derive the exact price for paid parental restraint, including its consistency under every resulting mix."
+    },
+    {
+      "start_utc": "2026-12-27T17:05:44Z",
+      "end_utc": "2026-12-27T17:06:21Z",
+      "wall_seconds": 37,
+      "excluded_seconds": 3,
+      "credited_seconds": 34,
+      "category": "theory",
+      "artifact": "694",
+      "work": "Construct a default without paid child editing such that a productivity-only parent buys strictly more resistance while preserving repeated change. Bound the initial reservation, adoption gap and consistency against alternative raw states."
+    },
+    {
+      "start_utc": "2026-12-27T17:06:25Z",
+      "end_utc": "2026-12-27T17:06:45Z",
+      "wall_seconds": 20,
+      "excluded_seconds": 3,
+      "credited_seconds": 17,
+      "category": "theory",
+      "artifact": "695",
+      "work": "Formulate the intergenerational consistency equations at distinct prices, derive derivative estimates for a strict contraction and separate ambiguity in a plateau from ambiguity in child value."
+    },
+    {
+      "start_utc": "2026-12-27T17:06:49Z",
+      "end_utc": "2026-12-27T17:07:24Z",
+      "wall_seconds": 35,
+      "excluded_seconds": 4,
+      "credited_seconds": 31,
+      "category": "theory",
+      "artifact": "695",
+      "work": "Prove the backward value map is single-valued even at an indeterminate mix. Bound its slope and construct and bracket a large-weight case admitting two different values with alternating generations."
+    },
+    {
+      "start_utc": "2026-12-27T17:07:26Z",
+      "end_utc": "2026-12-27T17:07:51Z",
+      "wall_seconds": 25,
+      "excluded_seconds": 3,
+      "credited_seconds": 22,
+      "category": "theory",
+      "artifact": "695",
+      "work": "Prove uniqueness of the entire bounded trajectory at small direct child weights. Construct a consistent cycle for higher weights including common retirement resources, actual placement decisions and a second stationary solution."
+    },
+    {
+      "start_utc": "2026-12-27T17:08:11Z",
+      "end_utc": "2026-12-27T17:08:59Z",
+      "wall_seconds": 48,
+      "excluded_seconds": 4,
+      "credited_seconds": 44,
+      "category": "theory",
+      "artifact": "696",
+      "work": "Analyze deliberate modification of the value of descendants. Establish attainability with a zero-weight continuation and derive a necessary upper weight for the holder actually operating on the best continuation, with a distinct first-change cutoff."
+    },
+    {
+      "start_utc": "2026-12-27T17:09:03Z",
+      "end_utc": "2026-12-27T17:09:36Z",
+      "wall_seconds": 33,
+      "excluded_seconds": 3,
+      "credited_seconds": 30,
+      "category": "theory",
+      "artifact": "696",
+      "work": "Prove necessity of lowering the placement weight independently of the raw charges and sufficiency for every attainable weight under the cutoff. Derive the exact first-change boundary and calculate candidate invasion prices via the lifetime formula."
+    },
+    {
+      "start_utc": "2026-12-27T17:09:38Z",
+      "end_utc": "2026-12-27T17:10:00Z",
+      "wall_seconds": 22,
+      "excluded_seconds": 3,
+      "credited_seconds": 19,
+      "category": "theory",
+      "artifact": "696",
+      "work": "Establish the comparison to immutable parental concern and the exact invasion cutoff using the first holder's effective score. Construct high and low growth prices with a common available menu and identical operating choices."
+    },
+    {
+      "start_utc": "2026-12-27T17:10:05Z",
+      "end_utc": "2026-12-27T17:10:25Z",
+      "wall_seconds": 20,
+      "excluded_seconds": 3,
+      "credited_seconds": 17,
+      "category": "computation",
+      "artifact": "tests/test_r0013_parents.py",
+      "work": "Build the rational placement-price residual, compare under both defaults and check both values of the intergenerational cycle along with horizon and physical bounds."
+    },
+    {
+      "start_utc": "2026-12-27T17:10:28Z",
+      "end_utc": "2026-12-27T17:10:39Z",
+      "wall_seconds": 11,
+      "excluded_seconds": 3,
+      "credited_seconds": 8,
+      "category": "computation",
+      "artifact": "tests/test_r0013_parents.py",
+      "work": "Bracket first acceptance and loss of interest in descendants and cross-check the population comparison using actual product and actual changes at the two calibrated price systems."
+    },
+    {
+      "start_utc": "2026-12-27T17:11:06Z",
+      "end_utc": "2026-12-27T17:11:55Z",
+      "wall_seconds": 49,
+      "excluded_seconds": 3,
+      "credited_seconds": 46,
+      "category": "theory",
+      "artifact": "697",
+      "work": "Formulate free archive transmission and derive a constrained competitive frontier with a minimum product score. Analyze credibility of an archival response when the child can reprogram, including multivalued career responses."
+    },
+    {
+      "start_utc": "2026-12-27T17:11:59Z",
+      "end_utc": "2026-12-27T17:12:31Z",
+      "wall_seconds": 32,
+      "excluded_seconds": 3,
+      "credited_seconds": 29,
+      "category": "theory",
+      "artifact": "697",
+      "work": "Establish self-consistency of the maximum archive and characterize all needed policy mixtures for arbitrary raw birth pairs. Derive the product equation through two career switches, verifying worker indifference at instrument ties."
+    },
+    {
+      "start_utc": "2026-12-27T17:12:35Z",
+      "end_utc": "2026-12-27T17:12:47Z",
+      "wall_seconds": 12,
+      "excluded_seconds": 3,
+      "credited_seconds": 9,
+      "category": "theory",
+      "artifact": "697",
+      "work": "Prove the self-consistency correspondence has closed graph and interval fibers, show existence by separation on the line, and construct measurable continuation choices over the entire raw menu."
+    },
+    {
+      "start_utc": "2026-12-27T17:12:50Z",
+      "end_utc": "2026-12-27T17:13:10Z",
+      "wall_seconds": 20,
+      "excluded_seconds": 3,
+      "credited_seconds": 17,
+      "category": "theory",
+      "artifact": "698",
+      "work": "Choose a parental replacement cost interval for the competitive lower bound using the ordinary supporting price and the single-change career endpoint. Identify the response-selection issue for rare archives."
+    },
+    {
+      "start_utc": "2026-12-27T17:13:13Z",
+      "end_utc": "2026-12-27T17:13:36Z",
+      "wall_seconds": 23,
+      "excluded_seconds": 3,
+      "credited_seconds": 20,
+      "category": "theory",
+      "artifact": "698",
+      "work": "Show extinction from a stationary law of lineages below the replacement score, lower-bound all occupied negotiated change rates and construct an archive with zero paid transmission on the bound by mixed continuation."
+    },
+    {
+      "start_utc": "2026-12-27T17:13:38Z",
+      "end_utc": "2026-12-27T17:14:07Z",
+      "wall_seconds": 29,
+      "excluded_seconds": 3,
+      "credited_seconds": 26,
+      "category": "theory",
+      "artifact": "698",
+      "work": "Prove resistance and necessity under a specified test for repeated lineage invasion, accounting for the children of redirected ordinary operators. Compare strict copying and the high-fee end and locate the remaining attainment problem."
+    },
+    {
+      "start_utc": "2026-12-27T17:14:19Z",
+      "end_utc": "2026-12-27T17:14:51Z",
+      "wall_seconds": 32,
+      "excluded_seconds": 3,
+      "credited_seconds": 29,
+      "category": "theory",
+      "artifact": "699",
+      "work": "Find a way to attain every change rate on the production frontier by copying the child setup distribution. Derive competing lower and upper restrictions from the valuation of the child's spare recording time and plan an aggregate solution."
+    },
+    {
+      "start_utc": "2026-12-27T17:14:54Z",
+      "end_utc": "2026-12-27T17:15:17Z",
+      "wall_seconds": 23,
+      "excluded_seconds": 3,
+      "credited_seconds": 20,
+      "category": "theory",
+      "artifact": "699",
+      "work": "Extend the fixed-point argument to every finite lottery with direct parental weight on child writing time. Check attainable placement values, supply limits and the score support bound for arbitrary initial goals."
+    },
+    {
+      "start_utc": "2026-12-27T17:15:21Z",
+      "end_utc": "2026-12-27T17:15:43Z",
+      "wall_seconds": 22,
+      "excluded_seconds": 3,
+      "credited_seconds": 19,
+      "category": "theory",
+      "artifact": "699",
+      "work": "Derive the admissible interval of efficient career change rates under free archive transfer. Attain every point via prescribed lotteries, test parental willingness to keep them, and prove optimal lineages at each competitive price."
+    },
+    {
+      "start_utc": "2026-12-27T17:15:49Z",
+      "end_utc": "2026-12-27T17:16:06Z",
+      "wall_seconds": 17,
+      "excluded_seconds": 3,
+      "credited_seconds": 14,
+      "category": "theory",
+      "artifact": "699",
+      "work": "Complete the joint support and consistency calculation for both directions of parental intervention. Verify why costly replacement can have opposite marginal effects on the population mean despite zero actual spending."
+    },
+    {
+      "start_utc": "2026-12-27T17:16:32Z",
+      "end_utc": "2026-12-27T17:16:47Z",
+      "wall_seconds": 15,
+      "excluded_seconds": 4,
+      "credited_seconds": 11,
+      "category": "literature",
+      "artifact": "L137 L192",
+      "work": "Inspect the actual intergenerational value and continuation in Doepke–Zilibotti §4.1 and Bisin–Verdier (1)–(2), (4), (6), Assumption 1 and footnotes 11–12. Identify the specific strategic qualification to own-trait transmission."
+    },
+    {
+      "start_utc": "2026-12-27T17:16:50Z",
+      "end_utc": "2026-12-27T17:17:17Z",
+      "wall_seconds": 27,
+      "excluded_seconds": 3,
+      "credited_seconds": 24,
+      "category": "theory",
+      "artifact": "700",
+      "work": "Rework the direct socialization margin from the primary equations and identify the strategic question about matching a full criterion. Compute candidate operating cutoffs for agreeing to an alternative starting goal."
+    },
+    {
+      "start_utc": "2026-12-27T17:17:21Z",
+      "end_utc": "2026-12-27T17:17:54Z",
+      "wall_seconds": 33,
+      "excluded_seconds": 3,
+      "credited_seconds": 30,
+      "category": "theory",
+      "artifact": "700",
+      "work": "Solve for the price of changing a child's starting criterion under identical rankings. Verify the pre-formation intervention against actual later choices and derive the exact opportunity loss on the two opening branches."
+    },
+    {
+      "start_utc": "2026-12-27T17:17:58Z",
+      "end_utc": "2026-12-27T17:18:26Z",
+      "wall_seconds": 28,
+      "excluded_seconds": 3,
+      "credited_seconds": 25,
+      "category": "theory",
+      "artifact": "700",
+      "work": "Prove strict price and direction tests across the rate range, compute exact and bracketed examples, and test whether later voluntary intervention, cost cancellation or compensation reproduces them with identical preferences."
+    },
+    {
+      "start_utc": "2026-12-27T17:18:32Z",
+      "end_utc": "2026-12-27T17:18:51Z",
+      "wall_seconds": 19,
+      "excluded_seconds": 3,
+      "credited_seconds": 16,
+      "category": "computation",
+      "artifact": "tests/test_r0013_parents.py",
+      "work": "Verify exactly the efficient interval, two opposite binding controls, calibrated charges, identical-career willingness and matching comparisons with and without the opening expense."
     }
   ],
   "excluded_windows": [
