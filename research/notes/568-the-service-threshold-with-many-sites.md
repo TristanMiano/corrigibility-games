@@ -6,8 +6,8 @@ fitting failures**, including a common fault and independent local
 problems. The answer for a given number of licenses is a count
 threshold even if the probabilities of high and low counts have
 several peaks. The resulting standard policy can forgo an ordinary
-user in a working market simply because another market lost its
-installation.
+user at an unfitted port simply because a different port also
+lost its installation. Every working installation still pools.
 
 The price menu here has a close predecessor. [Chen, Matikas,
 Paparas and Yannakakis, §3](https://arxiv.org/pdf/1702.07032v2#page=7)
@@ -101,7 +101,7 @@ For a nondecreasing vector $y$, substitute (60) in (49) and
 sum the expected rents in the opposite order. The objective
 equals $\mathbb E[K]D+\sum_{i<n} c_i y_i$. Every nondecreasing
 vector between zero and one is a mixture of the threshold
-vectors: assign mass $y_0$ to 0, $y_i-y_{i-1}$ to $i$ for
+vectors. Assign mass $y_0$ to 0, $y_i-y_{i-1}$ to $i$ for
 $1\le i<n$, and $1-y_{n-1}$ to $n$. Hence a single threshold
 is sufficient even against all lotteries. This proves (58).
 Zero-probability counts can be included by the menu extension

@@ -2395,12 +2395,242 @@
       "category": "theory",
       "artifact": "565\u2013567",
       "work": "Audit the spending-cap dual and pure price and failure choices. Supply a missing monetary O bound including an informative but subthreshold R weight, with a selective implementing menu."
+    },
+    {
+      "start_utc": "2026-12-27T02:15:42Z",
+      "end_utc": "2026-12-27T02:16:17Z",
+      "wall_seconds": 35,
+      "excluded_seconds": 4,
+      "credited_seconds": 31,
+      "category": "theory",
+      "artifact": "568\u2013571",
+      "work": "Check the symmetric and binomial threshold derivations, residual bundle rents and the dated funding inequality. Correct a unilateral implementation whose off-path individual imitations can now tie, and prove nonpositive monetary rents on every optimal path."
+    },
+    {
+      "start_utc": "2026-12-27T02:16:26Z",
+      "end_utc": "2026-12-27T02:17:17Z",
+      "wall_seconds": 51,
+      "excluded_seconds": 5,
+      "credited_seconds": 46,
+      "category": "theory",
+      "artifact": "572\u2013579",
+      "work": "Audit the complete release game including cheap price deviations, failure liabilities, selective thresholds, licensing rent and the credibility of post-docking veto resale. Identify the missing joint cap as a possible ordinary repair to test before docking."
+    },
+    {
+      "start_utc": "2026-12-27T02:17:27Z",
+      "end_utc": "2026-12-27T02:18:27Z",
+      "wall_seconds": 60,
+      "excluded_seconds": 4,
+      "credited_seconds": 56,
+      "category": "theory",
+      "artifact": "598",
+      "work": "Construct separate caps on wholesale charges for all trades versus signed activation only. Recompute a crew reservation vote displaced by the old selective income. Derive the one- and two-controller gain tests, including public restoration and legacy choice."
+    },
+    {
+      "start_utc": "2026-12-27T02:18:33Z",
+      "end_utc": "2026-12-27T02:19:21Z",
+      "wall_seconds": 48,
+      "excluded_seconds": 3,
+      "credited_seconds": 45,
+      "category": "theory",
+      "artifact": "598",
+      "work": "Extend the cap test to signed transfers and bypass. Construct an unconditional-cap repair at signed charge minus .4 and two changes, compute paid conversion incentives and the income threshold for voluntary conversion with and without a veto."
+    },
+    {
+      "start_utc": "2026-12-27T02:19:35Z",
+      "end_utc": "2026-12-27T02:20:13Z",
+      "wall_seconds": 38,
+      "excluded_seconds": 2,
+      "credited_seconds": 36,
+      "category": "theory",
+      "artifact": "598",
+      "work": "Specify the equipment and scope of the two rights, preserve signed and unrestricted operation, formalize the timing of current-goal approval and state the exact original income and change regimes (152)\u2013(153)."
+    },
+    {
+      "start_utc": "2026-12-27T02:20:24Z",
+      "end_utc": "2026-12-27T02:21:07Z",
+      "wall_seconds": 43,
+      "excluded_seconds": 2,
+      "credited_seconds": 41,
+      "category": "theory",
+      "artifact": "598",
+      "work": "Prove (152)\u2013(153) by solving the newly capped refusal subgame, reviewing both changes, forcing a signed transfer for the higher reservation, and bounding genuine, delayed, mandate and full settlement alternatives."
+    },
+    {
+      "start_utc": "2026-12-27T02:21:10Z",
+      "end_utc": "2026-12-27T02:21:46Z",
+      "wall_seconds": 36,
+      "excluded_seconds": 6,
+      "credited_seconds": 30,
+      "category": "theory",
+      "artifact": "598",
+      "work": "Optimize possible reprogramming over both cap families, unilateral and compensated. Derive a cheap-setting incentive with veto resale, and locate a price region selecting the costlier two-controller sale after all early transfers."
+    },
+    {
+      "start_utc": "2026-12-27T02:21:50Z",
+      "end_utc": "2026-12-27T02:22:26Z",
+      "wall_seconds": 36,
+      "excluded_seconds": 2,
+      "credited_seconds": 34,
+      "category": "theory",
+      "artifact": "598",
+      "work": "Derive (154)\u2013(156) with unrestricted cap replacement, active joint veto and a separately priced earlier advance or dated claim. Check all reserve, net income and surrender bounds and the cheaper all-sale installation as a conversion route."
+    },
+    {
+      "start_utc": "2026-12-27T02:22:40Z",
+      "end_utc": "2026-12-27T02:23:27Z",
+      "wall_seconds": 47,
+      "excluded_seconds": 3,
+      "credited_seconds": 44,
+      "category": "theory",
+      "artifact": "598",
+      "work": "Prove finite attainment of the docking selection, identify the exact .05 and .44 replacement thresholds, then price cheaper adapters, missing vetoes and both conflict and peaceful response at high recovery."
+    },
+    {
+      "start_utc": "2026-12-27T02:23:36Z",
+      "end_utc": "2026-12-27T02:23:56Z",
+      "wall_seconds": 20,
+      "excluded_seconds": 2,
+      "credited_seconds": 18,
+      "category": "computation",
+      "artifact": "598",
+      "work": "Enumerate hardware, cent-cap settings, replacement and veto acquisition in the exact pricing example. Check the charger vote, both cutoff ties, a cheaper adapter, and the 1.94 contest boundary."
+    },
+    {
+      "start_utc": "2026-12-27T02:24:04Z",
+      "end_utc": "2026-12-27T02:24:48Z",
+      "wall_seconds": 44,
+      "excluded_seconds": 4,
+      "credited_seconds": 40,
+      "category": "theory",
+      "artifact": "580\u2013583",
+      "work": "Check the withdrawal, capped gift, refill and entry inequalities against actual terminal earnings, including secondary ties. Identify profitable activation from a monetary start if the public repair workshop can also add R interest after a failed agreement."
+    },
+    {
+      "start_utc": "2026-12-27T02:24:56Z",
+      "end_utc": "2026-12-27T02:25:17Z",
+      "wall_seconds": 21,
+      "excluded_seconds": 3,
+      "credited_seconds": 18,
+      "category": "theory",
+      "artifact": "580\u2013585",
+      "work": "Verify the diversion income formula, refine retail and activation ties, give a physical net cost bound with gifts and a second claim, and test the deliberate 1.92 retail trigger on restoration."
+    },
+    {
+      "start_utc": "2026-12-27T02:25:21Z",
+      "end_utc": "2026-12-27T02:25:49Z",
+      "wall_seconds": 28,
+      "excluded_seconds": 3,
+      "credited_seconds": 25,
+      "category": "theory",
+      "artifact": "599",
+      "work": "Derive two-sided workshop incentives with the crew expense inside its protected account. Identify an owner-only change that deters an unrequested crew change with no extra end use, and a threshold where the refusal income rises instead."
+    },
+    {
+      "start_utc": "2026-12-27T02:26:05Z",
+      "end_utc": "2026-12-27T02:26:44Z",
+      "wall_seconds": 39,
+      "excluded_seconds": 3,
+      "credited_seconds": 36,
+      "category": "theory",
+      "artifact": "599",
+      "work": "Price refusal for all O workshop costs, detect the discrete increase in the commercial reservation payment, and bound a repair via fixed signed charges using the holdout available to a processor whose low price earns above the target."
+    },
+    {
+      "start_utc": "2026-12-27T02:26:48Z",
+      "end_utc": "2026-12-27T02:27:20Z",
+      "wall_seconds": 32,
+      "excluded_seconds": 3,
+      "credited_seconds": 29,
+      "category": "theory",
+      "artifact": "599",
+      "work": "Develop two priced repairs. Raising the account target buys the newly costly approval. Selling the owner a first installation before negotiating with R alters the fallback and requires evaluating the second proposal under the already changed use objective."
+    },
+    {
+      "start_utc": "2026-12-27T02:27:36Z",
+      "end_utc": "2026-12-27T02:28:11Z",
+      "wall_seconds": 35,
+      "excluded_seconds": 2,
+      "credited_seconds": 33,
+      "category": "theory",
+      "artifact": "599",
+      "work": "Specify the post-refusal and post-consent games with a separate unprotected tool expense, binary reversible rights, original vetoes, appointment technology and feasible early signed or ordinary settlements."
+    },
+    {
+      "start_utc": "2026-12-27T02:28:19Z",
+      "end_utc": "2026-12-27T02:28:52Z",
+      "wall_seconds": 33,
+      "excluded_seconds": 2,
+      "credited_seconds": 31,
+      "category": "theory",
+      "artifact": "599",
+      "work": "Prove (157) including actual costs of an endogenous failure to agree, the no-guarantee deviation, and robustness of strict unilateral restraint with a small independent expense."
+    },
+    {
+      "start_utc": "2026-12-27T02:29:05Z",
+      "end_utc": "2026-12-27T02:29:48Z",
+      "wall_seconds": 43,
+      "excluded_seconds": 2,
+      "credited_seconds": 41,
+      "category": "theory",
+      "artifact": "599",
+      "work": "Prove (158)\u2013(159) including the competitive order, pre-activation entry, discretionary release and unilateral determinations. Check the positive residual under a signed transfer after withdrawal instead of assuming complete fee extraction."
+    },
+    {
+      "start_utc": "2026-12-27T02:29:51Z",
+      "end_utc": "2026-12-27T02:30:45Z",
+      "wall_seconds": 54,
+      "excluded_seconds": 6,
+      "credited_seconds": 48,
+      "category": "theory",
+      "artifact": "599",
+      "work": "Derive (160) over both restoration designs. Establish the actual second signature using the preinstalled use weight, then bound the whole menu with earlier arbitrary weights and joint target writes using the preceding goal."
+    },
+    {
+      "start_utc": "2026-12-27T02:30:48Z",
+      "end_utc": "2026-12-27T02:31:25Z",
+      "wall_seconds": 37,
+      "excluded_seconds": 6,
+      "credited_seconds": 31,
+      "category": "theory",
+      "artifact": "599",
+      "work": "Construct the early power comparison using the changed commercial outcome. Price the adapter against a disabled second connection and compute when the income holder would reopen it. Check the no-prior-interest alternative."
+    },
+    {
+      "start_utc": "2026-12-27T02:31:28Z",
+      "end_utc": "2026-12-27T02:32:09Z",
+      "wall_seconds": 41,
+      "excluded_seconds": 2,
+      "credited_seconds": 39,
+      "category": "theory",
+      "artifact": "599",
+      "work": "Complete the extension through docking under no prior activation, negotiated retargeting, the other order of activation and optional conversion, preserving the attack rights and physical cost bounds at all histories."
+    },
+    {
+      "start_utc": "2026-12-27T02:32:17Z",
+      "end_utc": "2026-12-27T02:32:29Z",
+      "wall_seconds": 12,
+      "excluded_seconds": 2,
+      "credited_seconds": 10,
+      "category": "theory",
+      "artifact": "588\u2013590",
+      "work": "Cross-check the high-arm and eligibility bounds, invoice schedule and price comparison against the repriced posterior and agreement lottery."
+    },
+    {
+      "start_utc": "2026-12-27T02:32:38Z",
+      "end_utc": "2026-12-27T02:32:54Z",
+      "wall_seconds": 16,
+      "excluded_seconds": 3,
+      "credited_seconds": 13,
+      "category": "computation",
+      "artifact": "599",
+      "work": "Verify the review offer at exact retail indifference, insured and private costs, withdrawal and deterrence cutoffs, the two original incomes, value of the subsequent proposal and conversion comparison."
     }
   ],
   "credited_by_category": {
-    "theory": 9773,
-    "computation": 509,
+    "theory": 10517,
+    "computation": 540,
     "literature": 161
   },
-  "credited_seconds": 10443
+  "credited_seconds": 11218
 }

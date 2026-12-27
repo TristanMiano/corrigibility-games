@@ -376,6 +376,8 @@ would pay to install it. [An unused backup](../notes/594-how-an-unused-stream-ch
 
 If only one site can turn to a second supplier, the owner can use the processor’s willingness to buy one license to price the other job. The owner can exploit that information by occasionally withholding the unprotected job. In the two-site example the original owner pays 0.0002 to set a more precise weight and preserve those opportunities. It refuses at 0.0005. [The value of precision](../notes/597-which-licensed-jobs-get-a-second-slot.md)
 
+At an earlier power shift, even a limit on both prices needs a credible decision about when it applies. In one example protecting the crew’s right to reject a change of equipment allows peace at 50 units of surviving work. Separately, if the crew can activate its own use interest after refusal, the owner can preempt it by changing first. The result can cost the crew enough that it would attack before surrendering power. A larger target at the later vote can restore peace if the owner can keep that negotiating sequence in place. [Both limits](../notes/598-a-cap-the-crew-would-rather-refuse.md) · [A second signature](../notes/599-who-can-open-the-workshop-after-a-refusal.md)
+
 ## Scope and review
 
 The [aim-preservation self-review](../runs/r0012.md) identified a risk

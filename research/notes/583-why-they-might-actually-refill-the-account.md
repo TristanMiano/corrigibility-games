@@ -172,8 +172,12 @@ and the largest high-sale income remains above $K$
 but falls by $.12$. No lower high-type price does
 better on that interval since the largest deficit at
 a price above 6 is below $1.12$. A lower pooled price
-cannot earn above $K$. Thus R cannot raise its
-pre-review value. A public return before the quote
+cannot earn above $K$. In particular a deliberate cut to
+$1.92$ could take a reviewed deficit of $1.12$ at the
+six-unit price to $5.20$ and trigger aid, but even this
+restores only $K$ and the same use as the agreed sale.
+Thus R cannot raise its pre-review value. Keep the
+criterion on these ties as well. A public return before the quote
 costing $.12$ raises effective $K$ for the monetary
 pricing problem to $.26$ (the bill is in the account).
 Taking $s=3.10,h=5.20$ in (108) with this target

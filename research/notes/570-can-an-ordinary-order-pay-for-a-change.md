@@ -114,9 +114,19 @@ the upper bound $s+v$ on the active gross return replacing $D$.
 At $\lambda=0$ this is strictly greater than the return to
 pooling. In its implementation replace the active-only
 license by $w=C+b$ and fee zero, and use royalty $C$ on every
-bulk job with a total fee $rv$. Every entry payoff and all
-the imitation choices in the threshold proof are preserved,
-and active jobs now select. Consequently unilateral appointments
+bulk job with a total fee $rv$. Now missing entries bidding for individual licenses can also
+refuse production at no loss. What is preserved is the **best**
+return from the individual option, zero for every type, and
+from the bundle, $(j-r)v$. At $w=C+b$ a working interest
+selects on its zero tie, and an inactive user of the license
+cannot sell profitably. Choose the same subsets and the bundle
+on the same ties. Active jobs now select and the upper bound
+is attained. In any optimum on this posterior their rents
+cannot exceed $jv$. Indeed pointwise capping rents at $jv$
+weakly improves the program as in (145)–(146), strictly where
+a positive-mass rent exceeded the cap. Subtracting $jv$ of
+operative use value shows why R cannot obtain a positive
+original monetary balance even from such a bundle. Consequently unilateral appointments
 cannot help even through a hidden cross-job subsidy by O. These
 unused single changes may be priced at $.12$ apiece or more.
 ## A finite allocation rule

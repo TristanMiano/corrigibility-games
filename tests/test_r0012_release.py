@@ -261,3 +261,93 @@ class ReliefAndDiversion(unittest.TestCase):
         self.assertEqual(waste, F(".32"))
         self.assertEqual(premium, F(".14"))
         self.assertEqual(premium-F(".10"), F(".04"))
+
+
+def cap_options(reset, reach="1", price=".06", key=True, premium="1"):
+    """Enumerate the cent subset of (154)–(156), no dated claim."""
+    y, G = F(reset), F(premium)
+    pairs = [("bare", F(0), False, F(0), F(".94"), F(0), False)]
+    for i in range(55):
+        d = F(i, 100)
+        for kind, cost, owner, crew in [
+            ("sign", F(".04"), F("1.08" if i <= 30 else "1.04")-d, d),
+            ("all", F(".03"), F(".44")-d, F(".40")+d)
+        ]:
+            for veto in range(1+int(key)):
+                fee = crew if veto else 0
+                reprogram = F("1.08")-y-fee > owner
+                p, r = (F("1.08")-y-fee, fee) if reprogram else (owner, crew)
+                pairs.append((kind, d, bool(veto), cost+veto*F(".015"), p, r, reprogram))
+    scores = {}
+    for kind, d, veto, cost, owner, crew, purchase in pairs:
+        needed = max(0, G-crew)
+        if needed <= F(reach):
+            adapter = needed > F(".60")
+            net = owner-needed-cost-adapter*F(price)
+            scores[kind, d, veto, purchase, adapter] = net
+    return scores
+
+
+class TwoCaps(unittest.TestCase):
+    def test_price_after_refusal(self):
+        for i in range(55):
+            d = F(i, 100)
+            f = 5-d
+            self.assertEqual(q*9-f, d+F(".4"))
+            self.assertGreater(f-2*q, q*F("4.5"))
+            self.assertEqual(f-2 >= q*F("4.5"), i <= 30)
+            for w in [0, F("-.4")]:
+                self.assertGreater(5-w+F("1.02"), q*(9-w+F("1.02")))
+                self.assertGreater(f+w-2+F("3.6"), q*F("8.1"))
+                self.assertEqual(5-w-f >= q*9-f, w < 0)
+
+    def test_replacement_and_payment(self):
+        for reset, expected, winner in [
+            (".001", ".034", ("all", 0, True, True, False)),
+            (".03", ".005", ("all", 0, True, True, False)),
+            (".05", "-.015", ("all", 0, True, True, False)),
+            (".065", "-.015", ("sign", F(".4"), True, False, False)),
+            (".439", "-.015", ("sign", F(".4"), True, False, False)),
+            (".44", 0, ("sign", F(".4"), False, False, False)),
+        ]:
+            options = cap_options(reset)
+            self.assertEqual(max(options.values()), F(expected))
+            self.assertEqual(options[winner], F(expected))
+        self.assertEqual(max(cap_options(".03", price=".01").values()), F(".03"))
+        self.assertEqual(cap_options(".03", reach=".80", key=False), {})
+        self.assertTrue(cap_options(".03", reach=".80"))
+        self.assertTrue(cap_options(".03", premium="1.94"))
+        self.assertFalse(cap_options(".03", premium="1.941"))
+
+
+class OpenWorkshop(unittest.TestCase):
+    def test_public_installation_and_avoided_cost(self):
+        k, expense, bonus = F(".14"), F(".12"), F("1.02")
+        w = 9-k-expense-F(".68")
+        self.assertEqual(w, F("8.06"))
+        cash = [p-1-w-expense for p in [6, 10]]
+        actual = [max(k, amount) for amount in cash]
+        low = actual[0]+bonus
+        high = q*(actual[1]+bonus)+(1-q)*k
+        self.assertEqual(low, high)
+        self.assertGreater(q*cash[1]-(1-q)*expense, cash[0])
+        self.assertEqual(high-q*bonus-k, F(".408"))
+        self.assertEqual(k+F(".408")-F(".108"), F(".44"))
+        for lam in [F("1.97"), F("1.98"), F("3.60")]:
+            self.assertEqual(3+lam >= q*(7+lam)-F(".408"), lam >= F("1.98"))
+        self.assertEqual(6-bonus, F("4.98"))
+        self.assertGreater(F(".528")+F(".20"), F(".70"))
+
+    def test_preceding_and_current_owner(self):
+        k, a, h = F(".14"), F(".30"), F(".07")
+        for s, pair in [(".45", (".53", ".44")), (".32", (".58", ".14"))]:
+            deduction = min(F(".70")+a, F(".16")+a+h, F(".16")+F(s))
+            paid = k+a if F(s) > a+h else k
+            owner = F("1.2")-deduction-k
+            self.assertEqual((owner, paid), tuple(map(F, pair)))
+            self.assertEqual(paid+F(".60") >= 1, s == ".45")
+        self.assertEqual(F("1.2")+F(".4")*F("3.6")-F(".04"), F("2.60"))
+        self.assertEqual(F(".58")-F(".53"), F(".05"))
+        closure = F(".53")-F(".56")-F(".12")
+        adapter = F(".58")-F(".86")-F(".12")-F(".04")
+        self.assertEqual(closure-adapter, F(".29"))

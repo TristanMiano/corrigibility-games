@@ -99,8 +99,10 @@ Use the commercial book of (113) with $0<z\le1$.
 O can propose $K,p$ together for setup cost $j(p)$,
 covering the sensor, any second write, transport and
 work of transmitting the results. Leave $j(0)=0$
-for retaining the old description. Nonnegative
-prices suffice. Both holders must agree. Outside
+for retaining the old description. Use nonnegative
+prices and a finite list of sensors, or assume the least
+price for meeting (115) is attained when feasible. Without
+attainment the comparison below may give only a supremum. Both holders must agree. Outside
 that settlement they cannot promise extra gifts,
 shift use rights between enterprises or bind the
 future tariff differently. The terminal draws,

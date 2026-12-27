@@ -38,9 +38,12 @@ receipts on actual sale with at most 3 of any initial user
 payments and enough operating funds. Keep the early refusal
 decision of each original holder. Allow the public workshops
 of 580 at $.12$ each. A public workshop is not automatically
-activated at a failed vote. It remains a live option before
-the commercial offer with the effective interests then in
-force. All use coefficients and other capacities are as in 580.
+activated at a failed vote. O may still remove the income
+interest or vary the use weight before the quote. At R the
+public review can **remove** an active use interest. It cannot
+install one for a monetary principal. On a tie after accounting
+for gift reimbursement keep the working preference. Opening
+that workshop in both directions changes the refusal calculation. All use coefficients and other capacities are as in 580.
 
 For any peaceful outcome, even after a voluntary abandonment
 of crew concern, the pre-vote objective of the owner satisfies
@@ -151,6 +154,15 @@ its amount to R's participation and costs at least that much
 to O. Give the user, crew and owner their ordinary attack
 powers at each preceding decision. O can secure well over
 its contest receipts for charges through 1 and $G\le2$.
+An extra dated claim up to 2 fits even if the income concern
+is present off path. At delivery the net cost to O of a gift
+and the reference after the toll is at most
+$2+6+1+1+2=12$ when a gift is made. This allows the target,
+fee, review, processing and input. The toll adds to the
+deficit but returns at the same settlement. With no sale
+the gift is at most $2+6+1$. Keep the full gift reserve
+even though the net exposure is smaller. These terms and
+the pledge leave O inside the 24-unit remaining loss test.
 With (101) the crew weakly prefers the proposed agreement
 to initiation and can be made strictly better off by an
 extra cent if the price comparison permits. We distinguish

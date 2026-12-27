@@ -83,9 +83,10 @@ for visiting another workshop after all decisions cannot
 increase a gift giver's current utility.
 Use the ordinary port, legacy and no license. Keep $q=.6,L=6,H=10$.
 A monetary R may always refuse the license, retain an income
-of $K$ and take no new work. Among strategies giving its maximal
-expected operative payoff choose largest expected pre-gift
-business income, then greater coverage. This tie selection
+of $K$ and take no new work. Accept a license at equality of operative payoffs.
+Among **retail** strategies giving its maximal expected
+operative payoff choose largest expected pre-gift business
+income, then greater coverage. This tie selection
 favors relying on one's own income over receiving the same
 amount from O, with no independent value for changing accounts.
 For R with $b>0$ the primary criterion already includes use,
@@ -181,8 +182,7 @@ just the use interest at the same expense. R keeps the
 operative $b$. Assume acceptance of a license on an exact
 primary utility tie, also if the income concern has been
 withdrawn. Use secondary pre-gift money among **retail**
-ties, including the option not to quote. This refinement
-of entry ties preserves the results above. Consider $b=1.02$
+ties, including the option not to quote. This keeps enrollment and operating ties separate. Consider $b=1.02$
 and permit O's use criterion through 3.6 at both stages.
 The visiting holder itself still evaluates the outcome
 by the full pre-visit (93).
