@@ -384,6 +384,8 @@ When each site can refuse its bill after the report, a second vote changes the m
 
 The two informed users can also decline to pay after seeing their other work. With no advances the two award requirements leave a deficit of about 0.594 before setup, even with an enforceable private reporting device under the invoice rules. Allowing 1.40 down at each office restores both votes and pays for a 1.54 order. If voters retain that agreement, the commercial value of expanding the limit to 2.05 drops from about 0.886 to 0.799. [Informed users](../notes/605-private-users-and-the-price-of-two-grants.md) · [Part payment](../notes/606-how-much-must-an-office-put-down.md) · [Actual alternatives](../notes/607-when-an-early-vote-binds-again.md)
 
+With discretionary pricing and users valuing their own goods, a high user could imitate any low user. That forces the discounted group to contain at least the original fraction of high users. The replacement processor will charge 6 only if the group has at most that fraction, and then only when its operative interest reaches the specified threshold. At 1.40 down, a 1.50 ordinary order loses even allowing private reports and a later veto of all remaining charges. A 0.50 ordinary order wins every draw. [Why the goals matter](../notes/608-which-seller-must-want-the-extra-users.md) · [Which agreement is bought](../notes/609-what-the-informed-users-will-finance.md) · [Backup fees](../notes/610-when-the-sellers-pay-to-reserve-the-fallback.md) · [Valuing other users](../notes/611-how-much-use-needs-a-controller-with-real-authority.md)
+
 ## Scope and review
 
 The [aim-preservation self-review](../runs/r0012.md) identified a risk

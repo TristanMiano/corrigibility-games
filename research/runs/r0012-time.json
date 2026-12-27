@@ -3145,12 +3145,222 @@
       "category": "computation",
       "artifact": "605\u2013607",
       "work": "Implement exact checks on cited roots, invoice and rent slack, old contract, independent type profiles and implied cash flows from realized charges and production. Compare every breakpoint with the surplus proof."
+    },
+    {
+      "start_utc": "2026-12-27T03:18:43Z",
+      "end_utc": "2026-12-27T03:19:19Z",
+      "wall_seconds": 36,
+      "excluded_seconds": 5,
+      "credited_seconds": 31,
+      "category": "theory",
+      "artifact": "608\u2013609",
+      "work": "Try to finance actual unbound pricing after private report votes. Compare service under common consent with credible revelation to E. Derive a new high-type imitation requirement against the downstream posterior pricing constraint and check its force at both sites."
+    },
+    {
+      "start_utc": "2026-12-27T03:19:36Z",
+      "end_utc": "2026-12-27T03:20:11Z",
+      "wall_seconds": 35,
+      "excluded_seconds": 3,
+      "credited_seconds": 32,
+      "category": "theory",
+      "artifact": "608",
+      "work": "Prove price odds must bind everywhere with pure monetary users. Explore joint licensing and commercially profitable fee adjustments switching working R to the tied high tariff. Identify the zero-fee and imitation difficulties in dropping a bundled job."
+    },
+    {
+      "start_utc": "2026-12-27T03:20:30Z",
+      "end_utc": "2026-12-27T03:20:53Z",
+      "wall_seconds": 23,
+      "excluded_seconds": 3,
+      "credited_seconds": 20,
+      "category": "theory",
+      "artifact": "608",
+      "work": "Test monetary owners with arbitrary imitable settlements against the extraction bound, price both the minimum likelihood of a working desk and the cheaper one-job arm. Identify a revenue-preserving toll and credit that handles zero fees on a bundled entry."
+    },
+    {
+      "start_utc": "2026-12-27T03:21:16Z",
+      "end_utc": "2026-12-27T03:21:50Z",
+      "wall_seconds": 34,
+      "excluded_seconds": 2,
+      "credited_seconds": 32,
+      "category": "theory",
+      "artifact": "608\u2013609",
+      "work": "Ensure the credit is closed under the profitable deviation by linking its floor to positive royalties. Derive the master support for the two private grants, ordinary maximizer at no high misses and the cost comparison at 1.40. Include prior arm draws and one-site hybrids."
+    },
+    {
+      "start_utc": "2026-12-27T03:22:00Z",
+      "end_utc": "2026-12-27T03:22:56Z",
+      "wall_seconds": 56,
+      "excluded_seconds": 6,
+      "credited_seconds": 50,
+      "category": "theory",
+      "artifact": "608",
+      "work": "Specify the commercial discretion class including both settings of a private last review, binding user approval process, coarsening demand evidence, common commercial beliefs and independent fitting. Check why unrelated report and fit information and observed arm choice are needed."
+    },
+    {
+      "start_utc": "2026-12-27T03:23:03Z",
+      "end_utc": "2026-12-27T03:23:38Z",
+      "wall_seconds": 35,
+      "excluded_seconds": 3,
+      "credited_seconds": 32,
+      "category": "theory",
+      "artifact": "608",
+      "work": "Derive the ex interim user odds inequality in every public arm and the opposite bound at every pricer. Prove the equality consequences for eligibility, provider, invoices, operative weight and fitting even with correlated posteriors."
+    },
+    {
+      "start_utc": "2026-12-27T03:23:43Z",
+      "end_utc": "2026-12-27T03:24:17Z",
+      "wall_seconds": 34,
+      "excluded_seconds": 3,
+      "credited_seconds": 31,
+      "category": "theory",
+      "artifact": "608",
+      "work": "Prove owner necessity within an imitable bundled license by pricing a matching entry credit on every realized allocation. Check both voluntary entries, interlocking fees, royalty and input exposure, and give separate-tariff fallback without any negative fee."
+    },
+    {
+      "start_utc": "2026-12-27T03:24:22Z",
+      "end_utc": "2026-12-27T03:25:00Z",
+      "wall_seconds": 38,
+      "excluded_seconds": 7,
+      "credited_seconds": 31,
+      "category": "theory",
+      "artifact": "609",
+      "work": "Derive ordinary scores per arm and the support of the unbound mixture. Solve the sequence of three charge crossings, losing job two first and then both, identifying why a selective arm is still used when a full order can pass."
+    },
+    {
+      "start_utc": "2026-12-27T03:25:06Z",
+      "end_utc": "2026-12-27T03:25:16Z",
+      "wall_seconds": 10,
+      "excluded_seconds": 1,
+      "credited_seconds": 9,
+      "category": "computation",
+      "artifact": "609",
+      "work": "Evaluate exact public-pricing breakpoints and all probabilities of user service, required suffering of high users and consent at each supporting endpoint."
+    },
+    {
+      "start_utc": "2026-12-27T03:25:16Z",
+      "end_utc": "2026-12-27T03:26:19Z",
+      "wall_seconds": 63,
+      "excluded_seconds": 12,
+      "credited_seconds": 51,
+      "category": "theory",
+      "artifact": "609",
+      "work": "Price the choice of public arm randomization against all fixed methods and hybrid purchases with identity carried through user consent. Locate the settlement price that pushes the final crossing above the free-draw threshold and specify the admissible funding contracts."
+    },
+    {
+      "start_utc": "2026-12-27T03:26:23Z",
+      "end_utc": "2026-12-27T03:27:05Z",
+      "wall_seconds": 42,
+      "excluded_seconds": 3,
+      "credited_seconds": 39,
+      "category": "theory",
+      "artifact": "609",
+      "work": "Obtain the four value lines and derive the global arm bound (192)\u2013(194). Check the order-alone intercept against the value at the free-draw crossing and correct it for the price already subtracted there. Verify the derivative at both extremes of high-user shortfall."
+    },
+    {
+      "start_utc": "2026-12-27T03:27:09Z",
+      "end_utc": "2026-12-27T03:27:55Z",
+      "wall_seconds": 46,
+      "excluded_seconds": 4,
+      "credited_seconds": 42,
+      "category": "theory",
+      "artifact": "609",
+      "work": "Prove the envelope against single-method alternatives. Check the owner's incentive to use all attempted goals despite extra tariff powers and private return entries. Verify restoration, the alternative recall and the direct order with a usable late veto on purchase."
+    },
+    {
+      "start_utc": "2026-12-27T03:27:58Z",
+      "end_utc": "2026-12-27T03:28:27Z",
+      "wall_seconds": 29,
+      "excluded_seconds": 3,
+      "credited_seconds": 26,
+      "category": "theory",
+      "artifact": "609",
+      "work": "Derive exact implementation probabilities and strict original office gains across all four selected methods. Compute actual consumption after each report and joint grant outcomes under independent ordinary draws versus common installation."
+    },
+    {
+      "start_utc": "2026-12-27T03:28:40Z",
+      "end_utc": "2026-12-27T03:29:02Z",
+      "wall_seconds": 22,
+      "excluded_seconds": 2,
+      "credited_seconds": 20,
+      "category": "theory",
+      "artifact": "610",
+      "work": "Price common standby against unconditional loss on private fit failure. Use the likelihood ceiling on tests to bound saved work and identify a robust positive booking interval when mixed services and private reports are available."
+    },
+    {
+      "start_utc": "2026-12-27T03:29:18Z",
+      "end_utc": "2026-12-27T03:29:44Z",
+      "wall_seconds": 26,
+      "excluded_seconds": 2,
+      "credited_seconds": 24,
+      "category": "theory",
+      "artifact": "611",
+      "work": "Extend the two odds tests to complementary and archive utilities. Derive an upper limit on service without a working R from the archive premium. Test recall by imitating a fit controller and taking high prices, then bound the ordinary order frequency using the advance theorem."
+    },
+    {
+      "start_utc": "2026-12-27T03:29:55Z",
+      "end_utc": "2026-12-27T03:30:42Z",
+      "wall_seconds": 47,
+      "excluded_seconds": 4,
+      "credited_seconds": 43,
+      "category": "theory",
+      "artifact": "610",
+      "work": "Prove the reservation price comparison conditional on the customer reports and test, allowing no-charge direct E and arbitrary later menus. Check a fixed method that can save the booking by testing and derive the tighter lower bound needed for the master premium."
+    },
+    {
+      "start_utc": "2026-12-27T03:30:43Z",
+      "end_utc": "2026-12-27T03:31:21Z",
+      "wall_seconds": 38,
+      "excluded_seconds": 8,
+      "credited_seconds": 30,
+      "category": "theory",
+      "artifact": "610\u2013611",
+      "work": "Derive the fixed procedural upper bound with partial reservation and read on different branches. Price replacing spot reservation with membership. Work out aggregate service lower bounds with an option premium and old approval conditions."
+    },
+    {
+      "start_utc": "2026-12-27T03:31:25Z",
+      "end_utc": "2026-12-27T03:32:12Z",
+      "wall_seconds": 47,
+      "excluded_seconds": 5,
+      "credited_seconds": 42,
+      "category": "theory",
+      "artifact": "611",
+      "work": "Solve informed user votes with a nonmonetary option, no false inference from authorization and a real approval only on joint release. Establish the commercial benchmark and develop the stronger necessary bound allowing revocable appointments in some arms."
+    },
+    {
+      "start_utc": "2026-12-27T03:32:16Z",
+      "end_utc": "2026-12-27T03:33:00Z",
+      "wall_seconds": 44,
+      "excluded_seconds": 4,
+      "credited_seconds": 40,
+      "category": "theory",
+      "artifact": "611",
+      "work": "Prove the archive bound on all public posteriors, tighten the revocable bound using private imitation, combine both with the direct-grant support for actual sales and attempted commissions. Check the case of mixed review rights."
+    },
+    {
+      "start_utc": "2026-12-27T03:33:04Z",
+      "end_utc": "2026-12-27T03:33:33Z",
+      "wall_seconds": 29,
+      "excluded_seconds": 3,
+      "credited_seconds": 26,
+      "category": "theory",
+      "artifact": "611",
+      "work": "Prove separate frequencies for actual working use, review protection and genuine change when the alternatives are revocable or more costly. Check loss of identification with the equal-capability appointment, and the allowable price increase."
+    },
+    {
+      "start_utc": "2026-12-27T03:33:39Z",
+      "end_utc": "2026-12-27T03:34:19Z",
+      "wall_seconds": 40,
+      "excluded_seconds": 4,
+      "credited_seconds": 36,
+      "category": "computation",
+      "artifact": "608\u2013611",
+      "work": "Check identities at the price switch, both high-type exposures, the four price regions by independent cash flows, standby and diagnostic comparisons and exact use bounds with a valued archive. Run the focused checks."
     }
   ],
   "credited_by_category": {
-    "theory": 12119,
-    "computation": 708,
+    "theory": 12761,
+    "computation": 753,
     "literature": 161
   },
-  "credited_seconds": 12988
+  "credited_seconds": 13675
 }
