@@ -217,3 +217,100 @@ class CommercialPrices(unittest.TestCase):
         self.assertGreater(TAU[1]-m-(1-m)*y1, F(".03757"))
         new = m+F(79, 160)*F(".09")
         self.assertGreater(TAU[1]-new-(1-new)*y1, 0)
+
+
+class StrictPrices(unittest.TestCase):
+    def test_discretionary_allocation(self):
+        tick = F(1, 100000)
+        for i, (q, beta) in enumerate(zip(Q, (F("1.02"), F("1.68")))):
+            pool = 5-tick+beta
+            self.assertGreater(pool-q*beta-q*(9-tick), tick)
+            self.assertGreater(pool-q*(9-tick+beta), 0)
+            self.assertGreater(7-tick+beta-q*(F("11.5")-tick+beta),
+                               (F(".507"), F(".442"))[i])
+            self.assertGreater(F(".8")*(4*q+tick*(1-q)), F("1.4"))
+            self.assertGreater(S[i]-(1-q)*beta, 1)
+        self.assertLess(2*tick, F(".20")*F(".001")*F(".30"))
+        net = F("2.64")-F(".8")*sum(s+(1-q)*tick for s, q in zip(S, Q))-2*tick
+        self.assertGreater(net, F(".0899"))
+
+    def test_strict_mixture_bound(self):
+        tick = F(1, 100000)
+        self.assertGreater(14*F(7, 152), F(".6225"))
+        self.assertLess(F("6.68")/F("10.68")-Q[1], F(".0005"))
+        self.assertLess((F(".096")+14*tick/16)/F(".6225"), F(".155"))
+        m = (F(29791, 19880)+3*tick-F(".0899")-F(".12"))/F("1.88")
+        self.assertGreater(F(".75")-m-F(".155")*(1-m)-4*tick, F(".01574"))
+
+    def test_strict_direct_orders(self):
+        for tick in [F(1, 100000), F(1, 10**9)]:
+            cash = F("2.80")-F(".20")-tick
+            for i in [0, 1]:
+                q, r = Q[i], R[i]
+                eta, mass = ordinary(i, TAU[i]+tick)
+                l = mass/(1-q)
+                self.assertTrue(0 < eta < q and 0 < l < 1)
+                high = (F("2.95")+tick)-F("4.65")*eta/q
+                self.assertEqual(high, 4*l+tick)
+                self.assertGreater(high, (4+tick)*l)
+                self.assertGreater(high*q+tick*mass, F("1.42"))
+                cash += F("1.05")*(q-eta)+F("1.70")*eta-F("7.5")*q
+                cash += (q-eta+mass)*(F("3.5")-3*tick)+eta*(F("7.5")-3*tick)
+            self.assertGreater(cash, F(29791, 19880)-F(".20")-10*tick)
+        coeff = [d+F("3.5")-F("7.5")*q+F(".001")*c for d, q, c in zip(D, Q, C)]
+        self.assertTrue(min(coeff) > 0 and sum(coeff) < F(".212"))
+        self.assertGreater(price(D)-F(".2")-sum(coeff)-F(".00002"), F(".12"))
+
+    def test_cost_weighted_service_bound(self):
+        tick = F(".00001")
+        slopes = (F(".038"), F(".011"))
+        residual = (F(".00003"), F(".000014"))
+        for i, phi in enumerate((F(".0008"), F(".0005"))):
+            q = Q[i]
+            gap = q-F(11, 19)
+            self.assertLessEqual(phi/gap, slopes[i])
+            self.assertLessEqual(tick/16/gap, residual[i])
+            service = (F(".8")+residual[i])/(1-slopes[i])
+            self.assertLess(service, [F(".833"), F(".81")][i])
+            self.assertGreaterEqual(S[i]-C[i]*phi-slopes[i]/2, [F("1.478"), F("1.68")][i])
+        self.assertLess(2*tick+sum(residual)/2, F(".00005"))
+        self.assertLess((F(".096")+20*tick/16)/F(".39"), F(".247"))
+        self.assertLess(F(".172")*F(".247")+F(".67")*F(".155"), F(".147"))
+        self.assertLess(F(".172")*F(".833")+F(".67")*F(".012"), F(".152"))
+        for nu, cost, lower in [
+            (F("1.88"), F(49869, 32000), F(327, 20000)),
+            (F("1.90"), F(25223, 16000), F(1827, 22000)),
+            (F("2.35"), F(126857, 64000), F(".531")),
+        ]:
+            self.assertEqual(price((F("1.65"), nu)), cost)
+            base = F("2.80")-F("1.65")*TAU[0]-nu*TAU[1]+F(".00013")
+            self.assertEqual((F(".0899")-base)/(nu-F("1.68")), lower)
+        self.assertLess(F(".00005")+13*tick, F(".00020"))
+        self.assertGreater(price(D)-F(".00020"), F(".53654"))
+
+    def test_sealed_refund(self):
+        tick = F(".00001")
+        payment = 2*tick
+        worst = F(".0899")-payment-F(".02")
+        self.assertEqual(worst, F(".06988"))
+        self.assertGreater((worst+F(".266")-F(".00013"))/F(".67"), F(".501"))
+        best = F(".09")+3*tick
+        self.assertLess(best, F(".10"))
+        self.assertLess(F(29791, 19880)+3*tick-2, 0)
+        self.assertGreater(F(29791, 19880)-F(".20")-10*tick, best)
+        for q in Q:
+            self.assertTrue(0 < q*tick < tick)
+            self.assertGreater(8-F("1.40")+2*tick, F("5.55"))
+            self.assertLess(4-F("1.40")+2*tick, F("5.55"))
+
+    def test_two_sided_refund_support(self):
+        tick = F(".00001")
+        for q in Q:
+            self.assertLess(tick*(1+F(".8")+F(".2")*q), 2*tick)
+        for cost, z in [(F(".02")+2*tick, F(1266839, 640000)),
+                        (F(".02077"), F(126857, 64000))]:
+            nu = 4*(F(".56673")+cost)
+            self.assertEqual(price([F("1.65"), nu]), z)
+            self.assertGreater(z, F(29791, 19880)+3*tick)
+            income = F("2.80")-F("1.65")*TAU[0]-nu*TAU[1]+F(".00013")
+            self.assertEqual(F(".0899")-cost-income, (nu-F("1.68"))/2)

@@ -3355,12 +3355,272 @@
       "category": "computation",
       "artifact": "608\u2013611",
       "work": "Check identities at the price switch, both high-type exposures, the four price regions by independent cash flows, standby and diagnostic comparisons and exact use bounds with a valued archive. Run the focused checks."
+    },
+    {
+      "start_utc": "2026-12-27T03:35:33Z",
+      "end_utc": "2026-12-27T03:36:00Z",
+      "wall_seconds": 27,
+      "excluded_seconds": 2,
+      "credited_seconds": 25,
+      "category": "theory",
+      "artifact": "612",
+      "work": "Develop an informed version with unfavorable acceptance and pricing ties and strict genuine retention. Compare the fully used standby menu against arbitrary imitable entries by a gap argument and derive the needed revocable payment bound near each demand prior."
+    },
+    {
+      "start_utc": "2026-12-27T03:36:12Z",
+      "end_utc": "2026-12-27T03:36:52Z",
+      "wall_seconds": 40,
+      "excluded_seconds": 4,
+      "credited_seconds": 36,
+      "category": "theory",
+      "artifact": "612",
+      "work": "Derive a stronger test for a monetary O using an automatic E fallback and pointwise current-receipt bounds in the joint license. Combine the welfare support, public grant and setup comparison to bound proposals without both price and review authority."
+    },
+    {
+      "start_utc": "2026-12-27T03:37:17Z",
+      "end_utc": "2026-12-27T03:37:59Z",
+      "wall_seconds": 42,
+      "excluded_seconds": 4,
+      "credited_seconds": 38,
+      "category": "theory",
+      "artifact": "612",
+      "work": "Specify the price and receipt perturbation, strict user and supplier rules, E return access, public portfolios, integer resolution and failures of effective authority when the old price ties are reversed."
+    },
+    {
+      "start_utc": "2026-12-27T03:38:04Z",
+      "end_utc": "2026-12-27T03:38:41Z",
+      "wall_seconds": 37,
+      "excluded_seconds": 3,
+      "credited_seconds": 34,
+      "category": "theory",
+      "artifact": "612",
+      "work": "Prove every optimal finite menu delivers two strict low prices on a fit and E on a failure, using the strict reserve bid, combined current-gain gap and minimum allocation probability. Check refusal by every private type and both real trustee approvals."
+    },
+    {
+      "start_utc": "2026-12-27T03:38:45Z",
+      "end_utc": "2026-12-27T03:39:44Z",
+      "wall_seconds": 59,
+      "excluded_seconds": 6,
+      "credited_seconds": 53,
+      "category": "theory",
+      "artifact": "612\u2013613",
+      "work": "Pay all commercial voters strict grid surpluses after reoptimizing ordinary rejection. Derive the perturbed high report bound, and the price support needed to rule out a monetary owner even where some posterior demand exceeds the prior."
+    },
+    {
+      "start_utc": "2026-12-27T03:39:48Z",
+      "end_utc": "2026-12-27T03:40:33Z",
+      "wall_seconds": 45,
+      "excluded_seconds": 3,
+      "credited_seconds": 42,
+      "category": "theory",
+      "artifact": "613",
+      "work": "Prove the aggregate selective comparison against every imitable pair with a standing return. Correct the recall inequality for posteriors above the prior under the new goal cap, and use the grant support relative to actual refusal income."
+    },
+    {
+      "start_utc": "2026-12-27T03:40:36Z",
+      "end_utc": "2026-12-27T03:41:04Z",
+      "wall_seconds": 28,
+      "excluded_seconds": 3,
+      "credited_seconds": 25,
+      "category": "theory",
+      "artifact": "613",
+      "work": "Aggregate old and new approvals across orders, use interests and unprotected mandates. Optimize a two-constraint expense bound to lower-bound actual protected service with an interested incumbent even with unfavorable personal ties."
+    },
+    {
+      "start_utc": "2026-12-27T03:41:08Z",
+      "end_utc": "2026-12-27T03:41:37Z",
+      "wall_seconds": 29,
+      "excluded_seconds": 3,
+      "credited_seconds": 26,
+      "category": "theory",
+      "artifact": "613\u2013614",
+      "work": "Delimit identification under dearer and equal commitments. Derive a converse strict report menu: toss between two prices one tick down, protect slightly more high awards and solve exact high and low truth incentives. Develop a competing tariff score bound."
+    },
+    {
+      "start_utc": "2026-12-27T03:41:41Z",
+      "end_utc": "2026-12-27T03:42:26Z",
+      "wall_seconds": 45,
+      "excluded_seconds": 3,
+      "credited_seconds": 42,
+      "category": "theory",
+      "artifact": "614",
+      "work": "Construct an executable E order with strict truthful private reports, verify each receipt and approval, and derive the exact cost of perturbing coverage. Bound the general sale posterior and what any discretionary procedure can invoice."
+    },
+    {
+      "start_utc": "2026-12-27T03:42:30Z",
+      "end_utc": "2026-12-27T03:42:46Z",
+      "wall_seconds": 16,
+      "excluded_seconds": 2,
+      "credited_seconds": 14,
+      "category": "theory",
+      "artifact": "614",
+      "work": "Prove strict exclusion of every active combination at low order cost including a randomized master. Use common grant weights and account for the fixed price versus actual profit gap."
+    },
+    {
+      "start_utc": "2026-12-27T03:42:50Z",
+      "end_utc": "2026-12-27T03:43:12Z",
+      "wall_seconds": 22,
+      "excluded_seconds": 3,
+      "credited_seconds": 19,
+      "category": "computation",
+      "artifact": "612\u2013614",
+      "work": "Implement and verify the pricing increments, strict gains and minimum probability gap, the mixture bound and direct cash receipts at two different resolutions, including the actual processing premium."
+    },
+    {
+      "start_utc": "2026-12-27T03:43:16Z",
+      "end_utc": "2026-12-27T03:43:58Z",
+      "wall_seconds": 42,
+      "excluded_seconds": 6,
+      "credited_seconds": 36,
+      "category": "theory",
+      "artifact": "615",
+      "work": "Recheck the receipt and recall proof and combine its two grant weights with the commercial posterior loss for strict prices. Derive a substantially stronger preliminary bound on genuine or protected use by charging both marginals rather than merely counting the order cost."
+    },
+    {
+      "start_utc": "2026-12-27T03:44:07Z",
+      "end_utc": "2026-12-27T03:44:29Z",
+      "wall_seconds": 22,
+      "excluded_seconds": 5,
+      "credited_seconds": 17,
+      "category": "theory",
+      "artifact": "615",
+      "work": "Tighten the two marginal excesses, calculate the extra production allowance from E, price the two authorization constraints at 1.65 and a variable second multiplier. Check public arm costs and effective service frequencies at three prices."
+    },
+    {
+      "start_utc": "2026-12-27T03:44:32Z",
+      "end_utc": "2026-12-27T03:45:04Z",
+      "wall_seconds": 32,
+      "excluded_seconds": 3,
+      "credited_seconds": 29,
+      "category": "theory",
+      "artifact": "615",
+      "work": "Prove the two-sided composition loss for cheap general offers on each arm and a separate private recall limit on the first job. Replace the upper bound on production by actual provider costs and derive the simultaneous service score."
+    },
+    {
+      "start_utc": "2026-12-27T03:45:08Z",
+      "end_utc": "2026-12-27T03:45:33Z",
+      "wall_seconds": 25,
+      "excluded_seconds": 2,
+      "credited_seconds": 23,
+      "category": "theory",
+      "artifact": "615",
+      "work": "Combine all implementation categories to obtain (214) at three exact support prices. Use lower grant weights to extend strict ordinary displacement to all prices through .53654 and delimit the untested range."
+    },
+    {
+      "start_utc": "2026-12-27T03:45:43Z",
+      "end_utc": "2026-12-27T03:45:58Z",
+      "wall_seconds": 15,
+      "excluded_seconds": 2,
+      "credited_seconds": 13,
+      "category": "computation",
+      "artifact": "615",
+      "work": "Verify all rational supports and numerical inequalities entering the strengthened price ranges, down to the two separate posterior residuals and outside income allowance."
+    },
+    {
+      "start_utc": "2026-12-27T03:46:07Z",
+      "end_utc": "2026-12-27T03:46:56Z",
+      "wall_seconds": 49,
+      "excluded_seconds": 6,
+      "credited_seconds": 43,
+      "category": "theory",
+      "artifact": "616",
+      "work": "Check the admissible off-path commitments in the strict result and formulate a finite proposal equilibrium. Resolve the hidden-recall issue using a common high-high assessment conditional on an unexpected joint authorization. Test one-sided veto deviations and the earlier trustee decisions separately."
+    },
+    {
+      "start_utc": "2026-12-27T03:47:01Z",
+      "end_utc": "2026-12-27T03:47:44Z",
+      "wall_seconds": 43,
+      "excluded_seconds": 5,
+      "credited_seconds": 38,
+      "category": "theory",
+      "artifact": "616",
+      "work": "Define finite proposals with one sealed authorization and automatic messages. Require Bayes consistency for every accepted proposal, model post-approval vetoes and derive the unexpected joint message belief from unilateral application probabilities."
+    },
+    {
+      "start_utc": "2026-12-27T03:47:48Z",
+      "end_utc": "2026-12-27T03:48:28Z",
+      "wall_seconds": 40,
+      "excluded_seconds": 4,
+      "credited_seconds": 36,
+      "category": "theory",
+      "artifact": "616",
+      "work": "Prove sequential optimality under the high-pair belief, including holder review, refusal of every imitable commercial license, sale costs and entry. Construct a nonempty continuation choice correspondence and initial proposal selection for each finite register."
+    },
+    {
+      "start_utc": "2026-12-27T03:48:34Z",
+      "end_utc": "2026-12-27T03:49:12Z",
+      "wall_seconds": 38,
+      "excluded_seconds": 4,
+      "credited_seconds": 34,
+      "category": "theory",
+      "artifact": "616",
+      "work": "Prove scope of genuine implementation under equal or dearer review powers at the maximizing offer, isolate the coordinated-refusal equilibrium, and test sequential private authorizations. Derive the high-users-only assessment surviving sequential review."
+    },
+    {
+      "start_utc": "2026-12-27T03:49:24Z",
+      "end_utc": "2026-12-27T03:50:06Z",
+      "wall_seconds": 42,
+      "excluded_seconds": 4,
+      "credited_seconds": 38,
+      "category": "theory",
+      "artifact": "616",
+      "work": "Design sequential release with two one-tick refunds. Derive its implementation in every ordering of personal types, the old-offer-adjusted purchase threshold, and actual adoption or refusal at the two costs even with a similarly timely ordinary order."
+    },
+    {
+      "start_utc": "2026-12-27T03:50:10Z",
+      "end_utc": "2026-12-27T03:50:23Z",
+      "wall_seconds": 13,
+      "excluded_seconds": 1,
+      "credited_seconds": 12,
+      "category": "theory",
+      "artifact": "616",
+      "work": "Derive (217) uniformly over consistent old responses at either equipment price. Check where payoff equivalence remains available and why preference identification under arbitrary different response selections still fails."
+    },
+    {
+      "start_utc": "2026-12-27T03:50:23Z",
+      "end_utc": "2026-12-27T03:50:33Z",
+      "wall_seconds": 10,
+      "excluded_seconds": 2,
+      "credited_seconds": 8,
+      "category": "computation",
+      "artifact": "616",
+      "work": "Check the tick refund, bid and displacement comparisons and the stronger frequency threshold at the worst grid endpoint."
+    },
+    {
+      "start_utc": "2026-12-27T03:50:46Z",
+      "end_utc": "2026-12-27T03:51:20Z",
+      "wall_seconds": 34,
+      "excluded_seconds": 3,
+      "credited_seconds": 31,
+      "category": "theory",
+      "artifact": "616",
+      "work": "Price the entire cost interval for the half-service guarantee, then remove each refund individually. Recompute current commercial maximizers on the two informative posteriors and show why either one-sided version can fail an actual trustee."
+    },
+    {
+      "start_utc": "2026-12-27T03:51:25Z",
+      "end_utc": "2026-12-27T03:51:47Z",
+      "wall_seconds": 22,
+      "excluded_seconds": 3,
+      "credited_seconds": 19,
+      "category": "theory",
+      "artifact": "616",
+      "work": "Solve the simultaneous support in the order price and the two-sided release cost, including the maximal price for a half-use guarantee and the test that the ordinary offer still loses in this whole region."
+    },
+    {
+      "start_utc": "2026-12-27T03:51:47Z",
+      "end_utc": "2026-12-27T03:51:49Z",
+      "wall_seconds": 2,
+      "excluded_seconds": 1,
+      "credited_seconds": 1,
+      "category": "computation",
+      "artifact": "616",
+      "work": "Check the refund and order cost endpoints and the two one-job sales with exact rational tests."
     }
   ],
   "credited_by_category": {
-    "theory": 12761,
-    "computation": 753,
+    "theory": 13452,
+    "computation": 794,
     "literature": 161
   },
-  "credited_seconds": 13675
+  "credited_seconds": 14407
 }

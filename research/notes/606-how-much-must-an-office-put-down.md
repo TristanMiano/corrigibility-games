@@ -200,9 +200,7 @@ On the cross reports $D_1+D_2-s\le.06$,
 which gives both containments. Draw the indicated
 subsets at common random ranks independently of the
 actual types conditional on messages. This yields
-$J=J_*$ and $y_i=\tau_i$. No high first report
-loses its pair when a low first could instead be
-served alone. More precisely **all** first low jobs
+$J=J_*$ and $y_i=\tau_i$. **All** first low jobs
 are paired, and no second high report enjoys the
 archive on a missed general offer. Thus both high
 option bounds used in (183) hold exactly.
