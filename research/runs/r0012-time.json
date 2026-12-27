@@ -1045,12 +1045,192 @@
       "category": "computation",
       "artifact": "tests/test_r0012_bundles.py",
       "work": "Enumerate all eight-site partitions, dated funding constraints and late price responses for every cent price in five protection cases."
+    },
+    {
+      "start_utc": "2026-12-27T00:09:34Z",
+      "end_utc": "2026-12-27T00:10:25Z",
+      "wall_seconds": 51,
+      "excluded_seconds": 3,
+      "credited_seconds": 48,
+      "category": "theory",
+      "artifact": "573",
+      "work": "Define a stochastic counteroffer slot, solve both participation choices and pre-reply transfers. Derive the provisional effect on restoration exposure."
+    },
+    {
+      "start_utc": "2026-12-27T00:10:33Z",
+      "end_utc": "2026-12-27T00:11:24Z",
+      "wall_seconds": 51,
+      "excluded_seconds": 3,
+      "credited_seconds": 48,
+      "category": "theory",
+      "artifact": "573",
+      "work": "Derive reversion from pre-change payoffs, low-price and legacy rechecks and authority comparisons under counteroffers and binding entry limits."
+    },
+    {
+      "start_utc": "2026-12-27T00:11:33Z",
+      "end_utc": "2026-12-27T00:12:13Z",
+      "wall_seconds": 40,
+      "excluded_seconds": 2,
+      "credited_seconds": 38,
+      "category": "theory",
+      "artifact": "573",
+      "work": "Solve the jointly chosen return line, physical barrier and commission. Check actual transfers, strict repair, purchased combinations and safety margin."
+    },
+    {
+      "start_utc": "2026-12-27T00:12:25Z",
+      "end_utc": "2026-12-27T00:13:19Z",
+      "wall_seconds": 54,
+      "excluded_seconds": 3,
+      "credited_seconds": 51,
+      "category": "theory",
+      "artifact": "574",
+      "work": "Derive the earned return option after a rejection and resulting concave processor margin. Identify both critical prices for unchanged goals and the revision threat."
+    },
+    {
+      "start_utc": "2026-12-27T00:13:27Z",
+      "end_utc": "2026-12-27T00:14:07Z",
+      "wall_seconds": 40,
+      "excluded_seconds": 3,
+      "credited_seconds": 37,
+      "category": "theory",
+      "artifact": "574",
+      "work": "Prove exact bounded interval of reply costs for ordinary pooling, recover first-license price and compare funding with and without late port switching."
+    },
+    {
+      "start_utc": "2026-12-27T00:14:17Z",
+      "end_utc": "2026-12-27T00:15:03Z",
+      "wall_seconds": 46,
+      "excluded_seconds": 3,
+      "credited_seconds": 43,
+      "category": "theory",
+      "artifact": "574",
+      "work": "Derive all price and restoration tests with post-rejection work, including candidate prices below cost, both sides of the ordinary region, and protected optima."
+    },
+    {
+      "start_utc": "2026-12-27T00:15:11Z",
+      "end_utc": "2026-12-27T00:15:57Z",
+      "wall_seconds": 46,
+      "excluded_seconds": 3,
+      "credited_seconds": 43,
+      "category": "theory",
+      "artifact": "574",
+      "work": "Derive optimum goal choice under the reopening cost, check pricing delegation and transfer cap, and scale contest margins to support all possible replies."
+    },
+    {
+      "start_utc": "2026-12-27T00:18:31Z",
+      "end_utc": "2026-12-27T00:19:40Z",
+      "wall_seconds": 69,
+      "excluded_seconds": 5,
+      "credited_seconds": 64,
+      "category": "theory",
+      "artifact": "575",
+      "work": "Derive bilateral veto and order certification constraints and check deliberate refusal by the processor."
+    },
+    {
+      "start_utc": "2026-12-27T00:19:47Z",
+      "end_utc": "2026-12-27T00:20:43Z",
+      "wall_seconds": 56,
+      "excluded_seconds": 3,
+      "credited_seconds": 53,
+      "category": "theory",
+      "artifact": "575",
+      "work": "Optimize all nonnegative bounded transfers on a finite failure record with a false-order liability cap and derive adoption against enforcing the final action."
+    },
+    {
+      "start_utc": "2026-12-27T00:20:52Z",
+      "end_utc": "2026-12-27T00:21:53Z",
+      "wall_seconds": 61,
+      "excluded_seconds": 4,
+      "credited_seconds": 57,
+      "category": "theory",
+      "artifact": "575",
+      "work": "Reoptimize signed deposits, same-account fee capacity, full extraction and purchase under either processor collateral regime."
+    },
+    {
+      "start_utc": "2026-12-27T00:22:02Z",
+      "end_utc": "2026-12-27T00:23:07Z",
+      "wall_seconds": 65,
+      "excluded_seconds": 10,
+      "credited_seconds": 55,
+      "category": "theory",
+      "artifact": "576",
+      "work": "Derive constrained license rents under a second changed objective. Check alternate certificates, ordinary activation and late discretionary restoration."
+    },
+    {
+      "start_utc": "2026-12-27T00:23:16Z",
+      "end_utc": "2026-12-27T00:24:15Z",
+      "wall_seconds": 59,
+      "excluded_seconds": 3,
+      "credited_seconds": 56,
+      "category": "theory",
+      "artifact": "576",
+      "work": "Price the tariff as a function of available license funds for one or two changed holders. Check revision incentives before and after collection."
+    },
+    {
+      "start_utc": "2026-12-27T00:24:25Z",
+      "end_utc": "2026-12-27T00:25:13Z",
+      "wall_seconds": 48,
+      "excluded_seconds": 3,
+      "credited_seconds": 45,
+      "category": "theory",
+      "artifact": "576",
+      "work": "Prove optimality over the specified enrollment menu, sharpen unilateral recall losses and isolate the separate fee-veto repair."
+    },
+    {
+      "start_utc": "2026-12-27T00:25:32Z",
+      "end_utc": "2026-12-27T00:26:23Z",
+      "wall_seconds": 51,
+      "excluded_seconds": 3,
+      "credited_seconds": 48,
+      "category": "theory",
+      "artifact": "577",
+      "work": "Derive an implementable two-stage monetary veto attached to activation. Check the owner\u2019s commercial deviations and selected purchase."
+    },
+    {
+      "start_utc": "2026-12-27T00:26:32Z",
+      "end_utc": "2026-12-27T00:27:18Z",
+      "wall_seconds": 46,
+      "excluded_seconds": 3,
+      "credited_seconds": 43,
+      "category": "theory",
+      "artifact": "577",
+      "work": "Derive the full opening maximum, distinguish a fee cap from monetary veto and price recall protection after the optimal charge response."
+    },
+    {
+      "start_utc": "2026-12-27T00:27:27Z",
+      "end_utc": "2026-12-27T00:28:15Z",
+      "wall_seconds": 48,
+      "excluded_seconds": 4,
+      "credited_seconds": 44,
+      "category": "theory",
+      "artifact": "578",
+      "work": "Integrate commercial menu responses into pre-docking incentives and derive the feasible interval and the cost test for restricting a port."
+    },
+    {
+      "start_utc": "2026-12-27T00:28:23Z",
+      "end_utc": "2026-12-27T00:29:01Z",
+      "wall_seconds": 38,
+      "excluded_seconds": 2,
+      "credited_seconds": 36,
+      "category": "theory",
+      "artifact": "578",
+      "work": "Prove least-cost pre-docking purchases and deviation to reopen. Test retention, adapter substitution and renewed conflict numerically."
+    },
+    {
+      "start_utc": "2026-12-27T00:29:13Z",
+      "end_utc": "2026-12-27T00:29:51Z",
+      "wall_seconds": 38,
+      "excluded_seconds": 2,
+      "credited_seconds": 36,
+      "category": "computation",
+      "artifact": "tests/test_r0012_release.py",
+      "work": "Compute wholesale charges under alternative budgets, counteroffer and restoration prices and all docking hardware choices with exact fractions."
     }
   ],
   "credited_by_category": {
-    "theory": 5586,
-    "computation": 264,
+    "theory": 6395,
+    "computation": 300,
     "literature": 144
   },
-  "credited_seconds": 5994
+  "credited_seconds": 6839
 }

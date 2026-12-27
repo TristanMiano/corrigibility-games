@@ -280,6 +280,24 @@ on reopening, or choosing a smaller change and a more costly
 return trip, can make the original agreement worthwhile.
 [The final meeting](../notes/572-when-a-last-veto-can-replace-two-changes.md)
 
+Whoever can refuse the job cares about the chance of replying
+before time runs out. At intermediate reply costs the processor keeps
+enough of a small sale to serve both types under unchanged goals.
+With a fixed wholesale charge, a deposit payable only for an unfilled
+order can also induce delivery. If the register confuses a missing order
+with an actual refusal, the processor may need to put up a deposit too.
+[Reply pricing](../notes/574-who-pays-for-a-reply-that-is-never-sent.md) · [Two deposits](../notes/575-what-must-an-order-certificate-show.md)
+
+A second change can also remove the processor's future income. With a
+limited license budget, a processor that agrees to value use will accept
+a higher wholesale price. Delaying its change until it pays the fee can
+protect it against paying even more. Before docking, the resulting loss
+of future income can favor combat. In one worked comparison the owner
+buys a port that keeps both decisions together and makes a smaller advance.
+When conversion back is cheap, it instead buys a larger payment channel.
+If neither works, the incoming crew attacks.
+[Which votes matter](../notes/577-who-can-say-no-to-the-fee.md) · [Actual purchases](../notes/578-why-an-owner-can-pay-to-disable-an-option.md)
+
 ## Scope and review
 
 The [aim-preservation self-review](../runs/r0012.md) identified a risk
