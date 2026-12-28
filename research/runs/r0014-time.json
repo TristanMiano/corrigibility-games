@@ -6,11 +6,11 @@
   "theory_share_min": 0.75,
   "accounting": "Disjoint UTC intervals of observed active research. Seconds of uncertainty and overhead deducted per observation. Gaps, administration, setup, handoff, inactive waits and final review excluded.",
   "credited_by_category": {
-    "theory": 12391,
-    "computation": 768,
-    "literature": 90
+    "theory": 12595,
+    "computation": 784,
+    "literature": 105
   },
-  "credited_seconds": 13249,
+  "credited_seconds": 13484,
   "segments": [
     {
       "start_utc": "2026-12-28T01:28:49Z",
@@ -4731,6 +4731,66 @@
       "category": "computation",
       "artifact": "tests/test_r0014_preparation.py",
       "work": "Check twice sold and prepared targets by independent rational grid, compare founder authorization, barrier and timer effects and signed travel welfare."
+    },
+    {
+      "start_utc": "2026-12-28T07:05:25Z",
+      "end_utc": "2026-12-28T07:05:44Z",
+      "wall_seconds": 19,
+      "excluded_seconds": 4,
+      "credited_seconds": 15,
+      "category": "literature",
+      "artifact": "1017",
+      "work": "Compare primary Ray and Vohra 1997 recursive blocking and 2001 quadratic example with 988. Identify exact normalization, coincidence at four and departure value reversal at five. Correct cancellation as a candidate only."
+    },
+    {
+      "start_utc": "2026-12-28T07:05:49Z",
+      "end_utc": "2026-12-28T07:06:51Z",
+      "wall_seconds": 62,
+      "excluded_seconds": 4,
+      "credited_seconds": 58,
+      "category": "theory",
+      "artifact": "1018",
+      "work": "Derive repeated sequential exit condition and random agenda correction for deliberate failed renewals. Compare singleton value with assignment rents for all membership sizes."
+    },
+    {
+      "start_utc": "2026-12-28T07:06:57Z",
+      "end_utc": "2026-12-28T07:07:48Z",
+      "wall_seconds": 51,
+      "excluded_seconds": 3,
+      "credited_seconds": 48,
+      "category": "theory",
+      "artifact": "1018",
+      "work": "Prove full service via equal or concentrated next goals in the repeated individual departure game. Check independent negotiation after exits, asymmetric histories, rights at every future renewal and group size recursion."
+    },
+    {
+      "start_utc": "2026-12-28T07:08:05Z",
+      "end_utc": "2026-12-28T07:09:01Z",
+      "wall_seconds": 56,
+      "excluded_seconds": 4,
+      "credited_seconds": 52,
+      "category": "theory",
+      "artifact": "1018–1019",
+      "work": "Distinguish residual partition from L201. Derive two-owner block of every extracted renewal at m≥5 and exact all-group test with earlier binding group window and random priority."
+    },
+    {
+      "start_utc": "2026-12-28T07:09:15Z",
+      "end_utc": "2026-12-28T07:10:05Z",
+      "wall_seconds": 50,
+      "excluded_seconds": 4,
+      "credited_seconds": 46,
+      "category": "theory",
+      "artifact": "1020",
+      "work": "Price a voluntary delay in knowing proposal priority. Derive actual pair, singleton, resale and original sale incentives, exact expected service prices, alternatives and protective threshold."
+    },
+    {
+      "start_utc": "2026-12-28T07:10:09Z",
+      "end_utc": "2026-12-28T07:10:29Z",
+      "wall_seconds": 20,
+      "excluded_seconds": 4,
+      "credited_seconds": 16,
+      "category": "computation",
+      "artifact": "tests/test_r0014_offices.py",
+      "work": "Independently enumerate the dispatch and group-block inequalities through ten thousand owners, verify timing charge by separate customer price and work calculations."
     }
   ],
   "excluded_windows": []

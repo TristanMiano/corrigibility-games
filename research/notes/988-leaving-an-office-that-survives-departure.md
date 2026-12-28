@@ -136,7 +136,7 @@ it meets the cap zero. With it the cap is
 $(m-s/2)\|P\|^2$, which suffices. The public orders,
 amount sold to the next buyer and total earnings
 are unchanged **at this node** for the same $P$.
-There is a second source of stability when
-$P=0$ but the members care about competing uses.
+A possible second repair to test is
+$P=0$ with members who care about competing uses.
 That case and the range between the extremes
 require more than the singleton comparison.

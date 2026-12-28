@@ -1,4 +1,4 @@
-"""Exact finite checks of disclosures and the many-owner renewal (982–995)."""
+"""Exact finite checks of disclosures and the many-owner renewal (982–995, 1017–1020)."""
 
 from fractions import Fraction as F
 from itertools import combinations, product
@@ -121,3 +121,48 @@ class ManyOffices(TestCase):
         net_gap = m * (1 + delta) - price - delta * (F(m, 2) - next_work)
         self.assertEqual(net_gap, F(9, 64))
         self.assertGreater(net_gap, F(1, 8))
+
+
+class FurtherDepartures(TestCase):
+    def test_stability_against_each_departure_size(self):
+        # Direct recursive veto computation and independent all-group
+        # inequalities (678) to (682), keeping integer doubled scores.
+        sums = [0, 1]
+        cubes = 1
+        sizes = [1]
+        for m in range(2, 10001):
+            claim = 1 + 2 * sums[m-1]
+            other_departure = 2 + 2 * sums[m-1] - F(cubes, m-1)
+            self.assertLessEqual(other_departure, claim)
+            if m**3 - (m-1)*claim >= claim:
+                k = sizes[-1]
+                if m >= 3:
+                    self.assertTrue((m-2)**2 < 2*k*(k-1) <= (m-1)**2)
+                if m >= 5:
+                    self.assertEqual((4 + 2*sums[m-2]) - claim, 1)
+                    worst = max(s*s + 2*sums[m-s] for s in range(1, m))
+                    self.assertEqual(worst <= m*m, 2*m >= 3*k)
+                sizes.append(m)
+                sums.append(m*m)
+                cubes = m**3
+            else:
+                sums.append(sums[-1] + 1)
+                cubes += 1
+        self.assertEqual(sizes[:9], [1, 2, 3, 5, 8, 12, 18, 26, 38])
+
+    def test_price_for_delaying_the_draw(self):
+        u = F(1, 2) + 1 + 9
+        initiator = F(125, 2) - 4*u
+        pair = [2 + 9] * 2
+        early = [initiator, u, u, u, u]
+        post = sum(early) / 5
+        self.assertLess(sum(pair), 2*post)
+        prices, work = [], []
+        for h in range(5):
+            split = u + (initiator if h < 2 else u) < sum(pair)
+            groups = (2, 3) if split else (5,)
+            prices.append(5 + F(sum(s*s for s in groups), 10))
+            work.append(F(sum(s**3 for s in groups), 100))
+        self.assertEqual(sum(prices) / 5, F(339, 50))
+        gain = prices[0] - work[0] - (sum(prices) - sum(work)) / 5
+        self.assertEqual(gain, F(9, 50))
