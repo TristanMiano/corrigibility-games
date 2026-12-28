@@ -6,11 +6,11 @@
   "theory_share_min": 0.75,
   "accounting": "Disjoint UTC intervals of observed active research. Seconds of uncertainty and overhead deducted per observation. Gaps, administration, setup, handoff, inactive waits and final review excluded.",
   "credited_by_category": {
-    "theory": 8280,
-    "computation": 461,
+    "theory": 8504,
+    "computation": 486,
     "literature": 31
   },
-  "credited_seconds": 8772,
+  "credited_seconds": 9021,
   "segments": [
     {
       "start_utc": "2026-12-28T01:28:49Z",
@@ -3251,6 +3251,126 @@
       "category": "computation",
       "artifact": "test_r0014_inventory.py",
       "work": "Compute numerical tangent asymptotics and solver errors, check the finite residual certificate, subgame feasibility and the exact small-discount scaling witness."
+    },
+    {
+      "start_utc": "2026-12-28T05:10:47Z",
+      "end_utc": "2026-12-28T05:10:59Z",
+      "wall_seconds": 12,
+      "excluded_seconds": 3,
+      "credited_seconds": 9,
+      "category": "theory",
+      "artifact": "823–826",
+      "work": "Rechecked stationary investment, credible preparation and randomized development comparisons. Combined the limiting marginal choice in (119) with the cumulative product to bound erosion of absolute output under strategic supply."
+    },
+    {
+      "start_utc": "2026-12-28T05:11:04Z",
+      "end_utc": "2026-12-28T05:11:33Z",
+      "wall_seconds": 29,
+      "excluded_seconds": 3,
+      "credited_seconds": 26,
+      "category": "theory",
+      "artifact": "940",
+      "work": "Derive the asymptotic laws for realized early production under subcritical strategic investment. Bound the rate of the capped choice and log errors, and check almost sure and moment limits of the role-weighted product."
+    },
+    {
+      "start_utc": "2026-12-28T05:11:35Z",
+      "end_utc": "2026-12-28T05:11:58Z",
+      "wall_seconds": 23,
+      "excluded_seconds": 3,
+      "credited_seconds": 20,
+      "category": "theory",
+      "artifact": "940",
+      "work": "Prove a uniform remainder and sharp strict bound on concessions at the critical outside use. Verify the example and construct the equilibrium comparison with declining early output."
+    },
+    {
+      "start_utc": "2026-12-28T05:12:01Z",
+      "end_utc": "2026-12-28T05:12:18Z",
+      "wall_seconds": 17,
+      "excluded_seconds": 3,
+      "credited_seconds": 14,
+      "category": "theory",
+      "artifact": "827–831",
+      "work": "Audit participation and rejection values with overlap, renewal and mixing proof, vector projection and lottery conditions for protected bargains. Identify a dimension test for the selective veto."
+    },
+    {
+      "start_utc": "2026-12-28T05:12:20Z",
+      "end_utc": "2026-12-28T05:12:33Z",
+      "wall_seconds": 13,
+      "excluded_seconds": 3,
+      "credited_seconds": 10,
+      "category": "theory",
+      "artifact": "832–836",
+      "work": "Verify marginal bypass, transfer channel, asymmetric projection bound and account recursion for angular protection. Derive the distinct common-shock convergence question from the updating rule."
+    },
+    {
+      "start_utc": "2026-12-28T05:12:37Z",
+      "end_utc": "2026-12-28T05:13:28Z",
+      "wall_seconds": 51,
+      "excluded_seconds": 3,
+      "credited_seconds": 48,
+      "category": "theory",
+      "artifact": "837–840, 941",
+      "work": "Check limiting moment laws and the public and private score recurrences. Construct the two-line common customer, verify incentives with public externalities and the separate coalition test."
+    },
+    {
+      "start_utc": "2026-12-28T05:13:31Z",
+      "end_utc": "2026-12-28T05:14:01Z",
+      "wall_seconds": 30,
+      "excluded_seconds": 3,
+      "credited_seconds": 27,
+      "category": "theory",
+      "artifact": "942",
+      "work": "Derive the exact chord identity and uniform negative expected log bound, including the singular half-angle map in dimension two. Control exponential moments despite arbitrarily close initial directions."
+    },
+    {
+      "start_utc": "2026-12-28T05:14:04Z",
+      "end_utc": "2026-12-28T05:14:30Z",
+      "wall_seconds": 26,
+      "excluded_seconds": 3,
+      "credited_seconds": 23,
+      "category": "theory",
+      "artifact": "942",
+      "work": "Finish arbitrary-step dichotomy, small-step martingale estimates and almost sure exponent. Derive the candidate angular dispersion generator for partly shared customer arrivals."
+    },
+    {
+      "start_utc": "2026-12-28T05:14:41Z",
+      "end_utc": "2026-12-28T05:15:08Z",
+      "wall_seconds": 27,
+      "excluded_seconds": 3,
+      "credited_seconds": 24,
+      "category": "theory",
+      "artifact": "943",
+      "work": "Derive the angular cross-moment generator, test partially common arrivals and their negotiation incentives, and obtain a candidate transformed density and almost sure integral constraint."
+    },
+    {
+      "start_utc": "2026-12-28T05:15:12Z",
+      "end_utc": "2026-12-28T05:15:38Z",
+      "wall_seconds": 26,
+      "excluded_seconds": 3,
+      "credited_seconds": 23,
+      "category": "theory",
+      "artifact": "943",
+      "work": "Prove the exact transformed density and uniqueness of the logarithmic occupation law via a regular boundary solution. Use repeated stopping windows to rule out ordinary convergence."
+    },
+    {
+      "start_utc": "2026-12-28T05:15:51Z",
+      "end_utc": "2026-12-28T05:16:15Z",
+      "wall_seconds": 24,
+      "excluded_seconds": 3,
+      "credited_seconds": 21,
+      "category": "computation",
+      "artifact": "test_r0014_alignment.py",
+      "work": "Solve for the actual capped effort under late growth, create finite-moment checks of the drift, diffusion and chord law for positive and negative correlations."
+    },
+    {
+      "start_utc": "2026-12-28T05:16:23Z",
+      "end_utc": "2026-12-28T05:16:30Z",
+      "wall_seconds": 7,
+      "excluded_seconds": 3,
+      "credited_seconds": 4,
+      "category": "computation",
+      "artifact": "test_r0014_alignment.py",
+      "work": "Integrate polynomial moments in the proposed pair distribution, debug inverted bisection and verify both late concessions against the independently solved effort choice."
     }
   ],
   "excluded_windows": []
