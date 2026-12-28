@@ -26,7 +26,10 @@ At every nonzero virtual magnitude the old bargaining holder
 strictly prefers the actual terms to refusal. Every maximizing
 menu induces the same assignments and, at dates with a future,
 the same next goal almost surely in this continuation family.
-Even the actual payment is determined on each type.
+Even the **conditional mean** payment is determined on each
+type. With deterministic entries this pins the payment itself.
+If binding lotteries over payments are allowed, only their mean
+enters each participation and incentive constraint.
 The preparation comparison uses the **earlier** $v$.
 
 For proofs use $Q_l(v),J_l(w)$ and $Y_l(v),V_l(w)$ for
@@ -155,10 +158,14 @@ goal with binding current orders earns only $q_t/2$
 per date above its independent value. In this latter
 market the service difference ends at the current date,
 so use $T_l=1$ in (541)'s price, $x=v_0+\lambda$ and
-no write slots. Continued authority has strict value
-if any future date gives a nonzero probability of demand
-or an effective preparatory bias is available. The former
-holds for any such law by $d_h=a_h$ on a nonempty tail.
+no write slots. Continued authority has strict value exactly when some date
+**with another date still to come** has positive probability
+of nonzero demand, or some date has $m_t\ne0$ with positive
+probability. Indeed the difference is the discounted sum of
+$((T_{n-t}-1)q_t+T_{n-t}m_t^2)/2$ in expectation, and
+$q_t>0$ on any nonempty tail by $d_h=a_h$. If only the last
+buyer can have a nonzero demand and its score is centered,
+there is no premium over ordinary current orders.
 This comparison holds initial private stock and control
 provision fixed. A terminal sale can use an ordinary order.
 A binding many-date office or a standing policy changing

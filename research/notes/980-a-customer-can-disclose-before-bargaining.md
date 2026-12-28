@@ -28,7 +28,12 @@ whose operative impact is unknown does not provide
 such evidence. Reserve inspection time and enough work
 for each possible charge in addition to ordinary menu
 costs. A customer can walk away before or after a test.
-It cannot opt out of the public allocation or prevent
+Before preparation the controller sees only a verifiable
+certificate or its absence. A departure without a test looks
+like silence until the order window, as with a visitor who can
+unplug a receiver but cannot yet send an authenticated cancellation.
+[1026](1026-the-power-to-cancel-before-preparation.md) adds
+that power. On either route the customer cannot opt out of the public allocation or prevent
 a disclosed fact from affecting preparation. Either
 party can attack even at this earlier slot. Use weak
 depot provision (563a) with the range of possible

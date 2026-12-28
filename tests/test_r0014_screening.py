@@ -212,3 +212,71 @@ class ReopeningAndEvidenceChecks(TestCase):
                 for u in law:
                     best = max([0] + [u * y - price for y, price in terms])
                     self.assertEqual(-u * m + best >= -u * u - k, u in silent)
+
+class EarlyWithdrawal(TestCase):
+    """1026–1027, run via python3 -m unittest discover -s tests."""
+
+    def test_entry_posteriors(self):
+        types = list(map(F, (-4, -2, -1, 1, 2, 4)))
+        # Search over fractions of each type remaining. Test consent
+        # against every possible order in the resulting menu, including
+        # deviations by types not in the posterior.
+        mass = F(1, 12)
+        feasible = {}
+        for counts in product(range(3), repeat=len(types)):
+            total = sum(counts)
+            if not total:
+                continue
+            law = {t: F(n, total) for t, n in zip(types, counts) if n}
+            scores = virtual_values(law)
+            m = moments(law, scores)[0]
+            sold = list(scores)
+            rents = minimum_rents(sold, [scores[t] for t in sold])
+            gains = [max([F(0)] + [r+(u-t)*scores[t]
+                                   for t, r in zip(sold, rents)])-u*m
+                     for u in types]
+            if any((n > 0 and g < 0) or (n < 2 and g > 0)
+                   for g, n in zip(gains, counts)):
+                continue
+            self.assertEqual(m, 0)
+            revenue = sum(mass*n*max(0, scores.get(t, 0))
+                          for n, t in zip(counts, types))
+            sales = sum(mass*n for t, n in zip(types, counts) if scores.get(t, 0))
+            self.assertEqual(sales, 2*revenue/4)
+            for cost in map(F, (0, 1, 2, 3)):
+                area = sum(mass*n*max(0, abs(scores.get(t, 0))-cost)
+                           for n, t in zip(counts, types))
+                self.assertEqual(area, 2*revenue*(1-cost/4))
+            feasible[revenue] = feasible.get(revenue, 0) + 1
+        self.assertEqual(set(feasible), {F(1, 3), F(2, 3)})
+        self.assertGreater(max(feasible.values()), 1)
+
+    def test_right_to_be_kept_present(self):
+        for h in range(2, 15):
+            scale = F(1, 2**h)
+            law = {2**j*scale: F(3 if j < h else 4, 4**(j+1))
+                   for j in range(h+1)}
+            self.assertEqual(sum(law.values()), 1)
+            scores = virtual_values(law)
+            m, q, _ = moments(law, scores)
+            rent = minimum_rents(list(law), [scores[t] for t in law])
+            bail = [u*m-r for u, r in zip(law, rent)]
+            self.assertEqual(max(bail), 4*scale**2/3)
+            self.assertEqual(bail.index(max(bail)), 1)
+            buyer = -sum(law[t]*x for t, x in zip(law, bail))
+            self.assertEqual(buyer, scale**2*(F(h, 6)-F(3, 2)+scale/2))
+            self.assertEqual(buyer > 0, h >= 9)
+            self.assertEqual((q+m*m)/2, scale**2*(1+F(h, 6)))
+
+    def test_switching_first_price(self):
+        # At R=5/2 the highest eligible price is 5. Just above
+        # that target it is 2. Use unnormalized revenue and
+        # masses 1, 3, 1/2 on 1, 2, 5 and the same on the other side.
+        for r in (F(1), F(5, 2), F(3), F(7)):
+            cutoff = 5 if r <= F(5, 2) else 2
+            law = {F(5): r/5} if cutoff == 5 else {F(5): F(1, 2), F(2): r/2-F(1, 2)}
+            scores = virtual_values(law)
+            for z in [F(i, 7) for i in range(36)]:
+                gross = sum(n*max(0, scores[u]-z) for u, n in law.items())
+                expect = max(0, r*(1-z/cutoff), (5-z)/2 if cutoff == 2 else 0)
+                self.assertEqual(gross, expect)

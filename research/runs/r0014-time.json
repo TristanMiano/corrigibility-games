@@ -6,11 +6,11 @@
   "theory_share_min": 0.75,
   "accounting": "Disjoint UTC intervals of observed active research. Seconds of uncertainty and overhead deducted per observation. Gaps, administration, setup, handoff, inactive waits and final review excluded.",
   "credited_by_category": {
-    "theory": 12981,
-    "computation": 836,
+    "theory": 13145,
+    "computation": 862,
     "literature": 117
   },
-  "credited_seconds": 13934,
+  "credited_seconds": 14124,
   "segments": [
     {
       "start_utc": "2026-12-28T01:28:49Z",
@@ -4931,6 +4931,76 @@
       "category": "computation",
       "artifact": "tests/test_r0014_dimension.py",
       "work": "Checked 256 goal orbits with direct all-candidate objectives vs spectral cutoff, minimum spacing and stationary inequalities. Confirmed a separated logarithmic code."
+    },
+    {
+      "start_utc": "2026-12-28T07:24:27Z",
+      "end_utc": "2026-12-28T07:24:43Z",
+      "wall_seconds": 16,
+      "excluded_seconds": 3,
+      "credited_seconds": 13,
+      "category": "theory",
+      "artifact": "962–967",
+      "work": "Recomputed terminal sale gain, switch slopes, effective horizon in the inspection comparison, telescoping over all activation subsets, Bayes feasibility and fixed-point separation at (530), and handling willingness including the equality case."
+    },
+    {
+      "start_utc": "2026-12-28T07:24:52Z",
+      "end_utc": "2026-12-28T07:25:10Z",
+      "wall_seconds": 18,
+      "excluded_seconds": 4,
+      "credited_seconds": 14,
+      "category": "theory",
+      "artifact": "968–975, R1495",
+      "work": "Audited negative increments and ironing, sharp constants and disclosure gains. Corrected price uniqueness under binding lotteries and isolated exactly when a last sale adds value. Rechecked centered upper bound, strict support and attack on off-path orders."
+    },
+    {
+      "start_utc": "2026-12-28T07:25:23Z",
+      "end_utc": "2026-12-28T07:25:45Z",
+      "wall_seconds": 22,
+      "excluded_seconds": 3,
+      "credited_seconds": 19,
+      "category": "theory",
+      "artifact": "976–982, 1026 prospective",
+      "work": "Verified binding and default bounds, tail construction, opposite purchase thresholds, and deletion derivatives. Identified the timing of public departure as consequential. Derived zero net revenue imbalance and one-sign collapse under a credible earlier exit."
+    },
+    {
+      "start_utc": "2026-12-28T07:25:49Z",
+      "end_utc": "2026-12-28T07:26:15Z",
+      "wall_seconds": 26,
+      "excluded_seconds": 3,
+      "credited_seconds": 23,
+      "category": "theory",
+      "artifact": "1026–1027 prospective",
+      "work": "Derived exact equilibrium range from balanced posted revenues, unique nonzero sale laws by the highest price clearing each revenue target. Found a finite one-sign law where both sides would pay before learning demand to defer observable withdrawal."
+    },
+    {
+      "start_utc": "2026-12-28T07:26:18Z",
+      "end_utc": "2026-12-28T07:27:06Z",
+      "wall_seconds": 48,
+      "excluded_seconds": 3,
+      "credited_seconds": 45,
+      "category": "theory",
+      "artifact": "980, 1026",
+      "work": "Specified timing of departure in the evidence game. Proved unilateral participation restriction and complete nonzero sale laws (708)–(711) including mixed cancellations, strict above-price entry and zero sales beliefs, then classified two long-run choices."
+    },
+    {
+      "start_utc": "2026-12-28T07:27:09Z",
+      "end_utc": "2026-12-28T07:28:02Z",
+      "wall_seconds": 53,
+      "excluded_seconds": 3,
+      "credited_seconds": 50,
+      "category": "theory",
+      "artifact": "1027",
+      "work": "Derived ex ante unilateral and joint willingness to commission a delayed notification, opposite regions in two-type and geometric families, and first bypassing type and its exact cost cutoff. Checked incentives through repeated meetings."
+    },
+    {
+      "start_utc": "2026-12-28T07:28:09Z",
+      "end_utc": "2026-12-28T07:28:40Z",
+      "wall_seconds": 31,
+      "excluded_seconds": 5,
+      "credited_seconds": 26,
+      "category": "computation",
+      "artifact": "tests/test_r0014_screening.py",
+      "work": "Searched entry over all 728 nonempty grids of six types with three participation levels. Checked sale laws, a price switch, rent constraints and ex ante choices through fourteen levels."
     }
   ],
   "excluded_windows": []
