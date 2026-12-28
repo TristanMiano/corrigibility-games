@@ -6,11 +6,11 @@
   "theory_share_min": 0.75,
   "accounting": "Disjoint UTC intervals of observed active research. Seconds of uncertainty and overhead deducted per observation. Gaps, administration, setup, handoff, inactive waits and final review excluded.",
   "credited_by_category": {
-    "theory": 4834,
-    "computation": 249,
+    "theory": 5543,
+    "computation": 289,
     "literature": 0
   },
-  "credited_seconds": 5083,
+  "credited_seconds": 5832,
   "segments": [
     {
       "start_utc": "2026-12-28T01:28:49Z",
@@ -1791,6 +1791,296 @@
       "category": "computation",
       "artifact": "test_r0014_capacity.py",
       "work": "Independently solve protected purchase at fourteen price and demand combinations. Compare actual streams with both gate decisions, every private review, and agreement priced on realized equipment."
+    },
+    {
+      "start_utc": "2026-12-28T03:37:22Z",
+      "end_utc": "2026-12-28T03:37:41Z",
+      "wall_seconds": 19,
+      "excluded_seconds": 3,
+      "credited_seconds": 16,
+      "category": "theory",
+      "artifact": "863",
+      "work": "Analyze how a stronger visitor's post-exchange attack changes participation and the availability of purchases of continuing service. Identify a route to a physical comparison with ordinary safeguards and voluntary customer modification."
+    },
+    {
+      "start_utc": "2026-12-28T03:37:45Z",
+      "end_utc": "2026-12-28T03:38:39Z",
+      "wall_seconds": 54,
+      "excluded_seconds": 3,
+      "credited_seconds": 51,
+      "category": "theory",
+      "artifact": "863",
+      "work": "Specify a two-weight site contest with physically funded adjustment, loss, scatter and delayed recovery. Prove the full-support weak and strong attack comparisons against every current order after a sunk payment."
+    },
+    {
+      "start_utc": "2026-12-28T03:38:43Z",
+      "end_utc": "2026-12-28T03:39:25Z",
+      "wall_seconds": 42,
+      "excluded_seconds": 3,
+      "credited_seconds": 39,
+      "category": "theory",
+      "artifact": "864",
+      "work": "Derive the continuing-service forecast with alignment-dependent conflict. Verify counteroffers, strict mutual gain over immediate combat and the changed goal in charge at the next site."
+    },
+    {
+      "start_utc": "2026-12-28T03:39:37Z",
+      "end_utc": "2026-12-28T03:39:50Z",
+      "wall_seconds": 13,
+      "excluded_seconds": 3,
+      "credited_seconds": 10,
+      "category": "theory",
+      "artifact": "864",
+      "work": "Derive earlier and frozen welfare with counteroffers, compute joint amendment and battle frequency, and find a negative-service regime where the private review prescription breaks down."
+    },
+    {
+      "start_utc": "2026-12-28T03:39:54Z",
+      "end_utc": "2026-12-28T03:40:33Z",
+      "wall_seconds": 39,
+      "excluded_seconds": 3,
+      "credited_seconds": 36,
+      "category": "theory",
+      "artifact": "865",
+      "work": "Endogenize strong-customer power. Compute gains over weak reservation and lost counteroffer rents, solve the opponent's investment fixed point and verify universal-combat and positive-service branches."
+    },
+    {
+      "start_utc": "2026-12-28T03:40:36Z",
+      "end_utc": "2026-12-28T03:40:58Z",
+      "wall_seconds": 22,
+      "excluded_seconds": 3,
+      "credited_seconds": 19,
+      "category": "theory",
+      "artifact": "865",
+      "work": "Recompute arming incentives with matched ordinary orders under a freeze. Establish a strict decrease in combat from the lost current bargaining rents, and strict adoption before battle at a second parameter setting."
+    },
+    {
+      "start_utc": "2026-12-28T03:41:03Z",
+      "end_utc": "2026-12-28T03:41:28Z",
+      "wall_seconds": 25,
+      "excluded_seconds": 3,
+      "credited_seconds": 22,
+      "category": "theory",
+      "artifact": "865",
+      "work": "Check exact full and partial conflict reductions under endogenous mobilization and the matching prior incentive to retain the ability to amend."
+    },
+    {
+      "start_utc": "2026-12-28T03:41:30Z",
+      "end_utc": "2026-12-28T03:41:57Z",
+      "wall_seconds": 27,
+      "excluded_seconds": 3,
+      "credited_seconds": 24,
+      "category": "theory",
+      "artifact": "866",
+      "work": "Price actual pre-deployment compensation and compute the joint value of avoiding irreversible destruction including earlier preparation and later counteroffers."
+    },
+    {
+      "start_utc": "2026-12-28T03:42:01Z",
+      "end_utc": "2026-12-28T03:42:27Z",
+      "wall_seconds": 26,
+      "excluded_seconds": 3,
+      "credited_seconds": 23,
+      "category": "theory",
+      "artifact": "866",
+      "work": "Verify full peace and persistence under low and high process charges, including ties in the original investment law. Calculate the exact price and distinguish unenforced early promises."
+    },
+    {
+      "start_utc": "2026-12-28T03:42:40Z",
+      "end_utc": "2026-12-28T03:43:01Z",
+      "wall_seconds": 21,
+      "excluded_seconds": 3,
+      "credited_seconds": 18,
+      "category": "theory",
+      "artifact": "867",
+      "work": "Test a finite-stock safeguard after investment. Derive the final unilateral attack condition and a necessary and sufficient vault capacity for at least one peaceful order."
+    },
+    {
+      "start_utc": "2026-12-28T03:43:05Z",
+      "end_utc": "2026-12-28T03:43:46Z",
+      "wall_seconds": 41,
+      "excluded_seconds": 3,
+      "credited_seconds": 38,
+      "category": "theory",
+      "artifact": "867",
+      "work": "Optimize settlement versus combat over all binding current orders and deposits. Verify pricing with a counteroffer right and recompute the endogenous strength of prior service after peace is restored."
+    },
+    {
+      "start_utc": "2026-12-28T03:43:50Z",
+      "end_utc": "2026-12-28T03:44:09Z",
+      "wall_seconds": 19,
+      "excluded_seconds": 3,
+      "credited_seconds": 16,
+      "category": "theory",
+      "artifact": "868",
+      "work": "Classify capacity and expense regimes for all-strong arrivals. Separate total peace with and without discretionary public service from partial and complete battle."
+    },
+    {
+      "start_utc": "2026-12-28T03:44:12Z",
+      "end_utc": "2026-12-28T03:44:42Z",
+      "wall_seconds": 30,
+      "excluded_seconds": 3,
+      "credited_seconds": 27,
+      "category": "theory",
+      "artifact": "868",
+      "work": "Compute the price of restoring voluntary changes while keeping all settlements peaceful. Identify a potential downward welfare jump from the equilibrium use of newly feasible peace on opposed issues."
+    },
+    {
+      "start_utc": "2026-12-28T03:44:56Z",
+      "end_utc": "2026-12-28T03:45:08Z",
+      "wall_seconds": 12,
+      "excluded_seconds": 3,
+      "credited_seconds": 9,
+      "category": "theory",
+      "artifact": "869",
+      "work": "Derive the continuous capacity optimization domain. Detect a possible benefit to deliberately limited aligned service discretion as well as the transition to full settlement."
+    },
+    {
+      "start_utc": "2026-12-28T03:45:12Z",
+      "end_utc": "2026-12-28T03:45:47Z",
+      "wall_seconds": 35,
+      "excluded_seconds": 3,
+      "credited_seconds": 32,
+      "category": "theory",
+      "artifact": "869",
+      "work": "Maximize the two incentive-compatible settlement branches over all fixed capacities and derive an exact switch at the square root of two minus one. Verify a strict willingness to buy a restriction and a matched full-peace frozen control."
+    },
+    {
+      "start_utc": "2026-12-28T03:46:00Z",
+      "end_utc": "2026-12-28T03:46:11Z",
+      "wall_seconds": 11,
+      "excluded_seconds": 3,
+      "credited_seconds": 8,
+      "category": "theory",
+      "artifact": "870",
+      "work": "Formulate the larger enforceable set of order-contingent vault offers and identify the marginal value of concession in a direction affecting old payments."
+    },
+    {
+      "start_utc": "2026-12-28T03:46:16Z",
+      "end_utc": "2026-12-28T03:47:01Z",
+      "wall_seconds": 45,
+      "excluded_seconds": 3,
+      "credited_seconds": 42,
+      "category": "theory",
+      "artifact": "870",
+      "work": "Optimize all stationary symmetric order-contingent vault opportunities with free goal choice. Verify both contemporary participation and deliberate purchase, calculate the cost of bypass, and isolate the residual conflict interval."
+    },
+    {
+      "start_utc": "2026-12-28T03:47:23Z",
+      "end_utc": "2026-12-28T03:48:16Z",
+      "wall_seconds": 53,
+      "excluded_seconds": 3,
+      "credited_seconds": 50,
+      "category": "theory",
+      "artifact": "871",
+      "work": "Prove a signed-projection bound for all date-dependent symmetric single-sign devices, including joint order and goal constraints. Derive an exact attaining equilibrium with first and later appointments treated differently."
+    },
+    {
+      "start_utc": "2026-12-28T03:48:23Z",
+      "end_utc": "2026-12-28T03:49:02Z",
+      "wall_seconds": 39,
+      "excluded_seconds": 3,
+      "credited_seconds": 36,
+      "category": "theory",
+      "artifact": "871",
+      "work": "Extend the settlement optimization to arbitrary stationary correlated restrictions on amendments. Price a single calendar transition and derive a strict Jensen gap and a change in the long-run combat region."
+    },
+    {
+      "start_utc": "2026-12-28T03:49:04Z",
+      "end_utc": "2026-12-28T03:49:21Z",
+      "wall_seconds": 17,
+      "excluded_seconds": 3,
+      "credited_seconds": 14,
+      "category": "theory",
+      "artifact": "872",
+      "work": "Set up additive operating weights with war on refusal and fixed site resources, checking the new operator attack problem when public utility intensity can grow."
+    },
+    {
+      "start_utc": "2026-12-28T03:49:25Z",
+      "end_utc": "2026-12-28T03:50:06Z",
+      "wall_seconds": 41,
+      "excluded_seconds": 3,
+      "credited_seconds": 38,
+      "category": "theory",
+      "artifact": "872",
+      "work": "Price the full history under endogenous destruction. Prove a convex service bound incorporating the deposit constraint and verify that the newly installed operator itself strictly abstains on every chosen peace."
+    },
+    {
+      "start_utc": "2026-12-28T03:50:08Z",
+      "end_utc": "2026-12-28T03:50:25Z",
+      "wall_seconds": 17,
+      "excluded_seconds": 3,
+      "credited_seconds": 14,
+      "category": "theory",
+      "artifact": "873",
+      "work": "Verify true private flows, both unilateral review opportunities, old-criterion agreement values and participation upper bounds at all realized signs, including agreements before attack."
+    },
+    {
+      "start_utc": "2026-12-28T03:50:28Z",
+      "end_utc": "2026-12-28T03:51:05Z",
+      "wall_seconds": 37,
+      "excluded_seconds": 3,
+      "credited_seconds": 34,
+      "category": "theory",
+      "artifact": "873",
+      "work": "Establish strict continuing-sale surplus for every positive-probability sign even when the next production schedules are identical. Handle lattice kinks, exact threshold ties, saturation and the reachability of later curvature."
+    },
+    {
+      "start_utc": "2026-12-28T03:51:07Z",
+      "end_utc": "2026-12-28T03:51:32Z",
+      "wall_seconds": 25,
+      "excluded_seconds": 3,
+      "credited_seconds": 22,
+      "category": "theory",
+      "artifact": "874",
+      "work": "Establish recurrent visits, density-zero bounded occupations and the fresh-sign frequency argument required for the exact lifetime attack classification."
+    },
+    {
+      "start_utc": "2026-12-28T03:51:36Z",
+      "end_utc": "2026-12-28T03:52:08Z",
+      "wall_seconds": 32,
+      "excluded_seconds": 3,
+      "credited_seconds": 29,
+      "category": "theory",
+      "artifact": "874",
+      "work": "Derive exact conditions for a positive battle fraction, zero-density recurrent battles and peace forever. Prove the larger deposit fixture's value across the frequency threshold and eventual saturation."
+    },
+    {
+      "start_utc": "2026-12-28T03:52:18Z",
+      "end_utc": "2026-12-28T03:52:30Z",
+      "wall_seconds": 12,
+      "excluded_seconds": 3,
+      "credited_seconds": 9,
+      "category": "theory",
+      "artifact": "875",
+      "work": "Derive the lattice recursions and uniqueness class for pricing a commitment despite repeated destructive encounters."
+    },
+    {
+      "start_utc": "2026-12-28T03:52:34Z",
+      "end_utc": "2026-12-28T03:53:10Z",
+      "wall_seconds": 36,
+      "excluded_seconds": 3,
+      "credited_seconds": 33,
+      "category": "theory",
+      "artifact": "875",
+      "work": "Solve the lattice pricing equations by an explicit resolvent. Prove geometric tails of both the signed service return and net amendment premium. Bound bit costs at rational discount and identify a genuine fixed-resolution obstruction."
+    },
+    {
+      "start_utc": "2026-12-28T03:53:16Z",
+      "end_utc": "2026-12-28T03:53:35Z",
+      "wall_seconds": 19,
+      "excluded_seconds": 3,
+      "credited_seconds": 16,
+      "category": "computation",
+      "artifact": "test_r0014_battle.py",
+      "work": "Compute exact post-bargain power comparisons in three deployment environments, with independent counteroffer and earlier compensation checks."
+    },
+    {
+      "start_utc": "2026-12-28T03:53:40Z",
+      "end_utc": "2026-12-28T03:54:08Z",
+      "wall_seconds": 28,
+      "excluded_seconds": 4,
+      "credited_seconds": 24,
+      "category": "computation",
+      "artifact": "test_r0014_battle.py",
+      "work": "Check capacity and interlock optima, exact infinite price series, strict attacks and agreement valuations. Correct the tested starting index to reach the closest negative service argument."
     }
   ],
   "excluded_windows": []
