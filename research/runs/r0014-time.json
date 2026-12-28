@@ -6,11 +6,11 @@
   "theory_share_min": 0.75,
   "accounting": "Disjoint UTC intervals of observed active research. Seconds of uncertainty and overhead deducted per observation. Gaps, administration, setup, handoff, inactive waits and final review excluded.",
   "credited_by_category": {
-    "theory": 7799,
-    "computation": 437,
+    "theory": 8280,
+    "computation": 461,
     "literature": 31
   },
-  "credited_seconds": 8267,
+  "credited_seconds": 8772,
   "segments": [
     {
       "start_utc": "2026-12-28T01:28:49Z",
@@ -3071,6 +3071,186 @@
       "category": "theory",
       "artifact": "926",
       "work": "Check the cap-reaching transient. Separate first retention, first active correction and the stationary angular increment."
+    },
+    {
+      "start_utc": "2026-12-28T04:56:20Z",
+      "end_utc": "2026-12-28T04:56:34Z",
+      "wall_seconds": 14,
+      "excluded_seconds": 4,
+      "credited_seconds": 10,
+      "category": "theory",
+      "artifact": "796–800, 931",
+      "work": "Check finite equilibrium induction, setup threshold, separated reserve asymptotics and delayed news argument. Derive the distinct scale and profitable equality at a tangent continuation."
+    },
+    {
+      "start_utc": "2026-12-28T04:56:36Z",
+      "end_utc": "2026-12-28T04:57:08Z",
+      "wall_seconds": 32,
+      "excluded_seconds": 3,
+      "credited_seconds": 29,
+      "category": "theory",
+      "artifact": "931",
+      "work": "Prove optimal finite activation at the tangent threshold by uniform iteration and derivative limits, including a strictly positive correction at break-even and the resulting persistent prefix."
+    },
+    {
+      "start_utc": "2026-12-28T04:57:18Z",
+      "end_utc": "2026-12-28T04:57:33Z",
+      "wall_seconds": 15,
+      "excluded_seconds": 4,
+      "credited_seconds": 11,
+      "category": "theory",
+      "artifact": "801–805",
+      "work": "Recompute proposer roots, saturation and mixed shield thresholds. Check acceptance outside the protected branch. Identify a separate temporal-utility implementation of the ordered terms."
+    },
+    {
+      "start_utc": "2026-12-28T04:57:45Z",
+      "end_utc": "2026-12-28T04:58:16Z",
+      "wall_seconds": 31,
+      "excluded_seconds": 3,
+      "credited_seconds": 28,
+      "category": "theory",
+      "artifact": "932",
+      "work": "Analyze temporal flexibility as an endogenous substitute for an expensive ordinary order. Recover precise protection thresholds for scarce temporal writing capacity or inspection of both genuine rankings."
+    },
+    {
+      "start_utc": "2026-12-28T04:58:22Z",
+      "end_utc": "2026-12-28T04:58:43Z",
+      "wall_seconds": 21,
+      "excluded_seconds": 4,
+      "credited_seconds": 17,
+      "category": "theory",
+      "artifact": "806–813, 933",
+      "work": "Audit the exceptional-offer bound, restore-all argument, compactness of public laws and last-criterion localization. Derive a residual-line test for a computable gap and identify the need for a sharp static bound."
+    },
+    {
+      "start_utc": "2026-12-28T04:58:50Z",
+      "end_utc": "2026-12-28T04:59:36Z",
+      "wall_seconds": 46,
+      "excluded_seconds": 3,
+      "credited_seconds": 43,
+      "category": "theory",
+      "artifact": "933",
+      "work": "Prove extinction of the auxiliary market in residual capacity by a second optimal schedule contradiction. Obtain a finite strict slack test from the fixed point."
+    },
+    {
+      "start_utc": "2026-12-28T04:59:39Z",
+      "end_utc": "2026-12-28T05:00:11Z",
+      "wall_seconds": 32,
+      "excluded_seconds": 3,
+      "credited_seconds": 29,
+      "category": "theory",
+      "artifact": "934",
+      "work": "Bound approximate residual services by an explicit concave error recursion through the endogenous acceptance history. Compute a positive margin and certified smooth slope for the exception."
+    },
+    {
+      "start_utc": "2026-12-28T05:00:14Z",
+      "end_utc": "2026-12-28T05:00:24Z",
+      "wall_seconds": 10,
+      "excluded_seconds": 4,
+      "credited_seconds": 6,
+      "category": "theory",
+      "artifact": "814–816",
+      "work": "Check normalized target formula, nested thresholds, and deterministic continuation after stock errors. Identify the exact support bound needed to close the off-path lottery gap."
+    },
+    {
+      "start_utc": "2026-12-28T05:00:36Z",
+      "end_utc": "2026-12-28T05:01:13Z",
+      "wall_seconds": 37,
+      "excluded_seconds": 4,
+      "credited_seconds": 33,
+      "category": "theory",
+      "artifact": "935–937",
+      "work": "Analyze an exit lottery after the first irreversible inventory error. Find a scalar Bellman recursion because newcomers cannot obtain old output under retained stock goals, and isolate earlier near-error states."
+    },
+    {
+      "start_utc": "2026-12-28T05:01:28Z",
+      "end_utc": "2026-12-28T05:02:13Z",
+      "wall_seconds": 45,
+      "excluded_seconds": 3,
+      "credited_seconds": 42,
+      "category": "theory",
+      "artifact": "935",
+      "work": "Construct and verify the complete scalar continuation after target failure with binding execution lotteries, using a two-arm envelope and vanishing inventory tail modulus."
+    },
+    {
+      "start_utc": "2026-12-28T05:02:19Z",
+      "end_utc": "2026-12-28T05:02:49Z",
+      "wall_seconds": 30,
+      "excluded_seconds": 3,
+      "credited_seconds": 27,
+      "category": "theory",
+      "artifact": "936",
+      "work": "Find an off-path but supplier-acceptable error ordering and a two-arm lottery with a strict benefit for the smooth criterion at identical mean-service ceiling."
+    },
+    {
+      "start_utc": "2026-12-28T05:03:05Z",
+      "end_utc": "2026-12-28T05:03:34Z",
+      "wall_seconds": 29,
+      "excluded_seconds": 4,
+      "credited_seconds": 25,
+      "category": "theory",
+      "artifact": "937",
+      "work": "Test backward continuation selection with binding lotteries, isolate nonclosed optimal service graphs as the unresolved issue, and derive the active and vulnerable inventory regions."
+    },
+    {
+      "start_utc": "2026-12-28T05:03:44Z",
+      "end_utc": "2026-12-28T05:04:05Z",
+      "wall_seconds": 21,
+      "excluded_seconds": 3,
+      "credited_seconds": 18,
+      "category": "theory",
+      "artifact": "937–938",
+      "work": "Consider extending the nested target by paying customers from current production, and by restricting the attainable accumulated errors. Check lost permanence under full-resolution execution."
+    },
+    {
+      "start_utc": "2026-12-28T05:04:22Z",
+      "end_utc": "2026-12-28T05:04:55Z",
+      "wall_seconds": 33,
+      "excluded_seconds": 3,
+      "credited_seconds": 30,
+      "category": "theory",
+      "artifact": "937",
+      "work": "Use Hessian and projection bounds to prove all-subgame implementation with priced execution lotteries without imposing concavity. Verify payment timing and review."
+    },
+    {
+      "start_utc": "2026-12-28T05:05:09Z",
+      "end_utc": "2026-12-28T05:05:58Z",
+      "wall_seconds": 49,
+      "excluded_seconds": 4,
+      "credited_seconds": 45,
+      "category": "theory",
+      "artifact": "938",
+      "work": "Prove a sharp small-discount order for the lottery cost needed by deterministic incentives. Use a squared-error participation bound, curvature near the target cutoff and a feasible lower-bound subgame."
+    },
+    {
+      "start_utc": "2026-12-28T05:06:12Z",
+      "end_utc": "2026-12-28T05:06:45Z",
+      "wall_seconds": 33,
+      "excluded_seconds": 3,
+      "credited_seconds": 30,
+      "category": "theory",
+      "artifact": "939",
+      "work": "Test several grid designs. Identify nonuniform distance of alternative static paths after long turnover and the need to verify the entire off-path game in a preset production comparison."
+    },
+    {
+      "start_utc": "2026-12-28T05:06:51Z",
+      "end_utc": "2026-12-28T05:07:53Z",
+      "wall_seconds": 62,
+      "excluded_seconds": 4,
+      "credited_seconds": 58,
+      "category": "theory",
+      "artifact": "939",
+      "work": "Establish a separation condition for all reachable shortfalls. Construct and verify a preset and backup technology allowing free lotteries, checking loss of authority and deviations at every branch."
+    },
+    {
+      "start_utc": "2026-12-28T05:07:58Z",
+      "end_utc": "2026-12-28T05:08:26Z",
+      "wall_seconds": 28,
+      "excluded_seconds": 4,
+      "credited_seconds": 24,
+      "category": "computation",
+      "artifact": "test_r0014_inventory.py",
+      "work": "Compute numerical tangent asymptotics and solver errors, check the finite residual certificate, subgame feasibility and the exact small-discount scaling witness."
     }
   ],
   "excluded_windows": []
