@@ -6,11 +6,11 @@
   "theory_share_min": 0.75,
   "accounting": "Disjoint UTC intervals of observed active research. Seconds of uncertainty and overhead deducted per observation. Gaps, administration, setup, handoff, inactive waits and final review excluded.",
   "credited_by_category": {
-    "theory": 8504,
-    "computation": 486,
+    "theory": 9219,
+    "computation": 534,
     "literature": 31
   },
-  "credited_seconds": 9021,
+  "credited_seconds": 9784,
   "segments": [
     {
       "start_utc": "2026-12-28T01:28:49Z",
@@ -3371,6 +3371,346 @@
       "category": "computation",
       "artifact": "test_r0014_alignment.py",
       "work": "Integrate polynomial moments in the proposed pair distribution, debug inverted bisection and verify both late concessions against the independently solved effort choice."
+    },
+    {
+      "start_utc": "2026-12-28T05:17:12Z",
+      "end_utc": "2026-12-28T05:17:33Z",
+      "wall_seconds": 21,
+      "excluded_seconds": 3,
+      "credited_seconds": 18,
+      "category": "theory",
+      "artifact": "841–842",
+      "work": "Audit general participation bound and quadratic example. Analyze the common-output coalition with personal review and identify the susceptibility of internal payments to unilateral prior changes."
+    },
+    {
+      "start_utc": "2026-12-28T05:17:41Z",
+      "end_utc": "2026-12-28T05:18:04Z",
+      "wall_seconds": 23,
+      "excluded_seconds": 3,
+      "credited_seconds": 20,
+      "category": "theory",
+      "artifact": "941–944",
+      "work": "Construct a voluntary partnership in the quadratic market. Derive aggregate joint surplus and individual exit losses, distinguishing an authority with its own private account from pooled production."
+    },
+    {
+      "start_utc": "2026-12-28T05:18:08Z",
+      "end_utc": "2026-12-28T05:18:29Z",
+      "wall_seconds": 21,
+      "excluded_seconds": 3,
+      "credited_seconds": 18,
+      "category": "theory",
+      "artifact": "944",
+      "work": "Derive individual participation bounds with compensation, classify unilateral review incentives and exhibit the incompatible transfer constraints near unequal bargaining positions."
+    },
+    {
+      "start_utc": "2026-12-28T05:18:36Z",
+      "end_utc": "2026-12-28T05:18:55Z",
+      "wall_seconds": 19,
+      "excluded_seconds": 3,
+      "credited_seconds": 16,
+      "category": "theory",
+      "artifact": "944–946",
+      "work": "Solve simultaneous preparation with fair proposal roles, derive the candidate inverse installation supporting efficient continuation and identify the need for a binding current assignment."
+    },
+    {
+      "start_utc": "2026-12-28T05:19:03Z",
+      "end_utc": "2026-12-28T05:19:22Z",
+      "wall_seconds": 19,
+      "excluded_seconds": 3,
+      "credited_seconds": 16,
+      "category": "theory",
+      "artifact": "944",
+      "work": "Compute owner-by-owner disagreement after observing the buyer. Identify the sign change from a stronger public outside offer and the need to distinguish early from late commitment."
+    },
+    {
+      "start_utc": "2026-12-28T05:19:32Z",
+      "end_utc": "2026-12-28T05:20:12Z",
+      "wall_seconds": 40,
+      "excluded_seconds": 3,
+      "credited_seconds": 37,
+      "category": "theory",
+      "artifact": "944",
+      "work": "Define a repeated joint operation game with bilateral review, separable exit and joint sales. Specify which choices can affect the customer's refusal and preserve a one-site order alternative."
+    },
+    {
+      "start_utc": "2026-12-28T05:20:22Z",
+      "end_utc": "2026-12-28T05:20:50Z",
+      "wall_seconds": 28,
+      "excluded_seconds": 3,
+      "credited_seconds": 25,
+      "category": "theory",
+      "artifact": "944",
+      "work": "Establish the two-owner customer participation upper bound, solve the noncooperative exit payoffs, check the change in outside service on a late choice and specify side payments at joint assent."
+    },
+    {
+      "start_utc": "2026-12-28T05:20:56Z",
+      "end_utc": "2026-12-28T05:21:31Z",
+      "wall_seconds": 35,
+      "excluded_seconds": 3,
+      "credited_seconds": 32,
+      "category": "theory",
+      "artifact": "945",
+      "work": "Construct the equilibrium continuation using joint conditional service and an overshooting next criterion. Prove sharp continuation loss and best response against lotteries and current delegates."
+    },
+    {
+      "start_utc": "2026-12-28T05:21:35Z",
+      "end_utc": "2026-12-28T05:22:02Z",
+      "wall_seconds": 27,
+      "excluded_seconds": 3,
+      "credited_seconds": 24,
+      "category": "theory",
+      "artifact": "945",
+      "work": "Prove optimal renewal on actual operative utilities, solve personal preparation by completing the square and reconstruct previous-owner and customer welfare across the repeated path."
+    },
+    {
+      "start_utc": "2026-12-28T05:22:05Z",
+      "end_utc": "2026-12-28T05:22:48Z",
+      "wall_seconds": 43,
+      "excluded_seconds": 3,
+      "credited_seconds": 40,
+      "category": "theory",
+      "artifact": "946",
+      "work": "Select physical operating bounds and check the full range of deviations and next installations. Give measurable off-path sale responses on compact sets with the actual acceptance constraints."
+    },
+    {
+      "start_utc": "2026-12-28T05:22:50Z",
+      "end_utc": "2026-12-28T05:23:15Z",
+      "wall_seconds": 25,
+      "excluded_seconds": 3,
+      "credited_seconds": 22,
+      "category": "theory",
+      "artifact": "946",
+      "work": "Verify contests at all gates including adverse service and repetition after dissolution. Establish absolute tail bounds and solve the infinite-path forecast without a terminal commitment."
+    },
+    {
+      "start_utc": "2026-12-28T05:23:19Z",
+      "end_utc": "2026-12-28T05:23:41Z",
+      "wall_seconds": 22,
+      "excluded_seconds": 3,
+      "credited_seconds": 19,
+      "category": "theory",
+      "artifact": "947–948",
+      "work": "Derive earlier and individual partnership gains, the willingness to jointly suppress unilateral reviews, and a two-region realizability constraint when the same power will be available next date."
+    },
+    {
+      "start_utc": "2026-12-28T05:23:44Z",
+      "end_utc": "2026-12-28T05:24:23Z",
+      "wall_seconds": 39,
+      "excluded_seconds": 3,
+      "credited_seconds": 36,
+      "category": "theory",
+      "artifact": "947",
+      "work": "Solve the launch and first restriction game, checking pre-review aggregate and individual values, transfer constraints and the exact incentive to unilaterally bypass the joint decision."
+    },
+    {
+      "start_utc": "2026-12-28T05:24:29Z",
+      "end_utc": "2026-12-28T05:24:39Z",
+      "wall_seconds": 10,
+      "excluded_seconds": 3,
+      "credited_seconds": 7,
+      "category": "theory",
+      "artifact": "948",
+      "work": "Identify a repair via prepaid separation with both authorities voluntarily duplicating a priority. Check why it requires additional authority when reunion would be profitable next date."
+    },
+    {
+      "start_utc": "2026-12-28T05:24:43Z",
+      "end_utc": "2026-12-28T05:25:16Z",
+      "wall_seconds": 33,
+      "excluded_seconds": 3,
+      "credited_seconds": 30,
+      "category": "theory",
+      "artifact": "948",
+      "work": "Optimize across all next pairs in anticipation of bilateral veto purchase. Derive the missing service interval, exact clipped target and nonmonotone cost of lowering a device price, with tie checks."
+    },
+    {
+      "start_utc": "2026-12-28T05:25:19Z",
+      "end_utc": "2026-12-28T05:25:42Z",
+      "wall_seconds": 23,
+      "excluded_seconds": 3,
+      "credited_seconds": 20,
+      "category": "theory",
+      "artifact": "948",
+      "work": "Solve buyer demand in the downstream protection game, computing the changed reservation and exact payment. Check displacement by a current order on a positive interval of persistent demand."
+    },
+    {
+      "start_utc": "2026-12-28T05:25:48Z",
+      "end_utc": "2026-12-28T05:26:15Z",
+      "wall_seconds": 27,
+      "excluded_seconds": 3,
+      "credited_seconds": 24,
+      "category": "theory",
+      "artifact": "949",
+      "work": "Recompute early renewal and construct the duplicate-weight separation repair with independent local equilibrium, including the exact rank of the required private intensity."
+    },
+    {
+      "start_utc": "2026-12-28T05:26:20Z",
+      "end_utc": "2026-12-28T05:26:47Z",
+      "wall_seconds": 27,
+      "excluded_seconds": 3,
+      "credited_seconds": 24,
+      "category": "theory",
+      "artifact": "949",
+      "work": "Solve the actual separation option, price and consent. Construct a strict reversal region and evaluate readmission at both cost extremes and for the intended pair."
+    },
+    {
+      "start_utc": "2026-12-28T05:26:55Z",
+      "end_utc": "2026-12-28T05:27:17Z",
+      "wall_seconds": 22,
+      "excluded_seconds": 3,
+      "credited_seconds": 19,
+      "category": "theory",
+      "artifact": "950",
+      "work": "Optimize all pairs of outgoing priorities against voluntary reunion. Prove symmetry and the accessible radius, and check a paid departure that requires reduced future intensity."
+    },
+    {
+      "start_utc": "2026-12-28T05:27:21Z",
+      "end_utc": "2026-12-28T05:27:42Z",
+      "wall_seconds": 21,
+      "excluded_seconds": 3,
+      "credited_seconds": 18,
+      "category": "theory",
+      "artifact": "950",
+      "work": "Price the physical dismantling and reassembly option and solve the convex choice with a kink. Verify the strict voluntary purchase, cheaper alternative link and high-cost reversal."
+    },
+    {
+      "start_utc": "2026-12-28T05:27:50Z",
+      "end_utc": "2026-12-28T05:28:03Z",
+      "wall_seconds": 13,
+      "excluded_seconds": 3,
+      "credited_seconds": 10,
+      "category": "theory",
+      "artifact": "951–952",
+      "work": "Solve asymmetric preparation equations. Identify how opposing installations can cancel joint preparation losses under unequal agenda power and derive the effort required near symmetry."
+    },
+    {
+      "start_utc": "2026-12-28T05:28:26Z",
+      "end_utc": "2026-12-28T05:28:59Z",
+      "wall_seconds": 33,
+      "excluded_seconds": 3,
+      "credited_seconds": 30,
+      "category": "theory",
+      "artifact": "951",
+      "work": "Extend preparation, hold and route-entry calculations to arbitrary proposal power. Check the exact coefficient bound preserving strict joint value and the costs of preparation."
+    },
+    {
+      "start_utc": "2026-12-28T05:29:01Z",
+      "end_utc": "2026-12-28T05:29:21Z",
+      "wall_seconds": 20,
+      "excluded_seconds": 3,
+      "credited_seconds": 17,
+      "category": "theory",
+      "artifact": "951",
+      "work": "Derive and verify opposing next weights, their successive free responses and nonpurchase of the device. Prove subgame optimality including unequal private receipts and actual customer reservations."
+    },
+    {
+      "start_utc": "2026-12-28T05:29:36Z",
+      "end_utc": "2026-12-28T05:30:02Z",
+      "wall_seconds": 26,
+      "excluded_seconds": 3,
+      "credited_seconds": 23,
+      "category": "theory",
+      "artifact": "952",
+      "work": "Prove sharp criteria for identical, weakly aligned and inevitably opposed incoming preferences among all attaining installations and lotteries. Optimize the required coefficient range and check the symmetric limit."
+    },
+    {
+      "start_utc": "2026-12-28T05:30:07Z",
+      "end_utc": "2026-12-28T05:30:39Z",
+      "wall_seconds": 32,
+      "excluded_seconds": 3,
+      "credited_seconds": 29,
+      "category": "theory",
+      "artifact": "952",
+      "work": "Bound personal and sale weights, private payments, reserves and depot stakes under asymmetric power. Check individual price consistency and infinite-deviation truncation under growing capacities."
+    },
+    {
+      "start_utc": "2026-12-28T05:30:44Z",
+      "end_utc": "2026-12-28T05:31:00Z",
+      "wall_seconds": 16,
+      "excluded_seconds": 3,
+      "credited_seconds": 13,
+      "category": "theory",
+      "artifact": "951–953",
+      "work": "Check the separation and removal calculations. Derive the repair by a broader bilateral choice before personal preparation, and identify the reachability constraint when future agenda power is unknown."
+    },
+    {
+      "start_utc": "2026-12-28T05:31:13Z",
+      "end_utc": "2026-12-28T05:31:48Z",
+      "wall_seconds": 35,
+      "excluded_seconds": 3,
+      "credited_seconds": 32,
+      "category": "theory",
+      "artifact": "953",
+      "work": "Analyze a full coordination opportunity over future criteria, restraints, current orders, deposits and exit. Prove the exact renewal bound and distinguish arbitrarily small positive from free renegotiation."
+    },
+    {
+      "start_utc": "2026-12-28T05:31:55Z",
+      "end_utc": "2026-12-28T05:32:09Z",
+      "wall_seconds": 14,
+      "excluded_seconds": 3,
+      "credited_seconds": 11,
+      "category": "theory",
+      "artifact": "953",
+      "work": "Compute the exact best compatible installation and sharp payoff deficit. Check boundary implementation with a private-only preference and the upper willingness to pay for an extra opening."
+    },
+    {
+      "start_utc": "2026-12-28T05:32:12Z",
+      "end_utc": "2026-12-28T05:32:40Z",
+      "wall_seconds": 28,
+      "excluded_seconds": 3,
+      "credited_seconds": 25,
+      "category": "theory",
+      "artifact": "954",
+      "work": "Solve the stochastic agenda case with two opposed power assignments. Derive a statewise service radius when neither side coordinates and a sharp strict condition forcing conflict and rare intervention."
+    },
+    {
+      "start_utc": "2026-12-28T05:32:50Z",
+      "end_utc": "2026-12-28T05:33:10Z",
+      "wall_seconds": 20,
+      "excluded_seconds": 3,
+      "credited_seconds": 17,
+      "category": "theory",
+      "artifact": "954",
+      "work": "Re-evaluate voluntary renewal and customer assent under role uncertainty, price a signal against conditional delegation, and verify strict examples where foresight changes the sign of goal alignment."
+    },
+    {
+      "start_utc": "2026-12-28T05:33:14Z",
+      "end_utc": "2026-12-28T05:33:48Z",
+      "wall_seconds": 34,
+      "excluded_seconds": 3,
+      "credited_seconds": 31,
+      "category": "theory",
+      "artifact": "955",
+      "work": "Derive exact support-size and two-state feasibility test by a quadratic identity. Prove a positive gap over arbitrary unequal shares and check existence, including tie selection and continuous agenda laws."
+    },
+    {
+      "start_utc": "2026-12-28T05:33:53Z",
+      "end_utc": "2026-12-28T05:34:08Z",
+      "wall_seconds": 15,
+      "excluded_seconds": 3,
+      "credited_seconds": 12,
+      "category": "theory",
+      "artifact": "955",
+      "work": "Prove the sharp large-target coordination expenditure limit controlled by the largest nonzero advantage atom. Check unbounded attempted opposition, fair realizations and the contamination upper bound."
+    },
+    {
+      "start_utc": "2026-12-28T05:34:25Z",
+      "end_utc": "2026-12-28T05:34:57Z",
+      "wall_seconds": 32,
+      "excluded_seconds": 3,
+      "credited_seconds": 29,
+      "category": "computation",
+      "artifact": "test_r0014_partnership.py",
+      "work": "Build a rational backward check of all three personal, renewal and sale decisions, computing the operating accounts directly from actual assignments and signed reservation transfers."
+    },
+    {
+      "start_utc": "2026-12-28T05:35:00Z",
+      "end_utc": "2026-12-28T05:35:23Z",
+      "wall_seconds": 23,
+      "excluded_seconds": 4,
+      "credited_seconds": 19,
+      "category": "computation",
+      "artifact": "test_r0014_partnership.py",
+      "work": "Verify the exact two-site price arithmetic, two-agenda interpolation, and test alternative asymmetric pairs and reunion expenditures on grids against the analytic optima."
     }
   ],
   "excluded_windows": []
