@@ -6,11 +6,11 @@
   "theory_share_min": 0.75,
   "accounting": "Disjoint UTC intervals of observed active research. Seconds of uncertainty and overhead deducted per observation. Gaps, administration, setup, handoff, inactive waits and final review excluded.",
   "credited_by_category": {
-    "theory": 821,
-    "computation": 40,
+    "theory": 1229,
+    "computation": 59,
     "literature": 0
   },
-  "credited_seconds": 861,
+  "credited_seconds": 1288,
   "segments": [
     {
       "start_utc": "2026-12-28T01:28:49Z",
@@ -371,6 +371,126 @@
       "category": "computation",
       "artifact": "796–800",
       "work": "Construct exact tests of the two public-receipt reversals, supplier alternatives, the release objective and participation inequalities on either side of the fixed cost threshold."
+    },
+    {
+      "start_utc": "2026-12-28T01:51:28Z",
+      "end_utc": "2026-12-28T01:52:11Z",
+      "wall_seconds": 43,
+      "excluded_seconds": 3,
+      "credited_seconds": 40,
+      "category": "theory",
+      "artifact": "801",
+      "work": "Derive the exact role-dependent terms from both outside options including when the supplier has all power. Find the polynomial and power threshold for a self-sustaining series."
+    },
+    {
+      "start_utc": "2026-12-28T01:52:18Z",
+      "end_utc": "2026-12-28T01:52:46Z",
+      "wall_seconds": 28,
+      "excluded_seconds": 3,
+      "credited_seconds": 25,
+      "category": "theory",
+      "artifact": "801",
+      "work": "Prove the realized and mean dilution comparisons by coupling proposal schedules. Separate a permanent route purchase that starts trade from a one-time right with the same inactive future."
+    },
+    {
+      "start_utc": "2026-12-28T01:52:51Z",
+      "end_utc": "2026-12-28T01:53:45Z",
+      "wall_seconds": 54,
+      "excluded_seconds": 3,
+      "credited_seconds": 51,
+      "category": "theory",
+      "artifact": "802",
+      "work": "Optimize the joint current directive and successor preference under an overlap guard. Prove the supplier can extract all surplus or miss trade even with a full freeze, and locate the loss to a proposing owner."
+    },
+    {
+      "start_utc": "2026-12-28T01:53:54Z",
+      "end_utc": "2026-12-28T01:54:40Z",
+      "wall_seconds": 46,
+      "excluded_seconds": 3,
+      "credited_seconds": 43,
+      "category": "theory",
+      "artifact": "802",
+      "work": "Propagate a free overlap rule across all appointments, then solve for a positive value and optimal overlap when ordinary current directions have an efficiency loss. Check proposal and participation ties."
+    },
+    {
+      "start_utc": "2026-12-28T01:54:50Z",
+      "end_utc": "2026-12-28T01:55:38Z",
+      "wall_seconds": 48,
+      "excluded_seconds": 3,
+      "credited_seconds": 45,
+      "category": "theory",
+      "artifact": "803",
+      "work": "Convexify current orders and direct installs. Derive the tighter test for useful protection using the supplier's unconditional maximizer, and construct the equilibrium recursion when each holder chooses a fresh limit."
+    },
+    {
+      "start_utc": "2026-12-28T01:55:54Z",
+      "end_utc": "2026-12-28T01:56:41Z",
+      "wall_seconds": 47,
+      "excluded_seconds": 3,
+      "credited_seconds": 44,
+      "category": "theory",
+      "artifact": "803",
+      "work": "Solve full supplier power for a continuous guard and a discrete grid with strict adoption on both sides. Derive the repeated rental best responses, mixed probability, net welfare and dilution factors."
+    },
+    {
+      "start_utc": "2026-12-28T01:56:54Z",
+      "end_utc": "2026-12-28T01:57:17Z",
+      "wall_seconds": 23,
+      "excluded_seconds": 6,
+      "credited_seconds": 17,
+      "category": "theory",
+      "artifact": "803",
+      "work": "Audit potential bypasses of the step guard. Derive the displacement argument for a transferable surplus and the unrestricted projection candidate to test next."
+    },
+    {
+      "start_utc": "2026-12-28T01:57:19Z",
+      "end_utc": "2026-12-28T01:57:59Z",
+      "wall_seconds": 40,
+      "excluded_seconds": 3,
+      "credited_seconds": 37,
+      "category": "theory",
+      "artifact": "804",
+      "work": "Price an accessible stock of private goods in a supplier proposal and solve the renewal game with unrestricted forward transfers. Separate terminal service, dilution and earlier welfare net of rents."
+    },
+    {
+      "start_utc": "2026-12-28T01:58:10Z",
+      "end_utc": "2026-12-28T01:58:44Z",
+      "wall_seconds": 34,
+      "excluded_seconds": 3,
+      "credited_seconds": 31,
+      "category": "theory",
+      "artifact": "804",
+      "work": "Derive a sharp transfer cap and the pure, mixed and unused rental equilibria. Compare commitment to remove future transfer authority with a one-site seal."
+    },
+    {
+      "start_utc": "2026-12-28T01:58:48Z",
+      "end_utc": "2026-12-28T01:59:27Z",
+      "wall_seconds": 39,
+      "excluded_seconds": 3,
+      "credited_seconds": 36,
+      "category": "theory",
+      "artifact": "805",
+      "work": "Construct a supporting linear combination on service and transfer to check ex post renegotiation, including a draw over input use. Detect a separate strategic deviation via the selection of provisional terms."
+    },
+    {
+      "start_utc": "2026-12-28T01:59:46Z",
+      "end_utc": "2026-12-28T02:00:28Z",
+      "wall_seconds": 42,
+      "excluded_seconds": 3,
+      "credited_seconds": 39,
+      "category": "theory",
+      "artifact": "805",
+      "work": "Construct the provisional-order bypass and unguarded equilibrium with renegotiation after drafting. Verify an alternative right to reopen before the protected proposal that preserves strict agreement incentives."
+    },
+    {
+      "start_utc": "2026-12-28T02:00:36Z",
+      "end_utc": "2026-12-28T02:00:58Z",
+      "wall_seconds": 22,
+      "excluded_seconds": 3,
+      "credited_seconds": 19,
+      "category": "computation",
+      "artifact": "801–805",
+      "work": "Check the bargaining threshold, route selection and strict feasibility of a strategically weak draft by rational inequalities, plus all rental cutoffs at representative transfer limits."
     }
   ],
   "excluded_windows": []

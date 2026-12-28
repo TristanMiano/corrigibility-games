@@ -132,3 +132,58 @@ class ParticipationAndInformation(unittest.TestCase):
         self.assertGreater(r*(4+r), (below+2*r)**2)
         # Necessary squared inequality has negative discriminant.
         self.assertLess((4-4*above)**2-12*above*above, 0)
+
+
+class PowerAndProtection(unittest.TestCase):
+    def test_weak_and_strong_routes(self):
+        delta, d, t = F(1, 2), F(4), F(2)
+        for pi, expected in ((F(3, 4), F(2, 5)), (F(1), F(4, 3))):
+            u = delta*d-1/pi
+            v = (delta+(1-delta)/pi)**2-delta**2
+            self.assertEqual(u*u/v, expected)
+            self.assertEqual(d*(2*t+d)+u*u/v > 33, pi == 1)
+
+    def test_controller_gain_on_both_realized_arms(self):
+        k, a, b, h = F(18, 7), F(3, 5), F(4, 5), F(12, 5)
+        d, r = F(9, 4), F(3)
+        self.assertLess(a*a, 1-(d/r)**2)
+        self.assertGreater(F(7, 10)**2, 1-(d/r)**2)
+        base, total = 1+k/2, r+k/2
+        self.assertEqual(a*total, k)
+        self.assertGreater(k, base+F(1, 4))
+        self.assertGreater(b*total, h)
+        self.assertGreater(b*r, d)
+        self.assertEqual(k-base, F(2, 7))
+        # Supporting old weight for the protected assignment. Even a
+        # lottery over attachment cannot increase this weighted sum.
+        self.assertEqual(a/b*a+b, F(5, 4))
+        self.assertEqual((r-1)/b-h, F(1, 10))
+        # A draft can leave exactly withdrawal, while serving strictly
+        # above h, permitting a waiver at the second stage.
+        old = base-a*(k/2)
+        self.assertGreater(d*d-old*old, (h-b)**2)
+        self.assertGreater(total*total-base*base, (b*total)**2)
+
+    def test_transfer_capacity_and_rental(self):
+        k, t = F(18, 7), F(2)
+        for m in (F(0), F(1, 14), F(1, 4)):
+            cut1 = F(2, 7)-m
+            cut2 = F(2, 5)-7*m/5
+            self.assertLess(cut1, cut2)
+            for i in range(11):
+                f = cut1+(cut2-cut1)*i/10
+                rho = (1-7*m/2)/f-F(5, 2)
+                z = 4-5*(m+f)
+                self.assertTrue(0 <= rho <= 1)
+                self.assertEqual(z, 1+z/2+m+rho*f)
+                self.assertEqual(F(".6")*(3+z/2), 1+z/2+m+f)
+                self.assertEqual(z-2*(m+rho*f), t)
+                if i == 0:
+                    self.assertEqual((rho, z), (1, k))
+                if i == 10:
+                    self.assertEqual((rho, z), (0, 2+2*m))
+        # With all transfers available K_a > 3, so a temporary seal
+        # alone gives gross return below .2. Permanent closure pays.
+        self.assertGreater(F(3), F(3)*(F(1415, 1000)-F(1, 2)))
+        self.assertGreater(F(1415, 1000)**2, 2)
+        self.assertGreater(k-t, 2*F(".2"))
