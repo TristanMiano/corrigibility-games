@@ -171,3 +171,96 @@ concern a physical opportunity to reunite
 at a particular decision, not every later
 coalition that could be formed over a
 long horizon.
+
+## Checking withdrawal even against arbitrary fallback agreements
+
+For (467)–(474) a joint **route** must differ
+from a prearranged offer externally binding
+the next owners not to renew. They retain the
+power to refuse. After any installation at
+which access survives or has been restored,
+step 2 of 945 chooses renewal for every
+prepared pair, strictly in combined terms
+except at the zero pair. At zero use renewal.
+Hence selecting an initial pair cannot obtain
+a later voluntary split at an otherwise
+unattainable joint-route service vector. A
+commitment to remove the actual route now
+is precisely the additional branch priced
+here. At a reconnection choice the proposer
+uses a signed transfer leaving the other
+its actual separated value. Taking a fee
+to be payable only on successful reconnection
+implements the joint comparison. Take a
+fair proposer for symmetry on equal pairs.
+Then on any pair giving reconnection the
+actual continuation after the fee uses one
+of the joint choices of (462).
+
+At arbitrary selling goals and prior fallback
+orders, use the **actual** public adjustment,
+fee and private return on withdrawal. Treat an
+unbound current order as in (584) of
+[983](983-representation-and-bargaining-power.md).
+At a current target $v$ choose a maximizing
+branch of (473), or of (463) or (469) in
+the corresponding smaller menu. Give the
+buyer just its actual fallback service in
+value after its payment. Settle with the
+responding seller to its actual fallback
+in its operative criterion. This leaves the
+proposer at least its withdrawal value since
+a sale copying the entire fallback is also
+feasible. The optimizing branches only need
+the displayed **attaining** pairs and orders.
+Thus the jump in the equipment decision poses
+no off-path compactness requirement. At renewal
+one can use the same calculation with $w$ equal
+to the operative opening sum, the seller pair
+$w/2,w/2$, and independent pre-draw fallback
+at the maximizing solution for $w$. The
+expected customer reservation score is zero.
+The direct earlier steps therefore use (467)
+with the appropriate loss, and voluntary
+renewal whenever that value covers the two
+outside claims. Use separation if it does not.
+The same argument for (484) averages over
+the power state conditional on the public
+information available at the sale, treating
+the reading decision as settled at renewal.
+
+These constructions assume adequate private
+stocks and installation ranges throughout,
+including for offers following unusual
+renewal terms. To remove a possible edge
+case in the illustrative $3B_t$ range of
+949, if **all** seller goals through $4B_t/3$
+are available use $B_{t+1}=4 B_t$ at this
+transition. Then $\|v\|\le8 B_t/3+1$ fits
+even at $B_t=2$. For (484) use the larger
+multiplier of 952 as needed. There is only
+one exceptional transition. For fixed horizon
+the maxima of the stated fees and production
+radii are finite. For continuing operation
+apply (458) to the actual enlarged radii,
+then return to the stated later growth
+schedule and discount restriction. With
+$g\le\bar g$ in (474), or any fixed finite
+reconnection charge, reserves can be set
+by the successive bounds of 952. First
+bound the renewal payoffs and separation
+values, then the actual net private forecasts
+inclusive of device payments and the possible
+reconnection balance, then the difference
+of public service on sale and refusal, then
+the internal balance. Each is bounded by
+a constant multiple of $B_t^2+B_{t+1}^2$
+plus the sum of the fixed fee bounds.
+Give every slot its own reserve of this
+size with constants enlarged successively
+in that order, and enlarge combat stocks
+for those actual reserves. No arbitrarily
+large payment conditional on **losing**
+the sale is available. This verification
+does not require continuity at the tie
+in the equipment or the reunion decision.

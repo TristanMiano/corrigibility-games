@@ -6,11 +6,11 @@
   "theory_share_min": 0.75,
   "accounting": "Disjoint UTC intervals of observed active research. Seconds of uncertainty and overhead deducted per observation. Gaps, administration, setup, handoff, inactive waits and final review excluded.",
   "credited_by_category": {
-    "theory": 12778,
-    "computation": 814,
+    "theory": 12981,
+    "computation": 836,
     "literature": 117
   },
-  "credited_seconds": 13709,
+  "credited_seconds": 13934,
   "segments": [
     {
       "start_utc": "2026-12-28T01:28:49Z",
@@ -4861,6 +4861,76 @@
       "category": "literature",
       "artifact": "966, 1022",
       "work": "Compare primary scale and speed-measure argument and scope of weak synchronization with discrete agreement tests. Compare posterior implementation and limiting evidence recursion with L186 Proposition 1."
+    },
+    {
+      "start_utc": "2026-12-28T07:17:19Z",
+      "end_utc": "2026-12-28T07:18:08Z",
+      "wall_seconds": 49,
+      "excluded_seconds": 5,
+      "credited_seconds": 44,
+      "category": "theory",
+      "artifact": "944–955, 950",
+      "work": "Audit partnership value identities, compatible pairs, reunion costs and agenda-state minimization. Supply withdrawal and payment proof at jumps and enlarge one off-path installation cap for the full seller range."
+    },
+    {
+      "start_utc": "2026-12-28T07:20:14Z",
+      "end_utc": "2026-12-28T07:20:40Z",
+      "wall_seconds": 26,
+      "excluded_seconds": 3,
+      "credited_seconds": 23,
+      "category": "theory",
+      "artifact": "956–961, 1024 prospective",
+      "work": "Rechecked G, the two retention bounds, projection and spectral arguments, sign separation and terminal activation. Derived a fixed-dimension packing obstruction using scaled mean service jumps and exit-chain drift."
+    },
+    {
+      "start_utc": "2026-12-28T07:20:42Z",
+      "end_utc": "2026-12-28T07:21:17Z",
+      "wall_seconds": 35,
+      "excluded_seconds": 3,
+      "credited_seconds": 32,
+      "category": "theory",
+      "artifact": "958–959, 1024 prospective",
+      "work": "Proved localized absolute-distance inequality on stationary change epochs. Packed finitely many nearby weights by (500), bounded drift and martingale travel via (502), derived a quantitative frequency/spacing inequality."
+    },
+    {
+      "start_utc": "2026-12-28T07:21:21Z",
+      "end_utc": "2026-12-28T07:21:51Z",
+      "wall_seconds": 30,
+      "excluded_seconds": 3,
+      "credited_seconds": 27,
+      "category": "theory",
+      "artifact": "1024 prospective",
+      "work": "Eliminated frequency restriction via the incoming participation inequality at every state of a nontrivial class. Used original-chain mean travel, its second moment and a sum of Euclidean distance tests to obtain exponent d/(2d+2)."
+    },
+    {
+      "start_utc": "2026-12-28T07:21:54Z",
+      "end_utc": "2026-12-28T07:22:37Z",
+      "wall_seconds": 43,
+      "excluded_seconds": 3,
+      "credited_seconds": 40,
+      "category": "theory",
+      "artifact": "1024",
+      "work": "Proved (699)–(703) for arbitrary stationary finite menus including arbitrarily small chance of exit. Checked drift sign, incoming tangent bound, constants and unit rescaling."
+    },
+    {
+      "start_utc": "2026-12-28T07:22:50Z",
+      "end_utc": "2026-12-28T07:23:30Z",
+      "wall_seconds": 40,
+      "excluded_seconds": 3,
+      "credited_seconds": 37,
+      "category": "theory",
+      "artifact": "1025",
+      "work": "Constructed sharp logarithmic issue count by orbit separation and mean projection tails, verified neighbor/nonneighbor choices for all frequency lists, and obtained a fixed-count lower exponent using divisibility."
+    },
+    {
+      "start_utc": "2026-12-28T07:23:39Z",
+      "end_utc": "2026-12-28T07:24:04Z",
+      "wall_seconds": 25,
+      "excluded_seconds": 3,
+      "credited_seconds": 22,
+      "category": "computation",
+      "artifact": "tests/test_r0014_dimension.py",
+      "work": "Checked 256 goal orbits with direct all-candidate objectives vs spectral cutoff, minimum spacing and stationary inequalities. Confirmed a separated logarithmic code."
     }
   ],
   "excluded_windows": []
