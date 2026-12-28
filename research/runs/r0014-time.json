@@ -6,11 +6,11 @@
   "theory_share_min": 0.75,
   "accounting": "Disjoint UTC intervals of observed active research. Seconds of uncertainty and overhead deducted per observation. Gaps, administration, setup, handoff, inactive waits and final review excluded.",
   "credited_by_category": {
-    "theory": 10324,
-    "computation": 627,
-    "literature": 31
+    "theory": 10725,
+    "computation": 659,
+    "literature": 43
   },
-  "credited_seconds": 10982,
+  "credited_seconds": 11427,
   "segments": [
     {
       "start_utc": "2026-12-28T01:28:49Z",
@@ -4141,6 +4141,136 @@
       "category": "computation",
       "artifact": "test_r0014_screening.py",
       "work": "Construct an independent exact incentive-graph and brute allocation optimizer, compare pooled tails, cubic loss, deployment cutoffs and paid ignorance in exact arithmetic."
+    },
+    {
+      "start_utc": "2026-12-28T06:09:11Z",
+      "end_utc": "2026-12-28T06:09:58Z",
+      "wall_seconds": 47,
+      "excluded_seconds": 4,
+      "credited_seconds": 43,
+      "category": "theory",
+      "artifact": "974",
+      "work": "Prove aggregate incentive bound under centered virtual weights against arbitrary long-lived authority including imitation, refusal and destructive battle. Separate conditional terms that survive for biased private demand."
+    },
+    {
+      "start_utc": "2026-12-28T06:10:01Z",
+      "end_utc": "2026-12-28T06:10:48Z",
+      "wall_seconds": 47,
+      "excluded_seconds": 3,
+      "credited_seconds": 44,
+      "category": "theory",
+      "artifact": "975",
+      "work": "Prove voluntary attainment and ex post strict acceptance by monotonicity of old loss increments. Verify preemption, delegation and combat against off-path strong holders on a fixed physical line."
+    },
+    {
+      "start_utc": "2026-12-28T06:11:26Z",
+      "end_utc": "2026-12-28T06:12:27Z",
+      "wall_seconds": 61,
+      "excluded_seconds": 4,
+      "credited_seconds": 57,
+      "category": "theory",
+      "artifact": "976",
+      "work": "Design buyer-controlled reopening with live default attacks, prove pooling on lowest seller payoff against arbitrary menus and signed lotteries with bounded payments, check old-goal timing at final approval."
+    },
+    {
+      "start_utc": "2026-12-28T06:12:31Z",
+      "end_utc": "2026-12-28T06:13:19Z",
+      "wall_seconds": 48,
+      "excluded_seconds": 4,
+      "credited_seconds": 44,
+      "category": "theory",
+      "artifact": "977",
+      "work": "Solve signed-access pricing at endogenous review forecasts and verify the mean private receipts. Prove the bounded-variety invariance and general tail estimate. Build symmetric increasingly varied clientele where every sale versus almost surely finitely many depends on reopening."
+    },
+    {
+      "start_utc": "2026-12-28T06:13:39Z",
+      "end_utc": "2026-12-28T06:14:35Z",
+      "wall_seconds": 56,
+      "excluded_seconds": 4,
+      "credited_seconds": 52,
+      "category": "theory",
+      "artifact": "978",
+      "work": "Compare binding agenda early and late over the same opportunities, derive joint welfare from centered versus uncentered losses, solve paid bypass, voluntary provision and strict purchases producing both convergence and continued movement."
+    },
+    {
+      "start_utc": "2026-12-28T06:14:59Z",
+      "end_utc": "2026-12-28T06:15:14Z",
+      "wall_seconds": 15,
+      "excluded_seconds": 3,
+      "credited_seconds": 12,
+      "category": "literature",
+      "artifact": "979",
+      "work": "Inspect Myerson 1981 general-case proof and one-bidder interpretation at pp. 68–70, separating monotone implementation and the independence premise from repeated choice. Scope and scan limits."
+    },
+    {
+      "start_utc": "2026-12-28T06:15:16Z",
+      "end_utc": "2026-12-28T06:15:52Z",
+      "wall_seconds": 36,
+      "excluded_seconds": 3,
+      "credited_seconds": 33,
+      "category": "theory",
+      "artifact": "979",
+      "work": "Derive a support representation of effective increments by two families of posted prices, express the entire stability test as an area minus an imbalance, and price two public bits with opposite adoption and review effects."
+    },
+    {
+      "start_utc": "2026-12-28T06:16:02Z",
+      "end_utc": "2026-12-28T06:16:24Z",
+      "wall_seconds": 22,
+      "excluded_seconds": 3,
+      "credited_seconds": 19,
+      "category": "theory",
+      "artifact": "979",
+      "work": "Verify a strictly harmful partial signal while full early revelation attains the value bound. Derive the individual disclosure incentive as the difference between preparation risk and screening rents."
+    },
+    {
+      "start_utc": "2026-12-28T06:16:24Z",
+      "end_utc": "2026-12-28T06:16:44Z",
+      "wall_seconds": 20,
+      "excluded_seconds": 3,
+      "credited_seconds": 17,
+      "category": "theory",
+      "artifact": "980",
+      "work": "Derive candidate silent-set test when any customer can disclose a checked type prior to preparation. Test incentives also for types outside the proposed silent support, who may imitate surviving contracts."
+    },
+    {
+      "start_utc": "2026-12-28T06:16:44Z",
+      "end_utc": "2026-12-28T06:17:39Z",
+      "wall_seconds": 55,
+      "excluded_seconds": 3,
+      "credited_seconds": 52,
+      "category": "theory",
+      "artifact": "980",
+      "work": "Solve individual voluntary evidence with canonical off-path menu, including incentives to return to a posterior that assigns the buyer zero probability. Prove characterization, sign constraint and equilibrium existence for arbitrary finite cost vectors by monotone deletion."
+    },
+    {
+      "start_utc": "2026-12-28T06:17:45Z",
+      "end_utc": "2026-12-28T06:18:28Z",
+      "wall_seconds": 43,
+      "excluded_seconds": 3,
+      "credited_seconds": 40,
+      "category": "theory",
+      "artifact": "981",
+      "work": "Derive both pooling and separation thresholds, compare recurrence versus exact restoration at one amendment per date, then solve complementary public and voluntary information spending with real prices and geometric lifetime payoffs."
+    },
+    {
+      "start_utc": "2026-12-28T06:18:35Z",
+      "end_utc": "2026-12-28T06:18:54Z",
+      "wall_seconds": 19,
+      "excluded_seconds": 3,
+      "credited_seconds": 16,
+      "category": "computation",
+      "artifact": "test_r0014_screening.py",
+      "work": "Check demand-tail identity independently across price grids, derive disjoint block revenue tests and exact cutoff and early-late incentive identities."
+    },
+    {
+      "start_utc": "2026-12-28T06:18:59Z",
+      "end_utc": "2026-12-28T06:19:19Z",
+      "wall_seconds": 20,
+      "excluded_seconds": 4,
+      "credited_seconds": 16,
+      "category": "computation",
+      "artifact": "978, test_r0014_screening.py",
+      "work": "Identify exact dates for private intervention prices and distinguish asymptotic from finite exercise. Test voluntary evidence by full incentive-graph rents and off-support deviations at each candidate posterior."
     }
   ],
   "excluded_windows": []

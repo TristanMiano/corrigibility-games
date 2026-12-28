@@ -133,3 +133,82 @@ class ScreeningChecks(TestCase):
         m, q, _ = moments(law, virtual_values(law))
         self.assertEqual((u2 - q) / 2, F(9, 2000000))
         self.assertLess(u2 - q + mu ** 2 - m ** 2, 0)
+
+
+def posted_value(law, sign, cost=0):
+    return max([F(0)] + [(sign * t - cost) * sum(
+        p for x, p in law.items() if sign * x >= sign * t)
+        for t in law if sign * t > 0])
+
+
+def best_access(law):
+    return max((t * t * sum(p for x, p in law.items() if abs(x) >= abs(t)),
+                abs(t)) for t in law)
+
+
+class ReopeningAndEvidenceChecks(TestCase):
+    def test_posted_prices(self):
+        for masses in product((1, 3, 9), repeat=5):
+            law = {F(t): F(p, sum(masses)) for t, p in zip((-5, -1, 1, 2, 4), masses)}
+            score = virtual_values(law)
+            for sign in (-1, 1):
+                for i in range(11):
+                    c = F(i, 2)
+                    self.assertEqual(posted_value(law, sign, c), sum(
+                        prob * max(0, sign * score[t] - c) for t, prob in law.items()))
+            self.assertLessEqual(best_access(law)[0], moments(law, score)[1])
+
+    def test_purchase_of_agenda(self):
+        for n in range(2, 26):
+            e, c = F(1, n), F(1, 2)
+            law = {F(1): 1 - e, 1 - c * e: e}
+            score = virtual_values(law)
+            m, q, _ = moments(law, score)
+            r, threshold = best_access(law)
+            served = {t: t if abs(t) >= threshold else 0 for t in law}
+            s, _, _ = moments(law, served)
+            self.assertEqual(threshold, 1 - c * e)
+            self.assertEqual(r - q, -c ** 2 * e * (1 - e))
+            self.assertEqual(r - q + s ** 2 - m ** 2,
+                             c * e * (1 - e) * (2 - c * (1 + e + e ** 2)))
+            self.assertEqual((r - q + s ** 2 - m ** 2) / 2 > e / 4, n >= 4)
+            self.assertEqual((q - r) / 2 > e / 10, n >= 6)
+            self.assertLess((q - r) / 2, e / 5)
+
+    def test_blocks(self):
+        for h in range(2, 25):
+            tails = [F(2, 4 ** h)] + [F(1, 4 ** (h - j)) for j in range(1, h + 1)]
+            law = {}
+            for j, p in enumerate(tails):
+                for sign in (-1, 1):
+                    law[F(sign, 2 ** j)] = (p - (tails[j - 1] if j else 0)) / 2
+            self.assertEqual(sum(law.values()), 1)
+            self.assertEqual(best_access(law), (F(2, 4 ** h), 1))
+            self.assertNotIn(0, virtual_values(law).values())
+            self.assertGreaterEqual(sum(t ** 2 * p for t, p in law.items()),
+                                    F(3 * (h - 1), 4 ** (h + 1)))
+
+    def test_voluntary_evidence(self):
+        # Iterate 980 and check every customer's best alternative, including
+        # imitation of a different type when missing from the silent support.
+        for masses in product((1, 4, 20), repeat=4):
+            for k in (F(0), F(1, 4), F(1)):
+                law = {F(t): F(p, sum(masses)) for t, p in zip((-4, -1, 1, 3), masses)}
+                silent = set(law)
+                for _ in law:
+                    remaining = sum(law[t] for t in silent)
+                    post = {t: law[t] / remaining for t in silent}
+                    m = posted_value(post, 1) - posted_value(post, -1)
+                    remove = {t for t in silent if t * (m - t) > k}
+                    if not remove:
+                        break
+                    silent -= remove
+                self.assertEqual(silent, {t for t in law if t * (m - t) <= k})
+                score = virtual_values(post)
+                ts = sorted(post)
+                moves = [score[t] for t in ts]
+                rents = minimum_rents(ts, moves)
+                terms = [(y, t * y - r) for t, y, r in zip(ts, moves, rents)]
+                for u in law:
+                    best = max([0] + [u * y - price for y, price in terms])
+                    self.assertEqual(-u * m + best >= -u * u - k, u in silent)
