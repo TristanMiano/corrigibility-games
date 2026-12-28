@@ -1,4 +1,4 @@
-"""Production and joint preference dynamics in E15, 940–943. Use unittest discovery."""
+"""Production and joint preference dynamics in E15, 940–943 and 1021–1023. Use unittest discovery."""
 
 import math
 import unittest
@@ -97,6 +97,56 @@ class Alignment(unittest.TestCase):
                                      + a*(ell-1)*c**max(0, ell-2)))
                     self.assertAlmostEqual(
                         math.fsum(terms)/math.fsum(weights), 0., delta=.0001)
+
+
+    def test_variable_overlap_scale(self):
+        # (693) integrated with u=tan(theta)^2. Compare the resulting
+        # derivative in (690) to the original generator using centered
+        # finite differences, including the singular circle case.
+        def derivative(x, q, d):
+            p = (d-1)/2
+            stop = math.atan(math.sqrt((2-q)*x/(q*(2-x))))
+            width = stop/2048
+            integral = width*math.fsum(
+                2*(math.sin(t)*math.cos(t))**(d-2)
+                for t in ((j+.5)*width for j in range(2048)))
+            top = 2**(2*p-1)/(2-q)**p * integral
+            return top*(x+q*(1-x))**(2*p-1)/(x*(2-x))**p
+
+        for d in (2, 3, 4, 6):
+            for q in (.025, .25, .5):
+                for x in (.01, .2, 1, 1.6):
+                    h1 = derivative(x, q, d)
+                    dx = 1e-6
+                    h2 = (derivative(x+dx, q, d) - derivative(x-dx, q, d))/(2*dx)
+                    c, rho = 1-x, 1-q
+                    a = (1-c*c)*(1-rho*c)
+                    b = rho*(d-2+c*c)-(d-1)*c
+                    self.assertAlmostEqual(a*h2-b*h1, q**((d-1)/2), delta=2e-6)
+                    if d == 3:
+                        self.assertAlmostEqual(h1, 1/(2-x), delta=1e-6)
+
+    def test_three_issues_shared_demand(self):
+        # Separate common and independent axes, testing (688) at the
+        # level of actual angular steps rather than the operator.
+        directions = list(axes(3))
+        p = [1., 0., 0.]
+        for c in (-.9, 0., .99, 1.):
+            q = [c, math.sqrt(1-c*c), 0.]
+            estimates = []
+            for r in (1e-3, 5e-4):
+                def increment(u, v):
+                    new = dot(step(p, u, r)[0], step(q, v, r)[0])
+                    return math.log((1+c)/(1+new))
+
+                common = math.fsum(increment(u, u) for u in directions)/6
+                local = math.fsum(increment(u, v) for u in directions
+                                  for v in directions)/36
+                estimates.append((3*common/(r*r), 3*local/(r*r)))
+            # Axis reflection kills odd orders. Cancel the leading r^2
+            # error after scaling, significant at c=-0.9.
+            for coarse, fine, target in zip(*estimates, (0., 1.)):
+                self.assertAlmostEqual((4*fine-coarse)/3, target, delta=1e-6)
 
 
 if __name__ == "__main__":

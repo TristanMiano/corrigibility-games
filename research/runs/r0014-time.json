@@ -6,11 +6,11 @@
   "theory_share_min": 0.75,
   "accounting": "Disjoint UTC intervals of observed active research. Seconds of uncertainty and overhead deducted per observation. Gaps, administration, setup, handoff, inactive waits and final review excluded.",
   "credited_by_category": {
-    "theory": 12595,
-    "computation": 784,
-    "literature": 105
+    "theory": 12778,
+    "computation": 814,
+    "literature": 117
   },
-  "credited_seconds": 13484,
+  "credited_seconds": 13709,
   "segments": [
     {
       "start_utc": "2026-12-28T01:28:49Z",
@@ -4791,6 +4791,76 @@
       "category": "computation",
       "artifact": "tests/test_r0014_offices.py",
       "work": "Independently enumerate the dispatch and group-block inequalities through ten thousand owners, verify timing charge by separate customer price and work calculations."
+    },
+    {
+      "start_utc": "2026-12-28T07:10:55Z",
+      "end_utc": "2026-12-28T07:11:19Z",
+      "wall_seconds": 24,
+      "excluded_seconds": 3,
+      "credited_seconds": 21,
+      "category": "theory",
+      "artifact": "941–943",
+      "work": "Audit coupling incentives and martingale log estimates. Re-derive generator density, clock error, and singular boundary including d=2. Identify changing correlation as the fragile limit."
+    },
+    {
+      "start_utc": "2026-12-28T07:11:30Z",
+      "end_utc": "2026-12-28T07:12:40Z",
+      "wall_seconds": 70,
+      "excluded_seconds": 32,
+      "credited_seconds": 38,
+      "category": "theory",
+      "artifact": "1021",
+      "work": "Derive harmonic test and exact conditional overlap threshold in three dimensions. Prove convergence versus full recurrent interval by stopped drift and logarithmic occupation."
+    },
+    {
+      "start_utc": "2026-12-28T07:12:58Z",
+      "end_utc": "2026-12-28T07:13:35Z",
+      "wall_seconds": 37,
+      "excluded_seconds": 4,
+      "credited_seconds": 33,
+      "category": "theory",
+      "artifact": "1022",
+      "work": "Derive dimension-dependent test with constant drift q^((d−1)/2), solve by scale integration. Prove regularity, uniform spatial bounds and finite variation in changing correlation even on the circle."
+    },
+    {
+      "start_utc": "2026-12-28T07:13:38Z",
+      "end_utc": "2026-12-28T07:14:12Z",
+      "wall_seconds": 34,
+      "excluded_seconds": 4,
+      "credited_seconds": 30,
+      "category": "theory",
+      "artifact": "1022",
+      "work": "Prove sharp series theorem in all dimensions by capped smooth test, uniform drift error, stopped expectation, and occupation via distance Lipschitz bound. Confirm d=2 and finite early terms."
+    },
+    {
+      "start_utc": "2026-12-28T07:14:23Z",
+      "end_utc": "2026-12-28T07:15:28Z",
+      "wall_seconds": 65,
+      "excluded_seconds": 4,
+      "credited_seconds": 61,
+      "category": "theory",
+      "artifact": "1023",
+      "work": "Construct endogenous meeting overlap from one versus two launches and commitments before orientation revelation. Recheck nonparticipation, reimbursement, optimal protection and resulting convergence power."
+    },
+    {
+      "start_utc": "2026-12-28T07:15:35Z",
+      "end_utc": "2026-12-28T07:16:10Z",
+      "wall_seconds": 35,
+      "excluded_seconds": 5,
+      "credited_seconds": 30,
+      "category": "computation",
+      "artifact": "tests/test_r0014_alignment.py",
+      "work": "Compare scale density by independent angular quadrature. Diagnose finite-step discrepancy near c=-0.9 with halved angular steps and verify drift by cancellation of the leading even power."
+    },
+    {
+      "start_utc": "2026-12-28T07:16:30Z",
+      "end_utc": "2026-12-28T07:16:47Z",
+      "wall_seconds": 17,
+      "excluded_seconds": 5,
+      "credited_seconds": 12,
+      "category": "literature",
+      "artifact": "966, 1022",
+      "work": "Compare primary scale and speed-measure argument and scope of weak synchronization with discrete agreement tests. Compare posterior implementation and limiting evidence recursion with L186 Proposition 1."
     }
   ],
   "excluded_windows": []

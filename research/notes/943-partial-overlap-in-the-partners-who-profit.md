@@ -218,3 +218,22 @@ The logarithmic proportions in (444)
 thus describe a continuing path with
 large persistent differences in experience
 between intervals, even for high $\rho$.
+
+## Checks and two endpoints of the comparison
+
+In (446) the additional error replacing $r_t^2/d$
+by $1/((d-1)t)$ is $O(\log(t+2)/t^2)$ by (169),
+so it fits the stated bound. Expanding $a'$ and
+$a\pi'/\pi$ separately gives
+$-2c+3\rho c^2-\rho$ and
+$-(d-3)c(1-\rho c)+(d-1)\rho(1-c^2)$,
+which sum to $b$. For $d=2$ the boundary exponent
+in (448) is $-1/2$ and the integral after dividing
+out $s^{1/2}$ still has bounded derivatives of every
+fixed order. Thus the proof covers the circle,
+including starting at coincident or antipodal points.
+For $\rho=1$ this boundary regularity argument
+at $c=1$ is no longer valid. In particular inserting
+$\rho=1$ in (447) as though the density could be
+normalized would miss concentration on exact
+agreement in the limit.

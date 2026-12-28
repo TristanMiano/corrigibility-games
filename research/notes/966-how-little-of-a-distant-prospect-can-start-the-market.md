@@ -239,3 +239,25 @@ The cooperation actually obtained at
 the vastly more numerous earlier sites
 consists of ordinary paid orders **and**
 repeated changes of genuine priorities.
+
+## Relation to information design
+
+The conditional randomization in (530) uses
+the posterior implementation principle in
+[Kamenica and Gentzkow, §I.B, Proposition 1](https://web.stanford.edu/~gentzkow/research/BayesianPersuasion.pdf#page=6)
+(L122, L186). At prior $\rho_{i+1}$ the two
+posteriors have probabilities $a_i,1-a_i$,
+so the successful state must send the first
+message with probability $a_i\rho_i/\rho_{i+1}=1$.
+The stated probability on failure follows from
+the same identity. What requires the dynamic
+calculation is preserving earlier parties'
+actual incentives to add an interest on this
+evidence. A posterior distribution by itself
+does not determine both service multipliers.
+The schedule bounds (524)–(529) and the
+factor in (531) use those two state variables
+and the paid reference service on rejection.
+The same comparison explains why signal
+feasibility does not imply the later authority
+would voluntarily withhold the next reading.
