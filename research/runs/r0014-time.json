@@ -6,11 +6,11 @@
   "theory_share_min": 0.75,
   "accounting": "Disjoint UTC intervals of observed active research. Seconds of uncertainty and overhead deducted per observation. Gaps, administration, setup, handoff, inactive waits and final review excluded.",
   "credited_by_category": {
-    "theory": 7556,
-    "computation": 422,
+    "theory": 7799,
+    "computation": 437,
     "literature": 31
   },
-  "credited_seconds": 8009,
+  "credited_seconds": 8267,
   "segments": [
     {
       "start_utc": "2026-12-28T01:28:49Z",
@@ -2971,6 +2971,106 @@
       "category": "computation",
       "artifact": "test_r0014_service.py",
       "work": "Check sale residual by exact partial sums, fixed points for random timing, checks for both equipment changes and exhaustive signs for early and current path assessments."
+    },
+    {
+      "start_utc": "2026-12-28T04:50:14Z",
+      "end_utc": "2026-12-28T04:50:38Z",
+      "wall_seconds": 24,
+      "excluded_seconds": 4,
+      "credited_seconds": 20,
+      "category": "theory",
+      "artifact": "789–795, 819, 925",
+      "work": "Audit the release bound, path equality and angular lower bound. Construct a supporting punishment for alternative opening goals, using renewed discretion and an inactive continuation."
+    },
+    {
+      "start_utc": "2026-12-28T04:50:42Z",
+      "end_utc": "2026-12-28T04:51:23Z",
+      "wall_seconds": 41,
+      "excluded_seconds": 3,
+      "credited_seconds": 38,
+      "category": "theory",
+      "artifact": "925",
+      "work": "Prove implementability of every prescribed opening trajectory in the overlap region. Correct the continuation after a post-exchange assault to prevent profitable future-service manipulation."
+    },
+    {
+      "start_utc": "2026-12-28T04:51:25Z",
+      "end_utc": "2026-12-28T04:51:51Z",
+      "wall_seconds": 26,
+      "excluded_seconds": 3,
+      "credited_seconds": 23,
+      "category": "theory",
+      "artifact": "926",
+      "work": "Attain the asymptotic angular lower bound and exact minimum frequency using two different voluntary implementations. Verify support, strict interior variant and worked comparison."
+    },
+    {
+      "start_utc": "2026-12-28T04:51:59Z",
+      "end_utc": "2026-12-28T04:52:48Z",
+      "wall_seconds": 49,
+      "excluded_seconds": 4,
+      "credited_seconds": 45,
+      "category": "theory",
+      "artifact": "927–928",
+      "work": "Derive support beyond the inactive region using proposal-specific service on rejection. Find the geometric problem at a unilateral review and a one-unused-color repair."
+    },
+    {
+      "start_utc": "2026-12-28T04:52:53Z",
+      "end_utc": "2026-12-28T04:53:18Z",
+      "wall_seconds": 25,
+      "excluded_seconds": 3,
+      "credited_seconds": 22,
+      "category": "theory",
+      "artifact": "927",
+      "work": "Build a public fallback that makes service after refusal sequentially attractive. Derive its angular conditions and the actual continuation available to a holder privately changing goals."
+    },
+    {
+      "start_utc": "2026-12-28T04:53:27Z",
+      "end_utc": "2026-12-28T04:53:59Z",
+      "wall_seconds": 32,
+      "excluded_seconds": 3,
+      "credited_seconds": 29,
+      "category": "theory",
+      "artifact": "928",
+      "work": "Prove any finite number of private changes can be allowed with a common continuation constraint. Verify the covering lemma, proposals, lotteries, refusal and attack gates."
+    },
+    {
+      "start_utc": "2026-12-28T04:54:13Z",
+      "end_utc": "2026-12-28T04:54:37Z",
+      "wall_seconds": 24,
+      "excluded_seconds": 3,
+      "credited_seconds": 21,
+      "category": "theory",
+      "artifact": "929",
+      "work": "Solve the constrained positive-sphere problem with a support scan. Prove the large single-coordinate exception is maximized by a pair, and bound required work."
+    },
+    {
+      "start_utc": "2026-12-28T04:54:41Z",
+      "end_utc": "2026-12-28T04:55:24Z",
+      "wall_seconds": 43,
+      "excluded_seconds": 3,
+      "credited_seconds": 40,
+      "category": "theory",
+      "artifact": "930",
+      "work": "Construct a strict active-pair improvement with old service lost and test unilateral market restart. Prove the sharper angular condition and a remaining slower equilibrium for every positive exit price."
+    },
+    {
+      "start_utc": "2026-12-28T04:55:26Z",
+      "end_utc": "2026-12-28T04:55:44Z",
+      "wall_seconds": 18,
+      "excluded_seconds": 3,
+      "credited_seconds": 15,
+      "category": "computation",
+      "artifact": "test_r0014_authority.py",
+      "work": "Exercise the sharp movement programs, exact off-path and restart bounds, and an arc grid for the concentrated-coordinate solution."
+    },
+    {
+      "start_utc": "2026-12-28T04:55:48Z",
+      "end_utc": "2026-12-28T04:55:55Z",
+      "wall_seconds": 7,
+      "excluded_seconds": 2,
+      "credited_seconds": 5,
+      "category": "theory",
+      "artifact": "926",
+      "work": "Check the cap-reaching transient. Separate first retention, first active correction and the stationary angular increment."
     }
   ],
   "excluded_windows": []
