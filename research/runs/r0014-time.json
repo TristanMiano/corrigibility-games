@@ -6,11 +6,11 @@
   "theory_share_min": 0.75,
   "accounting": "Disjoint UTC intervals of observed active research. Seconds of uncertainty and overhead deducted per observation. Gaps, administration, setup, handoff, inactive waits and final review excluded.",
   "credited_by_category": {
-    "theory": 2522,
-    "computation": 141,
+    "theory": 3444,
+    "computation": 185,
     "literature": 0
   },
-  "credited_seconds": 2663,
+  "credited_seconds": 3629,
   "segments": [
     {
       "start_utc": "2026-12-28T01:28:49Z",
@@ -941,6 +941,336 @@
       "category": "computation",
       "artifact": "826",
       "work": "Construct a numerical critical-investment check using the stable service ratio and backward role choices under two tails, for each of the three balances of marginal effects."
+    },
+    {
+      "start_utc": "2026-12-28T02:36:42Z",
+      "end_utc": "2026-12-28T02:37:14Z",
+      "wall_seconds": 32,
+      "excluded_seconds": 4,
+      "credited_seconds": 28,
+      "category": "theory",
+      "artifact": "826",
+      "work": "Test removing orthogonality via a rotationally invariant repeated-interest game for 827. Derive conditional seller outside value, movement and participation apertures and the required continuation symmetry."
+    },
+    {
+      "start_utc": "2026-12-28T02:37:29Z",
+      "end_utc": "2026-12-28T02:38:12Z",
+      "wall_seconds": 43,
+      "excluded_seconds": 3,
+      "credited_seconds": 40,
+      "category": "theory",
+      "artifact": "827",
+      "work": "Build a finite system of rival uses with nonnegative physical valuations and strategic suppliers. Account for damaging contests, derive the signed withdrawal value and sharp participation test across overlaps."
+    },
+    {
+      "start_utc": "2026-12-28T02:38:19Z",
+      "end_utc": "2026-12-28T02:38:45Z",
+      "wall_seconds": 26,
+      "excluded_seconds": 3,
+      "credited_seconds": 23,
+      "category": "theory",
+      "artifact": "827",
+      "work": "Derive the maximizing rotation versus an unchanged proposal or withdrawal and prove the strict comparison to a current order, including the large-overlap participation discontinuity."
+    },
+    {
+      "start_utc": "2026-12-28T02:38:56Z",
+      "end_utc": "2026-12-28T02:39:25Z",
+      "wall_seconds": 29,
+      "excluded_seconds": 3,
+      "credited_seconds": 26,
+      "category": "theory",
+      "artifact": "828",
+      "work": "Show the forecast closes by rotational symmetry, characterize all three outcome rates and conditional jumps, and prove monotonicity of the mean gain from its increment geometry."
+    },
+    {
+      "start_utc": "2026-12-28T02:39:29Z",
+      "end_utc": "2026-12-28T02:40:02Z",
+      "wall_seconds": 33,
+      "excluded_seconds": 3,
+      "credited_seconds": 30,
+      "category": "theory",
+      "artifact": "828",
+      "work": "Derive stationary and known-horizon selection, including the active-root threshold at the zero-measure overlap tie. Bound the conditional area of new agreements at entry."
+    },
+    {
+      "start_utc": "2026-12-28T02:40:04Z",
+      "end_utc": "2026-12-28T02:40:20Z",
+      "wall_seconds": 16,
+      "excluded_seconds": 3,
+      "credited_seconds": 13,
+      "category": "theory",
+      "artifact": "828",
+      "work": "Prove a strict rise and fall of amendment frequency even as access to the tool worsens monotonically. Check the two-dimensional ordinary and withdrawal probabilities."
+    },
+    {
+      "start_utc": "2026-12-28T02:40:25Z",
+      "end_utc": "2026-12-28T02:40:58Z",
+      "wall_seconds": 33,
+      "excluded_seconds": 3,
+      "credited_seconds": 30,
+      "category": "theory",
+      "artifact": "829",
+      "work": "Prove a uniform spherical transition component and geometric mixing from actual optimal rotations. Derive dense recurrence, time fractions and opposing rankings over the same two old allocations."
+    },
+    {
+      "start_utc": "2026-12-28T02:41:09Z",
+      "end_utc": "2026-12-28T02:41:39Z",
+      "wall_seconds": 30,
+      "excluded_seconds": 3,
+      "credited_seconds": 27,
+      "category": "theory",
+      "artifact": "829",
+      "work": "Derive earlier and original welfare with endogenous renegotiation and both signs of the old veto comparison. Prove strict ex ante preference for continued amendment over the matched blanket freeze with ordinary orders."
+    },
+    {
+      "start_utc": "2026-12-28T02:42:00Z",
+      "end_utc": "2026-12-28T02:42:36Z",
+      "wall_seconds": 36,
+      "excluded_seconds": 5,
+      "credited_seconds": 31,
+      "category": "theory",
+      "artifact": "829",
+      "work": "Analyze a selective veto over a future repeated-interest appointment. Derive why a narrow participation band can carry strong transverse effects, yielding a candidate strict gain in forecast length despite lost successor surplus."
+    },
+    {
+      "start_utc": "2026-12-28T02:43:01Z",
+      "end_utc": "2026-12-28T02:43:51Z",
+      "wall_seconds": 50,
+      "excluded_seconds": 6,
+      "credited_seconds": 44,
+      "category": "theory",
+      "artifact": "830",
+      "work": "Locate the small band of feasible mergers of interests and prove uniform asymptotics for the successor's gain and large transverse shifts. Specify the authority and timing of an access veto."
+    },
+    {
+      "start_utc": "2026-12-28T02:43:53Z",
+      "end_utc": "2026-12-28T02:44:31Z",
+      "wall_seconds": 38,
+      "excluded_seconds": 5,
+      "credited_seconds": 33,
+      "category": "theory",
+      "artifact": "830",
+      "work": "Optimize over arbitrary measurable veto sets, prove the one-sided solution and strict forecast-length gain in the narrow band, and identify the timing required for operative-goal choice."
+    },
+    {
+      "start_utc": "2026-12-28T02:44:36Z",
+      "end_utc": "2026-12-28T02:45:25Z",
+      "wall_seconds": 49,
+      "excluded_seconds": 3,
+      "credited_seconds": 46,
+      "category": "theory",
+      "artifact": "831",
+      "work": "Construct the prior joint agreement with a costly filter. Optimize after refusal, derive willingness to pay both prior interests and verify the voluntary intermediate revision under a fixed access direction."
+    },
+    {
+      "start_utc": "2026-12-28T02:45:33Z",
+      "end_utc": "2026-12-28T02:46:12Z",
+      "wall_seconds": 39,
+      "excluded_seconds": 3,
+      "credited_seconds": 36,
+      "category": "theory",
+      "artifact": "831",
+      "work": "Solve the price and randomization thresholds for the joint safeguard, derive an open set with certain paid protection only alongside amendment, and compare the sign in every affected earlier interest."
+    },
+    {
+      "start_utc": "2026-12-28T02:46:21Z",
+      "end_utc": "2026-12-28T02:46:44Z",
+      "wall_seconds": 23,
+      "excluded_seconds": 4,
+      "credited_seconds": 19,
+      "category": "theory",
+      "artifact": "831",
+      "work": "Identify the endogenous edge of a removable filter via the settlement equation. Derive candidate surviving band widths, personal and joint bypass incentives and relevance of transferability for 832."
+    },
+    {
+      "start_utc": "2026-12-28T02:46:47Z",
+      "end_utc": "2026-12-28T02:47:22Z",
+      "wall_seconds": 35,
+      "excluded_seconds": 3,
+      "credited_seconds": 32,
+      "category": "theory",
+      "artifact": "832",
+      "work": "Derive the local best response to a bypass and the narrow set of nonremovable offers. Prove uniform estimates and optimize the surviving restraint, including its vanishing price scale."
+    },
+    {
+      "start_utc": "2026-12-28T02:47:26Z",
+      "end_utc": "2026-12-28T02:47:54Z",
+      "wall_seconds": 28,
+      "excluded_seconds": 3,
+      "credited_seconds": 25,
+      "category": "theory",
+      "artifact": "832",
+      "work": "Test mutual bypass with transferable private product. Optimize division and show a positive interval where every previously marginal suppressed agreement can be reopened strictly."
+    },
+    {
+      "start_utc": "2026-12-28T02:48:09Z",
+      "end_utc": "2026-12-28T02:48:26Z",
+      "wall_seconds": 17,
+      "excluded_seconds": 3,
+      "credited_seconds": 14,
+      "category": "theory",
+      "artifact": "832",
+      "work": "Derive a candidate full-veto boundary in the transferable market from the sign of old physical-service increments near the maximum joint expense. Extend the comparison to transfers at the earlier meeting as well."
+    },
+    {
+      "start_utc": "2026-12-28T02:48:30Z",
+      "end_utc": "2026-12-28T02:49:25Z",
+      "wall_seconds": 55,
+      "excluded_seconds": 6,
+      "credited_seconds": 49,
+      "category": "theory",
+      "artifact": "833",
+      "work": "Derive the two-date sum of continuing product and private transfer payoffs, and identify the consequential separate participation of service-only offers in that comparison."
+    },
+    {
+      "start_utc": "2026-12-28T02:49:35Z",
+      "end_utc": "2026-12-28T02:50:00Z",
+      "wall_seconds": 25,
+      "excluded_seconds": 6,
+      "credited_seconds": 19,
+      "category": "theory",
+      "artifact": "833",
+      "work": "Separate the release-conditional shipment model in 832–833 from ordinary independent payment. Audit which terms require actual delivery and derive the size of the directional effect in the earlier comparison."
+    },
+    {
+      "start_utc": "2026-12-28T02:50:03Z",
+      "end_utc": "2026-12-28T02:50:35Z",
+      "wall_seconds": 32,
+      "excluded_seconds": 3,
+      "credited_seconds": 29,
+      "category": "theory",
+      "artifact": "833",
+      "work": "Prove the exact sign test selecting complete one-site closure versus full admission over arbitrary filters. Price the chosen remedy with first-stage participation, transfer and affordable joint removal checks."
+    },
+    {
+      "start_utc": "2026-12-28T02:50:39Z",
+      "end_utc": "2026-12-28T02:51:03Z",
+      "wall_seconds": 24,
+      "excluded_seconds": 3,
+      "credited_seconds": 21,
+      "category": "theory",
+      "artifact": "833",
+      "work": "Analyze the delivery-free transfer enlargement for 834, including the half-angle rule and earlier joint gains. Identify an explicit subset of deals with strictly opposite stakeholder preferences."
+    },
+    {
+      "start_utc": "2026-12-28T02:51:24Z",
+      "end_utc": "2026-12-28T02:52:02Z",
+      "wall_seconds": 38,
+      "excluded_seconds": 3,
+      "credited_seconds": 35,
+      "category": "theory",
+      "artifact": "834",
+      "work": "Re-solve the supplier response and transfer in the open payment game, including input-free agreements. Derive the earlier joint continuation objective and its attainment under a covariant orientation test."
+    },
+    {
+      "start_utc": "2026-12-28T02:52:06Z",
+      "end_utc": "2026-12-28T02:52:43Z",
+      "wall_seconds": 37,
+      "excluded_seconds": 3,
+      "credited_seconds": 34,
+      "category": "theory",
+      "artifact": "834",
+      "work": "Prove a sharp all-filter sign test under independent transfers, including asymmetric strategies. Establish a strict value of selective access without full closure, participation at the earlier agreement and a price formula."
+    },
+    {
+      "start_utc": "2026-12-28T02:52:52Z",
+      "end_utc": "2026-12-28T02:53:08Z",
+      "wall_seconds": 16,
+      "excluded_seconds": 3,
+      "credited_seconds": 13,
+      "category": "theory",
+      "artifact": "834",
+      "work": "Solve for gross and net values when the payment market repeats. Separate private income from vector service, derive the freeze comparison and identify a possible value from coordinating later rotation limits."
+    },
+    {
+      "start_utc": "2026-12-28T02:53:12Z",
+      "end_utc": "2026-12-28T02:53:53Z",
+      "wall_seconds": 41,
+      "excluded_seconds": 3,
+      "credited_seconds": 38,
+      "category": "theory",
+      "artifact": "835",
+      "work": "Solve the stationary market with repeated issues, transfers, optional tools and half-angle revisions. Prove strict founder gain above the best ordinary spot market and compute every earlier evaluation."
+    },
+    {
+      "start_utc": "2026-12-28T02:54:07Z",
+      "end_utc": "2026-12-28T02:54:35Z",
+      "wall_seconds": 28,
+      "excluded_seconds": 4,
+      "credited_seconds": 24,
+      "category": "theory",
+      "artifact": "835",
+      "work": "Derive an intertemporal multiplier for symmetric angular commitments and a stronger upper account adding earlier customers through transfer payments. Isolate ratification after a reduction in the accumulated weight as the missing step."
+    },
+    {
+      "start_utc": "2026-12-28T02:54:42Z",
+      "end_utc": "2026-12-28T02:55:20Z",
+      "wall_seconds": 38,
+      "excluded_seconds": 3,
+      "credited_seconds": 35,
+      "category": "theory",
+      "artifact": "836",
+      "work": "Define a date-dependent class of covariant angular limits with free current transfers and orders. Derive both equilibrium streams and the recursion tracking earlier settlements through the future projection coefficient."
+    },
+    {
+      "start_utc": "2026-12-28T02:55:22Z",
+      "end_utc": "2026-12-28T02:55:55Z",
+      "wall_seconds": 33,
+      "excluded_seconds": 3,
+      "credited_seconds": 30,
+      "category": "theory",
+      "artifact": "836",
+      "work": "Prove the exact founder-optimal sequence of tightening angular limits, strict comparison to freeze and open access, and later incentives to reset. Give a finite-device gain and bypass tests."
+    },
+    {
+      "start_utc": "2026-12-28T02:56:11Z",
+      "end_utc": "2026-12-28T02:56:43Z",
+      "wall_seconds": 32,
+      "excluded_seconds": 5,
+      "credited_seconds": 27,
+      "category": "theory",
+      "artifact": "837",
+      "work": "Derive rates of maximal rotation and cumulative squared movement for founder-selected safeguards. Prove the universal inverse-square-root law for mean old alignment and price private and public tails."
+    },
+    {
+      "start_utc": "2026-12-28T02:56:46Z",
+      "end_utc": "2026-12-28T02:57:39Z",
+      "wall_seconds": 53,
+      "excluded_seconds": 3,
+      "credited_seconds": 50,
+      "category": "theory",
+      "artifact": "838",
+      "work": "Derive the conditional polynomial expansion including curvature of the sphere. Use the resulting recursion to prove weak convergence of moments under vanishing adaptive rotation."
+    },
+    {
+      "start_utc": "2026-12-28T02:57:44Z",
+      "end_utc": "2026-12-28T02:58:08Z",
+      "wall_seconds": 24,
+      "excluded_seconds": 3,
+      "credited_seconds": 21,
+      "category": "theory",
+      "artifact": "838",
+      "work": "Prove almost sure logarithmic averaging, recurrence and nonconvergence of ordinary empirical means by a conditional second-moment limit valid after every finite history."
+    },
+    {
+      "start_utc": "2026-12-28T02:58:18Z",
+      "end_utc": "2026-12-28T02:58:46Z",
+      "wall_seconds": 28,
+      "excluded_seconds": 3,
+      "credited_seconds": 25,
+      "category": "computation",
+      "artifact": "827–832",
+      "work": "Compare the closed-form optimum to feasible rotations, check sector rates and the frozen value, and integrate within a shrinking participation band for the veto gain and thresholds."
+    },
+    {
+      "start_utc": "2026-12-28T02:58:50Z",
+      "end_utc": "2026-12-28T02:59:12Z",
+      "wall_seconds": 22,
+      "excluded_seconds": 3,
+      "credited_seconds": 19,
+      "category": "computation",
+      "artifact": "833–838",
+      "work": "Check the private channel comparison, exactly integrate the three-dimensional recurrence and propagate the pair sums at large horizon to test all leading constants."
     }
   ],
   "excluded_windows": []
