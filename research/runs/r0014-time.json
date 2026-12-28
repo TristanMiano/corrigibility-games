@@ -6,11 +6,11 @@
   "theory_share_min": 0.75,
   "accounting": "Disjoint UTC intervals of observed active research. Seconds of uncertainty and overhead deducted per observation. Gaps, administration, setup, handoff, inactive waits and final review excluded.",
   "credited_by_category": {
-    "theory": 6732,
-    "computation": 369,
-    "literature": 0
+    "theory": 7122,
+    "computation": 394,
+    "literature": 31
   },
-  "credited_seconds": 7101,
+  "credited_seconds": 7547,
   "segments": [
     {
       "start_utc": "2026-12-28T01:28:49Z",
@@ -2681,6 +2681,146 @@
       "category": "computation",
       "artifact": "test_r0014_inspection.py",
       "work": "Verify reservation price and ordering incentives of the two buyers, three equilibrium arming/receiver profiles and optimal two-instrument settlement against perturbed orders."
+    },
+    {
+      "start_utc": "2026-12-28T04:28:38Z",
+      "end_utc": "2026-12-28T04:29:06Z",
+      "wall_seconds": 28,
+      "excluded_seconds": 6,
+      "credited_seconds": 22,
+      "category": "literature",
+      "artifact": "901",
+      "work": "Contrast influence and successor-performance hypotheses with public and concealed implementation, affine equivalence and the all-past-goals proposal."
+    },
+    {
+      "start_utc": "2026-12-28T04:29:40Z",
+      "end_utc": "2026-12-28T04:29:52Z",
+      "wall_seconds": 12,
+      "excluded_seconds": 3,
+      "credited_seconds": 9,
+      "category": "literature",
+      "artifact": "901",
+      "work": "Compare stationarity and carried Pareto weights, distinguish unchanged dated goals from new purchases of influence in an entry economy."
+    },
+    {
+      "start_utc": "2026-12-28T04:29:57Z",
+      "end_utc": "2026-12-28T04:30:34Z",
+      "wall_seconds": 37,
+      "excluded_seconds": 3,
+      "credited_seconds": 34,
+      "category": "theory",
+      "artifact": "902",
+      "work": "Define calendar-contingent terminal rankings and derive the joint participation bound, accounting for age-specific values, resource and shift restrictions."
+    },
+    {
+      "start_utc": "2026-12-28T04:30:36Z",
+      "end_utc": "2026-12-28T04:31:06Z",
+      "wall_seconds": 30,
+      "excluded_seconds": 3,
+      "credited_seconds": 27,
+      "category": "theory",
+      "artifact": "903",
+      "work": "Prove separation and participation, private receipt boundedness and shift incentives for dated utilities, and quantify earlier-self losses against immediate restoration."
+    },
+    {
+      "start_utc": "2026-12-28T04:31:11Z",
+      "end_utc": "2026-12-28T04:31:53Z",
+      "wall_seconds": 42,
+      "excluded_seconds": 3,
+      "credited_seconds": 39,
+      "category": "theory",
+      "artifact": "904",
+      "work": "Derive exact linear memory requirements, including distinct geometric rates and an infinite-rank mixture. Verify caps, operational incentives and discounted physical stock bounds."
+    },
+    {
+      "start_utc": "2026-12-28T04:31:55Z",
+      "end_utc": "2026-12-28T04:32:32Z",
+      "wall_seconds": 37,
+      "excluded_seconds": 5,
+      "credited_seconds": 32,
+      "category": "theory",
+      "artifact": "905",
+      "work": "Extend strictness to finite arrival supports. Prove discounted budget summability and exact price, earlier-self welfare gaps and counteroffer incentives with curved work costs."
+    },
+    {
+      "start_utc": "2026-12-28T04:32:40Z",
+      "end_utc": "2026-12-28T04:33:17Z",
+      "wall_seconds": 37,
+      "excluded_seconds": 3,
+      "credited_seconds": 34,
+      "category": "theory",
+      "artifact": "906",
+      "work": "Establish the relative patience trichotomy, projective ranking metric, empirical convergence via disjoint blocks and exact founder-axis reversal threshold."
+    },
+    {
+      "start_utc": "2026-12-28T04:33:22Z",
+      "end_utc": "2026-12-28T04:34:12Z",
+      "wall_seconds": 50,
+      "excluded_seconds": 3,
+      "credited_seconds": 47,
+      "category": "theory",
+      "artifact": "907",
+      "work": "Derive the endpoint-atom dichotomy, exponential growth despite cancellation, concentration of future shapes, uniform small-ball estimate and tail-event recurrence."
+    },
+    {
+      "start_utc": "2026-12-28T04:34:17Z",
+      "end_utc": "2026-12-28T04:34:54Z",
+      "wall_seconds": 37,
+      "excluded_seconds": 3,
+      "credited_seconds": 34,
+      "category": "theory",
+      "artifact": "908",
+      "work": "Price the acquisition of a single patient customer against a local contact, including counterproposal rents, and establish the path effect on either side of the support endpoint."
+    },
+    {
+      "start_utc": "2026-12-28T04:34:58Z",
+      "end_utc": "2026-12-28T04:35:46Z",
+      "wall_seconds": 48,
+      "excluded_seconds": 3,
+      "credited_seconds": 45,
+      "category": "theory",
+      "artifact": "909",
+      "work": "Solve the limited linear profile game including separate current orders, projected response, actual price, language-restricted reviews, private income, rent and capacity."
+    },
+    {
+      "start_utc": "2026-12-28T04:35:49Z",
+      "end_utc": "2026-12-28T04:36:21Z",
+      "wall_seconds": 32,
+      "excluded_seconds": 3,
+      "credited_seconds": 29,
+      "category": "theory",
+      "artifact": "910",
+      "work": "Compute the exact rational projection residual and coefficient signs, prove a uniform approximation rate, and determine willingness to fund larger capacity under counteroffers."
+    },
+    {
+      "start_utc": "2026-12-28T04:36:25Z",
+      "end_utc": "2026-12-28T04:37:10Z",
+      "wall_seconds": 45,
+      "excluded_seconds": 3,
+      "credited_seconds": 42,
+      "category": "theory",
+      "artifact": "911",
+      "work": "Prove maximal late disagreement despite finite-history convergence of actual written preferences and uniform realized founder payoff convergence. Check the inverse-shift error by the rational identity at infinity."
+    },
+    {
+      "start_utc": "2026-12-28T04:37:12Z",
+      "end_utc": "2026-12-28T04:37:42Z",
+      "wall_seconds": 30,
+      "excluded_seconds": 3,
+      "credited_seconds": 27,
+      "category": "theory",
+      "artifact": "912",
+      "work": "Prove a uniform discounted-square-summable physical envelope via absolute power-series bounds. Check cap closure and identify separate certification issues."
+    },
+    {
+      "start_utc": "2026-12-28T04:37:50Z",
+      "end_utc": "2026-12-28T04:38:18Z",
+      "wall_seconds": 28,
+      "excluded_seconds": 3,
+      "credited_seconds": 25,
+      "category": "computation",
+      "artifact": "test_r0014_dated.py",
+      "work": "Verify exact normal equations, service valuation, inverse shift, capacity bound and contact thresholds. Enumerate realized path earnings on a finite calendar with heterogeneous preferences."
     }
   ],
   "excluded_windows": []
