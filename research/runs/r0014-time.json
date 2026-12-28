@@ -6,11 +6,11 @@
   "theory_share_min": 0.75,
   "accounting": "Disjoint UTC intervals of observed active research. Seconds of uncertainty and overhead deducted per observation. Gaps, administration, setup, handoff, inactive waits and final review excluded.",
   "credited_by_category": {
-    "theory": 4074,
-    "computation": 201,
+    "theory": 4834,
+    "computation": 249,
     "literature": 0
   },
-  "credited_seconds": 4275,
+  "credited_seconds": 5083,
   "segments": [
     {
       "start_utc": "2026-12-28T01:28:49Z",
@@ -1481,6 +1481,316 @@
       "category": "computation",
       "artifact": "test_r0014_addition.py",
       "work": "Check all four-date continuations after a restart and a range of forecast budgets. Check overdelivery and successful delivery for discrete service errors, including withdrawal and unmet-payment records."
+    },
+    {
+      "start_utc": "2026-12-28T03:18:40Z",
+      "end_utc": "2026-12-28T03:19:27Z",
+      "wall_seconds": 47,
+      "excluded_seconds": 3,
+      "credited_seconds": 44,
+      "category": "theory",
+      "artifact": "849",
+      "work": "Compare variable intensity to the founder-optimal sequence of rotation guards. Prove termwise strict improvement and the three-halves lower and upper price growth rates via second and fourth moments."
+    },
+    {
+      "start_utc": "2026-12-28T03:19:31Z",
+      "end_utc": "2026-12-28T03:19:59Z",
+      "wall_seconds": 28,
+      "excluded_seconds": 3,
+      "credited_seconds": 25,
+      "category": "theory",
+      "artifact": "850",
+      "work": "Prove angular excursions at unbounded intensity using independent blocks and derive an exact log or inverse-power martingale for the radial stopping test."
+    },
+    {
+      "start_utc": "2026-12-28T03:20:03Z",
+      "end_utc": "2026-12-28T03:20:29Z",
+      "wall_seconds": 26,
+      "excluded_seconds": 3,
+      "credited_seconds": 23,
+      "category": "theory",
+      "artifact": "850",
+      "work": "Establish almost-sure recrossings in the plane, permanence at high intensity above two dimensions, and implications for productive input use, sudden changes and the value of a fixed guard."
+    },
+    {
+      "start_utc": "2026-12-28T03:20:31Z",
+      "end_utc": "2026-12-28T03:20:58Z",
+      "wall_seconds": 27,
+      "excluded_seconds": 3,
+      "credited_seconds": 24,
+      "category": "theory",
+      "artifact": "851",
+      "work": "Derive exchangeable old-interest service identities at arbitrary ages and a uniform small-ball bound without asymptotic normality."
+    },
+    {
+      "start_utc": "2026-12-28T03:21:02Z",
+      "end_utc": "2026-12-28T03:21:37Z",
+      "wall_seconds": 35,
+      "excluded_seconds": 3,
+      "credited_seconds": 32,
+      "category": "theory",
+      "artifact": "851",
+      "work": "Prove density-one input on both sides of the radial distinction. Compare logarithmic weak convergence with occurrence of every point mass as an empirical limit of ordinary frequencies."
+    },
+    {
+      "start_utc": "2026-12-28T03:21:41Z",
+      "end_utc": "2026-12-28T03:22:05Z",
+      "wall_seconds": 24,
+      "excluded_seconds": 3,
+      "credited_seconds": 21,
+      "category": "theory",
+      "artifact": "852",
+      "work": "Formulate a fixed finite register with separate control over current production, and determine the candidate successor, current order, service and payment at saturated and interior weights."
+    },
+    {
+      "start_utc": "2026-12-28T03:22:10Z",
+      "end_utc": "2026-12-28T03:22:39Z",
+      "wall_seconds": 29,
+      "excluded_seconds": 3,
+      "credited_seconds": 26,
+      "category": "theory",
+      "artifact": "852",
+      "work": "Prove an exact continuation-loss recursion under clipping. Establish unique maximizing order and restricted criterion, strict review and participation incentives and a finite rational implementation."
+    },
+    {
+      "start_utc": "2026-12-28T03:22:48Z",
+      "end_utc": "2026-12-28T03:23:08Z",
+      "wall_seconds": 20,
+      "excluded_seconds": 3,
+      "credited_seconds": 17,
+      "category": "theory",
+      "artifact": "853",
+      "work": "Solve the reflected walk's public-service and private-value recursions jointly at the outer states. Obtain the exact capacity loss for every incumbent and discount factor."
+    },
+    {
+      "start_utc": "2026-12-28T03:23:12Z",
+      "end_utc": "2026-12-28T03:23:47Z",
+      "wall_seconds": 35,
+      "excluded_seconds": 3,
+      "credited_seconds": 32,
+      "category": "theory",
+      "artifact": "853",
+      "work": "Compute net choice against a full freeze, exhibit an exact nonmarginal investment, derive the finite range required for any given fraction of unlimited authority and check large-patience asymptotics."
+    },
+    {
+      "start_utc": "2026-12-28T03:23:53Z",
+      "end_utc": "2026-12-28T03:24:22Z",
+      "wall_seconds": 29,
+      "excluded_seconds": 3,
+      "credited_seconds": 26,
+      "category": "theory",
+      "artifact": "854",
+      "work": "Translate the clipped market into a choice over protected centers. Obtain willingness to pay for centering on the current composite, forecast service and the test for protecting its original sign."
+    },
+    {
+      "start_utc": "2026-12-28T03:24:32Z",
+      "end_utc": "2026-12-28T03:25:08Z",
+      "wall_seconds": 36,
+      "excluded_seconds": 3,
+      "credited_seconds": 33,
+      "category": "theory",
+      "artifact": "854",
+      "work": "Derive the old-holder cost of a voluntary reset, verify deviations with competing preparations, and prove the opposite initial authorization comparison by repricing the first buyer's continuation."
+    },
+    {
+      "start_utc": "2026-12-28T03:25:16Z",
+      "end_utc": "2026-12-28T03:25:36Z",
+      "wall_seconds": 20,
+      "excluded_seconds": 3,
+      "credited_seconds": 17,
+      "category": "theory",
+      "artifact": "855",
+      "work": "Prove coalescence and almost-sure occupation frequencies of amendments, unchanged-goal orders and sign reversals under a chosen center and range."
+    },
+    {
+      "start_utc": "2026-12-28T03:25:40Z",
+      "end_utc": "2026-12-28T03:26:14Z",
+      "wall_seconds": 34,
+      "excluded_seconds": 3,
+      "credited_seconds": 31,
+      "category": "theory",
+      "artifact": "855",
+      "work": "Compute earlier and original realized long-run welfare. Derive the sharp patience threshold relative to ordinary orders, including the Poisson boundary and a capacity-squared scaling for the transition."
+    },
+    {
+      "start_utc": "2026-12-28T03:26:16Z",
+      "end_utc": "2026-12-28T03:26:43Z",
+      "wall_seconds": 27,
+      "excluded_seconds": 3,
+      "credited_seconds": 24,
+      "category": "theory",
+      "artifact": "856",
+      "work": "Generalize the reflected equations to arbitrary finite continuing utility menus and centered demand laws. Derive the optimizing envelope and the influence of future commitments on step thresholds."
+    },
+    {
+      "start_utc": "2026-12-28T03:26:48Z",
+      "end_utc": "2026-12-28T03:27:24Z",
+      "wall_seconds": 36,
+      "excluded_seconds": 3,
+      "credited_seconds": 33,
+      "category": "theory",
+      "artifact": "856",
+      "work": "Verify the envelope support gaps, ordering and intersection formulas. Analyze possible one-way transitions at sub-step demands and derive a terminal-vertex projection argument for ruling them out."
+    },
+    {
+      "start_utc": "2026-12-28T03:27:27Z",
+      "end_utc": "2026-12-28T03:27:48Z",
+      "wall_seconds": 21,
+      "excluded_seconds": 3,
+      "credited_seconds": 18,
+      "category": "theory",
+      "artifact": "856",
+      "work": "Prove universal retention within the stationary solution class below half the minimum goal spacing. Rule out asymmetric one-way cascades with an exact conditional covariance bound, keeping current cooperation strict."
+    },
+    {
+      "start_utc": "2026-12-28T03:27:52Z",
+      "end_utc": "2026-12-28T03:28:30Z",
+      "wall_seconds": 38,
+      "excluded_seconds": 3,
+      "credited_seconds": 35,
+      "category": "theory",
+      "artifact": "857",
+      "work": "Classify all sign-symmetric stationary solutions with three weights. Solve the consistency condition giving an endogenous mixing interval and the exceptional one-step split into absorbing extremes."
+    },
+    {
+      "start_utc": "2026-12-28T03:28:43Z",
+      "end_utc": "2026-12-28T03:28:57Z",
+      "wall_seconds": 14,
+      "excluded_seconds": 3,
+      "credited_seconds": 11,
+      "category": "theory",
+      "artifact": "857",
+      "work": "Evaluate stationary change rates, mixing time mechanism, current-order comparisons and the patience comparative static near the threshold."
+    },
+    {
+      "start_utc": "2026-12-28T03:29:01Z",
+      "end_utc": "2026-12-28T03:29:45Z",
+      "wall_seconds": 44,
+      "excluded_seconds": 3,
+      "credited_seconds": 41,
+      "category": "theory",
+      "artifact": "858",
+      "work": "Construct two opposed absorbing goals with centered arrivals sharing an issue. Calculate the forecast after return to the uncommitted position and identify the additional retention margins that have to be checked."
+    },
+    {
+      "start_utc": "2026-12-28T03:29:47Z",
+      "end_utc": "2026-12-28T03:30:05Z",
+      "wall_seconds": 18,
+      "excluded_seconds": 3,
+      "credited_seconds": 15,
+      "category": "theory",
+      "artifact": "858",
+      "work": "Verify exact best responses at every state and visitor including a negotiated return to the mobile goal. Exhibit strict margins at finite rational settings."
+    },
+    {
+      "start_utc": "2026-12-28T03:30:09Z",
+      "end_utc": "2026-12-28T03:30:44Z",
+      "wall_seconds": 35,
+      "excluded_seconds": 3,
+      "credited_seconds": 32,
+      "category": "theory",
+      "artifact": "858",
+      "work": "Compare adoption and late founder service in the absorbing split and analyze robustness. Construct a candidate repair adding just the shared interest and determine the parameter adjustments needed to sustain it."
+    },
+    {
+      "start_utc": "2026-12-28T03:30:47Z",
+      "end_utc": "2026-12-28T03:31:09Z",
+      "wall_seconds": 22,
+      "excluded_seconds": 3,
+      "credited_seconds": 19,
+      "category": "theory",
+      "artifact": "859",
+      "work": "Select a four-goal enlargement at unchanged physical work and verify the exact public and private forecasts for a return to ongoing bargaining."
+    },
+    {
+      "start_utc": "2026-12-28T03:31:13Z",
+      "end_utc": "2026-12-28T03:31:39Z",
+      "wall_seconds": 26,
+      "excluded_seconds": 3,
+      "credited_seconds": 23,
+      "category": "theory",
+      "artifact": "859",
+      "work": "Check all twelve appointment deviations with explicit affine-envelope scores. Derive the exact adoption price of the fourth goal and coalescence-based long-run rate of ongoing changes."
+    },
+    {
+      "start_utc": "2026-12-28T03:31:47Z",
+      "end_utc": "2026-12-28T03:32:15Z",
+      "wall_seconds": 28,
+      "excluded_seconds": 3,
+      "credited_seconds": 25,
+      "category": "theory",
+      "artifact": "860",
+      "work": "Reduce protective exclusion to the difference between two nested goal menus. Derive exact stationary service and prior premiums on both sides of the endpoint indifference threshold."
+    },
+    {
+      "start_utc": "2026-12-28T03:32:18Z",
+      "end_utc": "2026-12-28T03:32:46Z",
+      "wall_seconds": 28,
+      "excluded_seconds": 3,
+      "credited_seconds": 25,
+      "category": "theory",
+      "artifact": "860",
+      "work": "Derive a strict switch in the value of protective exclusion within a constant amendment regime. Price two opposing purchases and test the incentive of the successor to reopen the excluded option."
+    },
+    {
+      "start_utc": "2026-12-28T03:32:48Z",
+      "end_utc": "2026-12-28T03:33:15Z",
+      "wall_seconds": 27,
+      "excluded_seconds": 4,
+      "credited_seconds": 23,
+      "category": "theory",
+      "artifact": "861–862",
+      "work": "Derive the policy equations when later holders can purchase an irreversible expansion at any opening. Locate pure and mixed exercise regions and a demand interval keeping protected and expanded negotiations strict throughout."
+    },
+    {
+      "start_utc": "2026-12-28T03:33:19Z",
+      "end_utc": "2026-12-28T03:33:56Z",
+      "wall_seconds": 37,
+      "excluded_seconds": 3,
+      "credited_seconds": 34,
+      "category": "theory",
+      "artifact": "861",
+      "work": "Formalize repeated equipment installation and pointwise payment opportunities. Prove endogenous service, joint thresholds and prior gains when both holders can rationally wait."
+    },
+    {
+      "start_utc": "2026-12-28T03:34:03Z",
+      "end_utc": "2026-12-28T03:34:16Z",
+      "wall_seconds": 13,
+      "excluded_seconds": 3,
+      "credited_seconds": 10,
+      "category": "theory",
+      "artifact": "862",
+      "work": "Solve the two construction price boundaries and the interior mixing formula, including continuation credit to the original holder."
+    },
+    {
+      "start_utc": "2026-12-28T03:34:20Z",
+      "end_utc": "2026-12-28T03:35:04Z",
+      "wall_seconds": 44,
+      "excluded_seconds": 3,
+      "credited_seconds": 41,
+      "category": "theory",
+      "artifact": "862",
+      "work": "Verify conditional review, exercise and continuation comparisons in all three regions, including offers after failure to exercise. Prove a price crossing where the founder pays for a restriction almost surely undone by future holders."
+    },
+    {
+      "start_utc": "2026-12-28T03:35:14Z",
+      "end_utc": "2026-12-28T03:35:45Z",
+      "wall_seconds": 31,
+      "excluded_seconds": 3,
+      "credited_seconds": 28,
+      "category": "computation",
+      "artifact": "test_r0014_capacity.py",
+      "work": "Independently solve the bounded Markov market for actual service and private streams, testing all continuing deviations, capacity loss, reset welfare and exact premiums on ten finite markets."
+    },
+    {
+      "start_utc": "2026-12-28T03:36:02Z",
+      "end_utc": "2026-12-28T03:36:28Z",
+      "wall_seconds": 26,
+      "excluded_seconds": 6,
+      "credited_seconds": 20,
+      "category": "computation",
+      "artifact": "test_r0014_capacity.py",
+      "work": "Independently solve protected purchase at fourteen price and demand combinations. Compare actual streams with both gate decisions, every private review, and agreement priced on realized equipment."
     }
   ],
   "excluded_windows": []
