@@ -6,11 +6,11 @@
   "theory_share_min": 0.75,
   "accounting": "Disjoint UTC intervals of observed active research. Seconds of uncertainty and overhead deducted per observation. Gaps, administration, setup, handoff, inactive waits and final review excluded.",
   "credited_by_category": {
-    "theory": 1869,
-    "computation": 95,
+    "theory": 2522,
+    "computation": 141,
     "literature": 0
   },
-  "credited_seconds": 1964,
+  "credited_seconds": 2663,
   "segments": [
     {
       "start_utc": "2026-12-28T01:28:49Z",
@@ -691,6 +691,256 @@
       "category": "computation",
       "artifact": "813–816",
       "work": "Check the regular stock fallback and the dual formulas for the nested inventory targets, upper and lower error thresholds, and physical capacity loss."
+    },
+    {
+      "start_utc": "2026-12-28T02:19:41Z",
+      "end_utc": "2026-12-28T02:20:27Z",
+      "wall_seconds": 46,
+      "excluded_seconds": 3,
+      "credited_seconds": 43,
+      "category": "theory",
+      "artifact": "817",
+      "work": "Define the power-cost and dual preference classes on a public exogenous process. Prove extremal fixed points and a conditional bound over participating plans including unbounded capacities."
+    },
+    {
+      "start_utc": "2026-12-28T02:20:29Z",
+      "end_utc": "2026-12-28T02:20:57Z",
+      "wall_seconds": 28,
+      "excluded_seconds": 3,
+      "credited_seconds": 25,
+      "category": "theory",
+      "artifact": "817",
+      "work": "Verify actual optimal installations and withdrawal, truncation under unbounded capacity, strict comparison to one-period orders, and extension of the standing implementation to power costs."
+    },
+    {
+      "start_utc": "2026-12-28T02:21:02Z",
+      "end_utc": "2026-12-28T02:21:28Z",
+      "wall_seconds": 26,
+      "excluded_seconds": 4,
+      "credited_seconds": 22,
+      "category": "theory",
+      "artifact": "817",
+      "work": "Derive exact norm and ordinal comparisons for successive dual directions. Identify a separate summability condition on expanding physical streams and the alternating-block test for lack of an order limit."
+    },
+    {
+      "start_utc": "2026-12-28T02:21:32Z",
+      "end_utc": "2026-12-28T02:22:02Z",
+      "wall_seconds": 30,
+      "excluded_seconds": 3,
+      "credited_seconds": 27,
+      "category": "theory",
+      "artifact": "818",
+      "work": "Prove the material-share convergence dichotomy, exact distance and ranking margins, the large-change condition and a stricter summability test for finite variation."
+    },
+    {
+      "start_utc": "2026-12-28T02:22:07Z",
+      "end_utc": "2026-12-28T02:22:28Z",
+      "wall_seconds": 21,
+      "excluded_seconds": 3,
+      "credited_seconds": 18,
+      "category": "theory",
+      "artifact": "818",
+      "work": "Compute conditional welfare and veto comparisons in each earlier criterion, including unbounded growth, and distinguish stability of every finite subordering from norm convergence."
+    },
+    {
+      "start_utc": "2026-12-28T02:22:37Z",
+      "end_utc": "2026-12-28T02:23:09Z",
+      "wall_seconds": 32,
+      "excluded_seconds": 3,
+      "credited_seconds": 29,
+      "category": "theory",
+      "artifact": "819",
+      "work": "Derive a sharp summability test for a common extension of stabilized finite-color substitution rates. Construct oscillating feasible histories with unbounded scaled margins when the test fails."
+    },
+    {
+      "start_utc": "2026-12-28T02:23:26Z",
+      "end_utc": "2026-12-28T02:23:53Z",
+      "wall_seconds": 27,
+      "excluded_seconds": 5,
+      "credited_seconds": 22,
+      "category": "theory",
+      "artifact": "819",
+      "work": "Construct infinitely many reversals near a limiting tie, identify the fixed-point derivative product, and rule out implementing the optimal path with the fixed substitution list under independent withdrawal conversion."
+    },
+    {
+      "start_utc": "2026-12-28T02:24:05Z",
+      "end_utc": "2026-12-28T02:24:44Z",
+      "wall_seconds": 39,
+      "excluded_seconds": 3,
+      "credited_seconds": 36,
+      "category": "theory",
+      "artifact": "820",
+      "work": "Classify productive scale and opportunity expense jointly, derive growth and power-law boundaries across all proportional forecasts, and compare accelerated trade with smaller concessions."
+    },
+    {
+      "start_utc": "2026-12-28T02:24:48Z",
+      "end_utc": "2026-12-28T02:25:12Z",
+      "wall_seconds": 24,
+      "excluded_seconds": 3,
+      "credited_seconds": 21,
+      "category": "theory",
+      "artifact": "820",
+      "work": "Derive projected-service asymptotics via a telescoping production loss. Prove an exact three-way boundary for absolute original production at the nonsummable harmonic case."
+    },
+    {
+      "start_utc": "2026-12-28T02:25:23Z",
+      "end_utc": "2026-12-28T02:25:49Z",
+      "wall_seconds": 26,
+      "excluded_seconds": 3,
+      "credited_seconds": 23,
+      "category": "theory",
+      "artifact": "821",
+      "work": "Change the physical technology to incremental work with a private alternative production use. Derive its continuation multiplier and distinct thresholds for participation, continued revision and retention."
+    },
+    {
+      "start_utc": "2026-12-28T02:25:53Z",
+      "end_utc": "2026-12-28T02:26:07Z",
+      "wall_seconds": 14,
+      "excluded_seconds": 4,
+      "credited_seconds": 10,
+      "category": "theory",
+      "artifact": "821",
+      "work": "Analyze the exact productivity equality using a difference of adjacent power means. Derive the first and second threshold coefficients and identify the tail contraction needed to make the independent-stream comparison sharp."
+    },
+    {
+      "start_utc": "2026-12-28T02:26:11Z",
+      "end_utc": "2026-12-28T02:26:41Z",
+      "wall_seconds": 30,
+      "excluded_seconds": 3,
+      "credited_seconds": 27,
+      "category": "theory",
+      "artifact": "821",
+      "work": "Prove contraction on the diminishing-input tail and the exact sign test from independent operation. Work out first and second cancellations at the productivity boundary and specialize to a fixed batch."
+    },
+    {
+      "start_utc": "2026-12-28T02:27:02Z",
+      "end_utc": "2026-12-28T02:28:04Z",
+      "wall_seconds": 62,
+      "excluded_seconds": 5,
+      "credited_seconds": 57,
+      "category": "theory",
+      "artifact": "822",
+      "work": "Derive the two proposer service terms when an independent supplier chooses effort. Prove strict concavity of the maximized supplier return using a power-mean inequality."
+    },
+    {
+      "start_utc": "2026-12-28T02:28:15Z",
+      "end_utc": "2026-12-28T02:28:40Z",
+      "wall_seconds": 25,
+      "excluded_seconds": 3,
+      "credited_seconds": 22,
+      "category": "theory",
+      "artifact": "822",
+      "work": "Solve the capped development choice and its comparative statics. Prove positivity and aligned marginal incentives up to the supplier's optimum, including risk across the proposer draw."
+    },
+    {
+      "start_utc": "2026-12-28T02:28:44Z",
+      "end_utc": "2026-12-28T02:29:21Z",
+      "wall_seconds": 37,
+      "excluded_seconds": 3,
+      "credited_seconds": 34,
+      "category": "theory",
+      "artifact": "823",
+      "work": "Prove equilibrium with endogenous development at every encounter and a technology-wide upper bound precluding self-financed high forecasts at excessive supplier opportunity cost."
+    },
+    {
+      "start_utc": "2026-12-28T02:29:30Z",
+      "end_utc": "2026-12-28T02:30:06Z",
+      "wall_seconds": 36,
+      "excluded_seconds": 3,
+      "credited_seconds": 33,
+      "category": "theory",
+      "artifact": "823",
+      "work": "Solve the controller's advance choice of proposal probabilities and setup fees. Derive the region of distinct trading, nontrading and mixed stationary solutions, with finite-horizon comparison."
+    },
+    {
+      "start_utc": "2026-12-28T02:30:10Z",
+      "end_utc": "2026-12-28T02:30:53Z",
+      "wall_seconds": 43,
+      "excluded_seconds": 3,
+      "credited_seconds": 40,
+      "category": "theory",
+      "artifact": "824",
+      "work": "Price a pre-development offer subject to a real release decision, derive the unique effort and ordinary-order obstruction, and prove strict improvement over optimal public agenda power."
+    },
+    {
+      "start_utc": "2026-12-28T02:31:06Z",
+      "end_utc": "2026-12-28T02:31:29Z",
+      "wall_seconds": 23,
+      "excluded_seconds": 6,
+      "credited_seconds": 17,
+      "category": "theory",
+      "artifact": "824",
+      "work": "Prove uniqueness of the stationary advance market by scaling effort and comparing value ratios. Verify implementation and the founder's one-time price test."
+    },
+    {
+      "start_utc": "2026-12-28T02:31:41Z",
+      "end_utc": "2026-12-28T02:32:24Z",
+      "wall_seconds": 43,
+      "excluded_seconds": 3,
+      "credited_seconds": 40,
+      "category": "theory",
+      "artifact": "825",
+      "work": "Compute the exact convexified effort cost from log slopes and characterize the unique optimal binary development lottery, its implementation and strict displacement of deterministic effort."
+    },
+    {
+      "start_utc": "2026-12-28T02:32:28Z",
+      "end_utc": "2026-12-28T02:32:55Z",
+      "wall_seconds": 27,
+      "excluded_seconds": 3,
+      "credited_seconds": 24,
+      "category": "theory",
+      "artifact": "825",
+      "work": "Set the renewal equations and a rational high-cost example. Distinguish the participation implications of post-draw supplier withdrawal from controller veto alone and examine possible cross-subsidies."
+    },
+    {
+      "start_utc": "2026-12-28T02:32:58Z",
+      "end_utc": "2026-12-28T02:33:22Z",
+      "wall_seconds": 24,
+      "excluded_seconds": 3,
+      "credited_seconds": 21,
+      "category": "theory",
+      "artifact": "825",
+      "work": "Verify the recurring joint device and a positive exact example above the deterministic boundary. Compare purchase, post-draw withdrawal rights, and the unclassified controller-only high forecasts."
+    },
+    {
+      "start_utc": "2026-12-28T02:33:25Z",
+      "end_utc": "2026-12-28T02:33:53Z",
+      "wall_seconds": 28,
+      "excluded_seconds": 3,
+      "credited_seconds": 25,
+      "category": "computation",
+      "artifact": "817–825",
+      "work": "Implement exact share and development checks plus a high precision numerical comparison to the second-order boundary at three opposed growth parameters."
+    },
+    {
+      "start_utc": "2026-12-28T02:34:07Z",
+      "end_utc": "2026-12-28T02:34:43Z",
+      "wall_seconds": 36,
+      "excluded_seconds": 3,
+      "credited_seconds": 33,
+      "category": "theory",
+      "artifact": "826",
+      "work": "Endogenize contribution sizes on a growing independent plant using supplier budgets and both proposal roles. Verify the opportunity boundary, limiting effort and retention for every path away from equality."
+    },
+    {
+      "start_utc": "2026-12-28T02:34:45Z",
+      "end_utc": "2026-12-28T02:35:17Z",
+      "wall_seconds": 32,
+      "excluded_seconds": 3,
+      "credited_seconds": 29,
+      "category": "theory",
+      "artifact": "826",
+      "work": "Bound strategic feedback on the forecast at the critical private use. Derive a two-term marginal investment balance, solve the competing exponents with constants, and classify convergence there."
+    },
+    {
+      "start_utc": "2026-12-28T02:35:27Z",
+      "end_utc": "2026-12-28T02:35:51Z",
+      "wall_seconds": 24,
+      "excluded_seconds": 3,
+      "credited_seconds": 21,
+      "category": "computation",
+      "artifact": "826",
+      "work": "Construct a numerical critical-investment check using the stable service ratio and backward role choices under two tails, for each of the three balances of marginal effects."
     }
   ],
   "excluded_windows": []
