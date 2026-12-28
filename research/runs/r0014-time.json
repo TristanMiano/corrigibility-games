@@ -6,11 +6,11 @@
   "theory_share_min": 0.75,
   "accounting": "Disjoint UTC intervals of observed active research. Seconds of uncertainty and overhead deducted per observation. Gaps, administration, setup, handoff, inactive waits and final review excluded.",
   "credited_by_category": {
-    "theory": 9219,
-    "computation": 534,
+    "theory": 9961,
+    "computation": 589,
     "literature": 31
   },
-  "credited_seconds": 9784,
+  "credited_seconds": 10581,
   "segments": [
     {
       "start_utc": "2026-12-28T01:28:49Z",
@@ -3711,6 +3711,316 @@
       "category": "computation",
       "artifact": "test_r0014_partnership.py",
       "work": "Verify the exact two-site price arithmetic, two-agenda interpolation, and test alternative asymmetric pairs and reunion expenditures on grids against the analytic optima."
+    },
+    {
+      "start_utc": "2026-12-28T05:36:04Z",
+      "end_utc": "2026-12-28T05:36:22Z",
+      "wall_seconds": 18,
+      "excluded_seconds": 3,
+      "credited_seconds": 15,
+      "category": "theory",
+      "artifact": "845–851",
+      "work": "Audit martingale variance alternatives, sensor and counteroffer incentives, positive-receipt rule deviation bounds, angular intensity gap and the radial, moment and subsequence proofs."
+    },
+    {
+      "start_utc": "2026-12-28T05:36:25Z",
+      "end_utc": "2026-12-28T05:36:38Z",
+      "wall_seconds": 13,
+      "excluded_seconds": 3,
+      "credited_seconds": 10,
+      "category": "theory",
+      "artifact": "852–857",
+      "work": "Recheck bounded clipping, exact price and centering, empirical reversal discount and threshold derivations. Rewrite finite-menu equations for possible interacting issue cycles below half spacing."
+    },
+    {
+      "start_utc": "2026-12-28T05:36:42Z",
+      "end_utc": "2026-12-28T05:37:12Z",
+      "wall_seconds": 30,
+      "excluded_seconds": 3,
+      "credited_seconds": 27,
+      "category": "theory",
+      "artifact": "856, 858, 956",
+      "work": "Attempt multidimensional retention proof using invariant flow identities. Identify a competing alternating-register mechanism where a fast-changing coordinate separates nearby slots but has low continuing influence."
+    },
+    {
+      "start_utc": "2026-12-28T05:37:46Z",
+      "end_utc": "2026-12-28T05:38:25Z",
+      "wall_seconds": 39,
+      "excluded_seconds": 3,
+      "credited_seconds": 36,
+      "category": "theory",
+      "artifact": "956",
+      "work": "Construct a three-issue six-goal counterexample to scalar retention, compute its distinct service multipliers and exact choice inequalities, and verify coexistence, recurrence and prior valuation."
+    },
+    {
+      "start_utc": "2026-12-28T05:38:34Z",
+      "end_utc": "2026-12-28T05:39:21Z",
+      "wall_seconds": 47,
+      "excluded_seconds": 3,
+      "credited_seconds": 44,
+      "category": "theory",
+      "artifact": "957",
+      "work": "Generalize to two coupled cyclic objectives with four issues. Prove stationary existence by a monotone finite probability map, arbitrarily small demand-to-spacing ratio, strict alternatives and finite rational perturbation."
+    },
+    {
+      "start_utc": "2026-12-28T05:39:29Z",
+      "end_utc": "2026-12-28T05:39:57Z",
+      "wall_seconds": 28,
+      "excluded_seconds": 3,
+      "credited_seconds": 25,
+      "category": "theory",
+      "artifact": "956–958",
+      "work": "Derive stationary flow inequality for recurrent changes and a stronger candidate for arbitrary transient changes by comparing each continuation with the unbounded quadratic planner. Obtain inverse square-root patience scaling."
+    },
+    {
+      "start_utc": "2026-12-28T05:40:15Z",
+      "end_utc": "2026-12-28T05:40:37Z",
+      "wall_seconds": 22,
+      "excluded_seconds": 3,
+      "credited_seconds": 19,
+      "category": "theory",
+      "artifact": "958",
+      "work": "Prove a global no-revision criterion including rare initial and transient jumps for any vector menu, using quadratic support comparisons for all counterfactual valuations and a variance-sensitive radius."
+    },
+    {
+      "start_utc": "2026-12-28T05:40:41Z",
+      "end_utc": "2026-12-28T05:40:59Z",
+      "wall_seconds": 18,
+      "excluded_seconds": 3,
+      "credited_seconds": 15,
+      "category": "theory",
+      "artifact": "958",
+      "work": "Strengthen the retention test for any recurrent class by averaging voluntary choice inequalities. Use invariant flow and mean-square norms to eliminate transition frequency without assuming reversibility."
+    },
+    {
+      "start_utc": "2026-12-28T05:41:01Z",
+      "end_utc": "2026-12-28T05:41:37Z",
+      "wall_seconds": 36,
+      "excluded_seconds": 3,
+      "credited_seconds": 33,
+      "category": "theory",
+      "artifact": "959",
+      "work": "Build a matching family at inverse square-root relative demand. Calculate the exact resolvent and its threshold monotonicity using eigenvectors, and check scaling with constant spacing."
+    },
+    {
+      "start_utc": "2026-12-28T05:41:55Z",
+      "end_utc": "2026-12-28T05:42:20Z",
+      "wall_seconds": 25,
+      "excluded_seconds": 3,
+      "credited_seconds": 22,
+      "category": "theory",
+      "artifact": "858–860, 956–960",
+      "work": "Verify the extra-program and paid exclusion examples. Compare separating the unrelated issue in the six-goal game and derive a possible reversal by excluding marginal low-rent amendments on a larger polygon."
+    },
+    {
+      "start_utc": "2026-12-28T05:42:27Z",
+      "end_utc": "2026-12-28T05:42:53Z",
+      "wall_seconds": 26,
+      "excluded_seconds": 3,
+      "credited_seconds": 23,
+      "category": "theory",
+      "artifact": "960",
+      "work": "Construct and verify the independent coordinate solution. Derive both exact purchase premiums and the six-goal repair that protects one issue while preserving active bargaining."
+    },
+    {
+      "start_utc": "2026-12-28T05:42:57Z",
+      "end_utc": "2026-12-28T05:43:25Z",
+      "wall_seconds": 28,
+      "excluded_seconds": 3,
+      "credited_seconds": 25,
+      "category": "theory",
+      "artifact": "960",
+      "work": "Prove a strict reversal in willingness to retain coupling on twelve positions. Bound all projections with rational intervals and derive a better targeted restraint and its local cost of bypass."
+    },
+    {
+      "start_utc": "2026-12-28T05:43:36Z",
+      "end_utc": "2026-12-28T05:43:51Z",
+      "wall_seconds": 15,
+      "excluded_seconds": 3,
+      "credited_seconds": 12,
+      "category": "theory",
+      "artifact": "956, 961",
+      "work": "Construct a terminal third-issue customer that seeds antecedent revision. Solve the resulting initial ratio and strict backward boundary, and identify the importance of credible appointment probabilities."
+    },
+    {
+      "start_utc": "2026-12-28T05:44:02Z",
+      "end_utc": "2026-12-28T05:44:39Z",
+      "wall_seconds": 37,
+      "excluded_seconds": 3,
+      "credited_seconds": 34,
+      "category": "theory",
+      "artifact": "961",
+      "work": "Solve the terminal buyer's choices including tie-breaking perturbations, derive service ratios and prove propagation of the threshold through arbitrarily many earlier appointments by strict backward choice."
+    },
+    {
+      "start_utc": "2026-12-28T05:44:48Z",
+      "end_utc": "2026-12-28T05:45:12Z",
+      "wall_seconds": 24,
+      "excluded_seconds": 3,
+      "credited_seconds": 21,
+      "category": "theory",
+      "artifact": "962",
+      "work": "Define credible paid access to a distant demand and compute the actual indirect value with the terminal buyer price and the sum of endogenous earlier premiums."
+    },
+    {
+      "start_utc": "2026-12-28T05:45:16Z",
+      "end_utc": "2026-12-28T05:45:40Z",
+      "wall_seconds": 24,
+      "excluded_seconds": 3,
+      "credited_seconds": 21,
+      "category": "theory",
+      "artifact": "962",
+      "work": "Derive the jump, slope and uniform limit of the launch value. Optimize actual expenditure with selectable tie behavior and a finite docking grid avoiding ties entirely."
+    },
+    {
+      "start_utc": "2026-12-28T05:45:47Z",
+      "end_utc": "2026-12-28T05:46:13Z",
+      "wall_seconds": 26,
+      "excluded_seconds": 3,
+      "credited_seconds": 23,
+      "category": "theory",
+      "artifact": "963",
+      "work": "Derive and implement the upper envelope for public information about the distant appointment and a positive price for partial evidence or delay. Check both prior regions."
+    },
+    {
+      "start_utc": "2026-12-28T05:46:35Z",
+      "end_utc": "2026-12-28T05:47:06Z",
+      "wall_seconds": 31,
+      "excluded_seconds": 3,
+      "credited_seconds": 28,
+      "category": "theory",
+      "artifact": "963",
+      "work": "Derive the one-opportunity disclosure cutoff by extrapolating the active value. Correct for the constant source in both multipliers and check the change in sign at eleven appointments."
+    },
+    {
+      "start_utc": "2026-12-28T05:47:08Z",
+      "end_utc": "2026-12-28T05:47:34Z",
+      "wall_seconds": 26,
+      "excluded_seconds": 3,
+      "credited_seconds": 23,
+      "category": "theory",
+      "artifact": "964",
+      "work": "Prove the recursive full-revelation incentive with repeatable diagnostics by comparing the maximum of mean service gains with state-dependent negotiation. Verify previous and current holder comparisons."
+    },
+    {
+      "start_utc": "2026-12-28T05:47:59Z",
+      "end_utc": "2026-12-28T05:48:39Z",
+      "wall_seconds": 40,
+      "excluded_seconds": 3,
+      "credited_seconds": 37,
+      "category": "theory",
+      "artifact": "964",
+      "work": "Prove the arbitrary-gap comparison for hearing evidence at a later date. Optimize over arbitrary deterministic denial lists and establish the exact ten-date minimal intervention and willingness to pay."
+    },
+    {
+      "start_utc": "2026-12-28T05:48:51Z",
+      "end_utc": "2026-12-28T05:49:24Z",
+      "wall_seconds": 33,
+      "excluded_seconds": 3,
+      "credited_seconds": 30,
+      "category": "theory",
+      "artifact": "964–965",
+      "work": "Derive a telescoping objective over arbitrary subsets of earlier activations under evidence. Identify suffix monotonicity after two activations and reduce a potential upper bound to comparisons of activation dates."
+    },
+    {
+      "start_utc": "2026-12-28T05:49:28Z",
+      "end_utc": "2026-12-28T05:50:05Z",
+      "wall_seconds": 37,
+      "excluded_seconds": 3,
+      "credited_seconds": 34,
+      "category": "theory",
+      "artifact": "965",
+      "work": "Set up general sequential information design with exogenous signals and symmetric gate authority. Prove pathwise valuation and telescope all intertemporal effects into the marginal activation test."
+    },
+    {
+      "start_utc": "2026-12-28T05:50:10Z",
+      "end_utc": "2026-12-28T05:50:28Z",
+      "wall_seconds": 18,
+      "excluded_seconds": 3,
+      "credited_seconds": 15,
+      "category": "theory",
+      "artifact": "965",
+      "work": "Prove the optimum over all subsets via a suffix argument. Bound the gains from designing successive public signals for long high-prior and all short schedules."
+    },
+    {
+      "start_utc": "2026-12-28T05:50:41Z",
+      "end_utc": "2026-12-28T05:51:15Z",
+      "wall_seconds": 34,
+      "excluded_seconds": 3,
+      "credited_seconds": 31,
+      "category": "theory",
+      "artifact": "965–966",
+      "work": "Find a recursive pooling design for low priors and the sharp bound on its amplification using the difference of the two service multipliers. Identify the critical patience and vanishing-gain issue on a sequence of exact ties."
+    },
+    {
+      "start_utc": "2026-12-28T05:51:18Z",
+      "end_utc": "2026-12-28T05:51:57Z",
+      "wall_seconds": 39,
+      "excluded_seconds": 3,
+      "credited_seconds": 36,
+      "category": "theory",
+      "artifact": "966",
+      "work": "Prove a sharp multiplier bound for all sequential public diagnostics and derive the recursive partial-revelation construction with strict support. Compare total initial gain to the number of active sites."
+    },
+    {
+      "start_utc": "2026-12-28T05:52:02Z",
+      "end_utc": "2026-12-28T05:52:37Z",
+      "wall_seconds": 35,
+      "excluded_seconds": 3,
+      "credited_seconds": 32,
+      "category": "theory",
+      "artifact": "966",
+      "work": "Prove feasibility and the sharp two-sided order of optimized gains. Construct strictly active prefixes at vanishing priors with uniform constants and derive the exact large-horizon limit."
+    },
+    {
+      "start_utc": "2026-12-28T05:52:47Z",
+      "end_utc": "2026-12-28T05:53:16Z",
+      "wall_seconds": 29,
+      "excluded_seconds": 3,
+      "credited_seconds": 26,
+      "category": "theory",
+      "artifact": "967",
+      "work": "Translate the staged public evidence construction into an independent physical sequence of hazards. Derive the constant-reliability recursion and the candidate critical survival rate."
+    },
+    {
+      "start_utc": "2026-12-28T05:53:20Z",
+      "end_utc": "2026-12-28T05:53:52Z",
+      "wall_seconds": 32,
+      "excluded_seconds": 3,
+      "credited_seconds": 29,
+      "category": "theory",
+      "artifact": "967",
+      "work": "Check the exact per-link threshold including equality for constant hazards. Derive the private incremental handoff payoff before each ordinary customer under actual renewal decisions."
+    },
+    {
+      "start_utc": "2026-12-28T05:53:59Z",
+      "end_utc": "2026-12-28T05:54:18Z",
+      "wall_seconds": 19,
+      "excluded_seconds": 3,
+      "credited_seconds": 16,
+      "category": "theory",
+      "artifact": "967",
+      "work": "Solve the necessary and sufficient per-handoff price for unlimited depths, including strict incentives at equality, the zero margin case, backward cessation and realized survival limits."
+    },
+    {
+      "start_utc": "2026-12-28T05:54:23Z",
+      "end_utc": "2026-12-28T05:54:54Z",
+      "wall_seconds": 31,
+      "excluded_seconds": 3,
+      "credited_seconds": 28,
+      "category": "computation",
+      "artifact": "test_r0014_jointissues.py",
+      "work": "Enumerate the exact three-issue responses at every active and inactive weight and every request, then test both sharpness families and the twelve-setting price reversal numerically."
+    },
+    {
+      "start_utc": "2026-12-28T05:54:57Z",
+      "end_utc": "2026-12-28T05:55:28Z",
+      "wall_seconds": 31,
+      "excluded_seconds": 4,
+      "credited_seconds": 27,
+      "category": "computation",
+      "artifact": "test_r0014_prospect.py",
+      "work": "Enumerate all admission patterns through twelve steps under each status, verify the exact activation cutoff, posterior construction through 250 tests and alternative fees around the handoff threshold."
     }
   ],
   "excluded_windows": []
