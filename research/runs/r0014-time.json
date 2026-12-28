@@ -6,11 +6,11 @@
   "theory_share_min": 0.75,
   "accounting": "Disjoint UTC intervals of observed active research. Seconds of uncertainty and overhead deducted per observation. Gaps, administration, setup, handoff, inactive waits and final review excluded.",
   "credited_by_category": {
-    "theory": 1229,
-    "computation": 59,
+    "theory": 1869,
+    "computation": 95,
     "literature": 0
   },
-  "credited_seconds": 1288,
+  "credited_seconds": 1964,
   "segments": [
     {
       "start_utc": "2026-12-28T01:28:49Z",
@@ -491,6 +491,206 @@
       "category": "computation",
       "artifact": "801–805",
       "work": "Check the bargaining threshold, route selection and strict feasibility of a strategically weak draft by rational inequalities, plus all rental cutoffs at representative transfer limits."
+    },
+    {
+      "start_utc": "2026-12-28T02:01:43Z",
+      "end_utc": "2026-12-28T02:02:42Z",
+      "wall_seconds": 59,
+      "excluded_seconds": 3,
+      "credited_seconds": 56,
+      "category": "theory",
+      "artifact": "806",
+      "work": "Construct and verify a history-dependent terminal ranking based on material contributions. Test distinct rankings at the initial agreement and identical conditional rankings later. Prove supplier participation and optimality within a larger goal menu."
+    },
+    {
+      "start_utc": "2026-12-28T02:03:00Z",
+      "end_utc": "2026-12-28T02:03:40Z",
+      "wall_seconds": 40,
+      "excluded_seconds": 5,
+      "credited_seconds": 35,
+      "category": "theory",
+      "artifact": "806",
+      "work": "Analyze an exceptional costly appointment before an active tail and derive the difference between the old shadow cost and the cost under a fixed rule. Construct rational parameters for a further-change deviation to formalize in 807."
+    },
+    {
+      "start_utc": "2026-12-28T02:03:43Z",
+      "end_utc": "2026-12-28T02:04:25Z",
+      "wall_seconds": 42,
+      "excluded_seconds": 3,
+      "credited_seconds": 39,
+      "category": "theory",
+      "artifact": "807",
+      "work": "Introduce a nonmember before a productive tail. Prove the mismatch between geometric and squared retention costs in two prior evaluations, with an open interval of conflicting adoption choices and an exact witness."
+    },
+    {
+      "start_utc": "2026-12-28T02:04:30Z",
+      "end_utc": "2026-12-28T02:05:00Z",
+      "wall_seconds": 30,
+      "excluded_seconds": 3,
+      "credited_seconds": 27,
+      "category": "theory",
+      "artifact": "807",
+      "work": "Optimize all proposals over present orders and renewed static or fixed criteria for the specified tail. Prove the further amendment is necessary there, and identify how it backloads the exceptional concession."
+    },
+    {
+      "start_utc": "2026-12-28T02:05:25Z",
+      "end_utc": "2026-12-28T02:06:00Z",
+      "wall_seconds": 35,
+      "excluded_seconds": 3,
+      "credited_seconds": 32,
+      "category": "theory",
+      "artifact": "808",
+      "work": "Propagate the exceptional proposal to an earlier supplier. Show strict loss through withdrawal or higher compensation, compute the founder optimum, and identify when an enforceable protection is redundant."
+    },
+    {
+      "start_utc": "2026-12-28T02:06:05Z",
+      "end_utc": "2026-12-28T02:06:34Z",
+      "wall_seconds": 29,
+      "excluded_seconds": 4,
+      "credited_seconds": 25,
+      "category": "theory",
+      "artifact": "808",
+      "work": "Derive a two-coordinate upper bound on future intended service and exceptional service. Test whether reweighting future valuations can resist arbitrary programs, and identify why several exceptional dates need joint accounting."
+    },
+    {
+      "start_utc": "2026-12-28T02:07:04Z",
+      "end_utc": "2026-12-28T02:07:42Z",
+      "wall_seconds": 38,
+      "excluded_seconds": 6,
+      "credited_seconds": 32,
+      "category": "theory",
+      "artifact": "809",
+      "work": "Construct a permanent dated reweighting that restores the static refusal test. Prove a sufficient weight for strict refusal even against arbitrary future authority, using a uniform expected two-coordinate loss bound."
+    },
+    {
+      "start_utc": "2026-12-28T02:07:47Z",
+      "end_utc": "2026-12-28T02:08:37Z",
+      "wall_seconds": 50,
+      "excluded_seconds": 3,
+      "credited_seconds": 47,
+      "category": "theory",
+      "artifact": "810",
+      "work": "Give a state-dependent saturated product ranking for arbitrary planned contribution histories. Prove implementation, off-path supplier participation, and conditions for attaining a static optimum with one installation."
+    },
+    {
+      "start_utc": "2026-12-28T02:09:02Z",
+      "end_utc": "2026-12-28T02:09:42Z",
+      "wall_seconds": 40,
+      "excluded_seconds": 3,
+      "credited_seconds": 37,
+      "category": "theory",
+      "artifact": "811",
+      "work": "Resolve arbitrarily many extra deals by restoring the full planned product while preserving all extra suppliers' receipts. Prove strict refusal even at a static tie with positive future value and give the last-period boundary."
+    },
+    {
+      "start_utc": "2026-12-28T02:10:09Z",
+      "end_utc": "2026-12-28T02:10:44Z",
+      "wall_seconds": 35,
+      "excluded_seconds": 5,
+      "credited_seconds": 30,
+      "category": "theory",
+      "artifact": "812",
+      "work": "Establish a uniform positive expected loss on extra releases via projection and compactness of public history laws. Check preservation of exogenous transitions and supplier constraints under limits."
+    },
+    {
+      "start_utc": "2026-12-28T02:10:49Z",
+      "end_utc": "2026-12-28T02:11:14Z",
+      "wall_seconds": 25,
+      "excluded_seconds": 3,
+      "credited_seconds": 22,
+      "category": "theory",
+      "artifact": "812",
+      "work": "Prove the replacement by smooth strictly increasing scores. Use the first unplanned release as a stopping time so rare arbitrary deviations cannot defeat the margin."
+    },
+    {
+      "start_utc": "2026-12-28T02:11:30Z",
+      "end_utc": "2026-12-28T02:12:20Z",
+      "wall_seconds": 50,
+      "excluded_seconds": 3,
+      "credited_seconds": 47,
+      "category": "theory",
+      "artifact": "813",
+      "work": "Generalize the permanence obstruction to smooth utilities of the lifetime stock with arbitrary nonlinear interactions, date of adoption and own discount. Derive a pathwise tail comparison valid before uncertainty resolves."
+    },
+    {
+      "start_utc": "2026-12-28T02:12:27Z",
+      "end_utc": "2026-12-28T02:12:55Z",
+      "wall_seconds": 28,
+      "excluded_seconds": 3,
+      "credited_seconds": 25,
+      "category": "theory",
+      "artifact": "813",
+      "work": "Extend the impossibility argument to a randomly chosen final objective using survival indicators, local bounds, and finite-prefix approximation of the joint retention and turnover event."
+    },
+    {
+      "start_utc": "2026-12-28T02:13:33Z",
+      "end_utc": "2026-12-28T02:14:01Z",
+      "wall_seconds": 28,
+      "excluded_seconds": 6,
+      "credited_seconds": 22,
+      "category": "theory",
+      "artifact": "813",
+      "work": "Search for a regularity boundary: derive the supporting sequence of growing coefficients for a physical inventory with expanding availability, and identify how a small inventory discount can make later thresholds unobtainable on withholding."
+    },
+    {
+      "start_utc": "2026-12-28T02:14:14Z",
+      "end_utc": "2026-12-28T02:14:42Z",
+      "wall_seconds": 28,
+      "excluded_seconds": 4,
+      "credited_seconds": 24,
+      "category": "theory",
+      "artifact": "813",
+      "work": "Derive nested finite-projection satisfaction tests using the same discount as contributors. Work through off-path cases when no later bonus is attainable, simultaneous optimality of all live bonuses, and the transition into a static continuation."
+    },
+    {
+      "start_utc": "2026-12-28T02:14:59Z",
+      "end_utc": "2026-12-28T02:15:46Z",
+      "wall_seconds": 47,
+      "excluded_seconds": 5,
+      "credited_seconds": 42,
+      "category": "theory",
+      "artifact": "814",
+      "work": "Prove physical uniqueness of the entire target inventory by truncated positive coefficients on expanding choice sets. Construct a permanent completion-goal equilibrium with explicit behavior after any failed physical prefix."
+    },
+    {
+      "start_utc": "2026-12-28T02:16:10Z",
+      "end_utc": "2026-12-28T02:16:58Z",
+      "wall_seconds": 48,
+      "excluded_seconds": 6,
+      "credited_seconds": 42,
+      "category": "theory",
+      "artifact": "815",
+      "work": "Construct a bounded twice differentiable stock objective, check its derivative series and zero limiting gradient, and prove the threshold dichotomy for arbitrary production prefixes and for withholding."
+    },
+    {
+      "start_utc": "2026-12-28T02:17:09Z",
+      "end_utc": "2026-12-28T02:18:08Z",
+      "wall_seconds": 59,
+      "excluded_seconds": 3,
+      "credited_seconds": 56,
+      "category": "theory",
+      "artifact": "816",
+      "work": "Prove simultaneous attainability of all still-relevant inventory objectives after arbitrary finite mistakes and verify public behavior for each goal, transfer, withdrawal and conversion. Limit the claim under lotteries."
+    },
+    {
+      "start_utc": "2026-12-28T02:18:19Z",
+      "end_utc": "2026-12-28T02:18:43Z",
+      "wall_seconds": 24,
+      "excluded_seconds": 3,
+      "credited_seconds": 21,
+      "category": "computation",
+      "artifact": "806–811",
+      "work": "Bracket the constrained exceptional-service optimum exactly and check the two contrary gains, earlier release test, future-weight bound, and required old production on a tie."
+    },
+    {
+      "start_utc": "2026-12-28T02:18:43Z",
+      "end_utc": "2026-12-28T02:19:01Z",
+      "wall_seconds": 18,
+      "excluded_seconds": 3,
+      "credited_seconds": 15,
+      "category": "computation",
+      "artifact": "813–816",
+      "work": "Check the regular stock fallback and the dual formulas for the nested inventory targets, upper and lower error thresholds, and physical capacity loss."
     }
   ],
   "excluded_windows": []
