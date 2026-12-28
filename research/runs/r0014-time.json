@@ -6,11 +6,11 @@
   "theory_share_min": 0.75,
   "accounting": "Disjoint UTC intervals of observed active research. Seconds of uncertainty and overhead deducted per observation. Gaps, administration, setup, handoff, inactive waits and final review excluded.",
   "credited_by_category": {
-    "theory": 480,
-    "computation": 22,
+    "theory": 821,
+    "computation": 40,
     "literature": 0
   },
-  "credited_seconds": 502,
+  "credited_seconds": 861,
   "segments": [
     {
       "start_utc": "2026-12-28T01:28:49Z",
@@ -241,6 +241,136 @@
       "category": "computation",
       "artifact": "test_r0014_enduring.py",
       "work": "Construct rational checks of all past rankings, realized shares, old and supplier welfare telescoping, both active roots, critical probability and loss floor after rounding a radical outwards."
+    },
+    {
+      "start_utc": "2026-12-28T01:41:09Z",
+      "end_utc": "2026-12-28T01:41:39Z",
+      "wall_seconds": 30,
+      "excluded_seconds": 3,
+      "credited_seconds": 27,
+      "category": "theory",
+      "artifact": "796–797 (derivation)",
+      "work": "Derive finite-horizon backward induction for all continuation directions, contraction rates near the upper root and a terminal productive endowment threshold with two equilibria. Identify a rational investment at a distant deadline and price competition with permanent refusal."
+    },
+    {
+      "start_utc": "2026-12-28T01:41:42Z",
+      "end_utc": "2026-12-28T01:42:05Z",
+      "wall_seconds": 23,
+      "excluded_seconds": 3,
+      "credited_seconds": 20,
+      "category": "theory",
+      "artifact": "796",
+      "work": "Define three terminal opportunities with live old values and derive the finite equilibrium and deadline-specific adoption criterion, separating allocation necessity from timing of the appointment."
+    },
+    {
+      "start_utc": "2026-12-28T01:42:10Z",
+      "end_utc": "2026-12-28T01:42:35Z",
+      "wall_seconds": 25,
+      "excluded_seconds": 3,
+      "credited_seconds": 22,
+      "category": "theory",
+      "artifact": "796",
+      "work": "Prove the projection identity for all equilibria by induction, including off-path refusal, zero post-market value and binding choices. Compare the limits of finite campaigns to active solutions with no known last negotiation."
+    },
+    {
+      "start_utc": "2026-12-28T01:42:37Z",
+      "end_utc": "2026-12-28T01:42:54Z",
+      "wall_seconds": 17,
+      "excluded_seconds": 3,
+      "credited_seconds": 14,
+      "category": "theory",
+      "artifact": "796",
+      "work": "Locate the two basins for a guaranteed terminal value, characterize participation along each path and prove the error ratio and inverse-horizon convergence at the critical root."
+    },
+    {
+      "start_utc": "2026-12-28T01:44:54Z",
+      "end_utc": "2026-12-28T01:45:34Z",
+      "wall_seconds": 40,
+      "excluded_seconds": 3,
+      "credited_seconds": 37,
+      "category": "theory",
+      "artifact": "797",
+      "work": "Derive the founder's payoff from public productive reserves. Prove the limiting value, side of approach, small-reserve deviations at equality, and the trajectory of actual agreements."
+    },
+    {
+      "start_utc": "2026-12-28T01:45:37Z",
+      "end_utc": "2026-12-28T01:46:04Z",
+      "wall_seconds": 27,
+      "excluded_seconds": 3,
+      "credited_seconds": 24,
+      "category": "theory",
+      "artifact": "797",
+      "work": "Handle capacity caps below and at the threshold, marginal deviations near the low active root, contraction outside coordination and the exact carrier example."
+    },
+    {
+      "start_utc": "2026-12-28T01:46:12Z",
+      "end_utc": "2026-12-28T01:46:45Z",
+      "wall_seconds": 33,
+      "excluded_seconds": 3,
+      "credited_seconds": 30,
+      "category": "theory",
+      "artifact": "798",
+      "work": "Compare first and last public revelation under identical physical uncertainty, optimize expected installation, and construct strict reversals in incentives to fund early information."
+    },
+    {
+      "start_utc": "2026-12-28T01:46:50Z",
+      "end_utc": "2026-12-28T01:47:18Z",
+      "wall_seconds": 28,
+      "excluded_seconds": 3,
+      "credited_seconds": 25,
+      "category": "theory",
+      "artifact": "798",
+      "work": "Compute two-stage continuation values, prove the critical survival probability for pre-revelation change and the ratio of backward-iteration speeds at equality."
+    },
+    {
+      "start_utc": "2026-12-28T01:47:27Z",
+      "end_utc": "2026-12-28T01:48:14Z",
+      "wall_seconds": 47,
+      "excluded_seconds": 3,
+      "credited_seconds": 44,
+      "category": "theory",
+      "artifact": "799",
+      "work": "Optimize lotteries over participation and contingent objectives, derive a concave recursion and prove equilibrium attainment at the unique forecast, including outside options on the two arms."
+    },
+    {
+      "start_utc": "2026-12-28T01:48:20Z",
+      "end_utc": "2026-12-28T01:48:50Z",
+      "wall_seconds": 30,
+      "excluded_seconds": 3,
+      "credited_seconds": 27,
+      "category": "theory",
+      "artifact": "799",
+      "work": "Derive the changeover radius, unimodality of amendment size versus private expense, willingness to equip a binding lottery and exact examples on either side."
+    },
+    {
+      "start_utc": "2026-12-28T01:48:56Z",
+      "end_utc": "2026-12-28T01:49:46Z",
+      "wall_seconds": 50,
+      "excluded_seconds": 3,
+      "credited_seconds": 47,
+      "category": "theory",
+      "artifact": "800",
+      "work": "Generalize sharp optimal and finite start thresholds to a compact menu of opportunities and simultaneous orthogonal claim bundles. Prove reduction to a single repeatable opportunity for strictly beneficial long-run trade."
+    },
+    {
+      "start_utc": "2026-12-28T01:49:51Z",
+      "end_utc": "2026-12-28T01:50:18Z",
+      "wall_seconds": 27,
+      "excluded_seconds": 3,
+      "credited_seconds": 24,
+      "category": "theory",
+      "artifact": "800",
+      "work": "Compare partner search and high forecasts on an exact two-technology menu. Solve the expense threshold for a charged partial release and check the active tie."
+    },
+    {
+      "start_utc": "2026-12-28T01:50:28Z",
+      "end_utc": "2026-12-28T01:50:49Z",
+      "wall_seconds": 21,
+      "excluded_seconds": 3,
+      "credited_seconds": 18,
+      "category": "computation",
+      "artifact": "796–800",
+      "work": "Construct exact tests of the two public-receipt reversals, supplier alternatives, the release objective and participation inequalities on either side of the fixed cost threshold."
     }
   ],
   "excluded_windows": []

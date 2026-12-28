@@ -81,3 +81,54 @@ class Paths(unittest.TestCase):
         self.assertEqual(value_gap(r, r*r/(1-d*d), d, km), 0)
         self.assertEqual(km/(r+d*km), d)
         self.assertEqual(1-F(1, 6)/(km-1-d*km), F(3, 4))
+
+
+class ParticipationAndInformation(unittest.TestCase):
+    def test_reserve_and_receipts(self):
+        low, high = F(8, 3), F(4)
+        t, d, r, theta = F(2), F(1, 2), F(5), F(1, 2)
+        b, h = low-t, high-t
+        # Check the two exit rates used in (26).
+        self.assertEqual(d*(r+d*low)/low, F(19, 16))
+        self.assertEqual(d*(r+d*high)/high, F(7, 8))
+        self.assertLess(b, theta*h)
+        unit = (1+b)**2-1
+        late = (1+b/theta)**2-1
+        self.assertEqual(h/unit, F(9, 8))
+        self.assertEqual(h-unit/4, F(14, 9))
+        self.assertEqual(theta*h-unit/2, F(1, 9))
+        self.assertEqual(h-late/2, F(-2, 9))
+        self.assertEqual(theta*h-unit/4, F(5, 9))
+        self.assertEqual(h-late/4, F(8, 9))
+        # The other supplier strictly starts the market. Its own upper
+        # root is too low to bring in the large tool from the ordinary tail.
+        z = F(11, 5)
+        self.assertGreater(value_gap(F("1.1"), F(1, 4), d, t), 0)
+        self.assertLess(value_gap(F("1.1"), F(1, 4), d, z), 0)
+        self.assertLess((5+d*z)**2-33, (1+d*z)**2)
+
+    def test_enforceable_release_draw(self):
+        h, d, k = F(10, 3), F(1, 2), F(10, 3)
+        r, y, b = F(3), F(3, 4), F(3, 5)
+        base = 1+d*k
+        total = base+(r-1)*y
+        self.assertEqual(total*b, y*h)
+        self.assertLess((r+d*k)*b, h)
+        self.assertEqual(total**2*(1-b*b), k*k)
+        self.assertEqual((r-1)*total, y*h*h)
+        self.assertGreater(k, base)
+        for freq in (F(i, 20) for i in range(21)):
+            q = (base+(r-1)*freq)**2-(h*freq)**2
+            self.assertEqual(k*k-q, (h*h-(r-1)**2)*(freq-y)**2)
+
+    def test_device_interior_and_boundary(self):
+        # At h=4 and Delta=2 even the best pure plan fails.
+        self.assertLess(F(9, 1)/(1-F(1, 4)), 16)
+        # For the new menu the exact threshold 4-2sqrt(3) lies here.
+        self.assertGreater((4-F(".535"))**2, 12)
+        self.assertLess((4-F(".536"))**2, 12)
+        below, above = F(".535"), F(".536")
+        r = F(31, 100)
+        self.assertGreater(r*(4+r), (below+2*r)**2)
+        # Necessary squared inequality has negative discriminant.
+        self.assertLess((4-4*above)**2-12*above*above, 0)
