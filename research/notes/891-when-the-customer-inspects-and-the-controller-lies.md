@@ -84,11 +84,13 @@ $p=0,q=1$ is available, and more
 generally $q=1,0\le p\le1-c/D$
 are best responses. The price can
 then include the redress term but
-net profit cannot exceed the
-expression $pB-A$ at $p=1-c/D$,
-since $p(B-A)-c$ is maximized at
-that endpoint when $B>A$ and no
-choice is profitable at $B\le A$.
+the proposer can earn at most
+$\max\{0,(1-c/D)B-A\}$ over ordinary
+trade. The payoff $p(B-A)-c$ is
+maximized at the high endpoint
+when $B>A$. At $B\le A$ it is
+maximized at zero fulfillment and
+even that choice loses $c$.
 These boundary possibilities are
 relevant to off-path bids. Use a
 false display and a test at $D=A>c$

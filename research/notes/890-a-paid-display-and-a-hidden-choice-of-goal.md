@@ -11,7 +11,7 @@ deception worthwhile.
 
 ## A two-goal transaction without mandatory inspection
 
-Take the continuing two central issues
+Take the continuing two central settings
 of 878 reduced to the one signed
 division, with weights $rs$,
 $s=\pm1$, $r>0$, and fresh continuing

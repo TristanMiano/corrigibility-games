@@ -166,16 +166,14 @@ forecast, this last comparison
 can go **either way**. At $k$ above
 the braced price fraction the founder
 prefers to keep some imperfection.
-The test prevents more costly false
-displays, but it also enables actual
-change at **every** opposed appointment,
+The test eliminates false displays
+and enables actual change at **every** opposed appointment,
 reducing the expected value of a
 particular sign to all later buyers.
-The mechanism depends on hold duration,
-not on a taste for dishonesty. Compare
-also 869 where the binding margin
-concerned destruction rather than
-truthful delivery.
+The mechanism depends on how long
+a goal stays in force. In 869 an
+analogous conflict arose over
+preventing destruction.
 
 Take $\delta=4/5,r=1/2,b=2$,
 $D=6,c=3/5$ with the appropriate

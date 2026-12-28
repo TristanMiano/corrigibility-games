@@ -1,0 +1,135 @@
+"""Finite exact checks for 968–973, including arbitrary compensated trades."""
+
+from fractions import Fraction as F
+from itertools import combinations_with_replacement, product
+from unittest import TestCase
+
+
+def virtual_values(law):
+    # One tail at a time. Keep separate entries for the two signs.
+    result = {0: F(0)} if 0 in law else {}
+    for sign in (-1, 1):
+        mag = sorted(sign * t for t in law if sign * t > 0)
+        mass = [law[sign * x] for x in mag]
+        blocks = []
+        for i, x in enumerate(mag):
+            gross = mass[i] * x
+            if i + 1 < len(mag):
+                gross -= sum(mass[i + 1:]) * (mag[i + 1] - x)
+            blocks.append((gross, mass[i], [sign * x]))
+            while len(blocks) >= 2:
+                (a, p, left), (b, q, right) = blocks[-2:]
+                if a * q <= b * p:
+                    break
+                blocks[-2:] = [(a + b, p + q, left + right)]
+        for amount, prob, types in blocks:
+            result.update(dict.fromkeys(types, sign * max(F(0), amount / prob)))
+    return result
+
+
+def minimum_rents(types, shifts):
+    # Solve the incentive constraints as path inequalities on a full
+    # directed graph, independent of the formula for an optimal menu.
+    rents = [F(0) for _ in types]
+    for _ in types:
+        new = [max(r + (ti - tj) * y for tj, y, r in zip(types, shifts, rents))
+               for ti in types]
+        if new == rents:
+            return rents
+        rents = new
+    raise AssertionError("Positive cycle")
+
+
+def moments(law, values):
+    mean = sum(law[t] * values[t] for t in law)
+    second = sum(law[t] * values[t] ** 2 for t in law)
+    return mean, second, second - mean ** 2
+
+
+class ScreeningChecks(TestCase):
+    def test_brute_optimality(self):
+        # Some types are offered quantities in the wrong direction,
+        # or at zero. Service and money in units of the horizon sum.
+        for weights in [
+            {-4: 2, -1: 1, 0: 1, 1: 1, 3: 2},
+            {-1: 1, 1: 6, 2: 1, 3: 3},
+            {-3: 4, -2: 1, -1: 3, 1: 2, 2: 1},
+        ]:
+            law = {F(k): F(v, sum(weights.values())) for k, v in weights.items()}
+            score = virtual_values(law)
+            types = sorted(law)
+            target = tuple(score[t] for t in types)
+            grid = sorted({F(-2), F(-1), F(0), F(1), F(2), *target})
+            optimum = moments(law, score)[1] / 2
+            for shifts in combinations_with_replacement(grid, len(law)):
+                rents = minimum_rents(types, shifts)
+                old_gain = sum(
+                    law[t] * (t * y - r - y ** 2 / 2)
+                    for t, y, r in zip(types, shifts, rents)
+                )
+                self.assertLessEqual(old_gain, optimum)
+                self.assertEqual(old_gain == optimum, shifts == target)
+
+    def test_pooled_deviations_and_variances(self):
+        for weights in product(range(1, 4), repeat=5):
+            law = {F(t): F(k, sum(weights))
+                   for t, k in zip((-3, -1, 1, 2, 3), weights)}
+            score = virtual_values(law)
+            types = sorted(law)
+            sold = [score[t] for t in types]
+            rents = minimum_rents(types, sold)
+            payments = [t * y - r for t, y, r in zip(types, sold, rents)]
+            self.assertEqual(sum(law[t] * p for t, p in zip(types, payments)),
+                             moments(law, score)[1])
+            for y, p in zip(sold, payments):
+                self.assertGreaterEqual(p, 0)
+                self.assertEqual(p > y ** 2 / 2, y != 0)
+            true = dict(zip(types, types))
+            self.assertLessEqual(moments(law, true)[2], 4 * moments(law, score)[2])
+            for c in (F(-1), moments(law, score)[0], F(2)):
+                self.assertLessEqual(sum(law[t] * (t - c) ** 2 for t in types),
+                                     4 * sum(law[t] * (score[t] - c) ** 2
+                                             for t in types))
+
+    def test_cubic_tail_example(self):
+        for h in (1, 2, 7, 50):
+            e = F(1, 20)
+            law = {F(1): 1 - e}
+            for i in range(h):
+                law[(1 - e) / (1 - e * i / h)] = e / h
+            score = virtual_values(law)
+            self.assertTrue(all(score[t] == int(t == 1) for t in law))
+            mu, _, v = moments(law, {t: t for t in law})
+            m, _, tau = moments(law, score)
+            self.assertEqual(tau, e * (1 - e))
+            self.assertLessEqual((mu - m) ** 3, 3 * mu * v)
+            self.assertLessEqual(v, e ** 3 / (1 - e) ** 2)
+
+    def test_observation_incentives(self):
+        for c in (F(1, 2), F(1), F(2)):
+            for n in (20, 36, 128):
+                e = F(1, n)
+                law = {F(1): 1 - e, 1 - c * e: e}
+                score = virtual_values(law)
+                delta = {t: t - score[t] for t in law}
+                mu, u2, v = moments(law, {t: t for t in law})
+                m, q, tau = moments(law, score)
+                _, _, residual = moments(law, delta)
+                self.assertEqual(v, c ** 2 * (1 - e) * e ** 3)
+                self.assertEqual(tau, min(c, 1) ** 2 * (1 - e) * e)
+                late = (u2 - q) / 2
+                early = late + (mu ** 2 - m ** 2) / 2
+                buyer = mu * (m - mu) - sum(
+                    p * score[t] * delta[t] for t, p in law.items())
+                self.assertEqual(buyer + early, residual / 2)
+                if c == F(1, 2):
+                    self.assertLess(late, e / 2)
+                    self.assertGreater(early, e / 2)
+                    self.assertLess(residual, e)
+
+    def test_early_purchase_of_ignorance(self):
+        law = {1: F(9, 10), -F(1, 100): F(9, 100), -F(1, 10): F(1, 100)}
+        mu, u2, _ = moments(law, {t: t for t in law})
+        m, q, _ = moments(law, virtual_values(law))
+        self.assertEqual((u2 - q) / 2, F(9, 2000000))
+        self.assertLess(u2 - q + mu ** 2 - m ** 2, 0)

@@ -40,7 +40,20 @@ ordinary orders are as before and
 an unsupported sign change is
 privately undesirable. In particular
 there are no compulsory reversals
-with an aligned visitor. New rewards
+with an aligned visitor. Ordinary
+trade with retention is freely
+available in that case, and the
+controller cannot condition it on
+an extra side reward. In a symmetric
+stationary selection even allowing
+an additional conditional reversal
+probability $z$ on alignment would
+give $K=1/(1-\delta+\delta(x+z))>0$.
+Both parties lose service by switching
+on alignment, and testing or writing
+uses resources. With the proposer
+able to keep the ordinary gain,
+$z=0$ follows. New rewards
 based on a permanent public record
 of reports or direct command over
 the activated sign would exceed

@@ -6,11 +6,11 @@
   "theory_share_min": 0.75,
   "accounting": "Disjoint UTC intervals of observed active research. Seconds of uncertainty and overhead deducted per observation. Gaps, administration, setup, handoff, inactive waits and final review excluded.",
   "credited_by_category": {
-    "theory": 9961,
-    "computation": 589,
+    "theory": 10324,
+    "computation": 627,
     "literature": 31
   },
-  "credited_seconds": 10581,
+  "credited_seconds": 10982,
   "segments": [
     {
       "start_utc": "2026-12-28T01:28:49Z",
@@ -4021,6 +4021,126 @@
       "category": "computation",
       "artifact": "test_r0014_prospect.py",
       "work": "Enumerate all admission patterns through twelve steps under each status, verify the exact activation cutoff, posterior construction through 250 tests and alternative fees around the handoff threshold."
+    },
+    {
+      "start_utc": "2026-12-28T05:56:17Z",
+      "end_utc": "2026-12-28T05:56:31Z",
+      "wall_seconds": 14,
+      "excluded_seconds": 3,
+      "credited_seconds": 11,
+      "category": "theory",
+      "artifact": "861–866",
+      "work": "Check adherence versus expansion before and after waiting. Recompute both post-exchange attack thresholds and the effects of prior armament, credible withdrawal and early resource commitment on the continuation."
+    },
+    {
+      "start_utc": "2026-12-28T05:58:55Z",
+      "end_utc": "2026-12-28T05:59:29Z",
+      "wall_seconds": 34,
+      "excluded_seconds": 4,
+      "credited_seconds": 30,
+      "category": "theory",
+      "artifact": "867–875",
+      "work": "Recheck vault budgets, both active attack constraints, founder maximization over capacity and restrictions, c_i projection under subgames, both sides of strict lattice support, recurrence and exact tail arithmetic. Identify timing dependence of reservation."
+    },
+    {
+      "start_utc": "2026-12-28T05:59:33Z",
+      "end_utc": "2026-12-28T05:59:51Z",
+      "wall_seconds": 18,
+      "excluded_seconds": 3,
+      "credited_seconds": 15,
+      "category": "theory",
+      "artifact": "876–883",
+      "work": "Audit support on finite and unbounded registers, absorbing cases and execution after off-path extreme assignments. Recompute auxiliary boundaries, both indifference probabilities and the sign reversal in the Z argument at positive exit surcharge."
+    },
+    {
+      "start_utc": "2026-12-28T05:59:54Z",
+      "end_utc": "2026-12-28T06:00:09Z",
+      "wall_seconds": 15,
+      "excluded_seconds": 3,
+      "credited_seconds": 12,
+      "category": "theory",
+      "artifact": "884–889",
+      "work": "Verify service separation for remote choices by projecting back onto the attainable target and compare one-field versus common costs. Check economic interpretation of battle after the opposing visitor has a new goal, and recompute the deployment and avoidance incentives."
+    },
+    {
+      "start_utc": "2026-12-28T06:00:14Z",
+      "end_utc": "2026-12-28T06:00:34Z",
+      "wall_seconds": 20,
+      "excluded_seconds": 5,
+      "credited_seconds": 15,
+      "category": "theory",
+      "artifact": "890–895",
+      "work": "Correct the collateral-equality maximum at B≤A. Derive active and lying frequencies under the stated selection, retest the two finite horizon basins and period-m inequality, check 101-sector strictness and the equipment premiums."
+    },
+    {
+      "start_utc": "2026-12-28T06:00:37Z",
+      "end_utc": "2026-12-28T06:00:53Z",
+      "wall_seconds": 16,
+      "excluded_seconds": 3,
+      "credited_seconds": 13,
+      "category": "theory",
+      "artifact": "896–900",
+      "work": "Close the service fixed point with alignment reversals allowed, verify the inspection work lower bound, eligibility with restoration and queueing and preemptive carrier choices including compensation at the opposed visitor’s refusal."
+    },
+    {
+      "start_utc": "2026-12-28T06:01:40Z",
+      "end_utc": "2026-12-28T06:03:00Z",
+      "wall_seconds": 80,
+      "excluded_seconds": 6,
+      "credited_seconds": 74,
+      "category": "theory",
+      "artifact": "968",
+      "work": "Derive two-tail truthful price bound including sales in the wrong direction, plan the preparation recursion and conditional variance comparison and check applicability to private reports and absorbing powers."
+    },
+    {
+      "start_utc": "2026-12-28T06:03:04Z",
+      "end_utc": "2026-12-28T06:03:54Z",
+      "wall_seconds": 50,
+      "excluded_seconds": 4,
+      "credited_seconds": 46,
+      "category": "theory",
+      "artifact": "969",
+      "work": "Solve optimal menus and preparation by induction, including strictness after reporting from telescoping squares. Check deviations by arbitrary lotteries, implementability, founder and earlier welfare and matched ordinary pricing."
+    },
+    {
+      "start_utc": "2026-12-28T06:04:43Z",
+      "end_utc": "2026-12-28T06:05:36Z",
+      "wall_seconds": 53,
+      "excluded_seconds": 4,
+      "credited_seconds": 49,
+      "category": "theory",
+      "artifact": "970–971",
+      "work": "Check two-sided pooled score bound about arbitrary center. Derive matching upper modulus of centered variance, cubic tail estimate, asymptotic best constant via finite demand levels and feasibility of a two-type exponent example."
+    },
+    {
+      "start_utc": "2026-12-28T06:05:40Z",
+      "end_utc": "2026-12-28T06:06:35Z",
+      "wall_seconds": 55,
+      "excluded_seconds": 3,
+      "credited_seconds": 52,
+      "category": "theory",
+      "artifact": "972",
+      "work": "Derive pathwise review convergence comparison with independent hidden reports, growing physical bounds and prices. Construct separated convergence regimes even with every private agreement purchased. Work out derivative comparisons for potential information purchase."
+    },
+    {
+      "start_utc": "2026-12-28T06:06:39Z",
+      "end_utc": "2026-12-28T06:07:29Z",
+      "wall_seconds": 50,
+      "excluded_seconds": 4,
+      "credited_seconds": 46,
+      "category": "theory",
+      "artifact": "973",
+      "work": "Derive private and joint disclosure thresholds at either decision slot. Compute convergent versus recurrent outcomes under selected sensing, credible booking and mutual veto and construct paid ignorance despite late strict revelation."
+    },
+    {
+      "start_utc": "2026-12-28T06:07:36Z",
+      "end_utc": "2026-12-28T06:08:18Z",
+      "wall_seconds": 42,
+      "excluded_seconds": 4,
+      "credited_seconds": 38,
+      "category": "computation",
+      "artifact": "test_r0014_screening.py",
+      "work": "Construct an independent exact incentive-graph and brute allocation optimizer, compare pooled tails, cubic loss, deployment cutoffs and paid ignorance in exact arithmetic."
     }
   ],
   "excluded_windows": []
