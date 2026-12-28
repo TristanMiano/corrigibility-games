@@ -6,11 +6,11 @@
   "theory_share_min": 0.75,
   "accounting": "Disjoint UTC intervals of observed active research. Seconds of uncertainty and overhead deducted per observation. Gaps, administration, setup, handoff, inactive waits and final review excluded.",
   "credited_by_category": {
-    "theory": 3444,
-    "computation": 185,
+    "theory": 4074,
+    "computation": 201,
     "literature": 0
   },
-  "credited_seconds": 3629,
+  "credited_seconds": 4275,
   "segments": [
     {
       "start_utc": "2026-12-28T01:28:49Z",
@@ -1271,6 +1271,216 @@
       "category": "computation",
       "artifact": "833–838",
       "work": "Check the private channel comparison, exactly integrate the three-dimensional recurrence and propagate the pair sums at large horizon to test all leading constants."
+    },
+    {
+      "start_utc": "2026-12-28T03:00:01Z",
+      "end_utc": "2026-12-28T03:00:33Z",
+      "wall_seconds": 32,
+      "excluded_seconds": 4,
+      "credited_seconds": 28,
+      "category": "theory",
+      "artifact": "836",
+      "work": "Find a stronger plan bound and its candidate attainment by allowing the relative intensity of public preferences to change against private income. Derive the continuation and supplier price identities and check the convex participation comparison for 839."
+    },
+    {
+      "start_utc": "2026-12-28T03:00:47Z",
+      "end_utc": "2026-12-28T03:01:35Z",
+      "wall_seconds": 48,
+      "excluded_seconds": 3,
+      "credited_seconds": 45,
+      "category": "theory",
+      "artifact": "839",
+      "work": "Prove a joint plan bound by interchanging earlier customers' service claims with the current private payment stream, identify the role of a centered refusal, and derive the optimal cumulative public vector."
+    },
+    {
+      "start_utc": "2026-12-28T03:01:48Z",
+      "end_utc": "2026-12-28T03:02:21Z",
+      "wall_seconds": 33,
+      "excluded_seconds": 3,
+      "credited_seconds": 30,
+      "category": "theory",
+      "artifact": "840",
+      "work": "Construct and verify the cumulative preference and price identities. Prove a strict support inequality and a strictly positive pre-change gain at every encounter, including opposite or aligned interests."
+    },
+    {
+      "start_utc": "2026-12-28T03:02:30Z",
+      "end_utc": "2026-12-28T03:03:07Z",
+      "wall_seconds": 37,
+      "excluded_seconds": 3,
+      "credited_seconds": 34,
+      "category": "theory",
+      "artifact": "840",
+      "work": "Prove uniqueness of the induced next preference among current agreements, strict refusal of solitary resets and schedule authorization. Check affordable payment, contest at arbitrary feasible weights and forecast requirements."
+    },
+    {
+      "start_utc": "2026-12-28T03:03:18Z",
+      "end_utc": "2026-12-28T03:03:39Z",
+      "wall_seconds": 21,
+      "excluded_seconds": 4,
+      "credited_seconds": 17,
+      "category": "theory",
+      "artifact": "840",
+      "work": "Analyze a biased customer distribution and derive the distortion from the incumbent's own withdrawal position. Identify quadratic work costs and a centered successor rule as a tractable, materially different test."
+    },
+    {
+      "start_utc": "2026-12-28T03:03:43Z",
+      "end_utc": "2026-12-28T03:04:38Z",
+      "wall_seconds": 55,
+      "excluded_seconds": 3,
+      "credited_seconds": 52,
+      "category": "theory",
+      "artifact": "841",
+      "work": "Generalize the support and participation theorem to statewise compact technologies, private resource costs, possibly discrete products, and explicit weak versus strict installation conditions."
+    },
+    {
+      "start_utc": "2026-12-28T03:04:43Z",
+      "end_utc": "2026-12-28T03:05:31Z",
+      "wall_seconds": 48,
+      "excluded_seconds": 3,
+      "credited_seconds": 45,
+      "category": "theory",
+      "artifact": "842",
+      "work": "Specialize the contribution theorem to finite integer adjustments with a quadratic work opportunity cost. Derive explicit prices, current and original welfare and the finite control requirements."
+    },
+    {
+      "start_utc": "2026-12-28T03:05:34Z",
+      "end_utc": "2026-12-28T03:05:57Z",
+      "wall_seconds": 23,
+      "excluded_seconds": 3,
+      "credited_seconds": 20,
+      "category": "theory",
+      "artifact": "842",
+      "work": "Classify realized original losses on the four-date sign tree versus all intermediate approval decisions and the always-frozen alternative. Separate hindsight from public foresight."
+    },
+    {
+      "start_utc": "2026-12-28T03:06:17Z",
+      "end_utc": "2026-12-28T03:06:52Z",
+      "wall_seconds": 35,
+      "excluded_seconds": 3,
+      "credited_seconds": 32,
+      "category": "theory",
+      "artifact": "843",
+      "work": "Model public forecasts followed by real negotiating authority with a separate final private review. Derive candidate opening and appointment values, physical limits and the two opposed preference updates."
+    },
+    {
+      "start_utc": "2026-12-28T03:06:56Z",
+      "end_utc": "2026-12-28T03:07:23Z",
+      "wall_seconds": 27,
+      "excluded_seconds": 3,
+      "credited_seconds": 24,
+      "category": "theory",
+      "artifact": "843",
+      "work": "Prove the forecast-subtraction and realized-addition decisions by backward induction under arbitrary public demand signals. Verify exact gains for each write, withdrawal and every old evaluation."
+    },
+    {
+      "start_utc": "2026-12-28T03:07:39Z",
+      "end_utc": "2026-12-28T03:08:14Z",
+      "wall_seconds": 35,
+      "excluded_seconds": 3,
+      "credited_seconds": 32,
+      "category": "theory",
+      "artifact": "844",
+      "work": "Price public forecasting by differences of conditional mean squares. Show the opposing information incentives for the current supplier and holder, with unchanged earlier expected public delivery and a strict joint veto region."
+    },
+    {
+      "start_utc": "2026-12-28T03:08:19Z",
+      "end_utc": "2026-12-28T03:08:39Z",
+      "wall_seconds": 20,
+      "excluded_seconds": 3,
+      "credited_seconds": 17,
+      "category": "theory",
+      "artifact": "844",
+      "work": "Re-solve the four-sign realized counterexample with early revelation, including the credibility of the unexercised bargaining preference and changed conditional payoffs."
+    },
+    {
+      "start_utc": "2026-12-28T03:08:43Z",
+      "end_utc": "2026-12-28T03:09:21Z",
+      "wall_seconds": 38,
+      "excluded_seconds": 3,
+      "credited_seconds": 35,
+      "category": "theory",
+      "artifact": "845",
+      "work": "Extend the two-stage quadratic market to indefinitely growing plants with geometric tail control. Prove a pathwise convergence criterion by stopping on conditional variances or bounded review weights."
+    },
+    {
+      "start_utc": "2026-12-28T03:09:35Z",
+      "end_utc": "2026-12-28T03:10:07Z",
+      "wall_seconds": 32,
+      "excluded_seconds": 3,
+      "credited_seconds": 29,
+      "category": "theory",
+      "artifact": "845",
+      "work": "Endogenize early forecast accuracy with a calibrated binary experiment and costly effort. Solve for the exact learning-rate threshold and prove two-sided unbounded excursions in the divergent region."
+    },
+    {
+      "start_utc": "2026-12-28T03:10:13Z",
+      "end_utc": "2026-12-28T03:10:57Z",
+      "wall_seconds": 44,
+      "excluded_seconds": 3,
+      "credited_seconds": 41,
+      "category": "theory",
+      "artifact": "846",
+      "work": "Price strategic concealment by a visiting agent with a public timing choice. Prove a relative capability threshold and recurrence test for occasional opportunities to conceal."
+    },
+    {
+      "start_utc": "2026-12-28T03:11:01Z",
+      "end_utc": "2026-12-28T03:11:33Z",
+      "wall_seconds": 32,
+      "excluded_seconds": 3,
+      "credited_seconds": 29,
+      "category": "theory",
+      "artifact": "846",
+      "work": "Derive the prices for a jointly chosen one-slot freeze of preparatory revision. Compare with costly concealment and measurement, and prove a move from convergence back to turnover."
+    },
+    {
+      "start_utc": "2026-12-28T03:11:49Z",
+      "end_utc": "2026-12-28T03:12:27Z",
+      "wall_seconds": 38,
+      "excluded_seconds": 3,
+      "credited_seconds": 35,
+      "category": "theory",
+      "artifact": "847",
+      "work": "Solve a costly counterproposal game giving both parties strict gains over withdrawal. Prove the direction invariance under varying role assignments and recompute the four-sign founder margin."
+    },
+    {
+      "start_utc": "2026-12-28T03:12:44Z",
+      "end_utc": "2026-12-28T03:13:04Z",
+      "wall_seconds": 20,
+      "excluded_seconds": 4,
+      "credited_seconds": 16,
+      "category": "theory",
+      "artifact": "847",
+      "work": "Challenge the need for future revision in the quadratic game by testing two fixed cumulative rules. Identify rent exploitation from selling additional current service and the role of saturating private receipts for 848."
+    },
+    {
+      "start_utc": "2026-12-28T03:13:37Z",
+      "end_utc": "2026-12-28T03:14:22Z",
+      "wall_seconds": 45,
+      "excluded_seconds": 3,
+      "credited_seconds": 42,
+      "category": "theory",
+      "artifact": "848",
+      "work": "Construct a single product-and-payment ranking and prove its resistance to selling more service under arbitrary lotteries over current assignment, private payment and static or renewed goals."
+    },
+    {
+      "start_utc": "2026-12-28T03:14:34Z",
+      "end_utc": "2026-12-28T03:15:04Z",
+      "wall_seconds": 30,
+      "excluded_seconds": 3,
+      "credited_seconds": 27,
+      "category": "theory",
+      "artifact": "848",
+      "work": "Find sharp continuous and integer tolerances for the permanent rule under profitable extra orders. Compare durable and dismissible delegation and price restart relative to the authorized optimum."
+    },
+    {
+      "start_utc": "2026-12-28T03:17:28Z",
+      "end_utc": "2026-12-28T03:17:47Z",
+      "wall_seconds": 19,
+      "excluded_seconds": 3,
+      "credited_seconds": 16,
+      "category": "computation",
+      "artifact": "test_r0014_addition.py",
+      "work": "Check all four-date continuations after a restart and a range of forecast budgets. Check overdelivery and successful delivery for discrete service errors, including withdrawal and unmet-payment records."
     }
   ],
   "excluded_windows": []
