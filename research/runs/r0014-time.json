@@ -6,11 +6,11 @@
   "theory_share_min": 0.75,
   "accounting": "Disjoint UTC intervals of observed active research. Seconds of uncertainty and overhead deducted per observation. Gaps, administration, setup, handoff, inactive waits and final review excluded.",
   "credited_by_category": {
-    "theory": 11723,
-    "computation": 711,
+    "theory": 12165,
+    "computation": 749,
     "literature": 90
   },
-  "credited_seconds": 12524,
+  "credited_seconds": 13004,
   "segments": [
     {
       "start_utc": "2026-12-28T01:28:49Z",
@@ -4551,6 +4551,126 @@
       "category": "computation",
       "artifact": "tests/test_r0014_patience.py",
       "work": "Finite envelope, projected versus unprojected crossing, numerical integration and limiting constants for the patience laws."
+    },
+    {
+      "start_utc": "2026-12-28T06:48:36Z",
+      "end_utc": "2026-12-28T06:49:20Z",
+      "wall_seconds": 44,
+      "excluded_seconds": 4,
+      "credited_seconds": 40,
+      "category": "theory",
+      "artifact": "1003",
+      "work": "Construct an endogenous costly public search equilibrium, separating contact from withdrawal and proving later pre-meeting revisions do not alter the selection rule."
+    },
+    {
+      "start_utc": "2026-12-28T06:49:32Z",
+      "end_utc": "2026-12-28T06:49:56Z",
+      "wall_seconds": 24,
+      "excluded_seconds": 4,
+      "credited_seconds": 20,
+      "category": "theory",
+      "artifact": "1003",
+      "work": "Derive optimal batch depth power vs logarithmic growth vs no search by customer bargaining power. Work out how conditional forecasts would change centeredness."
+    },
+    {
+      "start_utc": "2026-12-28T06:50:00Z",
+      "end_utc": "2026-12-28T06:50:50Z",
+      "wall_seconds": 50,
+      "excluded_seconds": 4,
+      "credited_seconds": 46,
+      "category": "theory",
+      "artifact": "1004",
+      "work": "Combine credible strategic preparation with arbitrarily dated preferences. Prove quadratic loss, endogenous initiation and consent with mean subtraction, even on withdrawal and after counterproposal."
+    },
+    {
+      "start_utc": "2026-12-28T06:50:54Z",
+      "end_utc": "2026-12-28T06:51:37Z",
+      "wall_seconds": 43,
+      "excluded_seconds": 4,
+      "credited_seconds": 39,
+      "category": "theory",
+      "artifact": "1005",
+      "work": "Prove opposite limiting priority from biased anticipated purchases with no upper atom. Establish pathwise domination for arbitrary tails via comparison draw quantiles and resolve expectation reversal."
+    },
+    {
+      "start_utc": "2026-12-28T06:51:47Z",
+      "end_utc": "2026-12-28T06:52:45Z",
+      "wall_seconds": 58,
+      "excluded_seconds": 3,
+      "credited_seconds": 55,
+      "category": "theory",
+      "artifact": "1006",
+      "work": "Derive phase transition between opposite forecast and wandering realized priorities with vanishing directional bias, including critical mixing and a dyadic mass proof for weighted draws."
+    },
+    {
+      "start_utc": "2026-12-28T06:52:52Z",
+      "end_utc": "2026-12-28T06:53:21Z",
+      "wall_seconds": 29,
+      "excluded_seconds": 3,
+      "credited_seconds": 26,
+      "category": "theory",
+      "artifact": "1007",
+      "work": "Identify exact sample path cluster set at critical directional bias via a common dominant buyer on a doubling interval and continuous movement through mixture weights."
+    },
+    {
+      "start_utc": "2026-12-28T06:53:24Z",
+      "end_utc": "2026-12-28T06:54:12Z",
+      "wall_seconds": 48,
+      "excluded_seconds": 4,
+      "credited_seconds": 44,
+      "category": "theory",
+      "artifact": "1008",
+      "work": "Solve information and concealment incentives over patience in a repeated setting. Separate all, partial schedule and full-profile foresight paths; prove a single missed reading can select the limiting direction."
+    },
+    {
+      "start_utc": "2026-12-28T06:54:18Z",
+      "end_utc": "2026-12-28T06:55:02Z",
+      "wall_seconds": 44,
+      "excluded_seconds": 3,
+      "credited_seconds": 41,
+      "category": "theory",
+      "artifact": "1009",
+      "work": "Derive sharp precision threshold for early information in cells that all exclude the endpoint. Prove coarse and fine cases pathwise using uniform cell and record bounds."
+    },
+    {
+      "start_utc": "2026-12-28T06:55:11Z",
+      "end_utc": "2026-12-28T06:55:54Z",
+      "wall_seconds": 43,
+      "excluded_seconds": 3,
+      "credited_seconds": 40,
+      "category": "theory",
+      "artifact": "1010",
+      "work": "Derive critical within-cell joint law, almost sure cluster sphere larger than marginal support via paired takeovers, cancellation control and operative continuity."
+    },
+    {
+      "start_utc": "2026-12-28T06:56:11Z",
+      "end_utc": "2026-12-28T06:56:57Z",
+      "wall_seconds": 46,
+      "excluded_seconds": 4,
+      "credited_seconds": 42,
+      "category": "theory",
+      "artifact": "1011",
+      "work": "Endogenize cell resolution with paid bit batches after coarse readings. Prove two-sided and sharp forecast error bounds, strategic threshold and finite-cap comparison."
+    },
+    {
+      "start_utc": "2026-12-28T06:57:02Z",
+      "end_utc": "2026-12-28T06:57:55Z",
+      "wall_seconds": 53,
+      "excluded_seconds": 4,
+      "credited_seconds": 49,
+      "category": "theory",
+      "artifact": "1012",
+      "work": "Connect inspection growth and proposal rights to age scaling and generalized persistence. Check beta-integral derivative and sensitivity to tied selection via coupling."
+    },
+    {
+      "start_utc": "2026-12-28T06:58:03Z",
+      "end_utc": "2026-12-28T06:58:45Z",
+      "wall_seconds": 42,
+      "excluded_seconds": 4,
+      "credited_seconds": 38,
+      "category": "computation",
+      "artifact": "tests/test_r0014_preparation.py",
+      "work": "Exhaustive short histories confirm forecast welfare and search increments. Integrate conditional bit errors directly and test age-persistence and critical-cell constants."
     }
   ],
   "excluded_windows": []
