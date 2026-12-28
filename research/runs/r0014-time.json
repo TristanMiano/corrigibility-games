@@ -1,0 +1,247 @@
+{
+  "run_id": "r0014",
+  "status": "PARTIAL",
+  "input_commit": "3d8d4d914ce920abd96af971bb1d21ef7846a2aa",
+  "floor_seconds": 14400,
+  "theory_share_min": 0.75,
+  "accounting": "Disjoint UTC intervals of observed active research. Seconds of uncertainty and overhead deducted per observation. Gaps, administration, setup, handoff, inactive waits and final review excluded.",
+  "credited_by_category": {
+    "theory": 480,
+    "computation": 22,
+    "literature": 0
+  },
+  "credited_seconds": 502,
+  "segments": [
+    {
+      "start_utc": "2026-12-28T01:28:49Z",
+      "end_utc": "2026-12-28T01:29:37Z",
+      "wall_seconds": 48,
+      "excluded_seconds": 4,
+      "credited_seconds": 44,
+      "category": "theory",
+      "artifact": "789–791",
+      "work": "Choose common domain of rival outputs, derive the projection onto a fresh supplier direction, the continuation scale and the two proposer role tests. Identify the complementarity in future credible service and the distinction between inherited ratification and redesign."
+    },
+    {
+      "start_utc": "2026-12-28T01:29:45Z",
+      "end_utc": "2026-12-28T01:30:16Z",
+      "wall_seconds": 31,
+      "excluded_seconds": 3,
+      "credited_seconds": 28,
+      "category": "theory",
+      "artifact": "789",
+      "work": "Construct the permanent ranking domain with common outcomes and the alternative cost geometry. Distinguish true ranking changes from feasible-set changes and verify the separate earlier evaluation."
+    },
+    {
+      "start_utc": "2026-12-28T01:30:22Z",
+      "end_utc": "2026-12-28T01:30:57Z",
+      "wall_seconds": 35,
+      "excluded_seconds": 3,
+      "credited_seconds": 32,
+      "category": "theory",
+      "artifact": "789",
+      "work": "Specify the strategic release game, supply cost, new colors, continued bargaining power and the relaxed menu of current directions and later goals under expected participation. Check where a permanent commitment would enlarge the game."
+    },
+    {
+      "start_utc": "2026-12-28T01:31:01Z",
+      "end_utc": "2026-12-28T01:31:28Z",
+      "wall_seconds": 27,
+      "excluded_seconds": 3,
+      "credited_seconds": 24,
+      "category": "theory",
+      "artifact": "789",
+      "work": "Separate release lotteries from conditional control lotteries after finding that partial release changes the participation bound. Construct physical recovery and check attacks before and after the exchange."
+    },
+    {
+      "start_utc": "2026-12-28T01:31:33Z",
+      "end_utc": "2026-12-28T01:31:56Z",
+      "wall_seconds": 23,
+      "excluded_seconds": 3,
+      "credited_seconds": 20,
+      "category": "theory",
+      "artifact": "789",
+      "work": "Account for project work, additional tool capacity, ordinary security, reserved overhead and cost of increasing the number of maintained objectives. Separate proof relaxations from implemented stationary offers."
+    },
+    {
+      "start_utc": "2026-12-28T01:32:09Z",
+      "end_utc": "2026-12-28T01:32:40Z",
+      "wall_seconds": 31,
+      "excluded_seconds": 3,
+      "credited_seconds": 28,
+      "category": "theory",
+      "artifact": "790",
+      "work": "Derive recursive upper bound over entire history-dependent production plans by projecting discounted product onto all old interests simultaneously. Calculate candidate fixed points and discriminant to test where coordination can matter."
+    },
+    {
+      "start_utc": "2026-12-28T01:32:44Z",
+      "end_utc": "2026-12-28T01:33:06Z",
+      "wall_seconds": 22,
+      "excluded_seconds": 3,
+      "credited_seconds": 19,
+      "category": "theory",
+      "artifact": "790",
+      "work": "Prove the iteration bound and solve all four ranges of the scalar recursion, including two distinct active roots, equality cases and the limit of unilateral authority over future output."
+    },
+    {
+      "start_utc": "2026-12-28T01:33:10Z",
+      "end_utc": "2026-12-28T01:33:35Z",
+      "wall_seconds": 25,
+      "excluded_seconds": 3,
+      "credited_seconds": 22,
+      "category": "theory",
+      "artifact": "791",
+      "work": "Construct the exact discounted allocation attaining the norm bound by an actual voluntary rotation. Check release incentives, unbound advances, refusal and solitary reversions under any forecast scalar."
+    },
+    {
+      "start_utc": "2026-12-28T01:33:38Z",
+      "end_utc": "2026-12-28T01:34:00Z",
+      "wall_seconds": 22,
+      "excluded_seconds": 3,
+      "credited_seconds": 19,
+      "category": "theory",
+      "artifact": "791",
+      "work": "Verify the forecast on every old coordinate by discounted iteration, exclude multi-date deviations, establish equilibrium at every scalar root and qualify uniqueness with the state convention and assent."
+    },
+    {
+      "start_utc": "2026-12-28T01:34:04Z",
+      "end_utc": "2026-12-28T01:34:30Z",
+      "wall_seconds": 26,
+      "excluded_seconds": 3,
+      "credited_seconds": 23,
+      "category": "theory",
+      "artifact": "792–793",
+      "work": "Analyze equality in the vector bound for unrestricted plans. Derive a future reset obstruction via the outside option of retaining a static goal, including why unboundedly many simultaneous weights require a separate proof."
+    },
+    {
+      "start_utc": "2026-12-28T01:34:33Z",
+      "end_utc": "2026-12-28T01:34:58Z",
+      "wall_seconds": 25,
+      "excluded_seconds": 3,
+      "credited_seconds": 22,
+      "category": "theory",
+      "artifact": "792",
+      "work": "Calculate explicit rotations for arbitrary dates, weak versus strong preference limits, permanent support and shrinking old influence. Find two exact parameter regimes for later authorization and coordination checks."
+    },
+    {
+      "start_utc": "2026-12-28T01:35:02Z",
+      "end_utc": "2026-12-28T01:35:30Z",
+      "wall_seconds": 28,
+      "excluded_seconds": 3,
+      "credited_seconds": 25,
+      "category": "theory",
+      "artifact": "792",
+      "work": "Separate whole-plan authorization from an inherited-criterion veto and free restoration. Sum all previous holders' welfare and compute the three-color path with current and future funding and strict withdrawal margins."
+    },
+    {
+      "start_utc": "2026-12-28T01:35:33Z",
+      "end_utc": "2026-12-28T01:35:51Z",
+      "wall_seconds": 18,
+      "excluded_seconds": 3,
+      "credited_seconds": 15,
+      "category": "theory",
+      "artifact": "792",
+      "work": "Verify three self-consistent values, material shares, supplier feasibility and strict proposal decisions. Identify how a finite last opportunity might select between these forecasts."
+    },
+    {
+      "start_utc": "2026-12-28T01:35:54Z",
+      "end_utc": "2026-12-28T01:36:16Z",
+      "wall_seconds": 22,
+      "excluded_seconds": 3,
+      "credited_seconds": 19,
+      "category": "theory",
+      "artifact": "793",
+      "work": "Prove equality forces the complete path of quantities for every feasible optimum, including randomized histories and binding later plans. Distinguish inferred allocation directions from actual scalar goals."
+    },
+    {
+      "start_utc": "2026-12-28T01:36:19Z",
+      "end_utc": "2026-12-28T01:36:45Z",
+      "wall_seconds": 26,
+      "excluded_seconds": 3,
+      "credited_seconds": 23,
+      "category": "theory",
+      "artifact": "793",
+      "work": "Use the independent-production floor to bound deviations of the actual criterion from the required direction. Derive a uniform positive lower bound on average angular variation across all optimum implementations with renewable authority."
+    },
+    {
+      "start_utc": "2026-12-28T01:36:48Z",
+      "end_utc": "2026-12-28T01:37:08Z",
+      "wall_seconds": 20,
+      "excluded_seconds": 3,
+      "credited_seconds": 17,
+      "category": "theory",
+      "artifact": "793",
+      "work": "Derive frequency bounds on ranking reversals of a specified margin, an every-date lower bound in the blue case, and limits on attributing those reversals to negotiated appointments. Develop a discounted loss approach for approximate implementation."
+    },
+    {
+      "start_utc": "2026-12-28T01:37:11Z",
+      "end_utc": "2026-12-28T01:37:27Z",
+      "wall_seconds": 16,
+      "excluded_seconds": 3,
+      "credited_seconds": 13,
+      "category": "theory",
+      "artifact": "794",
+      "work": "Prove conditional propagation of founder shortfall along a full run of releases and price a first refusal via the controller's loss. Check the result with public resolution and subsequent random allocations."
+    },
+    {
+      "start_utc": "2026-12-28T01:37:31Z",
+      "end_utc": "2026-12-28T01:37:53Z",
+      "wall_seconds": 22,
+      "excluded_seconds": 3,
+      "credited_seconds": 19,
+      "category": "theory",
+      "artifact": "794",
+      "work": "Strengthen propagation to a stopped loss inequality over an arbitrary number of opportunities. Derive uniform control of infinite paths at the double root, and identify the critical propagation factor."
+    },
+    {
+      "start_utc": "2026-12-28T01:37:59Z",
+      "end_utc": "2026-12-28T01:38:16Z",
+      "wall_seconds": 17,
+      "excluded_seconds": 3,
+      "credited_seconds": 14,
+      "category": "theory",
+      "artifact": "794",
+      "work": "Derive an explicit loss floor for no change or small cumulative reorientation in an approximately optimal plan, by transferring the stopping bound to angles. Evaluate it exactly for the blue example."
+    },
+    {
+      "start_utc": "2026-12-28T01:38:19Z",
+      "end_utc": "2026-12-28T01:38:41Z",
+      "wall_seconds": 22,
+      "excluded_seconds": 3,
+      "credited_seconds": 19,
+      "category": "theory",
+      "artifact": "795 (derivation)",
+      "work": "At the tangency, identify a summable squared discrepancy in actual allocations. Bound remaining forecast error by discounted sums split at the first refusal, avoiding any assumption of self-confirming stationary behavior."
+    },
+    {
+      "start_utc": "2026-12-28T01:38:44Z",
+      "end_utc": "2026-12-28T01:39:09Z",
+      "wall_seconds": 25,
+      "excluded_seconds": 4,
+      "credited_seconds": 21,
+      "category": "theory",
+      "artifact": "795 (proof draft)",
+      "work": "Work through pathwise estimates for forecast errors and the telescoping loss inequality. Check conditioning and count each realized term at all prior dates. Initial draft command failed before writing."
+    },
+    {
+      "start_utc": "2026-12-28T01:39:31Z",
+      "end_utc": "2026-12-28T01:39:48Z",
+      "wall_seconds": 17,
+      "excluded_seconds": 3,
+      "credited_seconds": 14,
+      "category": "theory",
+      "artifact": "795",
+      "work": "Prove the asymptotic lower bound on genuine preference movement for near-optimal plans at the critical price. Derive a cumulative constraint on supplier rents and calculate a three-quarter probability example."
+    },
+    {
+      "start_utc": "2026-12-28T01:39:53Z",
+      "end_utc": "2026-12-28T01:40:18Z",
+      "wall_seconds": 25,
+      "excluded_seconds": 3,
+      "credited_seconds": 22,
+      "category": "computation",
+      "artifact": "test_r0014_enduring.py",
+      "work": "Construct rational checks of all past rankings, realized shares, old and supplier welfare telescoping, both active roots, critical probability and loss floor after rounding a radical outwards."
+    }
+  ],
+  "excluded_windows": []
+}
