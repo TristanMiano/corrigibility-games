@@ -6,11 +6,11 @@
   "theory_share_min": 0.75,
   "accounting": "Disjoint UTC intervals of observed active research. Seconds of uncertainty and overhead deducted per observation. Gaps, administration, setup, handoff, inactive waits and final review excluded.",
   "credited_by_category": {
-    "theory": 11432,
-    "computation": 692,
-    "literature": 78
+    "theory": 11723,
+    "computation": 711,
+    "literature": 90
   },
-  "credited_seconds": 12202,
+  "credited_seconds": 12524,
   "segments": [
     {
       "start_utc": "2026-12-28T01:28:49Z",
@@ -4451,6 +4451,106 @@
       "category": "computation",
       "artifact": "test_r0014_offices.py",
       "work": "Build exact independent tests for multilateral preparation, aggregate opposition obstruction, reduced and full core inequalities including m=49 obstruction, low-dimensional simplex slack, measured prices and disclosure welfare."
+    },
+    {
+      "start_utc": "2026-12-28T06:38:27Z",
+      "end_utc": "2026-12-28T06:38:50Z",
+      "wall_seconds": 23,
+      "excluded_seconds": 3,
+      "credited_seconds": 20,
+      "category": "theory",
+      "artifact": "906–908, 996",
+      "work": "Verify endpoint atom and tail argument and direction comparison. Derive candidate scales for winning preference under a continuous upper endpoint and joint two-date no-rival condition for its persistence."
+    },
+    {
+      "start_utc": "2026-12-28T06:38:54Z",
+      "end_utc": "2026-12-28T06:39:35Z",
+      "wall_seconds": 41,
+      "excluded_seconds": 4,
+      "credited_seconds": 37,
+      "category": "theory",
+      "artifact": "996",
+      "work": "Obtain the leading buyer’s sublinear index and patience scales under power tails using a finite-window binomial and mark argument. Prove localization uniformly on proportional time intervals and domination in the full stream norm at fixed observations."
+    },
+    {
+      "start_utc": "2026-12-28T06:39:39Z",
+      "end_utc": "2026-12-28T06:40:12Z",
+      "wall_seconds": 33,
+      "excluded_seconds": 3,
+      "credited_seconds": 30,
+      "category": "theory",
+      "artifact": "997",
+      "work": "Integrate the joint no-rival region for two observation times, derive a persistence function and actual sign reversal probabilities, and prove uniform full-profile approximation on intervals with a single leading contribution."
+    },
+    {
+      "start_utc": "2026-12-28T06:40:31Z",
+      "end_utc": "2026-12-28T06:41:27Z",
+      "wall_seconds": 56,
+      "excluded_seconds": 7,
+      "credited_seconds": 49,
+      "category": "theory",
+      "artifact": "998",
+      "work": "Control all dates at once by logarithmic-gap triple crossing bounds, random assignment of candidate indices, spherical separation and summable block events. Identify the exact cluster set and vanishing successive post-sale changes, including the dated shift."
+    },
+    {
+      "start_utc": "2026-12-28T06:41:31Z",
+      "end_utc": "2026-12-28T06:42:14Z",
+      "wall_seconds": 43,
+      "excluded_seconds": 4,
+      "credited_seconds": 39,
+      "category": "theory",
+      "artifact": "999",
+      "work": "Prove the log-time strong law for leading-customer replacements by a geometric-grid calculation of the limiting mean, uniform count moments, disjoint-index approximation and covariance decay."
+    },
+    {
+      "start_utc": "2026-12-28T06:44:41Z",
+      "end_utc": "2026-12-28T06:45:17Z",
+      "wall_seconds": 36,
+      "excluded_seconds": 4,
+      "credited_seconds": 32,
+      "category": "theory",
+      "artifact": "1000",
+      "work": "Derive pathwise logarithmic occupation and all ordinary point mass limits. Check joint localization of two affine minima, marked covariance and tail events."
+    },
+    {
+      "start_utc": "2026-12-28T06:45:21Z",
+      "end_utc": "2026-12-28T06:45:59Z",
+      "wall_seconds": 38,
+      "excluded_seconds": 3,
+      "credited_seconds": 35,
+      "category": "theory",
+      "artifact": "1000–1001",
+      "work": "Derive exact asymptotic variance. Break log-frequency stabilization with continuous separated bands, exponential arrival and dominance bounds, simultaneous clocks."
+    },
+    {
+      "start_utc": "2026-12-28T06:46:15Z",
+      "end_utc": "2026-12-28T06:46:30Z",
+      "wall_seconds": 15,
+      "excluded_seconds": 3,
+      "credited_seconds": 12,
+      "category": "literature",
+      "artifact": "999",
+      "work": "Compare first-quadrant jump count and wedge in Groeneboom §1 and 2023 Lemma 1 with limiting hull, distinguish discrete signed occupation from hull count."
+    },
+    {
+      "start_utc": "2026-12-28T06:46:38Z",
+      "end_utc": "2026-12-28T06:47:31Z",
+      "wall_seconds": 53,
+      "excluded_seconds": 4,
+      "credited_seconds": 49,
+      "category": "theory",
+      "artifact": "1002",
+      "work": "Count actual ordinal reversals including contrasts tied in every limiting profile, locate zeros through two-line intervals and prove eventual immediate-amendment invariance on fixed tests."
+    },
+    {
+      "start_utc": "2026-12-28T06:47:40Z",
+      "end_utc": "2026-12-28T06:48:02Z",
+      "wall_seconds": 22,
+      "excluded_seconds": 3,
+      "credited_seconds": 19,
+      "category": "computation",
+      "artifact": "tests/test_r0014_patience.py",
+      "work": "Finite envelope, projected versus unprojected crossing, numerical integration and limiting constants for the patience laws."
     }
   ],
   "excluded_windows": []
