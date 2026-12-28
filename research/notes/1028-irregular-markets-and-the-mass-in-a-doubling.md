@@ -109,8 +109,8 @@ The $C^3$ norm is at most $C e^{-3}$, so the accumulated
 error is $O(e^{-3}N^{-1/2})=O(e^r)$. Iterating (718)
 through the doubling gives a coefficient at most
 $\theta_0<1$ on $(x+s)^r$ since the product of
-$1-c/((d-1)t)$ is bounded strictly below one in the
-sense of a uniform upper bound less than one.
+$1-c/((d-1)t)$ is at most $\exp(-c/(2(d-1)))$
+over the doubling.
 For $r\le1$ the integrated last term is at most
 $CM_j s^{r-1}\le C s^r$. For $r>1$ use (716)
 to bound it by $C M_j(x+s)^{r-1}$.
