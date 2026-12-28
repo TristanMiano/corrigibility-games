@@ -6,11 +6,11 @@
   "theory_share_min": 0.75,
   "accounting": "Disjoint UTC intervals of observed active research. Seconds of uncertainty and overhead deducted per observation. Gaps, administration, setup, handoff, inactive waits and final review excluded.",
   "credited_by_category": {
-    "theory": 7122,
-    "computation": 394,
+    "theory": 7556,
+    "computation": 422,
     "literature": 31
   },
-  "credited_seconds": 7547,
+  "credited_seconds": 8009,
   "segments": [
     {
       "start_utc": "2026-12-28T01:28:49Z",
@@ -2821,6 +2821,156 @@
       "category": "computation",
       "artifact": "test_r0014_dated.py",
       "work": "Verify exact normal equations, service valuation, inverse shift, capacity bound and contact thresholds. Enumerate realized path earnings on a finite calendar with heterogeneous preferences."
+    },
+    {
+      "start_utc": "2026-12-28T04:39:35Z",
+      "end_utc": "2026-12-28T04:40:08Z",
+      "wall_seconds": 33,
+      "excluded_seconds": 3,
+      "credited_seconds": 30,
+      "category": "theory",
+      "artifact": "913",
+      "work": "Prove a permanent history ranking can implement the heterogeneous-rate target path without losing voluntary approval, including all-prefix offer, review, transfer and attack comparisons."
+    },
+    {
+      "start_utc": "2026-12-28T04:40:12Z",
+      "end_utc": "2026-12-28T04:40:47Z",
+      "wall_seconds": 35,
+      "excluded_seconds": 3,
+      "credited_seconds": 32,
+      "category": "theory",
+      "artifact": "914",
+      "work": "Compute the exact profitable one-date sale, resolve first installation versus subsequent slope requirements and prove a directional obstruction for general net criteria."
+    },
+    {
+      "start_utc": "2026-12-28T04:41:14Z",
+      "end_utc": "2026-12-28T04:41:41Z",
+      "wall_seconds": 27,
+      "excluded_seconds": 3,
+      "credited_seconds": 24,
+      "category": "theory",
+      "artifact": "915",
+      "work": "Optimize over distant and combined sales with conditional change expenses, derive a sharp resistance price and its power-law substitution with mismatch priorities."
+    },
+    {
+      "start_utc": "2026-12-28T04:41:45Z",
+      "end_utc": "2026-12-28T04:42:26Z",
+      "wall_seconds": 41,
+      "excluded_seconds": 3,
+      "credited_seconds": 38,
+      "category": "theory",
+      "artifact": "916",
+      "work": "Solve the stopping problem for a holder with one permanent processor and a writable alternative, accounting for centered future deviations, contingent payments, prices and private review."
+    },
+    {
+      "start_utc": "2026-12-28T04:42:28Z",
+      "end_utc": "2026-12-28T04:42:56Z",
+      "wall_seconds": 28,
+      "excluded_seconds": 3,
+      "credited_seconds": 25,
+      "category": "theory",
+      "artifact": "916",
+      "work": "Use the exact lost productive surplus and centered exit distortion to derive the original-holder price of delegated exposure, including retargeting and actual sale proceeds."
+    },
+    {
+      "start_utc": "2026-12-28T04:43:01Z",
+      "end_utc": "2026-12-28T04:43:43Z",
+      "wall_seconds": 42,
+      "excluded_seconds": 3,
+      "credited_seconds": 39,
+      "category": "theory",
+      "artifact": "917",
+      "work": "Solve pre-installation deferral with the original ranking intact, free use of the service rule and direct purchase of unrestricted authority, verifying reservation, activation and review incentives."
+    },
+    {
+      "start_utc": "2026-12-28T04:43:51Z",
+      "end_utc": "2026-12-28T04:44:17Z",
+      "wall_seconds": 26,
+      "excluded_seconds": 3,
+      "credited_seconds": 23,
+      "category": "theory",
+      "artifact": "918",
+      "work": "Derive a nonmonotone conversion-cost boundary, strict example of knowingly temporary installation, comparison of competing improvements and a bypass."
+    },
+    {
+      "start_utc": "2026-12-28T04:44:21Z",
+      "end_utc": "2026-12-28T04:45:02Z",
+      "wall_seconds": 41,
+      "excluded_seconds": 3,
+      "credited_seconds": 38,
+      "category": "theory",
+      "artifact": "919",
+      "work": "Analyze the random exit threshold, compute marginal effect of protection with density and atoms, prove purchase opportunities over the interior and two-stage strict deferral with patient and impatient buyers."
+    },
+    {
+      "start_utc": "2026-12-28T04:45:05Z",
+      "end_utc": "2026-12-28T04:45:23Z",
+      "wall_seconds": 18,
+      "excluded_seconds": 3,
+      "credited_seconds": 15,
+      "category": "theory",
+      "artifact": "920–922",
+      "work": "Construct a repeated-reset alternative in which several rule substitutions interact in earlier evaluations. Identify cancellation of quadratic cross terms and the role of immediate claims in the new deviation."
+    },
+    {
+      "start_utc": "2026-12-28T04:45:26Z",
+      "end_utc": "2026-12-28T04:46:08Z",
+      "wall_seconds": 42,
+      "excluded_seconds": 3,
+      "credited_seconds": 39,
+      "category": "theory",
+      "artifact": "920",
+      "work": "Specify a funded choice between repeated standing rewrites, free retention and irreversible ordinary conversion. Derive the candidate price and value recursion including both current and delayed service."
+    },
+    {
+      "start_utc": "2026-12-28T04:46:11Z",
+      "end_utc": "2026-12-28T04:46:44Z",
+      "wall_seconds": 33,
+      "excluded_seconds": 3,
+      "credited_seconds": 30,
+      "category": "theory",
+      "artifact": "921",
+      "work": "Prove value translation between competing standing criteria, verify actual increments and payments after many resets and irreversible exits, and bound all lottery deviations."
+    },
+    {
+      "start_utc": "2026-12-28T04:46:48Z",
+      "end_utc": "2026-12-28T04:47:26Z",
+      "wall_seconds": 38,
+      "excluded_seconds": 3,
+      "credited_seconds": 35,
+      "category": "theory",
+      "artifact": "922",
+      "work": "Separate the competing fixed points and prove the original stream holder's expected loss from all endogenous resets and eventual conversions under magnitudes and timing."
+    },
+    {
+      "start_utc": "2026-12-28T04:47:28Z",
+      "end_utc": "2026-12-28T04:48:03Z",
+      "wall_seconds": 35,
+      "excluded_seconds": 3,
+      "credited_seconds": 32,
+      "category": "theory",
+      "artifact": "923",
+      "work": "Construct strict adoption followed by permanent repeated resets and paid prevention, let subsequent holders finance removal and re-evaluate three factory choices."
+    },
+    {
+      "start_utc": "2026-12-28T04:48:08Z",
+      "end_utc": "2026-12-28T04:48:45Z",
+      "wall_seconds": 37,
+      "excluded_seconds": 3,
+      "credited_seconds": 34,
+      "category": "theory",
+      "artifact": "924",
+      "work": "Independently reconstruct the chosen physical path, sum original receipts and historical loss, bound adverse-path probability and prove recurring unbounded disagreement against the first standing criterion."
+    },
+    {
+      "start_utc": "2026-12-28T04:48:50Z",
+      "end_utc": "2026-12-28T04:49:22Z",
+      "wall_seconds": 32,
+      "excluded_seconds": 4,
+      "credited_seconds": 28,
+      "category": "computation",
+      "artifact": "test_r0014_service.py",
+      "work": "Check sale residual by exact partial sums, fixed points for random timing, checks for both equipment changes and exhaustive signs for early and current path assessments."
     }
   ],
   "excluded_windows": []
