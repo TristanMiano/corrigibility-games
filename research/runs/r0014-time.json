@@ -6,11 +6,11 @@
   "theory_share_min": 0.75,
   "accounting": "Disjoint UTC intervals of observed active research. Seconds of uncertainty and overhead deducted per observation. Gaps, administration, setup, handoff, inactive waits and final review excluded.",
   "credited_by_category": {
-    "theory": 5950,
-    "computation": 323,
+    "theory": 6732,
+    "computation": 369,
     "literature": 0
   },
-  "credited_seconds": 6273,
+  "credited_seconds": 7101,
   "segments": [
     {
       "start_utc": "2026-12-28T01:28:49Z",
@@ -2281,6 +2281,406 @@
       "category": "theory",
       "artifact": "877",
       "work": "Isolate the lower service-displacement bound for arbitrary vector transactions and identify where current authority or varying bargaining power can invalidate it."
+    },
+    {
+      "start_utc": "2026-12-28T04:06:07Z",
+      "end_utc": "2026-12-28T04:06:39Z",
+      "wall_seconds": 32,
+      "excluded_seconds": 3,
+      "credited_seconds": 29,
+      "category": "theory",
+      "artifact": "884",
+      "work": "Generalize the bounded-service obstruction to finite-dimensional vector preferences with arbitrary next goals. Isolate the necessary additive fallback guarantee and the market and physical hypotheses giving it."
+    },
+    {
+      "start_utc": "2026-12-28T04:06:43Z",
+      "end_utc": "2026-12-28T04:07:15Z",
+      "wall_seconds": 32,
+      "excluded_seconds": 3,
+      "credited_seconds": 29,
+      "category": "theory",
+      "artifact": "884",
+      "work": "Prove the exposed-face diameter condition and a quantitative radius in a ball. Check arbitrary jumps, terminal retention, the no-tool physical implementation and the actual limits on use of the support guarantee."
+    },
+    {
+      "start_utc": "2026-12-28T04:07:32Z",
+      "end_utc": "2026-12-28T04:07:43Z",
+      "wall_seconds": 11,
+      "excluded_seconds": 3,
+      "credited_seconds": 8,
+      "category": "theory",
+      "artifact": "885",
+      "work": "Construct a flat productive set with strict continuing relevance of both coefficients. Derive a bounded private technology with strictly increasing service at every finite weight."
+    },
+    {
+      "start_utc": "2026-12-28T04:07:47Z",
+      "end_utc": "2026-12-28T04:08:20Z",
+      "wall_seconds": 33,
+      "excluded_seconds": 3,
+      "credited_seconds": 30,
+      "category": "theory",
+      "artifact": "885",
+      "work": "Prove exact equilibrium of a two-issue market with a common verification fee. Derive strictly convex expected service from a lazy walk and test individual, combined, unassisted and private alternatives with live combat."
+    },
+    {
+      "start_utc": "2026-12-28T04:08:32Z",
+      "end_utc": "2026-12-28T04:08:41Z",
+      "wall_seconds": 9,
+      "excluded_seconds": 3,
+      "credited_seconds": 6,
+      "category": "theory",
+      "artifact": "885",
+      "work": "Derive the long-run occupation and compare unbounded intensity with the geometry of the exposed face. Identify separate field selection as the key test of robustness."
+    },
+    {
+      "start_utc": "2026-12-28T04:08:44Z",
+      "end_utc": "2026-12-28T04:09:37Z",
+      "wall_seconds": 53,
+      "excluded_seconds": 3,
+      "credited_seconds": 50,
+      "category": "theory",
+      "artifact": "886",
+      "work": "Derive the binding second-field decision under all stated symmetric continuation forecasts. Prove the finite first-field active-edge bound at any surcharge, verify a strictly frozen first field and derive the prior worth of shared verification."
+    },
+    {
+      "start_utc": "2026-12-28T04:09:42Z",
+      "end_utc": "2026-12-28T04:10:21Z",
+      "wall_seconds": 39,
+      "excluded_seconds": 3,
+      "credited_seconds": 36,
+      "category": "theory",
+      "artifact": "887",
+      "work": "Introduce a persistent preference for the other party's undamaged output, derive its final attack constraint with deposits and fees, and check genuine common-lottery reversal, private reversion, and refusal."
+    },
+    {
+      "start_utc": "2026-12-28T04:10:31Z",
+      "end_utc": "2026-12-28T04:10:44Z",
+      "wall_seconds": 13,
+      "excluded_seconds": 3,
+      "credited_seconds": 10,
+      "category": "theory",
+      "artifact": "887",
+      "work": "Derive the joint optimization over payment, operator change, customer change, vault and service. Verify exact prices without crediting new values in either old decision."
+    },
+    {
+      "start_utc": "2026-12-28T04:10:47Z",
+      "end_utc": "2026-12-28T04:11:08Z",
+      "wall_seconds": 21,
+      "excluded_seconds": 3,
+      "credited_seconds": 18,
+      "category": "theory",
+      "artifact": "887",
+      "work": "Show monotone order and violence regions including mixed methods. Verify a strict old-goal agreement by both agents and displacement under a lower-cost vault with the same settlement."
+    },
+    {
+      "start_utc": "2026-12-28T04:11:11Z",
+      "end_utc": "2026-12-28T04:11:39Z",
+      "wall_seconds": 28,
+      "excluded_seconds": 3,
+      "credited_seconds": 25,
+      "category": "theory",
+      "artifact": "888",
+      "work": "Solve joint installation and deposit quantities with convex marginal cost, classify peace and battle thresholds and derive the comparative statics of service, purchased concern and at-risk material."
+    },
+    {
+      "start_utc": "2026-12-28T04:11:43Z",
+      "end_utc": "2026-12-28T04:12:03Z",
+      "wall_seconds": 20,
+      "excluded_seconds": 3,
+      "credited_seconds": 17,
+      "category": "theory",
+      "artifact": "889",
+      "work": "Derive simultaneous pre-arrival incentives for a threat and a verified change, comparing a weak order, strength alone and the two devices. Determine parameter regions with investment, restored peace and active extortion."
+    },
+    {
+      "start_utc": "2026-12-28T04:12:06Z",
+      "end_utc": "2026-12-28T04:12:33Z",
+      "wall_seconds": 27,
+      "excluded_seconds": 3,
+      "credited_seconds": 24,
+      "category": "theory",
+      "artifact": "889",
+      "work": "Formalize the three nondominated preparation returns under true late counteroffers, account for foregone order rents and confirm the reservation when only the attacker's receiver is purchased."
+    },
+    {
+      "start_utc": "2026-12-28T04:12:37Z",
+      "end_utc": "2026-12-28T04:13:10Z",
+      "wall_seconds": 33,
+      "excluded_seconds": 3,
+      "credited_seconds": 30,
+      "category": "theory",
+      "artifact": "889",
+      "work": "Solve the joint threat and receiver investment comparison, construct three strict outcome changes, reprice weak-route compensation against the new outside option and calculate the saved real expense."
+    },
+    {
+      "start_utc": "2026-12-28T04:13:16Z",
+      "end_utc": "2026-12-28T04:13:37Z",
+      "wall_seconds": 21,
+      "excluded_seconds": 3,
+      "credited_seconds": 18,
+      "category": "theory",
+      "artifact": "890",
+      "work": "Build an observed display and hidden operative-choice model with costly inspection, genuine retention and a bounded compensatory transfer on a discovered lie. Derive audit and performance incentives jointly."
+    },
+    {
+      "start_utc": "2026-12-28T04:13:42Z",
+      "end_utc": "2026-12-28T04:14:30Z",
+      "wall_seconds": 48,
+      "excluded_seconds": 3,
+      "credited_seconds": 45,
+      "category": "theory",
+      "artifact": "890",
+      "work": "Specify the hidden operative decision, audit timing, real stock for damages and attack gates. Distinguish the present verified sign, a false public display and a future verified inspection."
+    },
+    {
+      "start_utc": "2026-12-28T04:14:32Z",
+      "end_utc": "2026-12-28T04:14:43Z",
+      "wall_seconds": 11,
+      "excluded_seconds": 3,
+      "credited_seconds": 8,
+      "category": "theory",
+      "artifact": "891",
+      "work": "Separate old-goal private incentive cost from the party buying observed service. Derive the opportunity values entering both inspection best responses."
+    },
+    {
+      "start_utc": "2026-12-28T04:14:46Z",
+      "end_utc": "2026-12-28T04:15:13Z",
+      "wall_seconds": 27,
+      "excluded_seconds": 3,
+      "credited_seconds": 24,
+      "category": "theory",
+      "artifact": "891",
+      "work": "Verify all pure, mixed and boundary responses in the inspection game. Optimize price and redress against ordinary, unverifiable, deceptive and randomized terms with flag changes and real packets."
+    },
+    {
+      "start_utc": "2026-12-28T04:15:16Z",
+      "end_utc": "2026-12-28T04:15:35Z",
+      "wall_seconds": 19,
+      "excluded_seconds": 3,
+      "credited_seconds": 16,
+      "category": "theory",
+      "artifact": "892",
+      "work": "Endogenize the credibility of an amendment by computing future service under repeated hidden decisions. Derive two opposing thresholds for verification and profitability."
+    },
+    {
+      "start_utc": "2026-12-28T04:15:39Z",
+      "end_utc": "2026-12-28T04:16:05Z",
+      "wall_seconds": 26,
+      "excluded_seconds": 3,
+      "credited_seconds": 23,
+      "category": "theory",
+      "artifact": "892",
+      "work": "Classify the two forecast thresholds and equilibrium selections. Compute welfare, actual movement and fake display rates, and a strict example of verified-access and no-revision equilibria on identical hardware."
+    },
+    {
+      "start_utc": "2026-12-28T04:16:12Z",
+      "end_utc": "2026-12-28T04:16:25Z",
+      "wall_seconds": 13,
+      "excluded_seconds": 3,
+      "credited_seconds": 10,
+      "category": "theory",
+      "artifact": "893",
+      "work": "Derive the finite-horizon service map, characterize skipped credibility windows, and construct an exact terminal-capacity intervention that moves the backward path into the active region."
+    },
+    {
+      "start_utc": "2026-12-28T04:16:28Z",
+      "end_utc": "2026-12-28T04:16:39Z",
+      "wall_seconds": 11,
+      "excluded_seconds": 3,
+      "credited_seconds": 8,
+      "category": "theory",
+      "artifact": "893",
+      "work": "Specify final production, offer choices and true welfare recursions with hidden delivery on a finite calendar."
+    },
+    {
+      "start_utc": "2026-12-28T04:16:42Z",
+      "end_utc": "2026-12-28T04:17:16Z",
+      "wall_seconds": 34,
+      "excluded_seconds": 3,
+      "credited_seconds": 31,
+      "category": "theory",
+      "artifact": "893",
+      "work": "Prove the backward selection criterion, construct a strictly purchased smaller last plant, and check net prior payment gains, actual and false revision rates and the final restoration incentive."
+    },
+    {
+      "start_utc": "2026-12-28T04:17:18Z",
+      "end_utc": "2026-12-28T04:17:38Z",
+      "wall_seconds": 20,
+      "excluded_seconds": 3,
+      "credited_seconds": 17,
+      "category": "theory",
+      "artifact": "894",
+      "work": "Construct the candidate service recursions for an arbitrary period of active and inactive offers under stationary demands."
+    },
+    {
+      "start_utc": "2026-12-28T04:17:42Z",
+      "end_utc": "2026-12-28T04:18:11Z",
+      "wall_seconds": 29,
+      "excluded_seconds": 3,
+      "credited_seconds": 26,
+      "category": "theory",
+      "artifact": "894",
+      "work": "Prove an open region supporting every deterministic period under stationary opportunities and genuine mixed compliance, calculate premiums and show backward induction selects the corresponding finite-calendar pattern."
+    },
+    {
+      "start_utc": "2026-12-28T04:18:25Z",
+      "end_utc": "2026-12-28T04:18:36Z",
+      "wall_seconds": 11,
+      "excluded_seconds": 3,
+      "credited_seconds": 8,
+      "category": "theory",
+      "artifact": "895",
+      "work": "Model a resource-backed inspection probability, separate the feedback to future prices from current truthfulness, and identify the candidate immediate and prior comparisons."
+    },
+    {
+      "start_utc": "2026-12-28T04:18:39Z",
+      "end_utc": "2026-12-28T04:19:12Z",
+      "wall_seconds": 33,
+      "excluded_seconds": 3,
+      "credited_seconds": 30,
+      "category": "theory",
+      "artifact": "895",
+      "work": "Solve the minimum credible inspection choice including a discrete version with strict implementation. Contrast the current buyer's improvement with the sign-changing difference in the original prior after repricing later service."
+    },
+    {
+      "start_utc": "2026-12-28T04:19:22Z",
+      "end_utc": "2026-12-28T04:19:31Z",
+      "wall_seconds": 9,
+      "excluded_seconds": 3,
+      "credited_seconds": 6,
+      "category": "theory",
+      "artifact": "895",
+      "work": "Compute exact high- and low-fee comparisons, check strict implementation with a finite selector, and derive a potential repair by pricing an ex ante fraction of test opportunities."
+    },
+    {
+      "start_utc": "2026-12-28T04:19:35Z",
+      "end_utc": "2026-12-28T04:20:11Z",
+      "wall_seconds": 36,
+      "excluded_seconds": 3,
+      "credited_seconds": 33,
+      "category": "theory",
+      "artifact": "896",
+      "work": "Derive an information-conditional inspection lower bound over randomized symmetric delivery arrangements. Verify attainability by public eligibility and truthful inspection while preserving free current trades and review."
+    },
+    {
+      "start_utc": "2026-12-28T04:20:13Z",
+      "end_utc": "2026-12-28T04:20:33Z",
+      "wall_seconds": 20,
+      "excluded_seconds": 3,
+      "credited_seconds": 17,
+      "category": "theory",
+      "artifact": "896",
+      "work": "Optimize the eligible frequency including boundary cases, compare truthful and counterfeit equilibria at identical realized paths, and verify a strict finite-device purchase at exact parameters."
+    },
+    {
+      "start_utc": "2026-12-28T04:20:37Z",
+      "end_utc": "2026-12-28T04:21:10Z",
+      "wall_seconds": 33,
+      "excluded_seconds": 3,
+      "credited_seconds": 30,
+      "category": "theory",
+      "artifact": "897",
+      "work": "Solve the endogenous one-site bypass choice with recalculated service. Characterize the prior optimum under any exercise price and the willingness to pay for permanent hardening."
+    },
+    {
+      "start_utc": "2026-12-28T04:21:22Z",
+      "end_utc": "2026-12-28T04:21:32Z",
+      "wall_seconds": 10,
+      "excluded_seconds": 3,
+      "credited_seconds": 7,
+      "category": "theory",
+      "artifact": "898",
+      "work": "Formulate a second eligible visitor sharing the same public consequences. Identify the revised refusal comparison for both free riding and a protection payment."
+    },
+    {
+      "start_utc": "2026-12-28T04:21:36Z",
+      "end_utc": "2026-12-28T04:22:11Z",
+      "wall_seconds": 35,
+      "excluded_seconds": 3,
+      "credited_seconds": 32,
+      "category": "theory",
+      "artifact": "898",
+      "work": "Solve each two-customer order with public demands and real rights to replace the first buyer. Price the induced protection transaction, verify free riding and calculate agreement and welfare frequencies."
+    },
+    {
+      "start_utc": "2026-12-28T04:22:18Z",
+      "end_utc": "2026-12-28T04:22:31Z",
+      "wall_seconds": 13,
+      "excluded_seconds": 3,
+      "credited_seconds": 10,
+      "category": "theory",
+      "artifact": "899",
+      "work": "Derive the contact-order choice under actual fallback rights, opening timing and cost. Identify the feedback from greater expected goal persistence to the willingness to sort contacts."
+    },
+    {
+      "start_utc": "2026-12-28T04:22:36Z",
+      "end_utc": "2026-12-28T04:22:57Z",
+      "wall_seconds": 21,
+      "excluded_seconds": 3,
+      "credited_seconds": 18,
+      "category": "theory",
+      "artifact": "899",
+      "work": "Solve the contact-order fixed point, entry and multiple strict equilibria, price a prepaid ordering capability and derive actual adoption, temporary protection and old service persistence."
+    },
+    {
+      "start_utc": "2026-12-28T04:23:10Z",
+      "end_utc": "2026-12-28T04:23:23Z",
+      "wall_seconds": 13,
+      "excluded_seconds": 3,
+      "credited_seconds": 10,
+      "category": "theory",
+      "artifact": "900",
+      "work": "Model a credible buyer-side alternative to paying the controller, with separate resources and direct consent before the counterparty order decision."
+    },
+    {
+      "start_utc": "2026-12-28T04:23:25Z",
+      "end_utc": "2026-12-28T04:23:35Z",
+      "wall_seconds": 10,
+      "excluded_seconds": 3,
+      "credited_seconds": 7,
+      "category": "theory",
+      "artifact": "900",
+      "work": "Compare the two visitors’ own returns under free rider, direct bidding and protection sales, identifying exactly when their independent commitment is voluntarily funded."
+    },
+    {
+      "start_utc": "2026-12-28T04:23:39Z",
+      "end_utc": "2026-12-28T04:24:18Z",
+      "wall_seconds": 39,
+      "excluded_seconds": 3,
+      "credited_seconds": 36,
+      "category": "theory",
+      "artifact": "900",
+      "work": "Price earlier third-party preemption against the bilateral blocking arrangement, recompute the applicable posterior service coefficient and founder value, and check joint improvements with all three vetoes."
+    },
+    {
+      "start_utc": "2026-12-28T04:24:25Z",
+      "end_utc": "2026-12-28T04:24:33Z",
+      "wall_seconds": 8,
+      "excluded_seconds": 3,
+      "credited_seconds": 5,
+      "category": "computation",
+      "artifact": "test_r0014_inspection.py",
+      "work": "Encode finite equilibrium selection from direct pricing and detection costs, preserving the final resource alteration."
+    },
+    {
+      "start_utc": "2026-12-28T04:24:36Z",
+      "end_utc": "2026-12-28T04:25:01Z",
+      "wall_seconds": 25,
+      "excluded_seconds": 3,
+      "credited_seconds": 22,
+      "category": "computation",
+      "artifact": "test_r0014_inspection.py",
+      "work": "Check terminal dispatch, cycles of lengths two through thirteen, truthful and deceptive priors with discrete testing, and all bypass responses on an exact grid."
+    },
+    {
+      "start_utc": "2026-12-28T04:25:03Z",
+      "end_utc": "2026-12-28T04:25:26Z",
+      "wall_seconds": 23,
+      "excluded_seconds": 4,
+      "credited_seconds": 19,
+      "category": "computation",
+      "artifact": "test_r0014_inspection.py",
+      "work": "Verify reservation price and ordering incentives of the two buyers, three equilibrium arming/receiver profiles and optimal two-instrument settlement against perturbed orders."
     }
   ],
   "excluded_windows": []
