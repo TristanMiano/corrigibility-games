@@ -1,4 +1,4 @@
-"""Production and joint preference dynamics in E15, 940–943 and 1021–1023. Use unittest discovery."""
+"""Production and joint preference dynamics in E15, 940–943, 1021–1023 and 1028–1031. Use unittest discovery."""
 
 import math
 import unittest
@@ -147,6 +147,59 @@ class Alignment(unittest.TestCase):
             # error after scaling, significant at c=-0.9.
             for coarse, fine, target in zip(*estimates, (0., 1.)):
                 self.assertAlmostEqual((4*fine-coarse)/3, target, delta=1e-6)
+
+    def test_scale_drift_and_signed_steps(self):
+        # (720) via quadrature over each actual change in X.
+        # The planar scale has zero interior drift. Its variance
+        # still detects local buyers as in (726).
+        for d in (2, 4, 5, 8):
+            p = (d-1)/2
+            poles = list(axes(d))
+            left = [1.]+[0.]*(d-1)
+
+            def slope(x):
+                return x**(p-1)/(2-x)**p
+
+            for c in (-.6, .5, .92):
+                x = 1-c
+                right = [c, math.sqrt(1-c*c)]+[0.]*(d-2)
+                for shared in (False, True):
+                    draws = [(u, v) for u in poles for v in
+                             ([u] if shared else poles)]
+                    estimates = []
+                    for step_size in (2e-3, 1e-3):
+                        terms = []
+                        for u, v in draws:
+                            a = step(left, u, step_size)[0]
+                            b = step(right, v, step_size)[0]
+                            z = 1-dot(a, b)
+                            terms.append((z-x)*(slope(z)+slope(x)
+                                         + 4*slope((x+z)/2))/6)
+                        scale = d/step_size**2
+                        estimates.append(scale*math.fsum(terms)/len(terms))
+                        if d == 2:
+                            self.assertAlmostEqual(
+                                scale*math.fsum(i*i for i in terms)/len(terms),
+                                2*(1-c*shared), delta=3e-5)
+                    target = (not shared)*(d-2)*(2-x)*slope(x)
+                    self.assertAlmostEqual((4*estimates[1]-estimates[0])/3,
+                                           target, delta=1e-6)
+
+    def test_burst_weights(self):
+        # Use exact step weights on small doublings to check the
+        # distinction between powering before and after summation.
+        for p, a, b in ((.5, .5, 1.), (2., .2, .4)):
+            self.assertNotEqual(p*(a+b) > 1, p*a+b > 1)
+            for j in (8, 11, 17):
+                n = 2**j
+                peak = math.ceil(n*j**-b)
+                mass = point = 0.
+                for t in range(n, 2*n):
+                    q = j**-a if t < n+peak else t**-2
+                    mass += q/t
+                    point += q**p/t
+                for exponent, value in ((p*(a+b), mass**p), (p*a+b, point)):
+                    self.assertTrue(.25 <= value*j**exponent <= 2)
 
 
 if __name__ == "__main__":

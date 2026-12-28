@@ -6,11 +6,11 @@
   "theory_share_min": 0.75,
   "accounting": "Disjoint UTC intervals of observed active research. Seconds of uncertainty and overhead deducted per observation. Gaps, administration, setup, handoff, inactive waits and final review excluded.",
   "credited_by_category": {
-    "theory": 13145,
-    "computation": 862,
+    "theory": 13414,
+    "computation": 880,
     "literature": 117
   },
-  "credited_seconds": 14124,
+  "credited_seconds": 14411,
   "segments": [
     {
       "start_utc": "2026-12-28T01:28:49Z",
@@ -5001,6 +5001,106 @@
       "category": "computation",
       "artifact": "tests/test_r0014_screening.py",
       "work": "Searched entry over all 728 nonempty grids of six types with three participation levels. Checked sale laws, a price switch, rent constraints and ex ante choices through fourteen levels."
+    },
+    {
+      "start_utc": "2026-12-28T07:29:00Z",
+      "end_utc": "2026-12-28T07:29:17Z",
+      "wall_seconds": 17,
+      "excluded_seconds": 3,
+      "credited_seconds": 14,
+      "category": "theory",
+      "artifact": "984–987",
+      "work": "Recomputed own derivatives and potential, matrix worst direction, (590)–(591) constants, sharp minima, and attainable sizes vs closing bounds. Checked aggregate price identity and infinite discount restriction."
+    },
+    {
+      "start_utc": "2026-12-28T07:29:29Z",
+      "end_utc": "2026-12-28T07:29:55Z",
+      "wall_seconds": 26,
+      "excluded_seconds": 3,
+      "credited_seconds": 23,
+      "category": "theory",
+      "artifact": "1022, 1028–1030 prospective",
+      "work": "Derived the common scale function and exact positive source term away from agreement. Developed block tests for rare visits without monotonicity, isolating the singular two-issue boundary."
+    },
+    {
+      "start_utc": "2026-12-28T07:30:09Z",
+      "end_utc": "2026-12-28T07:30:35Z",
+      "wall_seconds": 26,
+      "excluded_seconds": 3,
+      "credited_seconds": 23,
+      "category": "theory",
+      "artifact": "1028–1030 prospective",
+      "work": "Worked out moment contraction below the critical power and stopped block lower bounds by stability and small conditional exit probabilities. For two dimensions derived an angle smoothing comparison with independent normal noise through each block."
+    },
+    {
+      "start_utc": "2026-12-28T07:30:37Z",
+      "end_utc": "2026-12-28T07:31:21Z",
+      "wall_seconds": 44,
+      "excluded_seconds": 3,
+      "credited_seconds": 41,
+      "category": "theory",
+      "artifact": "1028",
+      "work": "Proved doubling moment estimates up to order 2d, subcritical contraction with summable regularization error, weighted series bound, and exact criteria for alignment in probability and in logarithmic frequency."
+    },
+    {
+      "start_utc": "2026-12-28T07:31:25Z",
+      "end_utc": "2026-12-28T07:32:08Z",
+      "wall_seconds": 43,
+      "excluded_seconds": 3,
+      "credited_seconds": 40,
+      "category": "theory",
+      "artifact": "1029",
+      "work": "Derived and checked (720)–(724) including singular derivative regularization, conditional remaining drift, and stopped survival charges for any irregular deterministic market in dimension at least four."
+    },
+    {
+      "start_utc": "2026-12-28T07:32:15Z",
+      "end_utc": "2026-12-28T07:32:55Z",
+      "wall_seconds": 40,
+      "excluded_seconds": 3,
+      "credited_seconds": 37,
+      "category": "theory",
+      "artifact": "1030",
+      "work": "Proved circle criterion using block regularization and replacing angular steps by centered Gaussian lower-variance trials only for a convex bound. Controlled stopping errors and the possible exclusion of distant starting points via (719)."
+    },
+    {
+      "start_utc": "2026-12-28T07:32:58Z",
+      "end_utc": "2026-12-28T07:33:38Z",
+      "wall_seconds": 40,
+      "excluded_seconds": 3,
+      "credited_seconds": 37,
+      "category": "theory",
+      "artifact": "1031",
+      "work": "Built both mistakes for pointwise power summation with positive-cost travel, matched deterministic and random schedules, separated two weaker clocks, and proved equivalence using actually observed interest or booking pairs."
+    },
+    {
+      "start_utc": "2026-12-28T07:33:44Z",
+      "end_utc": "2026-12-28T07:34:05Z",
+      "wall_seconds": 21,
+      "excluded_seconds": 3,
+      "credited_seconds": 18,
+      "category": "computation",
+      "artifact": "tests/test_r0014_alignment.py",
+      "work": "Used axis-pair quadrature for the actual discrete scale drift in dimensions 2,4,5,8, including variance in the circle case. Summed seasonal mismatch masses and both powers with explicit step weights."
+    },
+    {
+      "start_utc": "2026-12-28T07:34:12Z",
+      "end_utc": "2026-12-28T07:35:01Z",
+      "wall_seconds": 49,
+      "excluded_seconds": 7,
+      "credited_seconds": 42,
+      "category": "theory",
+      "artifact": "1031",
+      "work": "Derived uniform first-crossing bounds via conditional block decomposition, strengthened survival to exponential decay and bounded crossing on a small total mass by the regularized tests in all dimensions. Verified conditioning when future bookings reveal no demands."
+    },
+    {
+      "start_utc": "2026-12-28T07:35:10Z",
+      "end_utc": "2026-12-28T07:35:25Z",
+      "wall_seconds": 15,
+      "excluded_seconds": 3,
+      "credited_seconds": 12,
+      "category": "theory",
+      "artifact": "1031",
+      "work": "Checked the boundary with full future overlap. Derived (736) via an order-preserving angular map in two dimensions and stopped near-harmonic tests elsewhere, showing the initial exponent is sharp in the late-start limit."
     }
   ],
   "excluded_windows": []
