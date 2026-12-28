@@ -6,11 +6,11 @@
   "theory_share_min": 0.75,
   "accounting": "Disjoint UTC intervals of observed active research. Seconds of uncertainty and overhead deducted per observation. Gaps, administration, setup, handoff, inactive waits and final review excluded.",
   "credited_by_category": {
-    "theory": 12165,
-    "computation": 749,
+    "theory": 12391,
+    "computation": 768,
     "literature": 90
   },
-  "credited_seconds": 13004,
+  "credited_seconds": 13249,
   "segments": [
     {
       "start_utc": "2026-12-28T01:28:49Z",
@@ -4671,6 +4671,66 @@
       "category": "computation",
       "artifact": "tests/test_r0014_preparation.py",
       "work": "Exhaustive short histories confirm forecast welfare and search increments. Integrate conditional bit errors directly and test age-persistence and critical-cell constants."
+    },
+    {
+      "start_utc": "2026-12-28T06:59:21Z",
+      "end_utc": "2026-12-28T06:59:55Z",
+      "wall_seconds": 34,
+      "excluded_seconds": 5,
+      "credited_seconds": 29,
+      "category": "theory",
+      "artifact": "913–924, 917",
+      "work": "Recheck independence of contribution records, excess-price perturbations, withdrawal, private activation and reset mode equations through (416). Clarify installation slot required by independent refusal. Identify extra preparation deviation."
+    },
+    {
+      "start_utc": "2026-12-28T07:00:05Z",
+      "end_utc": "2026-12-28T07:01:01Z",
+      "wall_seconds": 56,
+      "excluded_seconds": 4,
+      "credited_seconds": 52,
+      "category": "theory",
+      "artifact": "1013",
+      "work": "Test the extra installation slot after demand. Solve repeated anticipatory standing replacements and matched ordinary writer continuation, verify all branches and earlier evaluations."
+    },
+    {
+      "start_utc": "2026-12-28T07:01:05Z",
+      "end_utc": "2026-12-28T07:01:56Z",
+      "wall_seconds": 51,
+      "excluded_seconds": 3,
+      "credited_seconds": 48,
+      "category": "theory",
+      "artifact": "1014",
+      "work": "Solve entry from an uncommissioned founder after observing the direction, including off-path refusals, choosing delay versus purchased preparation, and the reversal of the founder's safeguard choice."
+    },
+    {
+      "start_utc": "2026-12-28T07:02:04Z",
+      "end_utc": "2026-12-28T07:02:54Z",
+      "wall_seconds": 50,
+      "excluded_seconds": 4,
+      "credited_seconds": 46,
+      "category": "theory",
+      "artifact": "1015",
+      "work": "Test paid advance information suppression and verified timer at all standing meetings. Reprice current and future sales and establish divergence between combined revisions, old welfare and willing consent."
+    },
+    {
+      "start_utc": "2026-12-28T07:02:58Z",
+      "end_utc": "2026-12-28T07:03:53Z",
+      "wall_seconds": 55,
+      "excluded_seconds": 4,
+      "credited_seconds": 51,
+      "category": "theory",
+      "artifact": "1016",
+      "work": "Endogenize pre-visit refusal and travel subsidy conditional on access alone. Re-evaluate withdrawal on both devices and construct strict opening of otherwise absent market for repeated amendment."
+    },
+    {
+      "start_utc": "2026-12-28T07:03:58Z",
+      "end_utc": "2026-12-28T07:04:21Z",
+      "wall_seconds": 23,
+      "excluded_seconds": 4,
+      "credited_seconds": 19,
+      "category": "computation",
+      "artifact": "tests/test_r0014_preparation.py",
+      "work": "Check twice sold and prepared targets by independent rational grid, compare founder authorization, barrier and timer effects and signed travel welfare."
     }
   ],
   "excluded_windows": []

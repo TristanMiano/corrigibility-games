@@ -1,4 +1,4 @@
-"""Enduring forecasts and purchased precision, 1003–1012.
+"""Enduring forecasts and purchased precision, 1003–1016.
 
 Run python3 -m unittest discover -s tests -p 'test_r0014_preparation.py'.
 """
@@ -118,3 +118,41 @@ class Preparation(TestCase):
                      + (h - 1) * (1 - z)**(power + 1)) / h
                 result += power * (1 - z)**(power - 1) * (1 - 1 / H)
             self.assertAlmostEqual(result / n / log(h), power / (2 * power + 1), places=5)
+
+
+class PreparedStandingRule(TestCase):
+    def test_two_private_target_optimizations(self):
+        # Delayed one-dimensional service, T=1 and the new visitor wants +1.
+        # Each target is scored against that decision maker's own reference.
+        for fee in (F(1, 4), F(3, 4)):
+            points = [F(j, 8) for j in range(-40, 41)]
+
+            def outputs(base):
+                # Service beyond the base is the price cap. Loss is
+                # measured after a single contribution to this goal.
+                return [(p - base - (p - base - 1)**2 / 2 - fee, p,
+                         p - base - fee)
+                        for p in points if p > base] + [(1, base + 1, 1)]
+
+            standing, founder = [], []
+            for w in points[8:-16]:
+                _, p, money = max(outputs(w))
+                standing.append((money - (p - 1)**2 / 2 - fee * (w != 0), w, p))
+                founder.append((money - p**2 / 2, w, p))
+            low = fee < F(1, 2)
+            self.assertEqual(max(standing), (F(3, 2) if low else 1, -int(low), 1))
+            self.assertEqual(max(founder), (F(7, 4) if low else 1, -1 - int(low), 0))
+
+    def test_free_commissioning_vs_timer(self):
+        b, f, k, travel = F(1, 2), F(1, 4), F(1, 4), F(3, 4)
+        delta, writer = F(1, 2), F(2)
+        L = 2 * b
+        net = 2 * L - 2 * f
+        prior = (net - b) / (1 - delta)
+        self.assertEqual(max(2 * L - f + delta * prior, L / (1 - delta) - writer), F(11, 4))
+        self.assertEqual(L + delta * (L - b) / (1 - delta), F(3, 2))
+        subsidy = min(L, b - f + k) + travel
+        self.assertLess(net - L - travel, 0)
+        self.assertEqual(subsidy, F(5, 4))
+        self.assertEqual(net - subsidy, F(1, 4))
+        self.assertEqual(2 * L - f + (b - f) - subsidy - 4 * b, F(-5, 4))
