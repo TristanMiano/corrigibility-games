@@ -6,11 +6,11 @@
   "theory_share_min": 0.75,
   "accounting": "Disjoint UTC intervals of observed active research. Seconds of uncertainty and overhead deducted per observation. Gaps, administration, setup, handoff, inactive waits and final review excluded.",
   "credited_by_category": {
-    "theory": 5543,
-    "computation": 289,
+    "theory": 5950,
+    "computation": 323,
     "literature": 0
   },
-  "credited_seconds": 5832,
+  "credited_seconds": 6273,
   "segments": [
     {
       "start_utc": "2026-12-28T01:28:49Z",
@@ -2081,6 +2081,206 @@
       "category": "computation",
       "artifact": "test_r0014_battle.py",
       "work": "Check capacity and interlock optima, exact infinite price series, strict attacks and agreement valuations. Correct the tested starting index to reach the closest negative service argument."
+    },
+    {
+      "start_utc": "2026-12-28T03:54:56Z",
+      "end_utc": "2026-12-28T03:55:16Z",
+      "wall_seconds": 20,
+      "excluded_seconds": 3,
+      "credited_seconds": 17,
+      "category": "theory",
+      "artifact": "876",
+      "work": "Derive the changed Bellman equations for a fixed write fee on the lattice, isolate gain over permanent retention, and identify the inward-propagation term from anticipated future sales."
+    },
+    {
+      "start_utc": "2026-12-28T03:55:30Z",
+      "end_utc": "2026-12-28T03:55:53Z",
+      "wall_seconds": 23,
+      "excluded_seconds": 3,
+      "credited_seconds": 20,
+      "category": "theory",
+      "artifact": "876",
+      "work": "Separate a costly verified agreement from a free private review and specify when unchanged and changed goals admit the same feasible current activity. Identify the outstanding final attack comparison."
+    },
+    {
+      "start_utc": "2026-12-28T03:55:58Z",
+      "end_utc": "2026-12-28T03:56:39Z",
+      "wall_seconds": 41,
+      "excluded_seconds": 3,
+      "credited_seconds": 38,
+      "category": "theory",
+      "artifact": "876",
+      "work": "Reprice changed and unchanged offers. Derive exact candidate equilibrium equations with all later charges, then bound the total number of active edges by service variation under the free review condition."
+    },
+    {
+      "start_utc": "2026-12-28T03:56:46Z",
+      "end_utc": "2026-12-28T03:56:56Z",
+      "wall_seconds": 10,
+      "excluded_seconds": 3,
+      "credited_seconds": 7,
+      "category": "theory",
+      "artifact": "877",
+      "work": "Turn the active-edge count into a trajectory classification. Check the distant-tie caveat and the terminal-class recurrence argument."
+    },
+    {
+      "start_utc": "2026-12-28T03:57:01Z",
+      "end_utc": "2026-12-28T03:57:50Z",
+      "wall_seconds": 49,
+      "excluded_seconds": 3,
+      "credited_seconds": 46,
+      "category": "theory",
+      "artifact": "878",
+      "work": "Construct delayed public service with a kinked current objective. Solve the central-pair recursion and find a strict recurrent region, plus a discrepancy in the proposed sharp transition to absorption that requires a mixed decision."
+    },
+    {
+      "start_utc": "2026-12-28T03:58:01Z",
+      "end_utc": "2026-12-28T03:58:55Z",
+      "wall_seconds": 54,
+      "excluded_seconds": 3,
+      "credited_seconds": 51,
+      "category": "theory",
+      "artifact": "878",
+      "work": "Build a paid market for lasting changes alongside ordinary current trade and early customer service. Solve the interior recurrent-pair and outer-retention equations, including distant switches, real attack and private review."
+    },
+    {
+      "start_utc": "2026-12-28T03:59:07Z",
+      "end_utc": "2026-12-28T03:59:32Z",
+      "wall_seconds": 25,
+      "excluded_seconds": 3,
+      "credited_seconds": 22,
+      "category": "theory",
+      "artifact": "879–881",
+      "work": "Derive homogeneous difference equations for a general active interval, its ghost boundary conditions and the mixed-exit formulas. Identify matching hyperbolic threshold candidates for every distance."
+    },
+    {
+      "start_utc": "2026-12-28T03:59:46Z",
+      "end_utc": "2026-12-28T04:00:02Z",
+      "wall_seconds": 16,
+      "excluded_seconds": 3,
+      "credited_seconds": 13,
+      "category": "theory",
+      "artifact": "879",
+      "work": "Obtain centered inward and outward pricing identities, including the reversal point. Locate an extra boundary interval where allowing exit alone cannot give consistent service and value."
+    },
+    {
+      "start_utc": "2026-12-28T04:00:07Z",
+      "end_utc": "2026-12-28T04:00:44Z",
+      "wall_seconds": 37,
+      "excluded_seconds": 3,
+      "credited_seconds": 34,
+      "category": "theory",
+      "artifact": "879",
+      "work": "Solve the interior gap and service recurrences and reduce all the adjacent incentive checks to an auxiliary boundary sequence. Derive an inward-mixing continuation and identify the sufficient discount restriction."
+    },
+    {
+      "start_utc": "2026-12-28T04:00:47Z",
+      "end_utc": "2026-12-28T04:01:00Z",
+      "wall_seconds": 13,
+      "excluded_seconds": 3,
+      "credited_seconds": 10,
+      "category": "theory",
+      "artifact": "880",
+      "work": "State the exact recurrent-class price intervals for every distance and the landing probabilities under reflection. Check extreme central case and discount normalization."
+    },
+    {
+      "start_utc": "2026-12-28T04:01:06Z",
+      "end_utc": "2026-12-28T04:01:30Z",
+      "wall_seconds": 24,
+      "excluded_seconds": 3,
+      "credited_seconds": 21,
+      "category": "theory",
+      "artifact": "880",
+      "work": "Solve and verify the reflected-region boundary service deficits, complete all edge comparisons and handle central mixing and freezing at larger fees. Derive logarithmic growth of the affordable half-width."
+    },
+    {
+      "start_utc": "2026-12-28T04:01:43Z",
+      "end_utc": "2026-12-28T04:01:55Z",
+      "wall_seconds": 12,
+      "excluded_seconds": 3,
+      "credited_seconds": 9,
+      "category": "theory",
+      "artifact": "881",
+      "work": "Solve the mixed-edge income and service equations with their distinct symmetry conditions. Check the crossing price algebra using the characteristic sequence."
+    },
+    {
+      "start_utc": "2026-12-28T04:02:00Z",
+      "end_utc": "2026-12-28T04:02:34Z",
+      "wall_seconds": 34,
+      "excluded_seconds": 3,
+      "credited_seconds": 31,
+      "category": "theory",
+      "artifact": "881",
+      "work": "Construct the unique exit mixing probability under the specified outer retention policy. Verify genuine income, service and private tests and solve the first-exit time and absorption probability at arbitrary width."
+    },
+    {
+      "start_utc": "2026-12-28T04:02:36Z",
+      "end_utc": "2026-12-28T04:02:51Z",
+      "wall_seconds": 15,
+      "excluded_seconds": 3,
+      "credited_seconds": 12,
+      "category": "theory",
+      "artifact": "882",
+      "work": "Solve the probability of returning from one position beyond the old interval. Match the two boundary conditions at consecutive widths and prove strict ordering."
+    },
+    {
+      "start_utc": "2026-12-28T04:02:55Z",
+      "end_utc": "2026-12-28T04:03:28Z",
+      "wall_seconds": 33,
+      "excluded_seconds": 3,
+      "credited_seconds": 30,
+      "category": "theory",
+      "artifact": "882",
+      "work": "Check the remaining edge incentives and derive recurrent amendment frequencies. Join the regions from every positive fee to the zero-cost limit and isolate the dependence of entrenchment on mixed choices."
+    },
+    {
+      "start_utc": "2026-12-28T04:03:39Z",
+      "end_utc": "2026-12-28T04:03:49Z",
+      "wall_seconds": 10,
+      "excluded_seconds": 3,
+      "credited_seconds": 7,
+      "category": "theory",
+      "artifact": "883",
+      "work": "Isolate a finite apparatus and a small departure cost variation that separates the previously simultaneous inward and outward thresholds without forbidding a private return."
+    },
+    {
+      "start_utc": "2026-12-28T04:03:53Z",
+      "end_utc": "2026-12-28T04:04:26Z",
+      "wall_seconds": 33,
+      "excluded_seconds": 3,
+      "credited_seconds": 30,
+      "category": "theory",
+      "artifact": "883",
+      "work": "Verify strict opposing activation and return comparisons, including the reversed sign of the interior gap. Contrast two costs on identical hardware, compute ex ante and earlier welfare and test whether the founder would fund the asymmetry."
+    },
+    {
+      "start_utc": "2026-12-28T04:04:29Z",
+      "end_utc": "2026-12-28T04:04:44Z",
+      "wall_seconds": 15,
+      "excluded_seconds": 3,
+      "credited_seconds": 12,
+      "category": "computation",
+      "artifact": "test_r0014_fees.py",
+      "work": "Encode the finite signed register's offered transition law and recover expected product and income directly from customer payments and verification work."
+    },
+    {
+      "start_utc": "2026-12-28T04:04:48Z",
+      "end_utc": "2026-12-28T04:05:14Z",
+      "wall_seconds": 26,
+      "excluded_seconds": 4,
+      "credited_seconds": 22,
+      "category": "computation",
+      "artifact": "test_r0014_fees.py",
+      "work": "Independently solve exact finite Markov receipts at five widths and three discounts across all fee regions, with arbitrary continuing goals, private reviews, strict entrenchment, exit times and probabilities."
+    },
+    {
+      "start_utc": "2026-12-28T04:05:26Z",
+      "end_utc": "2026-12-28T04:05:38Z",
+      "wall_seconds": 12,
+      "excluded_seconds": 3,
+      "credited_seconds": 9,
+      "category": "theory",
+      "artifact": "877",
+      "work": "Isolate the lower service-displacement bound for arbitrary vector transactions and identify where current authority or varying bargaining power can invalidate it."
     }
   ],
   "excluded_windows": []
