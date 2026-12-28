@@ -6,11 +6,11 @@
   "theory_share_min": 0.75,
   "accounting": "Disjoint UTC intervals of observed active research. Seconds of uncertainty and overhead deducted per observation. Gaps, administration, setup, handoff, inactive waits and final review excluded.",
   "credited_by_category": {
-    "theory": 10725,
-    "computation": 659,
-    "literature": 43
+    "theory": 11432,
+    "computation": 692,
+    "literature": 78
   },
-  "credited_seconds": 11427,
+  "credited_seconds": 12202,
   "segments": [
     {
       "start_utc": "2026-12-28T01:28:49Z",
@@ -4271,6 +4271,186 @@
       "category": "computation",
       "artifact": "978, test_r0014_screening.py",
       "work": "Identify exact dates for private intervention prices and distinguish asymptotic from finite exercise. Test voluntary evidence by full incentive-graph rents and off-support deviations at each candidate posterior."
+    },
+    {
+      "start_utc": "2026-12-28T06:20:20Z",
+      "end_utc": "2026-12-28T06:20:46Z",
+      "wall_seconds": 26,
+      "excluded_seconds": 4,
+      "credited_seconds": 22,
+      "category": "literature",
+      "artifact": "982",
+      "work": "Compare the simple-evidence bound and richer message example in Ali, Lewis and Vasserman, June 2022, with exact disclosure against endogenous preparation. Identify role of valuation of the outcome after refusal."
+    },
+    {
+      "start_utc": "2026-12-28T06:20:49Z",
+      "end_utc": "2026-12-28T06:21:36Z",
+      "wall_seconds": 47,
+      "excluded_seconds": 6,
+      "credited_seconds": 41,
+      "category": "theory",
+      "artifact": "982",
+      "work": "Prove invariance of silent unnormalized price curves after deletion. Compute disclosure effect on sale frequency, membership-specific rents, prior holder value, review variance and the sign reversal of ex ante buyer willingness to fund evidence."
+    },
+    {
+      "start_utc": "2026-12-28T06:22:06Z",
+      "end_utc": "2026-12-28T06:22:22Z",
+      "wall_seconds": 16,
+      "excluded_seconds": 3,
+      "credited_seconds": 13,
+      "category": "literature",
+      "artifact": "983",
+      "work": "Examine Harstad setup, with and without transfers, anticipated negotiating position and joint project comparison in the paginated text. Distinguish principals and representatives from subsequent sellers of their own preference changes."
+    },
+    {
+      "start_utc": "2026-12-28T06:22:25Z",
+      "end_utc": "2026-12-28T06:23:07Z",
+      "wall_seconds": 42,
+      "excluded_seconds": 4,
+      "credited_seconds": 38,
+      "category": "theory",
+      "artifact": "944–946, 951–952, 983",
+      "work": "Audit off-path bargaining under joint operations. Derive optimal unbound line responses under personal vs pooled cost, check two refusals and balance receipts, and give a direct attainment argument through discontinuous equipment choices."
+    },
+    {
+      "start_utc": "2026-12-28T06:23:14Z",
+      "end_utc": "2026-12-28T06:24:17Z",
+      "wall_seconds": 63,
+      "excluded_seconds": 4,
+      "credited_seconds": 59,
+      "category": "theory",
+      "artifact": "984",
+      "work": "Derive the m-owner renewal, preparation and mutual guard conditions with unanimous exit. Construct a strictly convex potential for private best responses, reduce formation to a rank-one test and derive candidate bounds on agenda dependence."
+    },
+    {
+      "start_utc": "2026-12-28T06:24:24Z",
+      "end_utc": "2026-12-28T06:24:58Z",
+      "wall_seconds": 34,
+      "excluded_seconds": 3,
+      "credited_seconds": 31,
+      "category": "theory",
+      "artifact": "985",
+      "work": "Establish positive formation margin uniform over agenda at each finite group size. Prove the exact worst-case eigenvalue comparison, bound dispersed agenda effects and estimate the asymptotic weakening of joint surplus."
+    },
+    {
+      "start_utc": "2026-12-28T06:25:00Z",
+      "end_utc": "2026-12-28T06:25:37Z",
+      "wall_seconds": 37,
+      "excluded_seconds": 3,
+      "credited_seconds": 34,
+      "category": "theory",
+      "artifact": "986",
+      "work": "Prove necessary incoming opposition at every optimal lottery branch, sharp minimum total negative projection and norm, alignment thresholds and scaling with owner count and proposal concentration. Separate symmetric failure at a single review."
+    },
+    {
+      "start_utc": "2026-12-28T06:25:45Z",
+      "end_utc": "2026-12-28T06:26:38Z",
+      "wall_seconds": 53,
+      "excluded_seconds": 4,
+      "credited_seconds": 49,
+      "category": "theory",
+      "artifact": "987",
+      "work": "Close the many-owner induction including refusal, unbound orders, strict joint adoption, earlier welfare, feasible ranges, payments, threat comparisons and summable infinite horizons."
+    },
+    {
+      "start_utc": "2026-12-28T06:27:13Z",
+      "end_utc": "2026-12-28T06:28:15Z",
+      "wall_seconds": 62,
+      "excluded_seconds": 3,
+      "credited_seconds": 59,
+      "category": "theory",
+      "artifact": "988",
+      "work": "Derive split values against a surviving complement, core constraints and the universal singleton test, including failure despite gains across every cut and a concentrated goal repair. Reduce the scalar characterization to large-sum groups."
+    },
+    {
+      "start_utc": "2026-12-28T06:28:26Z",
+      "end_utc": "2026-12-28T06:29:19Z",
+      "wall_seconds": 53,
+      "excluded_seconds": 4,
+      "credited_seconds": 49,
+      "category": "theory",
+      "artifact": "989",
+      "work": "Find the missing complementary departure restriction, prove both sharp thresholds, solve three-owner and two-active cases and construct lower-bound attainment with arbitrary many active holders."
+    },
+    {
+      "start_utc": "2026-12-28T06:29:27Z",
+      "end_utc": "2026-12-28T06:30:02Z",
+      "wall_seconds": 35,
+      "excluded_seconds": 4,
+      "credited_seconds": 31,
+      "category": "theory",
+      "artifact": "990",
+      "work": "Characterize the entire common-ray core via a single highest-interest proposer and complementary subset tests. Produce a strict failure within the simple band. Check actual veto and intentional-failure incentives under a specified internal fallback."
+    },
+    {
+      "start_utc": "2026-12-28T06:30:19Z",
+      "end_utc": "2026-12-28T06:31:15Z",
+      "wall_seconds": 56,
+      "excluded_seconds": 5,
+      "credited_seconds": 51,
+      "category": "theory",
+      "artifact": "991",
+      "work": "Combine the personal optimality equations and the complementary-exit constraints into a quantitative obstruction to any redistribution restoring the old full-service plan. Construct a replacement agenda and analyze necessary equilibrium choices after departures."
+    },
+    {
+      "start_utc": "2026-12-28T06:31:17Z",
+      "end_utc": "2026-12-28T06:32:23Z",
+      "wall_seconds": 66,
+      "excluded_seconds": 4,
+      "credited_seconds": 62,
+      "category": "theory",
+      "artifact": "992",
+      "work": "Construct an indefinite full-service equilibrium with rotating holders of the entire public concern. Verify prices and sequential vetoes, any intentional dispatch, off-path eligibility and strict displacement of every equal assignment including a different total."
+    },
+    {
+      "start_utc": "2026-12-28T06:32:31Z",
+      "end_utc": "2026-12-28T06:33:34Z",
+      "wall_seconds": 63,
+      "excluded_seconds": 4,
+      "credited_seconds": 59,
+      "category": "theory",
+      "artifact": "993",
+      "work": "Prove exact necessary and sufficient capacity thresholds for a scalar share language and an unrestricted high-dimensional language. Construct a simplex allocation passing every coalition test, derive its subset slack and verify proposer incentives."
+    },
+    {
+      "start_utc": "2026-12-28T06:33:56Z",
+      "end_utc": "2026-12-28T06:34:50Z",
+      "wall_seconds": 54,
+      "excluded_seconds": 4,
+      "credited_seconds": 50,
+      "category": "theory",
+      "artifact": "994",
+      "work": "Derive dimension lower bound via departure control of all partial sums and an elementary random-direction estimate. Prove matching construction with h active weights and affine subgroup comparisons, including individual acceptance and proposer incentives."
+    },
+    {
+      "start_utc": "2026-12-28T06:34:54Z",
+      "end_utc": "2026-12-28T06:35:49Z",
+      "wall_seconds": 55,
+      "excluded_seconds": 4,
+      "credited_seconds": 51,
+      "category": "theory",
+      "artifact": "995",
+      "work": "Derive the exact priced choice between a unified service target and fragmentation under a one-sale capacity limit, prove strict dispatch through the veto tests and show the two loss curves cross once."
+    },
+    {
+      "start_utc": "2026-12-28T06:35:53Z",
+      "end_utc": "2026-12-28T06:36:39Z",
+      "wall_seconds": 46,
+      "excluded_seconds": 3,
+      "credited_seconds": 43,
+      "category": "theory",
+      "artifact": "995",
+      "work": "Price a nine-owner equipment purchase with genuine antecedent retention available, recompute both payments after a veto versus simplex stability, verify a binding no-fork repair and the strict regime switch."
+    },
+    {
+      "start_utc": "2026-12-28T06:36:42Z",
+      "end_utc": "2026-12-28T06:37:19Z",
+      "wall_seconds": 37,
+      "excluded_seconds": 4,
+      "credited_seconds": 33,
+      "category": "computation",
+      "artifact": "test_r0014_offices.py",
+      "work": "Build exact independent tests for multilateral preparation, aggregate opposition obstruction, reduced and full core inequalities including m=49 obstruction, low-dimensional simplex slack, measured prices and disclosure welfare."
     }
   ],
   "excluded_windows": []
